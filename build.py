@@ -527,6 +527,12 @@ def _tamanho(p: Post, arquivo: str) -> int:
     return alvo.stat().st_size if alvo.exists() else 0
 
 
+def _estilo_capa(p: Post, posts: list[Post]) -> int:
+    """Estilo da capa: posts do mesmo dia nunca repetem, e o rodízio avança a cada dia."""
+    do_dia = sorted(r.slug for r in posts if r.data == p.data)
+    return (p.data.toordinal() * len(do_dia) + do_dia.index(p.slug)) % len(capas.ESTILOS)
+
+
 def _imagem_feed(p: Post) -> str:
     if not p.tem_capa:
         return ""
@@ -634,7 +640,8 @@ def build(incluir_rascunhos: bool = False) -> list[Post]:
         write(p.url, post_page(p, (mesma + outras)[:3]))
         # Capas: capa.jpg (prévia de link, 1200x630) e instagram.jpg (feed do Instagram, 1080x1350)
         if p.tem_capa:
-            capas.gerar_capas(p.titulo, p.categoria, p.resumo, OUT / p.url.strip("/"))
+            capas.gerar_capas(p.titulo, p.categoria, p.resumo, OUT / p.url.strip("/"),
+                              estilo=_estilo_capa(p, posts))
 
     write("/feed.xml", feed(posts))
     write("/sitemap.xml", sitemap(posts, listados))
