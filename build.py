@@ -566,6 +566,54 @@ def feed(posts: list[Post]) -> str:
 """
 
 
+HASHTAGS = {
+    "Reforma Tributária": "#reformatributaria #ibs #cbs",
+    "Simples Nacional": "#simplesnacional #das #pequenasempresas",
+    "MEI": "#mei #microempreendedor",
+    "Prazos e Agenda": "#agendafiscal #prazos",
+    "Pessoa Física": "#impostoderenda #irpf",
+    "Trabalhista e Folha": "#departamentopessoal #folhadepagamento",
+    "Gestão e Controladoria": "#gestaofinanceira #controladoria",
+}
+
+
+def legenda_instagram(p: Post) -> str:
+    return (f"{p.titulo}\n\n{p.resumo}\n\n"
+            f"Artigo completo no link da bio (tmcontroladoria.com.br/blog).\n\n"
+            f"{HASHTAGS.get(p.categoria, '')} #contabilidade #empresas #uberaba #tmcontroladoria")
+
+
+def feed_instagram(posts: list[Post]) -> str:
+    """Feed só para a automação do Instagram (Make, Buffer etc.): um item por post com capa,
+    legenda pronta em <description> e a imagem 1080x1350 em <enclosure>."""
+    def rfc822(d: date) -> str:
+        return datetime(d.year, d.month, d.day, 12, 0, tzinfo=BRT).strftime("%a, %d %b %Y %H:%M:%S -0300")
+    itens = []
+    for p in [p for p in posts if p.tem_capa][:20]:
+        img = f"{SITE_URL}{p.url}instagram.jpg"
+        itens.append(f"""  <item>
+    <title>{e(p.titulo)}</title>
+    <link>{SITE_URL}{p.url}</link>
+    <guid isPermaLink="false">instagram-{p.slug}</guid>
+    <pubDate>{rfc822(p.data)}</pubDate>
+    <category>{e(p.categoria)}</category>
+    <description>{e(legenda_instagram(p))}</description>
+    <enclosure url="{img}" length="{_tamanho(p, 'instagram.jpg')}" type="image/jpeg"/>
+    <media:content url="{img}" medium="image" type="image/jpeg" width="1080" height="1350"/>
+  </item>""")
+    return f"""<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+<channel>
+  <title>TM Controladoria: posts para o Instagram</title>
+  <link>{SITE_URL}/blog/</link>
+  <description>Capas e legendas prontas dos posts do blog, para publicação automática no Instagram.</description>
+  <language>pt-BR</language>
+{chr(10).join(itens)}
+</channel>
+</rss>
+"""
+
+
 def sitemap(posts: list[Post], paths: list[str]) -> str:
     urls = [f"  <url><loc>{SITE_URL}{p}</loc></url>" for p in paths]
     urls += [f"  <url><loc>{SITE_URL}{p.url}</loc><lastmod>{(p.atualizado or p.data).isoformat()}</lastmod></url>"
@@ -644,6 +692,7 @@ def build(incluir_rascunhos: bool = False) -> list[Post]:
                               estilo=_estilo_capa(p, posts))
 
     write("/feed.xml", feed(posts))
+    write("/instagram.xml", feed_instagram(posts))
     write("/sitemap.xml", sitemap(posts, listados))
     write("/robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}/sitemap.xml\n")
     (OUT / ".nojekyll").write_text("", encoding="utf-8")
