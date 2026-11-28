@@ -44,6 +44,8 @@ BRT = timezone(timedelta(hours=-3))
 
 # Ícones e imagem de compartilhamento (WhatsApp, LinkedIn, Facebook, Google). Ficam em assets/.
 OG_IMAGE = SITE_URL + "/assets/og-image.png"
+# Capas por post (capas.py) só para posts a partir desta data; os anteriores usam OG_IMAGE.
+CAPAS_A_PARTIR = date(2026, 11, 28)
 HEAD_EXTRA = f"""<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="/assets/icon-512.png">
@@ -88,6 +90,10 @@ class Post:
     @property
     def cat_slug(self) -> str:
         return CATEGORIES[self.categoria]
+
+    @property
+    def tem_capa(self) -> bool:
+        return self.data >= CAPAS_A_PARTIR
 
     @property
     def leitura(self) -> int:
@@ -421,6 +427,7 @@ def post_page(p: Post, relacionados: list[Post]) -> str:
     tags = ""
     if p.tags:
         tags = '<ul class="post-tags">' + "".join(f"<li>{e(t)}</li>" for t in p.tags) + "</ul>"
+    imagem = SITE_URL + p.url + "capa.jpg" if p.tem_capa else OG_IMAGE
     ld = {
         "@context": "https://schema.org",
         "@type": "BlogPosting",
@@ -435,7 +442,7 @@ def post_page(p: Post, relacionados: list[Post]) -> str:
         "author": {"@type": "Organization", "name": SITE_NAME, "url": SITE_URL},
         "publisher": {"@type": "Organization", "name": SITE_NAME, "url": SITE_URL,
                       "logo": {"@type": "ImageObject", "url": SITE_URL + "/assets/icon-512.png"}},
-        "image": SITE_URL + p.url + "capa.jpg",
+        "image": imagem,
     }
     extra = (f'<meta property="article:published_time" content="{p.data.isoformat()}">\n'
              f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>')
@@ -474,7 +481,7 @@ def post_page(p: Post, relacionados: list[Post]) -> str:
 {rel}"""
     return page(title=f"{p.titulo} | {SITE_NAME}", description=p.resumo, path=p.url,
                 body=body, og_type="article", extra_head=extra,
-                og_image=SITE_URL + p.url + "capa.jpg", og_image_alt=p.titulo)
+                og_image=imagem, og_image_alt=p.titulo if p.tem_capa else SITE_NAME)
 
 
 def quote_wa(text: str) -> str:
@@ -520,6 +527,15 @@ def _tamanho(p: Post, arquivo: str) -> int:
     return alvo.stat().st_size if alvo.exists() else 0
 
 
+def _imagem_feed(p: Post) -> str:
+    if not p.tem_capa:
+        return ""
+    url = f"{SITE_URL}{p.url}instagram.jpg"
+    tamanho = _tamanho(p, "instagram.jpg")
+    return (f'    <enclosure url="{url}" length="{tamanho}" type="image/jpeg"/>\n'
+            f'    <media:content url="{url}" medium="image" type="image/jpeg" width="1080" height="1350"/>\n')
+
+
 def feed(posts: list[Post]) -> str:
     def rfc822(d: date) -> str:
         return datetime(d.year, d.month, d.day, 6, 0, tzinfo=BRT).strftime("%a, %d %b %Y %H:%M:%S -0300")
@@ -530,9 +546,7 @@ def feed(posts: list[Post]) -> str:
     <pubDate>{rfc822(p.data)}</pubDate>
     <category>{e(p.categoria)}</category>
     <description>{e(p.resumo)}</description>
-    <enclosure url="{SITE_URL}{p.url}instagram.jpg" length="{_tamanho(p, 'instagram.jpg')}" type="image/jpeg"/>
-    <media:content url="{SITE_URL}{p.url}instagram.jpg" medium="image" type="image/jpeg" width="1080" height="1350"/>
-  </item>""" for p in posts[:30])
+{_imagem_feed(p)}  </item>""" for p in posts[:30])
     return f"""<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
 <channel>
@@ -619,7 +633,8 @@ def build(incluir_rascunhos: bool = False) -> list[Post]:
         outras = [r for r in posts if r is not p and r.categoria != p.categoria]
         write(p.url, post_page(p, (mesma + outras)[:3]))
         # Capas: capa.jpg (prévia de link, 1200x630) e instagram.jpg (feed do Instagram, 1080x1350)
-        capas.gerar_capas(p.titulo, p.categoria, p.resumo, OUT / p.url.strip("/"))
+        if p.tem_capa:
+            capas.gerar_capas(p.titulo, p.categoria, p.resumo, OUT / p.url.strip("/"))
 
     write("/feed.xml", feed(posts))
     write("/sitemap.xml", sitemap(posts, listados))
