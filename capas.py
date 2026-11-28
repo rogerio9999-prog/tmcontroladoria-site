@@ -3,25 +3,49 @@
 - capa.jpg       1200x630  : prévia do link (WhatsApp, LinkedIn, Facebook, Google).
 - instagram.jpg  1080x1350 : post do feed do Instagram (formato 4:5).
 
-Mesma identidade da imagem de compartilhamento do site (assets/og-image.png):
-fundo verde, faixa dourada à esquerda, título em Playfair Display e textos em DM Sans.
-As fontes ficam em fonts/ (licença OFL).
+Visual: um bloco com degradê suave em verdes, menta e dourado (manchas desfocadas que
+mudam de posição a cada post), o ícone da categoria num quadro de vidro e um painel
+branco com o título. Cada post tem sempre a mesma arte, gerada a partir do endereço.
+
+Opcional: se houver fotos em fotos-capa/ (JPG ou PNG, horizontais), elas entram no lugar
+do degradê, variando entre os posts.
+
+Fontes em fonts/ (licença OFL).
 """
 from __future__ import annotations
 
+import hashlib
+import random
 from functools import lru_cache
 from pathlib import Path
 
-from PIL import Image, ImageChops, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
 
-FONTS = Path(__file__).resolve().parent / "fonts"
+RAIZ = Path(__file__).resolve().parent
+FONTS = RAIZ / "fonts"
+FOTOS = RAIZ / "fotos-capa"
 
-VERDE_ESCURO = (29, 92, 58)     # --green-950
-VERDE = (44, 129, 83)           # --green-800
+VERDE = (29, 92, 58)            # --green-950
+MENTA_FORTE = (198, 242, 213)   # --mint-200
 DOURADO = (220, 190, 120)       # --gold-600
-DOURADO_CLARO = (246, 226, 180)  # --gold-400
+TINTA = (31, 41, 51)            # --ink
+CINZA = (91, 107, 123)          # --slate
+LINHA = (226, 232, 228)
 BRANCO = (255, 255, 255)
-VERDE_TEXTO = (198, 242, 213)   # --mint-200
+
+# Cores das manchas do degradê (paleta do site)
+MANCHAS = [(76, 199, 129), (55, 155, 101), (246, 226, 180), (198, 242, 213), (37, 110, 71),
+           (120, 210, 160)]
+
+SIMBOLOS = {
+    "Reforma Tributária": "%",
+    "Simples Nacional": "R$",
+    "MEI": "MEI",
+    "Prazos e Agenda": "calendario",
+    "Pessoa Física": "IR",
+    "Trabalhista e Folha": "CLT",
+    "Gestão e Controladoria": "grafico",
+}
 
 
 @lru_cache(maxsize=None)
@@ -39,19 +63,100 @@ def _sans(tamanho: int, peso: str = "Medium") -> ImageFont.FreeTypeFont:
     return _fonte("DMSans", peso, tamanho)
 
 
+# --------------------------------------------------------------------------- #
+# Arte do bloco: foto (opcional) ou degradê com ícone
+# --------------------------------------------------------------------------- #
 @lru_cache(maxsize=None)
-def _fundo(largura: int, altura: int) -> Image.Image:
-    """Degradê diagonal (mais claro no canto superior direito), com a faixa dourada à esquerda."""
-    base = Image.linear_gradient("L")  # vertical: preto em cima, branco embaixo
-    horizontal = base.rotate(90).transpose(Image.Transpose.FLIP_LEFT_RIGHT).resize((largura, altura))
-    vertical = ImageChops.invert(base).resize((largura, altura))
-    grad = ImageChops.add(horizontal, vertical, scale=2.0).point(lambda v: round(v * 0.75))
-    img = Image.composite(Image.new("RGB", (largura, altura), VERDE),
-                          Image.new("RGB", (largura, altura), VERDE_ESCURO), grad)
-    ImageDraw.Draw(img).rectangle([0, 0, round(largura * 0.009), altura], fill=DOURADO)
-    return img
+def _lista_fotos() -> tuple[Path, ...]:
+    if not FOTOS.is_dir():
+        return ()
+    return tuple(sorted(p for p in FOTOS.iterdir()
+                        if p.suffix.lower() in {".jpg", ".jpeg", ".png", ".webp"}))
 
 
+@lru_cache(maxsize=64)
+def _abrir_foto(caminho: Path) -> Image.Image:
+    return ImageOps.exif_transpose(Image.open(caminho)).convert("RGB")
+
+
+def _foto(chave: str, tamanho: tuple[int, int]) -> Image.Image | None:
+    fotos = _lista_fotos()
+    if not fotos:
+        return None
+    indice = int(hashlib.md5(chave.encode("utf-8")).hexdigest(), 16) % len(fotos)
+    return ImageOps.fit(_abrir_foto(fotos[indice]), tamanho, Image.Resampling.LANCZOS,
+                        centering=(0.5, 0.45))
+
+
+def _degrade(chave: str, tamanho: tuple[int, int]) -> Image.Image:
+    """Manchas de cor grandes e desfocadas sobre menta: cada post tem uma combinação própria."""
+    w, h = tamanho
+    rnd = random.Random(chave)
+    pw, ph = max(1, w // 6), max(1, h // 6)
+    base = Image.new("RGB", (pw, ph), (232, 245, 237))
+    d = ImageDraw.Draw(base)
+    for cor in rnd.sample(MANCHAS, 4):
+        r = rnd.uniform(0.35, 0.6) * max(pw, ph)
+        cx, cy = rnd.uniform(-0.1, 1.1) * pw, rnd.uniform(-0.1, 1.1) * ph
+        d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=cor)
+    base = base.filter(ImageFilter.GaussianBlur(max(pw, ph) / 4.5))
+    return base.resize((w, h), Image.Resampling.BICUBIC)
+
+
+def _icone(d: ImageDraw.ImageDraw, cx: int, cy: int, lado: int, simbolo: str) -> None:
+    """Símbolo da categoria em verde, centrado em (cx, cy), dentro de um quadrado de 'lado'."""
+    t = max(4, round(lado * 0.07))  # espessura do traço
+    if simbolo == "calendario":
+        x0, y0, x1, y1 = cx - lado * 0.42, cy - lado * 0.36, cx + lado * 0.42, cy + lado * 0.42
+        d.rounded_rectangle([x0, y0, x1, y1], radius=lado * 0.09, outline=VERDE, width=t)
+        d.line([x0, y0 + lado * 0.2, x1, y0 + lado * 0.2], fill=VERDE, width=t)
+        for fx in (0.3, 0.7):
+            x = x0 + (x1 - x0) * fx
+            d.line([x, y0 - lado * 0.1, x, y0 + lado * 0.07], fill=VERDE, width=t)
+        r = lado * 0.045
+        for i in range(3):
+            for j in range(2):
+                px = x0 + (x1 - x0) * (0.25 + 0.25 * i)
+                py = y0 + lado * 0.38 + j * lado * 0.2
+                d.ellipse([px - r, py - r, px + r, py + r],
+                          fill=DOURADO if (i, j) == (2, 1) else VERDE)
+    elif simbolo == "grafico":
+        base_y = cy + lado * 0.38
+        larg = lado * 0.17
+        for i, alt in enumerate((0.35, 0.55, 0.8)):
+            x = cx - lado * 0.36 + i * lado * 0.27
+            d.rounded_rectangle([x, base_y - lado * alt, x + larg, base_y], radius=larg * 0.3,
+                                fill=DOURADO if i == 2 else VERDE)
+        d.line([cx - lado * 0.45, base_y + t, cx + lado * 0.45, base_y + t], fill=VERDE, width=t)
+    else:
+        tam = round(lado * {1: 0.8, 2: 0.56}.get(len(simbolo), 0.42))
+        d.text((cx, cy), simbolo, font=_sans(tam, "Bold"), fill=VERDE, anchor="mm")
+
+
+def _bloco_arte(img: Image.Image, chave: str, caixa: tuple[int, int, int, int],
+                categoria: str, raio: int) -> None:
+    x0, y0, x1, y1 = caixa
+    w, h = x1 - x0, y1 - y0
+    arte = _foto(chave, (w, h))
+    if arte is None:
+        arte = _degrade(chave, (w, h)).convert("RGBA")
+        vidro = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+        lado = round(min(w, h) * 0.42)
+        cx, cy = w // 2, h // 2
+        ImageDraw.Draw(vidro).rounded_rectangle(
+            [cx - lado // 2, cy - lado // 2, cx + lado // 2, cy + lado // 2], radius=lado // 5,
+            fill=(255, 255, 255, 170), outline=(255, 255, 255, 230), width=max(2, lado // 90))
+        arte = Image.alpha_composite(arte, vidro)
+        _icone(ImageDraw.Draw(arte), cx, cy, round(lado * 0.62), SIMBOLOS.get(categoria, "%"))
+        arte = arte.convert("RGB")
+    mascara = Image.new("L", (w, h), 0)
+    ImageDraw.Draw(mascara).rounded_rectangle([0, 0, w - 1, h - 1], radius=raio, fill=255)
+    img.paste(arte, (x0, y0), mascara)
+
+
+# --------------------------------------------------------------------------- #
+# Texto
+# --------------------------------------------------------------------------- #
 def _quebrar(texto: str, fonte: ImageFont.FreeTypeFont, largura: int) -> list[str]:
     linhas, atual = [], ""
     for palavra in texto.split():
@@ -71,84 +176,104 @@ def _titulo_ajustado(texto: str, largura: int, altura: int, maior: int, menor: i
     for tam in range(maior, menor - 1, -2):
         fonte = _serif(tam)
         linhas = _quebrar(texto, fonte, largura)
-        entrelinha = round(tam * 1.2)
+        entrelinha = round(tam * 1.18)
         # Evita linha com uma palavrinha sozinha ("e", "a", "de"): tenta um tamanho menor.
         palavra_solta = len(linhas) > 1 and any(len(l) <= 3 for l in linhas)
         if (len(linhas) * entrelinha <= altura and not palavra_solta
                 and all(fonte.getlength(l) <= largura for l in linhas)):
             return fonte, linhas, entrelinha
     fonte = _serif(menor)
-    entrelinha = round(menor * 1.2)
+    entrelinha = round(menor * 1.18)
     linhas = _quebrar(texto, fonte, largura)[: max(1, altura // entrelinha)]
     return fonte, linhas, entrelinha
 
 
-def _logo(draw: ImageDraw.ImageDraw, x: int, y: int, escala: float) -> None:
-    """'TM.' com o ponto dourado e o nome ao lado, como no cabeçalho do site."""
-    tm = _serif(round(110 * escala))
-    draw.text((x, y), "TM", font=tm, fill=BRANCO, anchor="ls")
+def _etiqueta(d: ImageDraw.ImageDraw, x: int, y: int, texto: str, tam: int) -> int:
+    """Categoria: texto verde sobre fundo menta, cantos arredondados. Devolve a altura."""
+    f = _sans(tam, "Bold")
+    px, py = round(tam * 0.8), round(tam * 0.5)
+    w = f.getlength(texto) + 2 * px
+    h = tam + 2 * py
+    d.rounded_rectangle([x, y, x + w, y + h], radius=h // 2, fill=MENTA_FORTE)
+    d.text((x + px, y + h / 2), texto, font=f, fill=VERDE, anchor="lm")
+    return h
+
+
+def _assinatura(d: ImageDraw.ImageDraw, x: int, y: int, tam: int, direita: str, largura: int) -> None:
+    """'TM.' em verde com o ponto dourado e 'CONTROLADORIA' à esquerda; texto à direita."""
+    tm = _serif(tam)
+    d.text((x, y), "TM", font=tm, fill=VERDE, anchor="ls")
     fim = x + tm.getlength("TM")
-    r = round(9 * escala)
-    draw.ellipse([fim + r * 0.6, y - 2 * r, fim + r * 2.6, y], fill=DOURADO_CLARO)
-    barra_x = round(fim + 52 * escala)
-    draw.line([barra_x, y - round(96 * escala), barra_x, y + round(10 * escala)],
-              fill=(255, 255, 255, 160), width=max(2, round(2 * escala)))
-    nome = _sans(round(24 * escala), "SemiBold")
-    tx = barra_x + round(28 * escala)
-    draw.text((tx, y - round(52 * escala)), "CONTROLADORIA E", font=nome, fill=VERDE_TEXTO, anchor="ls")
-    draw.text((tx, y - round(14 * escala)), "SOLUÇÕES CONTÁBEIS", font=nome, fill=VERDE_TEXTO, anchor="ls")
+    r = max(3, round(tam * 0.09))
+    d.ellipse([fim + r * 0.5, y - 2 * r, fim + r * 2.5, y], fill=DOURADO)
+    d.text((fim + r * 2.5 + round(tam * 0.4), y - round(tam * 0.05)), "CONTROLADORIA",
+           font=_sans(round(tam * 0.34), "SemiBold"), fill=CINZA, anchor="ls")
+    d.text((x + largura, y - round(tam * 0.05)), direita, font=_sans(round(tam * 0.4), "Medium"),
+           fill=CINZA, anchor="rs")
 
 
-def _arte(largura: int, altura: int, titulo: str, categoria: str, *, margem: int,
-          escala: float, titulo_max: int, titulo_min: int, rodape_esq: str, rodape_dir: str,
-          resumo: str = "") -> Image.Image:
-    img = _fundo(largura, altura).copy()
+# --------------------------------------------------------------------------- #
+# Formatos
+# --------------------------------------------------------------------------- #
+def _instagram(titulo: str, categoria: str, resumo: str, chave: str) -> Image.Image:
+    L, A, M = 1080, 1350, 84
+    alt_arte = 610
+    img = Image.new("RGB", (L, A), BRANCO)
+    _bloco_arte(img, chave, (48, 48, L - 48, alt_arte), categoria, raio=40)
     d = ImageDraw.Draw(img)
 
-    topo = margem + round(100 * escala)
-    _logo(d, margem, topo, escala)
-
-    cat_y = topo + round(110 * escala)
-    d.text((margem, cat_y), categoria.upper(), font=_sans(round(26 * escala), "Bold"),
-           fill=DOURADO, anchor="lt")
-
-    rodape_y = altura - margem
-    linha_y = rodape_y - round(70 * escala)
-    caixa_topo = cat_y + round(70 * escala)
-    caixa_alt = linha_y - round(40 * escala) - caixa_topo
-    fonte, linhas, entrelinha = _titulo_ajustado(titulo, largura - 2 * margem, caixa_alt,
-                                                 titulo_max, titulo_min)
-    # Título alinhado ao topo da caixa, com linhas posicionadas pela linha de base
-    # (espaçamento uniforme, com ou sem acentos e descendentes).
-    y = caixa_topo + round(fonte.size * 0.95)
+    y = alt_arte + 58
+    y += _etiqueta(d, M, y, categoria.upper(), 24) + 38
+    rodape = A - 74
+    caixa_alt = rodape - 76 - y
+    fonte, linhas, entrelinha = _titulo_ajustado(titulo, L - 2 * M, caixa_alt, 78, 42)
+    base = y + round(fonte.size * 0.92)
     for linha in linhas:
-        d.text((margem, y), linha, font=fonte, fill=BRANCO, anchor="ls")
-        y += entrelinha
+        d.text((M, base), linha, font=fonte, fill=TINTA, anchor="ls")
+        base += entrelinha
 
-    # Resumo abaixo do título, só se couber inteiro (títulos curtos deixam espaço livre).
+    # Resumo, só se couber inteiro (títulos curtos deixam espaço livre)
     if resumo:
-        fr = _sans(round(36 * escala), "Regular")
-        er = round(fr.size * 1.4)
-        linhas_r = _quebrar(resumo, fr, largura - 2 * margem)
-        y_r = y - entrelinha + round(fonte.size * 0.35) + round(60 * escala)
-        if y_r + len(linhas_r) * er <= linha_y - round(40 * escala):
+        fr = _sans(29, "Regular")
+        er = round(fr.size * 1.45)
+        linhas_r = _quebrar(resumo, fr, L - 2 * M)
+        yr = base - entrelinha + round(fonte.size * 0.3) + 50
+        if yr + (len(linhas_r) - 1) * er <= rodape - 86:
             for linha in linhas_r:
-                d.text((margem, y_r), linha, font=fr, fill=VERDE_TEXTO, anchor="ls")
-                y_r += er
+                d.text((M, yr), linha, font=fr, fill=CINZA, anchor="ls")
+                yr += er
 
-    d.line([margem, linha_y, largura - margem, linha_y], fill=(116, 170, 140), width=2)
-    rod = _sans(round(26 * escala), "SemiBold")
-    d.text((margem, rodape_y), rodape_esq, font=rod, fill=BRANCO, anchor="ls")
-    d.text((largura - margem, rodape_y), rodape_dir, font=_sans(round(26 * escala), "Regular"),
-           fill=VERDE_TEXTO, anchor="rs")
+    d.line([M, rodape - 56, L - M, rodape - 56], fill=LINHA, width=2)
+    _assinatura(d, M, rodape, 44, "Leia no blog · link na bio", L - 2 * M)
+    return img
+
+
+def _capa_link(titulo: str, categoria: str, chave: str) -> Image.Image:
+    L, A, M = 1200, 630, 64
+    larg_arte = 430
+    img = Image.new("RGB", (L, A), BRANCO)
+    _bloco_arte(img, chave, (L - larg_arte - 36, 36, L - 36, A - 36), categoria, raio=28)
+    d = ImageDraw.Draw(img)
+
+    largura_txt = L - larg_arte - 36 - 2 * M
+    y = 60
+    y += _etiqueta(d, M, y, categoria.upper(), 18) + 28
+    rodape = A - 54
+    caixa_alt = rodape - 66 - y
+    fonte, linhas, entrelinha = _titulo_ajustado(titulo, largura_txt, caixa_alt, 52, 28)
+    base = y + round(fonte.size * 0.92)
+    for linha in linhas:
+        d.text((M, base), linha, font=fonte, fill=TINTA, anchor="ls")
+        base += entrelinha
+    d.line([M, rodape - 50, M + largura_txt, rodape - 50], fill=LINHA, width=2)
+    _assinatura(d, M, rodape, 36, "tmcontroladoria.com.br", largura_txt)
     return img
 
 
 def gerar_capas(titulo: str, categoria: str, resumo: str, pasta: Path) -> None:
     pasta.mkdir(parents=True, exist_ok=True)
-    _arte(1200, 630, titulo, categoria, margem=90, escala=0.62, titulo_max=72, titulo_min=36,
-          rodape_esq="tmcontroladoria.com.br/blog", rodape_dir="Uberaba/MG").save(
-        pasta / "capa.jpg", quality=88, optimize=True, progressive=True)
-    _arte(1080, 1350, titulo, categoria, margem=90, escala=1.0, titulo_max=112, titulo_min=52,
-          rodape_esq="Leia no blog: link na bio", rodape_dir="Uberaba/MG", resumo=resumo).save(
-        pasta / "instagram.jpg", quality=90, optimize=True)
+    chave = pasta.name  # o slug: mesma arte a cada build, artes variadas entre posts
+    _capa_link(titulo, categoria, chave).save(pasta / "capa.jpg", quality=86, optimize=True,
+                                              progressive=True)
+    _instagram(titulo, categoria, resumo, chave).save(pasta / "instagram.jpg", quality=88,
+                                                      optimize=True)
