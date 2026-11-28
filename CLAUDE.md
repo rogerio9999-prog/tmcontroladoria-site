@@ -9,6 +9,7 @@ Público: donos de pequenas e médias empresas (Simples Nacional, Presumido), ME
 - `blog.css` — estilos do blog.
 - `posts/*.md` — um arquivo por artigo. **É aqui que o conteúdo diário entra.**
 - `build.py` — gera o site completo em `_site/` (listagem, categorias, artigos, RSS, sitemap e os 3 últimos posts na home, no marcador `<!-- BLOG:ULTIMOS -->` do index.html).
+- `capas.py` — gera as imagens de capa de cada post no build: `capa.jpg` (1200x630, prévia de link) e `instagram.jpg` (1080x1350, feed do Instagram, também no RSS). Fontes em `fonts/`. Não precisa fazer nada por post: a capa sai do título, da categoria e do resumo.
 - `.github/workflows/deploy.yml` — publica no GitHub Pages a cada push na `main` e todo dia às 06:00.
 
 Comandos: `python build.py` (gera), `python build.py --serve` (gera e serve em localhost:8000), `python build.py --rascunhos` (inclui rascunhos e datas futuras).
