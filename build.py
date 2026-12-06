@@ -583,9 +583,19 @@ def legenda_instagram(p: Post) -> str:
             f"{HASHTAGS.get(p.categoria, '')} #contabilidade #empresas #uberaba #tmcontroladoria")
 
 
-def feed_instagram(posts: list[Post]) -> str:
-    """Feed só para a automação do Instagram (Make, Buffer etc.): um item por post com capa,
-    legenda pronta em <description> e a imagem 1080x1350 em <enclosure>."""
+def legenda_facebook(p: Post) -> str:
+    # No Facebook o link na legenda é clicável: vai o endereço do artigo, e menos hashtags.
+    return (f"{p.titulo}\n\n{p.resumo}\n\n"
+            f"Leia o artigo completo: {SITE_URL}{p.url}\n\n"
+            f"{HASHTAGS.get(p.categoria, '')} #contabilidade #uberaba")
+
+
+def feed_social(posts: list[Post], rede: str = "instagram") -> str:
+    """Feed para a automação das redes (Make, Buffer etc.): um item por post com capa,
+    legenda pronta em <description> e a imagem 1080x1350 em <enclosure>.
+    rede: "instagram" (link na bio) ou "facebook" (link clicável na legenda)."""
+    legenda = legenda_facebook if rede == "facebook" else legenda_instagram
+    nome = "Facebook" if rede == "facebook" else "Instagram"
     def rfc822(d: date) -> str:
         return datetime(d.year, d.month, d.day, 12, 0, tzinfo=BRT).strftime("%a, %d %b %Y %H:%M:%S -0300")
     itens = []
@@ -594,19 +604,19 @@ def feed_instagram(posts: list[Post]) -> str:
         itens.append(f"""  <item>
     <title>{e(p.titulo)}</title>
     <link>{SITE_URL}{p.url}</link>
-    <guid isPermaLink="false">instagram-{p.slug}</guid>
+    <guid isPermaLink="false">{rede}-{p.slug}</guid>
     <pubDate>{rfc822(p.data)}</pubDate>
     <category>{e(p.categoria)}</category>
-    <description>{e(legenda_instagram(p))}</description>
+    <description>{e(legenda(p))}</description>
     <enclosure url="{img}" length="{_tamanho(p, 'instagram.jpg')}" type="image/jpeg"/>
     <media:content url="{img}" medium="image" type="image/jpeg" width="1080" height="1350"/>
   </item>""")
     return f"""<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
 <channel>
-  <title>TM Controladoria: posts para o Instagram</title>
+  <title>TM Controladoria: posts para o {nome}</title>
   <link>{SITE_URL}/blog/</link>
-  <description>Capas e legendas prontas dos posts do blog, para publicação automática no Instagram.</description>
+  <description>Capas e legendas prontas dos posts do blog, para publicação automática no {nome}.</description>
   <language>pt-BR</language>
 {chr(10).join(itens)}
 </channel>
@@ -692,7 +702,8 @@ def build(incluir_rascunhos: bool = False) -> list[Post]:
                               estilo=_estilo_capa(p, posts))
 
     write("/feed.xml", feed(posts))
-    write("/instagram.xml", feed_instagram(posts))
+    write("/instagram.xml", feed_social(posts, "instagram"))
+    write("/facebook.xml", feed_social(posts, "facebook"))
     write("/sitemap.xml", sitemap(posts, listados))
     write("/robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}/sitemap.xml\n")
     (OUT / ".nojekyll").write_text("", encoding="utf-8")
