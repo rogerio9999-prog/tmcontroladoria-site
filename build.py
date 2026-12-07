@@ -596,8 +596,13 @@ def feed_social(posts: list[Post], rede: str = "instagram") -> str:
     rede: "instagram" (link na bio) ou "facebook" (link clicável na legenda)."""
     legenda = legenda_facebook if rede == "facebook" else legenda_instagram
     nome = "Facebook" if rede == "facebook" else "Instagram"
-    def rfc822(d: date) -> str:
-        return datetime(d.year, d.month, d.day, 12, 0, tzinfo=BRT).strftime("%a, %d %b %Y %H:%M:%S -0300")
+    def rfc822(p: Post) -> str:
+        # Horário diferente para cada post do mesmo dia (12:00, 12:01...): a automação usa a data
+        # para saber o que já publicou e pularia posts com horário repetido.
+        do_dia = sorted(r.slug for r in posts if r.data == p.data)
+        d = p.data
+        return (datetime(d.year, d.month, d.day, 12, 0, tzinfo=BRT) + timedelta(minutes=do_dia.index(p.slug))
+                ).strftime("%a, %d %b %Y %H:%M:%S -0300")
     itens = []
     for p in [p for p in posts if p.tem_capa][:20]:
         img = f"{SITE_URL}{p.url}instagram.jpg"
@@ -605,7 +610,7 @@ def feed_social(posts: list[Post], rede: str = "instagram") -> str:
     <title>{e(p.titulo)}</title>
     <link>{SITE_URL}{p.url}</link>
     <guid isPermaLink="false">{rede}-{p.slug}</guid>
-    <pubDate>{rfc822(p.data)}</pubDate>
+    <pubDate>{rfc822(p)}</pubDate>
     <category>{e(p.categoria)}</category>
     <description>{e(legenda(p))}</description>
     <enclosure url="{img}" length="{_tamanho(p, 'instagram.jpg')}" type="image/jpeg"/>
