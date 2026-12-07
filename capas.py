@@ -10,6 +10,10 @@ composições (bloco, cheio, faixa, moldura, topo e marca d'água) com 5 temas d
 de modo que os posts do mesmo dia nunca repetem estilo e o rodízio muda a cada dia.
 O degradê também varia a cada post (gerado a partir do endereço).
 
+A imagem do Instagram (instagram.jpg) usa outros 5 modelos (MODELOS_INSTAGRAM):
+editorial escuro, claro minimalista, dados em destaque (claro e escuro) e moderno com
+textura. O de dados mostra um gráfico de rosca quando o post tem o campo 'grafico'.
+
 Opcional: fotos em fotos-capa/ (JPG ou PNG, horizontais) entram no lugar do degradê
 nas composições que têm bloco de arte, variando entre os posts.
 
@@ -19,6 +23,7 @@ from __future__ import annotations
 
 import hashlib
 import random
+import re
 from dataclasses import dataclass
 from functools import lru_cache
 from pathlib import Path
@@ -468,13 +473,227 @@ def _desenhar(estilo: int, W: int, H: int, titulo: str, categoria: str, resumo: 
     return img
 
 
+# --------------------------------------------------------------------------- #
+# Modelos do Instagram (instagram.jpg, 1080x1350). Cinco variações alternadas:
+# editorial escuro, claro minimalista, dados em destaque (claro e escuro) e
+# moderno com textura. Se o post tiver o campo 'grafico', o modelo de dados
+# desenha um gráfico de rosca com as fatias; senão, um número do título em destaque.
+# --------------------------------------------------------------------------- #
+OURO_ESCURO = (168, 126, 48)    # dourado legível sobre o creme
+FATIAS = (VERDE, (120, 196, 150), DOURADO, (55, 155, 101), DOURADO_CLARO)
+
+
+def _pilula(d, x, y, texto, fundo, cor, tam=24):
+    f = _sans(tam, "Bold")
+    px, py = round(tam * 0.85), round(tam * 0.55)
+    w, h = f.getlength(texto) + 2 * px, tam + 2 * py
+    d.rounded_rectangle([x, y, x + w, y + h], radius=h // 2, fill=fundo)
+    d.text((x + px, y + h / 2), texto, font=f, fill=cor, anchor="lm")
+    return h
+
+
+def _titulo_destacado(d, x, topo, largura, altura, titulo, cor, destaque, maior, menor):
+    """Título com a(s) última(s) linha(s) em cor de destaque. Devolve o y do fim."""
+    fonte, linhas, entrelinha = _titulo_ajustado(titulo, largura, altura, maior, menor)
+    n_dest = 2 if len(linhas) >= 4 else 1 if len(linhas) >= 2 else 0
+    base = topo + round(fonte.size * 0.92)
+    for i, linha in enumerate(linhas):
+        d.text((x, base), linha, font=fonte, fill=destaque if i >= len(linhas) - n_dest else cor,
+               anchor="ls")
+        base += entrelinha
+    return base - entrelinha + round(fonte.size * 0.3)
+
+
+def _paragrafo(d, x, y, largura, limite, texto, tam, cor, peso="Regular"):
+    """Escreve o texto só se couber inteiro antes de 'limite'. Devolve o y do fim."""
+    f = _sans(tam, peso)
+    er = round(tam * 1.42)
+    linhas = _quebrar(texto, f, largura)
+    if y + tam + (len(linhas) - 1) * er > limite:
+        return y
+    for linha in linhas:
+        d.text((x, y + tam), linha, font=f, fill=cor, anchor="ls")
+        y += er
+    return y
+
+
+def _rodape(d, W, H, tema, cor_linha):
+    M = 80
+    d.line([M, H - 150, W - M, H - 150], fill=cor_linha, width=2)
+    _assinatura(d, tema, M, H - 82, 48, "Leia no blog · link na bio", W - 2 * M)
+
+
+def _destaque_numerico(titulo):
+    m = re.search(r"R\$\s?[\d.,]+(?:\s?mil)?|\d+(?:[.,]\d+)?\s?%|\b20\d\d\b|\d+º", titulo)
+    return m.group(0).replace(" ", " ") if m else ""
+
+
+def _brilho(img, cor, cx, cy, r, alfa):
+    camada = Image.new("RGBA", img.size, cor + (0,))
+    ImageDraw.Draw(camada).ellipse([cx - r, cy - r, cx + r, cy + r], fill=cor + (alfa,))
+    camada = camada.filter(ImageFilter.GaussianBlur(r / 2.2))
+    img.paste(Image.alpha_composite(img.convert("RGBA"), camada).convert("RGB"))
+
+
+def _m_editorial(img, W, H, titulo, categoria, resumo, chave, grafico, centro):
+    """Modelo 1: fundo verde-noite com brilho suave, título branco com fim em dourado."""
+    rnd = random.Random(chave)
+    _brilho(img, (44, 120, 78), W * rnd.uniform(0.7, 1.0), H * rnd.uniform(0.0, 0.25), 560, 150)
+    _brilho(img, (10, 40, 25), 0, H, 600, 160)
+    d = ImageDraw.Draw(img)
+    for r in (520, 600):  # arcos finos no canto
+        d.arc([W - r * 0.9, -r * 1.1, W + r * 1.1, r * 0.9], 90, 200, fill=(70, 130, 95), width=2)
+    M = 80
+    y = 150 + _pilula(d, M, 150, categoria.upper(), DOURADO, VERDE_NOITE) + 60
+    y = _titulo_destacado(d, M, y, W - 2 * M, H - 260 - y, titulo, BRANCO, DOURADO, 104, 52)
+    d.rounded_rectangle([M, y + 26, M + 90, y + 33], radius=4, fill=DOURADO)
+    _paragrafo(d, M, y + 70, W - 2 * M, H - 190, resumo, 32, MENTA_FORTE)
+    _rodape(d, W, H, TEMAS["escuro"], (60, 110, 82))
+
+
+def _m_minimalista(img, W, H, titulo, categoria, resumo, chave, grafico, centro):
+    """Modelo 2: creme, texto verde, detalhes geométricos dourados."""
+    d = ImageDraw.Draw(img)
+    d.ellipse([W - 300, -180, W + 180, 300], outline=DOURADO, width=3)
+    d.ellipse([W - 196, 196, W - 156, 236], fill=DOURADO)
+    d.rectangle([0, H - 12, W, H], fill=VERDE)
+    M = 80
+    y = 150 + _pilula(d, M, 150, categoria.upper(), DOURADO_CLARO, VERDE) + 60
+    y = _titulo_destacado(d, M, y, W - 2 * M, H - 260 - y, titulo, VERDE, OURO_ESCURO, 104, 52)
+    d.rounded_rectangle([M, y + 26, M + 90, y + 33], radius=4, fill=DOURADO)
+    _paragrafo(d, M, y + 70, W - 2 * M, H - 190, resumo, 32, (95, 90, 78))
+    _rodape(d, W, H, TEMAS["creme"], (226, 214, 188))
+
+
+def _rosca(d, cx, cy, r, fatias, centro, cor_centro, cor_texto, escuro):
+    total = sum(v for _, v in fatias) or 1
+    ang = -90.0
+    esp = round(r * 0.34)
+    for i, (_, v) in enumerate(fatias):
+        passo = 360 * v / total
+        d.arc([cx - r, cy - r, cx + r, cy + r], ang + 0.8, ang + passo - 0.8,
+              fill=FATIAS[i % len(FATIAS)], width=esp)
+        ang += passo
+    if not centro:
+        centro = f"{round(100 * max(v for _, v in fatias) / total)}%"
+    f = _serif(round(r * (0.62 if len(centro) <= 4 else 0.44)))
+    while f.getlength(centro) > 2 * (r - esp) - 30 and f.size > 30:
+        f = _serif(f.size - 4)
+    d.text((cx, cy), centro, font=f, fill=cor_centro, anchor="mm")
+    # legenda à direita
+    x = cx + r + 60
+    fl = _sans(30, "Medium")
+    alt = len(fatias) * 64
+    y = cy - alt / 2 + 32
+    for i, (rot, v) in enumerate(fatias):
+        d.ellipse([x, y - 14, x + 28, y + 14], fill=FATIAS[i % len(FATIAS)])
+        d.text((x + 46, y - 12), rot, font=fl, fill=cor_texto, anchor="lm")
+        d.text((x + 46, y + 22), f"{round(100 * v / total)}%", font=_sans(24, "Regular"),
+               fill=cor_texto, anchor="lm")
+        y += 64 + 10
+
+
+def _barras(d, x0, base, larg, alt, escuro):
+    cores = (MENTA_FORTE if not escuro else (60, 120, 85), (120, 196, 150), VERDE if not escuro
+             else (90, 170, 120), DOURADO)
+    n, gap = 4, 26
+    w = (larg - gap * (n - 1)) / n
+    for i, f in enumerate((0.38, 0.55, 0.74, 1.0)):
+        x = x0 + i * (w + gap)
+        d.rounded_rectangle([x, base - alt * f, x + w, base], radius=12, fill=cores[i])
+
+
+def _m_dados(img, W, H, titulo, categoria, resumo, chave, grafico, centro, escuro=False):
+    """Modelo 3: o número ou o gráfico vira o elemento principal."""
+    fundo_cor, cor, dest = ((VERDE_NOITE, BRANCO, DOURADO) if escuro
+                           else (CREME, VERDE, OURO_ESCURO))
+    texto = MENTA_FORTE if escuro else (95, 90, 78)
+    if escuro:
+        _brilho(img, (40, 110, 72), W, 0, 520, 140)
+    else:
+        _brilho(img, MENTA_FORTE, W, H * 0.62, 520, 150)
+    d = ImageDraw.Draw(img)
+    M = 80
+    y = 120 + _pilula(d, M, 120, categoria.upper(), DOURADO if escuro else DOURADO_CLARO,
+                      VERDE_NOITE if escuro else VERDE) + 46
+    y = _titulo_destacado(d, M, y, W - 2 * M, 470, titulo, cor, dest, 86, 46)
+    zona_topo, zona_fim = max(y + 50, 720), H - 190
+    meio = (zona_topo + zona_fim) / 2
+    if grafico:
+        r = min(210, (zona_fim - zona_topo) / 2 - 10)
+        _rosca(d, M + r, meio, r, grafico, centro, cor, texto, escuro)
+    else:
+        numero = centro or _destaque_numerico(titulo)
+        larg_barras = 360
+        _barras(d, W - M - larg_barras, zona_fim - 10, larg_barras, zona_fim - zona_topo - 30, escuro)
+        d.line([W - M - larg_barras - 10, zona_fim - 8, W - M, zona_fim - 8],
+               fill=(60, 110, 82) if escuro else (214, 200, 170), width=3)
+        if numero:
+            f = _serif(260)
+            while f.getlength(numero) > W - 2 * M - larg_barras - 40 and f.size > 80:
+                f = _serif(f.size - 8)
+            d.text((M, meio), numero, font=f, fill=dest, anchor="lm")
+        else:
+            _icone(d, M + 150, meio, 260, SIMBOLOS.get(categoria, "%"), dest, cor)
+    _rodape(d, W, H, TEMAS["escuro"] if escuro else TEMAS["creme"],
+            (60, 110, 82) if escuro else (226, 214, 188))
+
+
+def _m_dados_escuro(*args):
+    _m_dados(*args, escuro=True)
+
+
+def _m_textura(img, W, H, titulo, categoria, resumo, chave, grafico, centro):
+    """Modelo 4: manchas de cor desfocadas e cartão de vidro (claro, para ler bem)."""
+    img.paste(_degrade(chave, (W, H), TEMAS["vibrante"]))
+    M = 80
+    caixa = (56, 110, W - 56, H - 190)
+    x0, y0, x1, y1 = caixa
+    recorte = img.crop(caixa).filter(ImageFilter.GaussianBlur(24))
+    vidro = Image.blend(recorte, Image.new("RGB", recorte.size, (250, 252, 248)), 0.84)
+    mascara = Image.new("L", recorte.size, 0)
+    ImageDraw.Draw(mascara).rounded_rectangle([0, 0, recorte.width - 1, recorte.height - 1],
+                                              radius=44, fill=255)
+    img.paste(vidro, (x0, y0), mascara)
+    d = ImageDraw.Draw(img)
+    d.rounded_rectangle(caixa, radius=44, outline=(255, 255, 255), width=3)
+    xi, li = x0 + 60, x1 - x0 - 120
+    y = y0 + 70 + _pilula(d, xi, y0 + 70, categoria.upper(), DOURADO, VERDE_NOITE) + 56
+    y = _titulo_destacado(d, xi, y, li, y1 - 120 - y, titulo, VERDE_NOITE, OURO_ESCURO, 96, 48)
+    d.rounded_rectangle([xi, y + 26, xi + 90, y + 33], radius=4, fill=DOURADO)
+    _paragrafo(d, xi, y + 70, li, y1 - 60, resumo, 31, TINTA)
+    _assinatura(d, TEMAS["vibrante"], M, H - 82, 48, "Leia no blog · link na bio", W - 2 * M)
+
+
+MODELOS_INSTAGRAM = [
+    (_m_editorial, VERDE_NOITE),
+    (_m_minimalista, CREME),
+    (_m_dados, CREME),
+    (_m_textura, VERDE),
+    (_m_dados_escuro, VERDE_NOITE),
+]
+
+
+def _instagram(modelo, titulo, categoria, resumo, chave, grafico, centro):
+    desenhar, fundo = MODELOS_INSTAGRAM[modelo % len(MODELOS_INSTAGRAM)]
+    img = Image.new("RGB", (1080, 1350), fundo)
+    desenhar(img, 1080, 1350, titulo, categoria, resumo, chave, grafico, centro)
+    return img
+
+
 def gerar_capas(titulo: str, categoria: str, resumo: str, pasta: Path,
-                estilo: int | None = None) -> None:
+                estilo: int | None = None, modelo: int | None = None,
+                grafico: list | None = None, centro: str = "") -> None:
+    """estilo: capa do link (12 estilos). modelo: imagem do Instagram (5 modelos).
+    grafico: [(rótulo, valor), ...] para o gráfico de rosca do modelo de dados."""
     pasta.mkdir(parents=True, exist_ok=True)
     chave = pasta.name  # o slug: mesma arte a cada build
+    sorteio = int(hashlib.md5(chave.encode("utf-8")).hexdigest(), 16)
     if estilo is None:
-        estilo = int(hashlib.md5(chave.encode("utf-8")).hexdigest(), 16) % len(ESTILOS)
+        estilo = sorteio % len(ESTILOS)
+    if modelo is None:
+        modelo = sorteio % len(MODELOS_INSTAGRAM)
     _desenhar(estilo, 1200, 630, titulo, categoria, "", chave).save(
         pasta / "capa.jpg", quality=86, optimize=True, progressive=True)
-    _desenhar(estilo, 1080, 1350, titulo, categoria, resumo, chave).save(
-        pasta / "instagram.jpg", quality=88, optimize=True)
+    _instagram(modelo, titulo, categoria, resumo, chave, grafico or [], centro).save(
+        pasta / "instagram.jpg", quality=90, optimize=True)

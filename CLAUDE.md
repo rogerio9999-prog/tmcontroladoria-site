@@ -9,7 +9,7 @@ Público: donos de pequenas e médias empresas (Simples Nacional, Presumido), ME
 - `blog.css` — estilos do blog.
 - `posts/*.md` — um arquivo por artigo. **É aqui que o conteúdo diário entra.**
 - `build.py` — gera o site completo em `_site/` (listagem, categorias, artigos, RSS, sitemap e os 3 últimos posts na home, no marcador `<!-- BLOG:ULTIMOS -->` do index.html).
-- `capas.py` — 12 estilos de capa que se alternam (posts do mesmo dia nunca repetem estilo). Gera as imagens de capa de cada post no build: `capa.jpg` (1200x630, prévia de link) e `instagram.jpg` (1080x1350, feed do Instagram, também no RSS). Fontes em `fonts/`. Não precisa fazer nada por post: a capa sai do título, da categoria e do resumo. Só posts com `data` a partir de 28/11/2026 (`CAPAS_A_PARTIR` no build.py) ganham capa; os anteriores usam a imagem padrão do site.
+- `capas.py` — 12 estilos de capa que se alternam (posts do mesmo dia nunca repetem estilo). Gera as imagens de capa de cada post no build: `capa.jpg` (1200x630, prévia de link) e `instagram.jpg` (1080x1350, feed do Instagram e do Facebook, também no RSS). O `instagram.jpg` usa 5 modelos próprios (editorial escuro, claro minimalista, dados claro, textura com vidro e dados escuro), alternados entre os posts do dia sem repetir. Fontes em `fonts/`. Não precisa fazer nada por post: a capa sai do título, da categoria e do resumo. Só posts com `data` a partir de 28/11/2026 (`CAPAS_A_PARTIR` no build.py) ganham capa; os anteriores usam a imagem padrão do site.
 - `.github/workflows/deploy.yml` — publica no GitHub Pages a cada push na `main` e todo dia às 06:00.
 
 Comandos: `python build.py` (gera), `python build.py --serve` (gera e serve em localhost:8000), `python build.py --rascunhos` (inclui rascunhos e datas futuras).
@@ -38,6 +38,13 @@ Texto em Markdown, começando direto pelo gancho (sem repetir o título).
 - Use aspas no título quando ele tiver dois-pontos no início ou caracteres especiais.
 - Categorias válidas (exatamente assim): `Reforma Tributária`, `Simples Nacional`, `MEI`, `Prazos e Agenda`, `Pessoa Física`, `Trabalhista e Folha`, `Gestão e Controladoria`.
 - Campos opcionais: `atualizado: AAAA-MM-DD`, `rascunho: true`, `autor`, `slug`.
+- Campo opcional `grafico` (2 a 5 linhas `Rótulo | valor`) e `grafico_centro` (texto curto no meio): quando o post tem um exemplo que divide um total em partes (ex.: lucro dividido entre reserva e sócios), a imagem do Instagram vira um gráfico de rosca. Use só números que estão no texto do post. Exemplo:
+  ```
+  grafico:
+    - Reserva na empresa | 36.000
+    - Sócio A | 42.000
+  grafico_centro: R$ 120 mil
+  ```
 - `checagem` **não aparece no site**: serve só para a revisão. Liste nele toda afirmação de que você não tem certeza absoluta (alíquotas, prazos, números de normas, links).
 - Post com `data` futura só aparece no site a partir daquele dia (o deploy roda diariamente às 06:00).
 

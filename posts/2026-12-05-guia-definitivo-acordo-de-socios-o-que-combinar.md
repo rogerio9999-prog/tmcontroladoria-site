@@ -4,6 +4,11 @@ resumo: Contrato social registra quem são os sócios. O que evita conflito é o
 data: 2026-12-05
 categoria: Gestão e Controladoria
 tags: [sócios, acordo de sócios, contrato social, sociedade, governança, gestão]
+grafico:
+  - Reserva na empresa | 36.000
+  - Sócio A | 42.000
+  - Sócio B | 42.000
+grafico_centro: R$ 120 mil
 fontes:
   - Código Civil, Lei nº 10.406/2002, arts. 981 a 1.141 (sociedades), Planalto | https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm
   - Gov.br, Abrir e fechar empresa | https://www.gov.br/empresas-e-negocios/pt-br
