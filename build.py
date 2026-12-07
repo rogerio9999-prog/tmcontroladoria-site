@@ -82,6 +82,8 @@ class Post:
     tags: list[str] = field(default_factory=list)
     autor: str = "Equipe TM Controladoria"
     rascunho: bool = False
+    grafico: list[tuple[str, float]] = field(default_factory=list)
+    grafico_centro: str = ""
 
     @property
     def url(self) -> str:
@@ -131,6 +133,25 @@ def parse_front_matter(raw: str, path: Path) -> tuple[dict, str]:
         elif value:
             meta[key] = unquote(value)
     return meta, body
+
+
+def parse_grafico(itens, path: Path) -> list[tuple[str, float]]:
+    """Campo opcional 'grafico': linhas 'Rótulo | valor' (2 a 5 fatias), para a imagem do Instagram."""
+    if not itens:
+        return []
+    if not isinstance(itens, list) or not 2 <= len(itens) <= 5:
+        raise ValueError(f"{path.name}: 'grafico' precisa de 2 a 5 linhas 'Rótulo | valor'")
+    fatias = []
+    for item in itens:
+        rotulo, _, valor = item.rpartition("|")
+        try:
+            numero = float(valor.strip().replace(".", "").replace(",", "."))
+        except ValueError:
+            numero = -1
+        if not rotulo.strip() or numero <= 0:
+            raise ValueError(f"{path.name}: linha inválida em 'grafico': {item!r} (use 'Rótulo | 36000')")
+        fatias.append((rotulo.strip(), numero))
+    return fatias
 
 
 def unquote(v: str) -> str:
@@ -195,6 +216,8 @@ def load_posts(incluir_rascunhos: bool) -> list[Post]:
                 tags=meta.get("tags", []) if isinstance(meta.get("tags", []), list) else [meta["tags"]],
                 autor=meta.get("autor", "Equipe TM Controladoria"),
                 rascunho=str(meta.get("rascunho", "false")).lower() in ("true", "sim", "1"),
+                grafico=parse_grafico(meta.get("grafico", []), path),
+                grafico_centro=meta.get("grafico_centro", ""),
                 html=render_markdown(body),
                 palavras=len(re.findall(r"\w+", body)),
             )
@@ -533,6 +556,22 @@ def _estilo_capa(p: Post, posts: list[Post]) -> int:
     return (p.data.toordinal() * len(do_dia) + do_dia.index(p.slug)) % len(capas.ESTILOS)
 
 
+def _modelo_instagram(p: Post, posts: list[Post]) -> int:
+    """Modelo da imagem do Instagram. Os posts do dia se alternam entre os 5 modelos, sem
+    repetir (se forem até 5), e a ordem muda a cada dia. Post com 'grafico' fica com um
+    dos modelos de dados (2 claro, 4 escuro); os outros posts ocupam os modelos que sobram."""
+    n = len(capas.MODELOS_INSTAGRAM)
+    do_dia = sorted((r for r in posts if r.data == p.data), key=lambda r: r.slug)
+    rodizio = [(p.data.toordinal() + i) % n for i in range(n)]
+    usados: dict[str, int] = {}
+    for r in [r for r in do_dia if r.grafico] + [r for r in do_dia if not r.grafico]:
+        livres = [m for m in rodizio if m not in usados.values()] or rodizio
+        if r.grafico:
+            livres = [m for m in livres if m in (2, 4)] or [2, 4]
+        usados[r.slug] = livres[0]
+    return usados[p.slug]
+
+
 def _imagem_feed(p: Post) -> str:
     if not p.tem_capa:
         return ""
@@ -704,7 +743,8 @@ def build(incluir_rascunhos: bool = False) -> list[Post]:
         # Capas: capa.jpg (prévia de link, 1200x630) e instagram.jpg (feed do Instagram, 1080x1350)
         if p.tem_capa:
             capas.gerar_capas(p.titulo, p.categoria, p.resumo, OUT / p.url.strip("/"),
-                              estilo=_estilo_capa(p, posts))
+                              estilo=_estilo_capa(p, posts), modelo=_modelo_instagram(p, posts),
+                              grafico=p.grafico, centro=p.grafico_centro)
 
     write("/feed.xml", feed(posts))
     write("/instagram.xml", feed_social(posts, "instagram"))
