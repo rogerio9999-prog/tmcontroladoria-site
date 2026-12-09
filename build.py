@@ -572,6 +572,16 @@ def _modelo_instagram(p: Post, posts: list[Post]) -> int:
     return usados[p.slug]
 
 
+def _no_feed_do_instagram(p: Post, posts: list[Post]) -> bool:
+    """Um post por dia vai para o feed do Instagram (o 'Guia definitivo' do dia, ou o primeiro
+    em ordem alfabética se não houver guia); os outros vão para os Stories."""
+    do_dia = sorted((r for r in posts if r.data == p.data and r.tem_capa), key=lambda r: r.slug)
+    guias = [r for r in do_dia if r.slug.startswith("guia-definitivo") or
+             r.titulo.lower().startswith("guia definitivo")]
+    escolhido = (guias or do_dia)[0]
+    return escolhido is p
+
+
 def _imagem_feed(p: Post) -> str:
     if not p.tem_capa:
         return ""
@@ -644,7 +654,12 @@ def feed_social(posts: list[Post], rede: str = "instagram") -> str:
                 ).strftime("%a, %d %b %Y %H:%M:%S -0300")
     itens = []
     for p in [p for p in posts if p.tem_capa][:20]:
-        img = f"{SITE_URL}{p.url}instagram.jpg"
+        # Instagram: o post do feed usa o layout fixo (feed.jpg); os outros vão para os
+        # Stories (story.jpg, 1080x1920). O Make decide pelo nome do arquivo. Facebook: instagram.jpg.
+        arquivo, alt = "instagram.jpg", 1350
+        if rede == "instagram":
+            arquivo, alt = ("feed.jpg", 1350) if _no_feed_do_instagram(p, posts) else ("story.jpg", 1920)
+        img = f"{SITE_URL}{p.url}{arquivo}"
         itens.append(f"""  <item>
     <title>{e(p.titulo)}</title>
     <link>{SITE_URL}{p.url}</link>
@@ -652,8 +667,8 @@ def feed_social(posts: list[Post], rede: str = "instagram") -> str:
     <pubDate>{rfc822(p)}</pubDate>
     <category>{e(p.categoria)}</category>
     <description>{e(legenda(p))}</description>
-    <enclosure url="{img}" length="{_tamanho(p, 'instagram.jpg')}" type="image/jpeg"/>
-    <media:content url="{img}" medium="image" type="image/jpeg" width="1080" height="1350"/>
+    <enclosure url="{img}" length="{_tamanho(p, arquivo)}" type="image/jpeg"/>
+    <media:content url="{img}" medium="image" type="image/jpeg" width="1080" height="{alt}"/>
   </item>""")
     return f"""<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
@@ -745,6 +760,8 @@ def build(incluir_rascunhos: bool = False) -> list[Post]:
             capas.gerar_capas(p.titulo, p.categoria, p.resumo, OUT / p.url.strip("/"),
                               estilo=_estilo_capa(p, posts), modelo=_modelo_instagram(p, posts),
                               grafico=p.grafico, centro=p.grafico_centro)
+            capas.gerar_instagram(p.titulo, p.categoria, p.resumo, OUT / p.url.strip("/"),
+                                  grafico=p.grafico, centro=p.grafico_centro)
 
     write("/feed.xml", feed(posts))
     write("/instagram.xml", feed_social(posts, "instagram"))
