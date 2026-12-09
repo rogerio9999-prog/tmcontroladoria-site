@@ -481,6 +481,7 @@ def _desenhar(estilo: int, W: int, H: int, titulo: str, categoria: str, resumo: 
 # --------------------------------------------------------------------------- #
 OURO_ESCURO = (168, 126, 48)    # dourado legível sobre o creme
 FATIAS = (VERDE, (120, 196, 150), DOURADO, (55, 155, 101), DOURADO_CLARO)
+FATIAS_ESCURO = (DOURADO, MENTA_FORTE, (76, 199, 129), DOURADO_CLARO, (37, 150, 90))
 
 
 def _pilula(d, x, y, texto, fundo, cor, tam=24):
@@ -569,10 +570,11 @@ def _rosca(d, cx, cy, r, fatias, centro, cor_centro, cor_texto, escuro):
     total = sum(v for _, v in fatias) or 1
     ang = -90.0
     esp = round(r * 0.34)
+    cores = FATIAS_ESCURO if escuro else FATIAS
     for i, (_, v) in enumerate(fatias):
         passo = 360 * v / total
         d.arc([cx - r, cy - r, cx + r, cy + r], ang + 0.8, ang + passo - 0.8,
-              fill=FATIAS[i % len(FATIAS)], width=esp)
+              fill=cores[i % len(cores)], width=esp)
         ang += passo
     if not centro:
         centro = f"{round(100 * max(v for _, v in fatias) / total)}%"
@@ -586,7 +588,7 @@ def _rosca(d, cx, cy, r, fatias, centro, cor_centro, cor_texto, escuro):
     alt = len(fatias) * 64
     y = cy - alt / 2 + 32
     for i, (rot, v) in enumerate(fatias):
-        d.ellipse([x, y - 14, x + 28, y + 14], fill=FATIAS[i % len(FATIAS)])
+        d.ellipse([x, y - 14, x + 28, y + 14], fill=cores[i % len(cores)])
         d.text((x + 46, y - 12), rot, font=fl, fill=cor_texto, anchor="lm")
         d.text((x + 46, y + 22), f"{round(100 * v / total)}%", font=_sans(24, "Regular"),
                fill=cor_texto, anchor="lm")
@@ -697,3 +699,71 @@ def gerar_capas(titulo: str, categoria: str, resumo: str, pasta: Path,
         pasta / "capa.jpg", quality=86, optimize=True, progressive=True)
     _instagram(modelo, titulo, categoria, resumo, chave, grafico or [], centro).save(
         pasta / "instagram.jpg", quality=90, optimize=True)
+
+
+# --------------------------------------------------------------------------- #
+# Instagram: post do feed (layout fixo da marca) e Stories (1080x1920).
+# --------------------------------------------------------------------------- #
+FEED_BASE = RAIZ / "assets" / "feed-base.jpg"   # 1080x1350, cabeçalho e rodapé fixos
+FEED_TOPO, FEED_FIM = 190, 1140                 # área livre entre o cabeçalho e o rodapé
+
+
+def _feed_fixo(titulo, categoria, resumo, grafico, centro):
+    img = Image.open(FEED_BASE).convert("RGB")
+    W = img.width
+    # véu escuro suave atrás do texto, para ler bem sobre as faixas claras
+    veu = Image.new("L", img.size, 0)
+    ImageDraw.Draw(veu).rounded_rectangle([50, FEED_TOPO - 10, W - 50, FEED_FIM], radius=40, fill=110)
+    veu = veu.filter(ImageFilter.GaussianBlur(40))
+    img = Image.composite(Image.new("RGB", img.size, (8, 36, 20)), img, veu)
+    d = ImageDraw.Draw(img)
+    M = 90
+    y = FEED_TOPO + 20
+    y += _pilula(d, M, y, categoria.upper(), DOURADO, VERDE_NOITE) + 44
+    limite_titulo = (FEED_FIM - 430) if grafico else (FEED_FIM - 330)
+    y = _titulo_destacado(d, M, y, W - 2 * M, limite_titulo - y, titulo, BRANCO, DOURADO, 84, 46)
+    d.rounded_rectangle([M, y + 22, M + 90, y + 29], radius=4, fill=DOURADO)
+    if grafico:
+        r = min(150, (FEED_FIM - 90 - (y + 60)) / 2)
+        _rosca(d, M + r, y + 60 + r, r, grafico, centro, BRANCO, BRANCO, True)
+    else:
+        _paragrafo(d, M, y + 62, W - 2 * M, FEED_FIM - 80, resumo, 32, MENTA_FORTE)
+    d.text((M, FEED_FIM - 22), "Artigo completo no link da bio", font=_sans(28, "SemiBold"),
+           fill=DOURADO_CLARO, anchor="ls")
+    return img
+
+
+def _story(arte: Image.Image) -> Image.Image:
+    """Story 1080x1920: a arte do post como cartão, sobre fundo verde da marca."""
+    W, H = 1080, 1920
+    fundo = Image.new("RGB", (W, H), VERDE_NOITE)
+    _brilho(fundo, (44, 120, 78), W, 0, 700, 170)
+    _brilho(fundo, (44, 120, 78), 0, H, 700, 140)
+    larg = 940
+    cartao = arte.resize((larg, round(arte.height * larg / arte.width)), Image.Resampling.LANCZOS)
+    x, y = (W - larg) // 2, (H - cartao.height) // 2 - 60
+    sombra = Image.new("L", (W, H), 0)
+    ImageDraw.Draw(sombra).rounded_rectangle([x + 6, y + 24, x + larg - 6, y + cartao.height + 30],
+                                             radius=36, fill=170)
+    fundo = Image.composite(Image.new("RGB", (W, H), (0, 0, 0)), fundo,
+                            sombra.filter(ImageFilter.GaussianBlur(26)))
+    mascara = Image.new("L", cartao.size, 0)
+    ImageDraw.Draw(mascara).rounded_rectangle([0, 0, larg - 1, cartao.height - 1], radius=32, fill=255)
+    fundo.paste(cartao, (x, y), mascara)
+    d = ImageDraw.Draw(fundo)
+    base = y + cartao.height + 130
+    f = _sans(40, "SemiBold")
+    texto = "Artigo completo no link da bio"
+    w = f.getlength(texto) + 90
+    d.rounded_rectangle([(W - w) / 2, base - 42, (W + w) / 2, base + 42], radius=42, fill=DOURADO)
+    d.text((W / 2, base), texto, font=f, fill=VERDE_NOITE, anchor="mm")
+    return fundo
+
+
+def gerar_instagram(titulo: str, categoria: str, resumo: str, pasta: Path, grafico=None,
+                    centro: str = "") -> None:
+    """feed.jpg (layout fixo, 1080x1350) e story.jpg (1080x1920, a partir do instagram.jpg)."""
+    _feed_fixo(titulo, categoria, resumo, grafico or [], centro).save(
+        pasta / "feed.jpg", quality=90, optimize=True)
+    arte = Image.open(pasta / "instagram.jpg").convert("RGB")
+    _story(arte).save(pasta / "story.jpg", quality=88, optimize=True)
