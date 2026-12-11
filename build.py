@@ -639,12 +639,20 @@ def legenda_facebook(p: Post) -> str:
             f"{HASHTAGS.get(p.categoria, '')} #contabilidade #uberaba")
 
 
+def legenda_linkedin(p: Post) -> str:
+    # No LinkedIn o link na legenda é clicável e poucas hashtags funcionam melhor.
+    return (f"{p.titulo}\n\n{p.resumo}\n\n"
+            f"Artigo completo no blog da TM: {SITE_URL}{p.url}\n\n"
+            f"#contabilidade #gestaoempresarial #uberaba")
+
+
 def feed_social(posts: list[Post], rede: str = "instagram") -> str:
     """Feed para a automação das redes (Make, Buffer etc.): um item por post com capa,
     legenda pronta em <description> e a imagem 1080x1350 em <enclosure>.
-    rede: "instagram" (link na bio) ou "facebook" (link clicável na legenda)."""
-    legenda = legenda_facebook if rede == "facebook" else legenda_instagram
-    nome = "Facebook" if rede == "facebook" else "Instagram"
+    rede: "instagram" (link na bio), "facebook" (link clicável na legenda) ou "linkedin"
+    (só o post do feed do dia, 1 por dia, com o layout fixo e o link clicável)."""
+    legenda = {"facebook": legenda_facebook, "linkedin": legenda_linkedin}.get(rede, legenda_instagram)
+    nome = {"facebook": "Facebook", "linkedin": "LinkedIn"}.get(rede, "Instagram")
     def rfc822(p: Post) -> str:
         # Horário diferente para cada post do mesmo dia (12:00, 12:01...): a automação usa a data
         # para saber o que já publicou e pularia posts com horário repetido.
@@ -653,12 +661,17 @@ def feed_social(posts: list[Post], rede: str = "instagram") -> str:
         return (datetime(d.year, d.month, d.day, 12, 0, tzinfo=BRT) + timedelta(minutes=do_dia.index(p.slug))
                 ).strftime("%a, %d %b %Y %H:%M:%S -0300")
     itens = []
-    for p in [p for p in posts if p.tem_capa][:20]:
+    escolhidos = [p for p in posts if p.tem_capa]
+    if rede == "linkedin":
+        escolhidos = [p for p in escolhidos if _no_feed_do_instagram(p, posts)]
+    for p in escolhidos[:20]:
         # Instagram: o post do feed usa o layout fixo (feed.jpg); os outros vão para os
         # Stories (story.jpg, 1080x1920). O Make decide pelo nome do arquivo. Facebook: instagram.jpg.
         arquivo, alt = "instagram.jpg", 1350
         if rede == "instagram":
             arquivo, alt = ("feed.jpg", 1350) if _no_feed_do_instagram(p, posts) else ("story.jpg", 1920)
+        elif rede == "linkedin":
+            arquivo = "feed.jpg"
         img = f"{SITE_URL}{p.url}{arquivo}"
         itens.append(f"""  <item>
     <title>{e(p.titulo)}</title>
@@ -766,6 +779,7 @@ def build(incluir_rascunhos: bool = False) -> list[Post]:
     write("/feed.xml", feed(posts))
     write("/instagram.xml", feed_social(posts, "instagram"))
     write("/facebook.xml", feed_social(posts, "facebook"))
+    write("/linkedin.xml", feed_social(posts, "linkedin"))
     write("/sitemap.xml", sitemap(posts, listados))
     write("/robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}/sitemap.xml\n")
     (OUT / ".nojekyll").write_text("", encoding="utf-8")
