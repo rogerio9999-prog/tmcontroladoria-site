@@ -582,6 +582,14 @@ def _no_feed_do_instagram(p: Post, posts: list[Post]) -> bool:
     return escolhido is p
 
 
+def _story_com_layout_fixo(p: Post, posts: list[Post]) -> bool:
+    """Entre os Stories do dia, um usa o layout fixo do feed como arte (6º modelo); os outros
+    usam os 5 modelos do instagram.jpg. Qual deles muda a cada dia."""
+    stories = sorted((r for r in posts if r.data == p.data and r.tem_capa
+                      and not _no_feed_do_instagram(r, posts)), key=lambda r: r.slug)
+    return bool(stories) and stories[p.data.toordinal() % len(stories)] is p
+
+
 def _imagem_feed(p: Post) -> str:
     if not p.tem_capa:
         return ""
@@ -761,7 +769,8 @@ def build(incluir_rascunhos: bool = False) -> list[Post]:
                               estilo=_estilo_capa(p, posts), modelo=_modelo_instagram(p, posts),
                               grafico=p.grafico, centro=p.grafico_centro)
             capas.gerar_instagram(p.titulo, p.categoria, p.resumo, OUT / p.url.strip("/"),
-                                  grafico=p.grafico, centro=p.grafico_centro)
+                                  grafico=p.grafico, centro=p.grafico_centro,
+                                  story_fixo=_story_com_layout_fixo(p, posts))
 
     write("/feed.xml", feed(posts))
     write("/instagram.xml", feed_social(posts, "instagram"))
