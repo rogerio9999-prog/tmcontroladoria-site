@@ -35,6 +35,18 @@ ROOT = Path(__file__).resolve().parent
 POSTS_DIR = ROOT / "posts"
 OUT = ROOT / "_site"
 STATIC_FILES = ["index.html", "parceiros.html", "styles.css", "blog.css"]
+# Páginas de serviço: cada uma é uma pasta com index.html (HTML estático), copiada como está
+# para o _site/ e incluída no sitemap. Links internos usam caminho absoluto ("/..."),
+# então funcionam na raiz do domínio próprio.
+PAGINAS_SERVICO = [
+    "contabilidade-simples-nacional",
+    "abertura-de-empresa",
+    "reforma-tributaria",
+    "imposto-de-renda-pessoa-fisica",
+    "folha-de-pagamento",
+    "controladoria",
+    "contabilidade-digital",
+]
 
 SITE_URL = "https://tmcontroladoria.com.br"
 SITE_NAME = "TM Controladoria e Soluções Contábeis"
@@ -732,8 +744,13 @@ def build(incluir_rascunhos: bool = False) -> list[Post]:
     for src in list(ROOT.glob("google*.html")) + list(ROOT.glob("BingSiteAuth.xml")):
         shutil.copy2(src, OUT / src.name)
 
+    # Páginas de serviço (pastas estáticas) copiadas como estão
+    paginas_servico = [s for s in PAGINAS_SERVICO if (ROOT / s / "index.html").exists()]
+    for slug in paginas_servico:
+        shutil.copytree(ROOT / slug, OUT / slug)
+
     contagem = {c: sum(1 for p in posts if p.categoria == c) for c in CATEGORIES}
-    listados = ["/", "/parceiros.html", "/blog/"]
+    listados = ["/", "/parceiros.html", "/blog/"] + [f"/{s}/" for s in paginas_servico]
 
     for path, content in listing_pages(
             posts, "/blog/", "Contabilidade <em>sem complicação</em>",
