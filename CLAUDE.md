@@ -100,4 +100,4 @@ Título: `Posts de DD/MM/AAAA`. No corpo, para cada post: título, linha editori
 
 ### Publicação automática
 
-`.github/workflows/auto-publicar.yml` faz o merge dos PRs `posts/...` todo dia por volta do meio-dia (11:47 de Brasília, com segunda tentativa às 12:53), exceto os marcados com a etiqueta `segurar`, os fechados e os que falharam na validação. Posts com `rascunho: true` não aparecem no site; para liberar um, edite o arquivo e mude para `rascunho: false`.
+`.github/workflows/auto-publicar.yml` faz o merge dos PRs `posts/...` todo dia por volta do meio-dia (11:47 de Brasília, com novas tentativas às 12:53, 13:47, 14:47 e 16:17, porque o agendamento do GitHub atrasa ou falha), exceto os marcados com a etiqueta `segurar`, os fechados e os que falharam na validação. Posts com `rascunho: true` não aparecem no site; para liberar um, edite o arquivo e mude para `rascunho: false`.

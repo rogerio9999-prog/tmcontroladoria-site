@@ -13,6 +13,11 @@ on:
     # Minutos "quebrados": o GitHub atrasa ou pula agendamentos na virada da hora.
     - cron: "47 14 * * *"  # 14:47 UTC = 11:47 em Brasília
     - cron: "53 15 * * *"  # 15:53 UTC = 12:53 em Brasília (segunda tentativa, se a primeira não rodar)
+    # Tentativas extras: o agendamento do GitHub costuma atrasar 1 a 2 horas e às vezes não dispara.
+    # Se os posts já foram publicados, a tentativa não encontra PR e termina sem fazer nada.
+    - cron: "47 16 * * *"  # 16:47 UTC = 13:47 em Brasília
+    - cron: "47 17 * * *"  # 17:47 UTC = 14:47 em Brasília
+    - cron: "17 19 * * *"  # 19:17 UTC = 16:17 em Brasília
   workflow_dispatch:
 
 permissions:
