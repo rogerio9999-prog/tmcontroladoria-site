@@ -654,7 +654,8 @@ def legenda_facebook(p: Post) -> str:
 def feed_social(posts: list[Post], rede: str = "instagram") -> str:
     """Feed para a automação das redes (Make, Buffer etc.): um item por post com capa,
     legenda pronta em <description> e a imagem 1080x1350 em <enclosure>.
-    rede: "instagram" (link na bio) ou "facebook" (link clicável na legenda)."""
+    rede: "instagram" (link na bio) ou "facebook" (link clicável na legenda).
+    Só entram posts de segunda a sexta: os de sábado e domingo saem apenas no blog."""
     legenda = legenda_facebook if rede == "facebook" else legenda_instagram
     nome = "Facebook" if rede == "facebook" else "Instagram"
     def rfc822(p: Post) -> str:
@@ -666,6 +667,8 @@ def feed_social(posts: list[Post], rede: str = "instagram") -> str:
                 ).strftime("%a, %d %b %Y %H:%M:%S -0300")
     itens = []
     for p in [p for p in posts if p.tem_capa][:20]:
+        if p.data.weekday() >= 5:  # sábado ou domingo
+            continue
         # Instagram: o post do feed usa o layout fixo (feed.jpg); os outros vão para os
         # Stories (story.jpg, 1080x1920). O Make decide pelo nome do arquivo. Facebook: instagram.jpg.
         arquivo, alt = "instagram.jpg", 1350
