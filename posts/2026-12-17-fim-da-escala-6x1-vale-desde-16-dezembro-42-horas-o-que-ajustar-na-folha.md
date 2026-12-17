@@ -1,0 +1,71 @@
+---
+titulo: "Fim da escala 6x1 vale desde 16 de dezembro: 42 horas, duas folgas e o que ajustar na folha"
+resumo: A Emenda Constitucional 141 passou a valer em 16/12/2026. O limite semanal caiu para 42 horas, o descanso virou de dois dias e o divisor da hora mudou. Veja o que a empresa ajusta agora e o prazo do eSocial.
+data: 2026-12-17
+categoria: Trabalhista e Folha
+tags: [escala 6x1, jornada de 42 horas, Emenda Constitucional 141, repouso semanal, eSocial, folha de pagamento, hora extra]
+fontes:
+  - Emenda Constitucional nº 141, de 16 de outubro de 2026, Planalto | https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc141.htm
+  - Decreto nº 13.173, de 19 de novembro de 2026 (duração do trabalho e repouso semanal), Planalto | https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13173.htm
+  - Ministério do Trabalho e Emprego, página Fim da escala 6x1 | https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/fim-da-escala-6-x-1
+  - Ministério do Trabalho e Emprego, levantamento sobre instrumentos coletivos e novas regras de jornada (16/12/2026) | https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/levantamento-do-mte-aponta-que-maioria-dos-instrumentos-coletivos-ja-esta-alinhada-as-novas-regras-de-jornada
+  - eSocial, Fim da escala 6x1: empregadores devem informar as mudanças nas jornadas até 15 de janeiro | https://www.gov.br/esocial/pt-br/noticias/fim-da-escala-6x1-empregadores-devem-informar-as-mudancas-nas-jornadas-de-trabalho-no-esocial-ate-15-de-janeiro
+checagem:
+  - Confirmar a data de início (16/12/2026). Ela vem da página do Ministério do Trabalho e do eSocial. O art. 10 da EC 141 fala em dois meses após a publicação de 16/10/2026
+  - Confirmar na página do Ministério do Trabalho e nas Portarias MTE 2.041, 2.141 e 2.184/2026 as regras de folga aos domingos e de limite de dias seguidos de trabalho, que o texto cita só de forma geral
+  - O texto não detalha como recalcular a hora de quem recebe por hora, comissão ou tarefa, nem o tratamento de escalas 12x36 e turnos: depende do contrato e da convenção coletiva
+  - Acompanhar o andamento das ações no STF contra a emenda (ADI 8.041, relator ministro Flávio Dino, citada pelo Ministério do Trabalho). O texto não afirma resultado de julgamento
+  - Os valores do exemplo (salário de R$ 3.000) são ilustrativos
+  - O guia de jornada publicado em 15/12/2026 neste blog foi escrito com o limite anterior de 44 horas semanais. Vale revisar esse post
+---
+
+Ontem, quarta-feira, 16 de dezembro de 2026, a escala 6x1 deixou de ser o padrão do país. Se a sua loja, oficina ou clínica abre seis dias por semana e cada funcionário folga um só, a escala precisa mudar. Quem ainda não revisou a escala tem pouco tempo para fazer isso com calma.
+
+## O que mudou, em poucas linhas
+
+A Emenda Constitucional nº 141/2026 foi promulgada em 16 de outubro e tem calendário em etapas:
+
+- **Até 15/12/2026:** limite de 44 horas semanais e um repouso semanal.
+- **De 16/12/2026 a 15/12/2027:** limite de **42 horas semanais** e **dois dias de repouso** por semana, um deles preferencialmente no domingo.
+- **A partir de 16/12/2027:** limite de **40 horas semanais**.
+
+A emenda proíbe a redução de salário por causa da mudança. Vale para os contratos em vigor, inclusive os que têm piso salarial. O Decreto nº 13.173/2026 regulamenta o assunto para empregados urbanos, rurais e domésticos. Para os domésticos, o eSocial pede que o empregador atualize o contrato de todos os empregados.
+
+## O que não mudou
+
+O limite de 8 horas por dia continua. O intervalo mínimo de 11 horas entre uma jornada e outra também. Jornada diária maior que 8 horas só com acordo de compensação, senão o excedente é hora extra. Para os detalhes de intervalos e registro de ponto, o [guia de jornada, intervalos e descanso semanal](/blog/guia-definitivo-jornada-intervalos-descanso-semanal-o-que-a-empresa-registra/) continua útil, mas ele foi escrito com o limite de 44 horas: para o teto semanal, vale o que está neste texto.
+
+## A conta da hora: o divisor mudou
+
+O Decreto nº 13.173/2026 fixa o divisor do salário-hora em **210** quando o limite é de 42 horas semanais e em **200** quando for de 40. Antes era 220. Se o contrato ou a convenção coletiva já prevê um divisor mais favorável ao empregado, ele prevalece.
+
+Exemplo com um funcionário que ganha R$ 3.000 por mês:
+
+| Fase | Divisor | Valor da hora | Hora extra com 50% |
+|---|---|---|---|
+| Até 15/12/2026 | 220 | R$ 13,64 | R$ 20,45 |
+| 16/12/2026 a 15/12/2027 | 210 | R$ 14,29 | R$ 21,43 |
+| A partir de 16/12/2027 | 200 | R$ 15,00 | R$ 22,50 |
+
+O salário mensal não muda. O que muda é o valor de cada hora, e com ele o custo de cada hora extra e dos reflexos. Quem tem muita hora extra na folha sente isso. O cálculo geral está em [horas extras e banco de horas](/blog/horas-extras-banco-de-horas/).
+
+## Banco de horas e acordos antigos
+
+O Ministério do Trabalho orienta que o saldo de banco de horas acumulado até 15/12/2026 siga o acordo que o criou: folgar ou pagar conforme combinado. As horas feitas a partir de 16/12 entram nas novas regras. Cláusulas de convenção coletiva incompatíveis com a emenda perdem efeito, e o próprio Ministério levantou que 46,4% dos acordos e convenções em vigor (17.365 de 37.405, com dados de 15/12) têm cláusula em desacordo. Conferir a convenção da categoria virou tarefa da semana.
+
+## Fiscalização e eSocial
+
+Nos primeiros 90 dias de cada obrigação, a inspeção do trabalho terá caráter orientador (dupla visita): o auditor orienta, dá prazo para ajuste e só multa se a irregularidade continuar. A orientação não suspende o direito do empregado às folgas e às horas devidas. Não vale para falta de registro, fraude ou embaraço à fiscalização.
+
+No eSocial, a regra jurídica já vale, mas o **envio** tem prazo até **sexta, 15/01/2027**. Cada empregado ativo precisa de um evento S-2206 (alteração de contrato) com a jornada atualizada, usando os novos códigos. As admissões a partir de 16/12 já devem usar os códigos novos. Mesmo quem já trabalha menos de 42 horas e tem duas folgas deve atualizar, porque os códigos antigos deixam de ser aceitos na maioria dos casos.
+
+## O que fazer agora
+
+1. Liste cada empregado, a escala atual, os dias de folga e as horas semanais.
+2. Monte uma escala com duas folgas e no máximo 42 horas, sem reduzir salário.
+3. Peça ao contador para trocar o divisor de 220 para 210 na folha de dezembro e conferir o recibo de quem recebe por hora ou comissão.
+4. Leia a convenção coletiva da sua categoria e fale com o sindicato se houver cláusula incompatível.
+5. Comunique a nova jornada por escrito e guarde o registro.
+6. Se o seu comércio em Uberaba abre no fim de ano, veja também como fica a [folga de 24 e 31 de dezembro](/blog/folga-24-e-31-de-dezembro-posso-compensar-depois/).
+
+Cada empresa tem convenção, categoria e escala diferentes. Quem tem turno, 12x36 ou regime especial deve levar o caso ao contador antes de montar a nova escala.
