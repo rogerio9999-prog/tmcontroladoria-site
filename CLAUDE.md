@@ -47,6 +47,7 @@ Texto em Markdown, começando direto pelo gancho (sem repetir o título).
   ```
 - `checagem` **não aparece no site**: serve só para a revisão. Liste nele toda afirmação de que você não tem certeza absoluta (alíquotas, prazos, números de normas, links).
 - Post com `data` futura só aparece no site a partir daquele dia (o deploy roda diariamente às 06:00).
+- Na arte e na legenda do Instagram, o "Guia definitivo" do começo do título é retirado automaticamente (`titulo_instagram` no build.py). No blog o título continua começando com "Guia definitivo": o Make depende disso para escolher o post do LinkedIn.
 - As redes sociais (Instagram, Facebook e LinkedIn) recebem só os posts com `data` de segunda a sexta. Os de sábado e domingo saem normalmente no blog, mas ficam fora de `/instagram.xml` e `/facebook.xml`.
 
 ## Rotina diária: 5 posts
