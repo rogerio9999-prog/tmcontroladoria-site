@@ -638,8 +638,25 @@ HASHTAGS = {
 }
 
 
+# A partir desta data, o Instagram não repete "Guia definitivo" na arte nem na legenda.
+SEM_GUIA_A_PARTIR = date(2026, 12, 24)
+
+
+def titulo_instagram(p: Post) -> str:
+    """Título para a arte e a legenda do Instagram, sem o "Guia definitivo" do começo, que
+    deixava o perfil repetitivo. O título do blog e o <title> dos feeds não mudam: o Make
+    usa o "Guia definitivo" do <title> para escolher o post do LinkedIn."""
+    if p.data < SEM_GUIA_A_PARTIR:
+        return p.titulo
+    t = re.sub(r"^guia definitivo\s*(?::|(?:sobre\s+(?:o|a|os|as)|d[oae]s?|sobre)\s)\s*", "", p.titulo, flags=re.I)
+    if t == p.titulo:  # "Guia definitivo para abrir empresa" vira "Guia para abrir empresa"
+        t = re.sub(r"^guia definitivo\s+", "Guia ", p.titulo, flags=re.I)
+    # Maiúscula no começo, menos em siglas como e-CAC e eSocial.
+    return t if re.match(r"[a-z]-?[A-Z]", t) else t[:1].upper() + t[1:]
+
+
 def legenda_instagram(p: Post) -> str:
-    return (f"{p.titulo}\n\n{p.resumo}\n\n"
+    return (f"{titulo_instagram(p)}\n\n{p.resumo}\n\n"
             f"Artigo completo no link da bio (tmcontroladoria.com.br/blog).\n\n"
             f"{HASHTAGS.get(p.categoria, '')} #contabilidade #empresas #uberaba #tmcontroladoria")
 
@@ -780,7 +797,7 @@ def build(incluir_rascunhos: bool = False) -> list[Post]:
             capas.gerar_capas(p.titulo, p.categoria, p.resumo, OUT / p.url.strip("/"),
                               estilo=_estilo_capa(p, posts), modelo=_modelo_instagram(p, posts),
                               grafico=p.grafico, centro=p.grafico_centro)
-            capas.gerar_instagram(p.titulo, p.categoria, p.resumo, OUT / p.url.strip("/"),
+            capas.gerar_instagram(titulo_instagram(p), p.categoria, p.resumo, OUT / p.url.strip("/"),
                                   grafico=p.grafico, centro=p.grafico_centro)
 
     write("/feed.xml", feed(posts))
