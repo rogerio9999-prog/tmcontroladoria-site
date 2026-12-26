@@ -526,6 +526,8 @@ def page(*, title: str, description: str, path: str, body: str, og_type: str = "
     url = SITE_URL + path
     wa = wa or link_wa()
     canonical = f'<link rel="canonical" href="{url}">' if indexar else '<meta name="robots" content="noindex">'
+    italico = ('<link rel="preload" href="/assets/fontes/playfair-italico.woff2" as="font" type="font/woff2" crossorigin>\n'
+               if "<em>" in body.split("</h1>")[0] else "")
     return f"""<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -547,10 +549,9 @@ def page(*, title: str, description: str, path: str, body: str, og_type: str = "
 <meta property="og:image:alt" content="{e(og_image_alt)}">
 {HEAD_EXTRA}
 <link rel="alternate" type="application/rss+xml" title="Blog TM Controladoria" href="/feed.xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/styles.css">
+<link rel="preload" href="/assets/fontes/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fontes/playfair.woff2" as="font" type="font/woff2" crossorigin>
+{italico}<link rel="stylesheet" href="/styles.css">
 <link rel="stylesheet" href="/blog.css">
 {extra_head}
 </head>
@@ -780,7 +781,7 @@ def pagina_privacidade() -> str:
 {form}
 <li><strong>WhatsApp, telefone e e-mail:</strong> o seu contato e o que você nos escreve ou conta. Servem para atender você e, se for o caso, preparar uma proposta. A conversa pelo WhatsApp também segue as regras de privacidade do próprio aplicativo.</li>
 {ga}
-<li><strong>Dados técnicos de acesso:</strong> o site fica hospedado no GitHub Pages e usa fontes do Google. Esses serviços recebem o endereço IP de quem acessa, como acontece em qualquer página da internet, para entregar o conteúdo e manter a segurança.</li>
+<li><strong>Dados técnicos de acesso:</strong> o site fica hospedado no GitHub Pages. Esse serviço recebe o endereço IP de quem acessa, como acontece em qualquer página da internet, para entregar o conteúdo e manter a segurança.</li>
 </ul>
 <p>Não vendemos dados pessoais.</p>
 {cookies}
