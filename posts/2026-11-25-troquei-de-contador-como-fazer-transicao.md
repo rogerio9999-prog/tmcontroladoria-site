@@ -3,11 +3,14 @@ titulo: "Quero trocar de contador: o que pedir, o que levar e como fazer a mudan
 resumo: Trocar de contador no meio do ano ou na virada exige entrega de documentos, procurações e acessos. Veja o roteiro para fazer a mudança sem perder prazo nem histórico.
 titulo_seo: "Quero trocar de contador: o que pedir e o que levar"
 data: 2026-11-25
+atualizado: 2026-12-26
+servico: trocar-de-contador-em-uberaba
 categoria: Gestão e Controladoria
 tags: [contador, troca de contador, contabilidade, e-CAC, certificado digital, documentos]
 fontes:
   - Conselho Federal de Contabilidade, portal | https://cfc.org.br/
   - Receita Federal, centro virtual de atendimento (e-CAC) | https://www.gov.br/receitafederal/pt-br/canais_atendimento/ecac
+  - Receita Federal, Autorizações de Acesso, guia do usuário | https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/passo-a-passo/autorizacoes-de-acesso-guia-do-usuario
   - Portal do Simples Nacional (Receita Federal) | https://www8.receita.fazenda.gov.br/simplesnacional/
 checagem:
   - Os sites oficiais não puderam ser abertos durante a redação (rede do ambiente restrita). O texto não cita número de resolução do CFC, prazo legal nem valor
@@ -46,7 +49,7 @@ O contrato de prestação de serviços costuma dizer prazos de aviso e de entreg
 
 ## Acessos e procurações
 
-- **Procuração eletrônica no e-CAC:** o contador usa poderes dados por você para atuar junto à Receita Federal. Ao trocar, revogue a antiga e conceda a nova. Se esquecer, o antigo contador continua com acesso.
+- **Procuração eletrônica na Receita:** hoje se chama autorização de acesso e fica no Portal de Serviços. Ao trocar, conceda a nova, peça que o novo contador a valide em até 30 dias e cancele a antiga. Se esquecer, o antigo contador continua com acesso.
 - **Certificado digital:** se o certificado está no nome da empresa, ele é seu. Veja [certificado A1 ou A3](/blog/certificado-digital-a1-a3-empresa/). Se estava guardado com o contador, peça de volta.
 - **Senhas e portais** (prefeitura, SEF, banco): troque as senhas depois da mudança.
 - **Caixa postal:** confirme que as notificações vão para o e-mail certo. Veja [DTE-SN](/blog/dte-sn-caixa-postal-simples-nacional/).

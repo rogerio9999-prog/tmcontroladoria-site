@@ -1,6 +1,8 @@
 ---
 titulo: "Cartilha da Receita sobre a CBS: o que ela explica para o dono de empresa e o que o comunicado de 24/12 mudou"
 resumo: A Receita publicou em 18/12 uma cartilha de perguntas e respostas sobre a CBS, com boatos desmentidos. Veja o que vale para sua empresa e o ponto em que ela ficou desatualizada: a data de início da cobrança.
+titulo_seo: "Cartilha da CBS: o que explica e o que já mudou"
+descricao: "A Receita publicou em 18/12 uma cartilha sobre a CBS. Veja o que vale para a sua empresa e o ponto desatualizado: a data de início da cobrança."
 data: 2026-12-26
 categoria: Reforma Tributária
 tags: [reforma tributária, CBS, cartilha, Receita Federal, boatos, cashback, 2027]

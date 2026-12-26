@@ -1,6 +1,8 @@
 ---
 titulo: "Lucro Presumido: a última quota do 3º trimestre vence em 30/12 e a primeira do 4º trimestre, em janeiro"
 resumo: Quem está no Lucro Presumido paga IRPJ e CSLL por trimestre, em até três quotas. Veja a data de 30/12 da Agenda da Receita, como calcular o 4º trimestre com um exemplo e a quota mínima de R$ 1.000.
+titulo_seo: "Lucro Presumido: quotas de IRPJ e CSLL em 30/12"
+descricao: "No Lucro Presumido, IRPJ e CSLL são pagos por trimestre, em até três quotas. Veja a data de 30/12 e o cálculo do 4º trimestre com exemplo."
 data: 2026-12-26
 categoria: Prazos e Agenda
 tags: [prazos, Lucro Presumido, IRPJ, CSLL, quotas, trimestre, dezembro 2026, janeiro 2027]

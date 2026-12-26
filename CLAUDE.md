@@ -41,7 +41,7 @@ Texto em Markdown, começando direto pelo gancho (sem repetir o título).
 - Use aspas no título quando ele tiver dois-pontos no início ou caracteres especiais.
 - Categorias válidas (exatamente assim): `Reforma Tributária`, `Simples Nacional`, `MEI`, `Prazos e Agenda`, `Pessoa Física`, `Trabalhista e Folha`, `Gestão e Controladoria`.
 - `titulo_seo` (até 55 caracteres, sem "| TM", que o build acrescenta) e `descricao` (até 155): **preencha sempre em posts novos**. São o título e o texto que aparecem no Google. O `titulo_seo` não pode repetir o de outro post. O `titulo` completo continua na página, nas redes e no feed.
-- `servico` (opcional): pasta da página de serviço que o artigo recomenda. Sem ele, vale a da categoria. Em artigos sobre abrir empresa, use `servico: abertura-de-empresa`. O link para o serviço é inserido pelo build: não escreva outro.
+- `servico` (opcional): pasta da página de serviço que o artigo recomenda. Sem ele, vale a da categoria. Em artigos sobre abrir empresa, use `servico: abertura-de-empresa`; nos artigos sobre trocar de contador, `servico: trocar-de-contador-em-uberaba`. O link para o serviço é inserido pelo build: não escreva outro.
 - Campos opcionais: `atualizado: AAAA-MM-DD`, `rascunho: true`, `autor`, `slug`.
 - Campo opcional `grafico` (2 a 5 linhas `Rótulo | valor`) e `grafico_centro` (texto curto no meio): quando o post tem um exemplo que divide um total em partes (ex.: lucro dividido entre reserva e sócios), a imagem do Instagram vira um gráfico de rosca. Use só números que estão no texto do post. Exemplo:
   ```
