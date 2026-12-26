@@ -1,6 +1,8 @@
 ---
 titulo: "O que ainda falta fazer em dezembro: prazos de 7 a 21 de dezembro de 2026, em ordem"
 resumo: Hoje é sábado, 5/12. Veja as datas que sobraram do mês, na ordem em que vencem, com dia da semana conferido e os domingos ajustados, mais o que preparar no fim de semana.
+titulo_seo: "Prazos de 7 a 21 de dezembro, em ordem"
+descricao: "As datas que sobraram de dezembro, na ordem em que vencem, com o dia da semana conferido e os domingos já ajustados."
 data: 2026-12-05
 categoria: Prazos e Agenda
 tags: [prazos, dezembro 2026, agenda, 13º salário, DAS, eSocial, MEI]

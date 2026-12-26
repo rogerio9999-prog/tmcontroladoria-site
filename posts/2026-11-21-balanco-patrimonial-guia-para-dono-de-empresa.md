@@ -1,6 +1,7 @@
 ---
 titulo: "Balanço patrimonial: guia para o dono de empresa entender o que está lendo"
 resumo: O balanço mostra o que a empresa tem, o que deve e o que sobra para os sócios. Veja cada grupo de contas, como ler os indicadores principais, um exemplo com números e os erros mais comuns de leitura.
+titulo_seo: "Balanço patrimonial: como ler, para dono de empresa"
 data: 2026-11-21
 categoria: Gestão e Controladoria
 tags: [balanço patrimonial, contabilidade, ativo, passivo, patrimônio líquido, indicadores, liquidez]

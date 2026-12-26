@@ -1,6 +1,8 @@
 ---
 titulo: "Guia definitivo: INSS do autônomo e do sócio, qual plano pagar (20%, 11% ou 5%) e o que cada um garante"
 resumo: O INSS do autônomo tem três caminhos, com 20%, 11% e 5%. Entenda a diferença, quanto custa em 2026, como complementar o plano de 11% e quando a empresa já retém por você.
+titulo_seo: "INSS do autônomo e do sócio: pagar 20%, 11% ou 5%?"
+descricao: "O INSS do autônomo tem três caminhos, com 20%, 11% e 5%. Entenda a diferença, quanto custa em 2026 e quando a empresa já retém por você."
 data: 2026-12-24
 categoria: Pessoa Física
 tags: [INSS, autônomo, contribuinte individual, plano simplificado, aposentadoria, pró-labore, carnê]

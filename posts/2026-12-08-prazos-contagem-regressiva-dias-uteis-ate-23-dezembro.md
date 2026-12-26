@@ -1,6 +1,8 @@
 ---
 titulo: "Quantos dias úteis sobram até 23 de dezembro? A contagem regressiva dos prazos de fim de ano"
 resumo: Hoje é terça, 8/12. Conte os dias úteis que restam até cada vencimento (15, 18 e 21/12) e veja o que dá para resolver antes do Natal, com o domingo 20/12 já ajustado.
+titulo_seo: "Quantos dias úteis faltam até 23 de dezembro?"
+descricao: "Conte os dias úteis que restam até cada vencimento de dezembro (15, 18 e 21/12) e veja o que dá para resolver antes do Natal."
 data: 2026-12-08
 categoria: Prazos e Agenda
 tags: [prazos, dezembro 2026, dias úteis, 13º salário, DAS, eSocial, férias coletivas]

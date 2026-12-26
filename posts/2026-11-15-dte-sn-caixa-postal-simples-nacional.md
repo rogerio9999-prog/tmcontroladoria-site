@@ -1,6 +1,7 @@
 ---
 titulo: "DTE-SN: a caixa postal do Simples Nacional que conta prazo mesmo se você nunca abrir"
 resumo: Toda empresa do Simples recebe avisos oficiais no DTE-SN, e a ciência é presumida 45 dias depois da disponibilização. Veja como acessar, como contar o prazo e como cadastrar alertas por e-mail e celular.
+titulo_seo: "DTE-SN: a caixa postal do Simples Nacional"
 data: 2026-11-15
 categoria: Simples Nacional
 tags: [Simples Nacional, DTE-SN, Termo de Exclusão, intimação, Portal do Simples Nacional]

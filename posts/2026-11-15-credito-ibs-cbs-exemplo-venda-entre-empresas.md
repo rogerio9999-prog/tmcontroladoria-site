@@ -1,6 +1,7 @@
 ---
 titulo: "Crédito de IBS e CBS na prática: o que muda no preço quando você vende para outra empresa"
 resumo: Na Reforma Tributária, o imposto pago na compra vira crédito na venda. Veja com um exemplo numérico (alíquota hipotética) por que o fornecedor com crédito pode ficar mais competitivo.
+titulo_seo: "Crédito de IBS e CBS na venda entre empresas"
 data: 2026-11-15
 categoria: Reforma Tributária
 tags: [IBS, CBS, crédito, não cumulatividade, precificação]

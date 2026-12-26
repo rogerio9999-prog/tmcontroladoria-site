@@ -1,6 +1,7 @@
 ---
 titulo: "Empregador doméstico: prazos do 13º e das guias de novembro e dezembro de 2026"
 resumo: Primeira parcela do 13º até 30/11 (segunda-feira) e segunda até 20/12, que cai num domingo. Veja como organizar os pagamentos da empregada doméstica ou cuidador e a guia do eSocial.
+titulo_seo: "Empregador doméstico: prazos do 13º e das guias"
 data: 2026-11-16
 categoria: Prazos e Agenda
 tags: [empregador doméstico, 13º salário, eSocial doméstico, DAE, prazos]

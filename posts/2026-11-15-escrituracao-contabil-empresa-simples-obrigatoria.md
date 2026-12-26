@@ -1,6 +1,7 @@
 ---
 titulo: "Empresa do Simples Nacional é obrigada a ter contabilidade? O que diz a lei e o que se perde sem ela"
 resumo: A legislação do Simples exige só o Livro Caixa para fins fiscais, mas o Código Civil exige escrituração de toda empresa que não seja MEI. Veja a diferença, o efeito na distribuição de lucros e um exemplo com números.
+titulo_seo: "Empresa do Simples é obrigada a ter contabilidade?"
 data: 2026-11-15
 categoria: Simples Nacional
 tags: [Simples Nacional, escrituração contábil, Livro Caixa, distribuição de lucros, balanço]

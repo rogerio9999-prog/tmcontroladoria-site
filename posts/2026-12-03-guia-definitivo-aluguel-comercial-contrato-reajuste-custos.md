@@ -1,6 +1,7 @@
 ---
 titulo: "Guia definitivo: aluguel de ponto comercial, o que olhar no contrato, no reajuste e no custo real para a empresa"
 resumo: O aluguel costuma ser a segunda ou terceira maior despesa fixa da empresa. Veja como ler o contrato, o que negociar, como o reajuste e os encargos entram na conta e como isso se encaixa nos impostos.
+titulo_seo: "Aluguel comercial: contrato, reajuste e custo real"
 data: 2026-12-03
 categoria: Gestão e Controladoria
 tags: [aluguel comercial, contrato, reajuste, despesas fixas, ponto comercial, Uberaba]

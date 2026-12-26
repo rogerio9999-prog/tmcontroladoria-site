@@ -1,6 +1,7 @@
 ---
 titulo: "DRE da pequena empresa: como ler linha por linha e descobrir onde o lucro some"
 resumo: A Demonstração do Resultado mostra se a empresa ganha ou perde dinheiro e em que etapa. Veja como ler cada linha, com um exemplo numérico ilustrativo e as perguntas que o dono deve fazer.
+titulo_seo: "DRE da pequena empresa: como ler linha por linha"
 data: 2026-11-15
 categoria: Gestão e Controladoria
 tags: [DRE, demonstração do resultado, lucro, margem, contabilidade gerencial]

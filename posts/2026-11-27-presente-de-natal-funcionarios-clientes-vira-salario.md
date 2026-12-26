@@ -1,6 +1,7 @@
 ---
 titulo: "Quero dar presente de Natal para funcionários e clientes: tem imposto? Vira salário?"
 resumo: Cesta, vale-presente ou brinde de fim de ano são gestos comuns, mas o tratamento muda conforme quem recebe, a frequência e o que é entregue. Veja como pensar antes de comprar.
+titulo_seo: "Presente de Natal para funcionário vira salário?"
 data: 2026-11-27
 categoria: Trabalhista e Folha
 tags: [Natal, brinde, cesta de Natal, folha de pagamento, benefícios, fim de ano, nota fiscal]

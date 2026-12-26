@@ -1,6 +1,7 @@
 ---
 titulo: "Produtor rural que já tem CNPJ precisa mudar algo para o IBS e a CBS? A Receita respondeu"
 resumo: A Receita esclareceu que o produtor rural pessoa física que já tem CNPJ não precisa pedir outro por causa do IBS e da CBS. Veja quem é obrigado, quem pode optar, onde a opção é feita e quando ela passa a valer.
+titulo_seo: "Produtor rural com CNPJ: o que muda com IBS e CBS"
 data: 2026-12-21
 categoria: Reforma Tributária
 tags: [produtor rural, CNPJ, IBS, CBS, regime regular, Reforma Tributária, agronegócio]

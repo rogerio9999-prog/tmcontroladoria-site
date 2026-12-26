@@ -1,6 +1,7 @@
 ---
 titulo: "Saldo credor de PIS e Cofins vai poder abater a CBS: como funciona o pedido (PUC) da IN RFB 2.355"
 resumo: A Receita regulamentou o uso de saldos de crédito de PIS e Cofins não cumulativos para pagar a CBS a partir de 2027. Veja quem pode pedir, como o pedido funciona e um exemplo de abatimento mês a mês.
+titulo_seo: "Saldo credor de PIS e Cofins: como abater da CBS"
 data: 2026-12-16
 categoria: Reforma Tributária
 tags: [CBS, PIS, Cofins, saldo credor, PER/DCOMP, Lucro Real, IN RFB 2.355]

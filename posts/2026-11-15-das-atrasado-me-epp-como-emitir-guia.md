@@ -1,6 +1,8 @@
 ---
 titulo: "DAS atrasado da ME ou EPP: como emitir a guia certa e quanto custa pagar depois do dia 20"
 resumo: O caminho para gerar o DAS em atraso muda conforme a idade do débito. Veja quando usar Gerar DAS, quando usar o menu Débitos, como a multa e os juros são calculados e o que fazer se o débito já foi para a dívida ativa.
+titulo_seo: "DAS atrasado de ME ou EPP: como emitir a guia"
+descricao: "O caminho para gerar o DAS em atraso muda conforme a idade do débito. Veja qual menu usar e como a multa e os juros são calculados."
 data: 2026-11-15
 categoria: Simples Nacional
 tags: [Simples Nacional, DAS atrasado, PGDAS-D, multa de mora, juros Selic]

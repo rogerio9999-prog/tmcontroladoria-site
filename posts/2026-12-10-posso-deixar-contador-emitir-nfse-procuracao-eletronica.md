@@ -1,6 +1,7 @@
 ---
 titulo: "Posso deixar meu contador emitir as minhas notas de serviço? Como funciona a procuração eletrônica"
 resumo: Desde 1º de novembro, contadores podem emitir a NFS-e nacional em nome do cliente, com procuração eletrônica. Veja como autorizar, por quanto tempo e o que continua sendo responsabilidade da sua empresa.
+titulo_seo: "Contador pode emitir minha NFS-e? Como dar procuração"
 data: 2026-12-10
 categoria: Gestão e Controladoria
 tags: [NFS-e, procuração eletrônica, contador, nota fiscal de serviço, MEI, Simples Nacional]

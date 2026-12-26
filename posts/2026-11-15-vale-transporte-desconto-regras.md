@@ -1,6 +1,8 @@
 ---
 titulo: "Vale-transporte: desconto de até 6%, quem tem direito e se pode pagar em dinheiro"
 resumo: O empregado paga até 6% do salário básico e a empresa cobre o resto. Veja como calcular o desconto, quando o empregado pode recusar o benefício e por que pagar em dinheiro é arriscado.
+titulo_seo: "Desconto do vale-transporte: como funcionam os 6%"
+descricao: "O empregado paga até 6% do salário básico e a empresa cobre o resto. Veja como calcular o desconto e por que pagar em dinheiro é arriscado."
 data: 2026-11-15
 categoria: Trabalhista e Folha
 tags: [vale-transporte, benefícios, desconto em folha, folha de pagamento]

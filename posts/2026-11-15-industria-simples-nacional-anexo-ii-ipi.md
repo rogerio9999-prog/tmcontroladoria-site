@@ -1,6 +1,7 @@
 ---
 titulo: "Indústria no Simples Nacional: Anexo II, IPI dentro do DAS e os erros que encarecem a guia"
 resumo: Quem fabrica no Simples paga pelo Anexo II, com o IPI embutido no DAS e sem crédito para o cliente. Veja o que entra na tabela, o que fica de fora e um exemplo com fabricação e revenda.
+titulo_seo: "Indústria no Simples Nacional: Anexo II e IPI"
 data: 2026-11-15
 categoria: Simples Nacional
 tags: [Simples Nacional, indústria, Anexo II, IPI, segregação de receitas]

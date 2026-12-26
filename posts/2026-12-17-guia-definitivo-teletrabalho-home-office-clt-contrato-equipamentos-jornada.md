@@ -1,6 +1,8 @@
 ---
 titulo: "Guia definitivo: teletrabalho (home office) na CLT, com contrato, equipamentos, jornada e custos"
 resumo: O que a CLT exige para ter empregado em home office: contrato escrito, quem paga equipamento e internet, controle de jornada ou por tarefa, volta ao presencial e orientações de saúde. Com exemplo de custo.
+titulo_seo: "Home office na CLT: contrato, custos e jornada"
+descricao: "O que a CLT exige no home office: contrato escrito, quem paga equipamento e internet, controle de jornada e volta ao presencial."
 data: 2026-12-17
 categoria: Trabalhista e Folha
 tags: [teletrabalho, home office, trabalho remoto, CLT, contrato de trabalho, controle de jornada, equipamentos, folha de pagamento]

@@ -1,6 +1,7 @@
 ---
 titulo: "Fim da escala 6x1 vale desde 16 de dezembro: 42 horas, duas folgas e o que ajustar na folha"
 resumo: A Emenda Constitucional 141 passou a valer em 16/12/2026. O limite semanal caiu para 42 horas, o descanso virou de dois dias e o divisor da hora mudou. Veja o que a empresa ajusta agora e o prazo do eSocial.
+titulo_seo: "Fim da escala 6x1: o que ajustar na folha"
 data: 2026-12-17
 categoria: Trabalhista e Folha
 tags: [escala 6x1, jornada de 42 horas, Emenda Constitucional 141, repouso semanal, eSocial, folha de pagamento, hora extra]

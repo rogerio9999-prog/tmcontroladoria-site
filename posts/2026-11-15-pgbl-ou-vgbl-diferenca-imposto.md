@@ -1,6 +1,7 @@
 ---
 titulo: "PGBL ou VGBL: qual escolher pensando no imposto de renda"
 resumo: O PGBL deduz até 12% da renda tributável, mas o IR no resgate incide sobre tudo. O VGBL não deduz nada, mas tributa só o rendimento. Veja quem ganha com cada um, as tabelas de IR e um exemplo comparado.
+titulo_seo: "PGBL ou VGBL: qual escolher pensando no IR"
 data: 2026-11-15
 categoria: Pessoa Física
 tags: [PGBL, VGBL, previdência privada, IRPF, tabela regressiva]

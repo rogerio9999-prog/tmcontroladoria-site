@@ -1,6 +1,7 @@
 ---
 titulo: "Sou MEI: quanto fica o DAS em 2027 com o novo salário mínimo?"
 resumo: O DAS do MEI tem 5% do salário mínimo mais R$ 1 de ICMS e R$ 5 de ISS. Com o mínimo anunciado de R$ 1.743, veja os novos valores, a partir de quando valem e qual boleto ainda é o antigo.
+titulo_seo: "DAS do MEI em 2027: quanto fica com o novo mínimo"
 data: 2026-12-24
 categoria: MEI
 tags: [MEI, DAS, 2027, salário mínimo, INSS, ICMS, ISS]

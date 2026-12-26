@@ -1,6 +1,7 @@
 ---
 titulo: "Vender para outro estado na Reforma Tributária: o imposto passa a ir para onde o cliente está"
 resumo: Com o IBS, o imposto sobre consumo pertence ao estado e ao município do comprador, não ao do vendedor. Veja o que muda para quem vende para fora de Minas, com um exemplo e o que ajustar nos preços e no sistema.
+titulo_seo: "Venda para outro estado: imposto no destino"
 data: 2026-11-21
 categoria: Reforma Tributária
 tags: [IBS, CBS, princípio do destino, venda interestadual, ICMS, precificação]

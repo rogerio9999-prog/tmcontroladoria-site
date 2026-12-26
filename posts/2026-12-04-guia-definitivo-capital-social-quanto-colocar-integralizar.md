@@ -1,6 +1,8 @@
 ---
 titulo: "Guia definitivo do capital social: quanto colocar, como integralizar, aumentar e reduzir"
 resumo: Capital social não é o faturamento nem o dinheiro que precisa ficar parado no banco. Entenda o que é, como definir o valor, como integralizar com dinheiro ou bens e quando mexer nele.
+titulo_seo: "Capital social: quanto colocar e como integralizar"
+servico: abertura-de-empresa
 data: 2026-12-04
 categoria: Gestão e Controladoria
 tags: [capital social, integralização, contrato social, LTDA, sócios, abertura de empresa, guia]

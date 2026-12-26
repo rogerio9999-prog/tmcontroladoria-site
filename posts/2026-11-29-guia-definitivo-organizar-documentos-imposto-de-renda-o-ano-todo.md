@@ -1,6 +1,7 @@
 ---
 titulo: "Guia definitivo: como organizar os documentos do imposto de renda durante o ano e não correr em março"
 resumo: Uma rotina simples, mês a mês, para juntar informes, recibos e comprovantes ao longo do ano. Veja o que guardar, por quanto tempo, o que conferir quando os informes chegarem e como evitar a malha fina.
+titulo_seo: "Documentos do imposto de renda: como organizar no ano"
 data: 2026-11-29
 categoria: Pessoa Física
 tags: [imposto de renda, IRPF, documentos, recibos, informe de rendimentos, malha fina, organização]

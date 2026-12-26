@@ -1,6 +1,8 @@
 ---
 titulo: "Guia definitivo do livro-caixa: como o autônomo e o profissional liberal registram receitas e despesas para o carnê-leão e o IRPF"
 resumo: O livro-caixa registra o que a pessoa física recebe e gasta com o trabalho, serve de base para o carnê-leão e para a declaração anual e pode reduzir a base de cálculo quando as despesas são permitidas. Veja o que entra, o que não entra e como montar.
+titulo_seo: "Livro-caixa do autônomo: o que registrar e como fazer"
+descricao: "O livro-caixa é a base do carnê-leão e pode reduzir o imposto quando as despesas são permitidas. Veja o que entra, o que não entra e como montar."
 data: 2026-12-23
 categoria: Pessoa Física
 tags: [livro-caixa, carnê-leão, autônomo, profissional liberal, imposto de renda, despesas dedutíveis]

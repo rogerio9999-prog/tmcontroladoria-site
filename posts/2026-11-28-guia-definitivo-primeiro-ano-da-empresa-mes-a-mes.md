@@ -1,6 +1,9 @@
 ---
 titulo: "Guia definitivo: o primeiro ano de uma empresa nova, mês a mês, com as obrigações que ninguém avisa"
 resumo: Abrir o CNPJ é só o começo. Veja o que fazer no primeiro mês, no primeiro trimestre, no meio do ano e na virada, com as declarações anuais do Simples e do MEI e os erros mais comuns de quem está começando.
+titulo_seo: "O primeiro ano da empresa: obrigações mês a mês"
+descricao: "Abrir o CNPJ é só o começo. Veja o que fazer no primeiro mês, no primeiro trimestre e na virada, com as declarações do Simples e do MEI."
+servico: abertura-de-empresa
 data: 2026-11-28
 categoria: Gestão e Controladoria
 tags: [abertura de empresa, primeiro ano, Simples Nacional, MEI, obrigações, DEFIS, DASN-SIMEI, guia]

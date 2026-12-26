@@ -1,6 +1,7 @@
 ---
 titulo: "Reforma na prática: como usar os dois meses extras de teste (janeiro e fevereiro de 2027) antes de a CBS e o IBS valerem"
 resumo: Com a cobrança adiada para 1º/03/2027, janeiro e fevereiro viram ensaio geral. Veja o que testar em notas, cadastro e apuração, com exemplo numérico e o que ainda depende de ajuste das normas.
+titulo_seo: "CBS e IBS: como usar os dois meses extras de teste"
 data: 2026-12-25
 categoria: Reforma Tributária
 tags: [reforma tributária, CBS, IBS, teste, ambiente piloto, apuração assistida, nota fiscal, 2027]

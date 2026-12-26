@@ -1,6 +1,7 @@
 ---
 titulo: "PJ ou CLT? Quando contratar por CNPJ é legítimo e quando vira pejotização"
 resumo: Contratar prestador PJ é permitido, mas subordinação, horário e pessoalidade podem levar ao reconhecimento de vínculo. Veja os critérios, o que está em julgamento no STF e um exemplo do passivo possível.
+titulo_seo: "PJ ou CLT: quando vira pejotização?"
 data: 2026-11-15
 categoria: Trabalhista e Folha
 tags: [pejotização, PJ, CLT, vínculo empregatício, STF]

@@ -1,6 +1,7 @@
 ---
 titulo: "Split payment: como vai funcionar o recolhimento automático de IBS e CBS no pagamento"
 resumo: Com o split payment, o banco ou a maquininha separa o imposto no momento do pagamento e só repassa a você o valor líquido. Entenda a regra, o calendário ainda em definição e o efeito no seu caixa.
+titulo_seo: "Split payment: como vai funcionar o recolhimento"
 data: 2026-11-15
 categoria: Reforma Tributária
 tags: [split payment, IBS, CBS, capital de giro, Pix, cartão]

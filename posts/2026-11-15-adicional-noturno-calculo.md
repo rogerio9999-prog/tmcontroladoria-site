@@ -1,6 +1,8 @@
 ---
 titulo: "Adicional noturno: horário, hora reduzida de 52 minutos e 30 segundos e como calcular"
 resumo: Trabalho entre 22h e 5h tem adicional mínimo de 20% e hora reduzida. Veja o cálculo passo a passo, a regra da prorrogação após as 5h, as diferenças para o trabalhador rural e os reflexos na folha.
+titulo_seo: "Adicional noturno: horário, hora reduzida e cálculo"
+descricao: "Trabalho entre 22h e 5h tem adicional mínimo de 20% e hora reduzida. Veja o cálculo passo a passo e a prorrogação após as 5h."
 data: 2026-11-15
 categoria: Trabalhista e Folha
 tags: [adicional noturno, hora noturna, jornada de trabalho, folha de pagamento, CLT]

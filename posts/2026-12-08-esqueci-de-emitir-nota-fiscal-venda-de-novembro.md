@@ -1,6 +1,8 @@
 ---
 titulo: "Esqueci de emitir a nota fiscal de uma venda de novembro. E agora?"
 resumo: Venda feita, dinheiro recebido e nota que ninguém emitiu. Veja o que fazer, por que não se deve voltar a data e como incluir a receita no DAS ainda a tempo, sem multa.
+titulo_seo: "Esqueci de emitir a nota fiscal: o que fazer?"
+descricao: "Venda feita, dinheiro recebido e nota que ninguém emitiu. Veja o que fazer, por que não se deve voltar a data e como incluir a receita no DAS."
 data: 2026-12-08
 categoria: Gestão e Controladoria
 tags: [nota fiscal, NFS-e, NF-e, DAS, PGDAS-D, Simples Nacional, obrigações]

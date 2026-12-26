@@ -34,9 +34,9 @@ except ImportError:
 ROOT = Path(__file__).resolve().parent
 POSTS_DIR = ROOT / "posts"
 OUT = ROOT / "_site"
-STATIC_FILES = ["index.html", "parceiros.html", "styles.css", "blog.css"]
-# Páginas de serviço: cada uma é uma pasta com index.html (HTML estático), copiada como está
-# para o _site/ e incluída no sitemap. Links internos usam caminho absoluto ("/..."),
+STATIC_FILES = ["index.html", "parceiros.html", "styles.css", "blog.css", "site.js"]
+# Páginas de serviço: cada uma é uma pasta com index.html (HTML estático), incluída no sitemap.
+# O build troca <!-- TOPO --> e <!-- RODAPE --> pelo cabeçalho e pelo rodapé do site. Links internos usam caminho absoluto ("/..."),
 # então funcionam na raiz do domínio próprio.
 PAGINAS_SERVICO = [
     "contabilidade-simples-nacional",
@@ -52,6 +52,56 @@ SITE_URL = "https://tmcontroladoria.com.br"
 SITE_NAME = "TM Controladoria e Soluções Contábeis"
 WHATSAPP = "https://wa.me/553433253919"
 POSTS_PER_PAGE = 12
+
+# --- Dados da empresa: usados no rodapé, no contato e nos dados estruturados de TODAS as páginas.
+RAZAO_SOCIAL = "TM Controladoria e Soluções Contábeis LTDA"
+CNPJ = "68.777.202/0001-88"
+CRC_EMPRESA = ""        # registro da empresa no CRC/MG; vazio = não aparece no site
+RUA = "Praça Rui Barbosa, 300, Loja 30"
+COMPLEMENTO = "Elvira Shopping, Centro"
+CEP = "38010-240"
+TELEFONE = "(34) 3325-3919"
+TELEFONE_LINK = "tel:+553433253919"
+EMAIL = "contabilidade@tmcontroladoria.com.br"
+HORARIO = "Segunda a sexta, das 8h às 11h30 e das 13h30 às 18h"
+MAPA = "https://www.google.com/maps?cid=9274518811154853924"
+INSTAGRAM = "https://www.instagram.com/tm.ccontabilidade/"
+LINKEDIN = "https://www.linkedin.com/company/tmcontabilidade/"
+
+# --- Integrações. Vazio = desligado: sem GA4_ID não há medição nem aviso de cookies, e sem
+# WEB3FORMS_KEY o formulário não aparece (o botão "Solicitar diagnóstico" leva a #contato).
+GA4_ID = "G-GR2FC4B93C"   # propriedade "Tm controladoria" no Google Analytics
+WEB3FORMS_KEY = ""      # chave pública do formulário, criada em web3forms.com
+PRIVACIDADE_EM = date(2026, 12, 26)   # data da última revisão da política de privacidade
+
+MSG_PADRAO = "Olá! Vim pelo site da TM e gostaria de conversar."
+
+# Página de serviço: (nome no menu e no rodapé, chamada que entra no meio dos artigos).
+SERVICOS = {
+    "contabilidade-simples-nacional": ("Simples Nacional",
+        "Quer deixar o DAS, a folha e as declarações com quem cuida disso todo mês? Conheça a {a}contabilidade para o Simples Nacional{/a} da TM, em Uberaba ou online."),
+    "abertura-de-empresa": ("Abertura de empresa",
+        "Vai abrir uma empresa ou passar de MEI para microempresa? Veja como funciona a {a}abertura de empresa com a TM{/a}, em Uberaba ou online."),
+    "reforma-tributaria": ("Reforma Tributária",
+        "Quer saber o que muda no cadastro, na nota e no preço da sua empresa? Conheça a {a}adequação à Reforma Tributária{/a} feita pela TM."),
+    "imposto-de-renda-pessoa-fisica": ("Imposto de Renda",
+        "Prefere entregar isso a um contador? Conheça o serviço de {a}Imposto de Renda para pessoa física{/a} da TM, em Uberaba ou online."),
+    "folha-de-pagamento": ("Folha de pagamento",
+        "Quer admissão, folha, eSocial e rescisão feitos no prazo? Conheça o serviço de {a}folha de pagamento{/a} da TM, em Uberaba ou online."),
+    "controladoria": ("Controladoria",
+        "Quer ver margem, caixa e resultado da sua empresa em um relatório claro? Conheça a {a}controladoria da TM{/a}, em Uberaba ou online."),
+    "contabilidade-digital": ("Contabilidade digital", ""),
+}
+SERVICO_DA_CATEGORIA = {
+    "Simples Nacional": "contabilidade-simples-nacional",
+    "Prazos e Agenda": "contabilidade-simples-nacional",
+    "MEI": "abertura-de-empresa",
+    "Reforma Tributária": "reforma-tributaria",
+    "Pessoa Física": "imposto-de-renda-pessoa-fisica",
+    "Trabalhista e Folha": "folha-de-pagamento",
+    "Gestão e Controladoria": "controladoria",
+}
+MAX_TITULO, MAX_DESCRICAO = 60, 155
 BRT = timezone(timedelta(hours=-3))
 
 # Ícones e imagem de compartilhamento (WhatsApp, LinkedIn, Facebook, Google). Ficam em assets/.
@@ -96,6 +146,18 @@ class Post:
     rascunho: bool = False
     grafico: list[tuple[str, float]] = field(default_factory=list)
     grafico_centro: str = ""
+    titulo_seo: str = ""
+    descricao: str = ""
+    servico: str = ""
+
+    @property
+    def tag_title(self) -> str:
+        """Tag <title>, com até 60 caracteres. O H1 continua com o título completo."""
+        return f"{self.titulo_seo or encurtar(self.titulo, MAX_TITULO - 5)} | TM"
+
+    @property
+    def meta_descricao(self) -> str:
+        return self.descricao or encurtar_frases(self.resumo, MAX_DESCRICAO)
 
     @property
     def url(self) -> str:
@@ -112,6 +174,23 @@ class Post:
     @property
     def leitura(self) -> int:
         return max(1, round(self.palavras / 200))
+
+
+def encurtar(texto: str, limite: int) -> str:
+    """Corta em palavra inteira, sem deixar pontuação solta no fim."""
+    if len(texto) <= limite:
+        return texto
+    return texto[:limite - 2].rsplit(" ", 1)[0].rstrip(" ,;:.(") + "..."
+
+
+def encurtar_frases(texto: str, limite: int) -> str:
+    """Mantém as primeiras frases inteiras que cabem no limite."""
+    saida = ""
+    for frase in re.split(r"(?<=[.?!])\s+", texto):
+        if len(f"{saida} {frase}".strip()) > limite:
+            break
+        saida = f"{saida} {frase}".strip()
+    return saida if len(saida) >= 70 or saida == texto else encurtar(texto, limite)
 
 
 def slugify(text: str) -> str:
@@ -217,6 +296,13 @@ def load_posts(incluir_rascunhos: bool) -> list[Post]:
             if slug in slugs:
                 raise ValueError(f"{path.name}: slug '{slug}' repetido")
             slugs.add(slug)
+            if len(meta.get("titulo_seo", "")) > MAX_TITULO - 5:
+                raise ValueError(f"{path.name}: 'titulo_seo' tem {len(meta['titulo_seo'])} caracteres "
+                                 f"(máximo {MAX_TITULO - 5}; o build acrescenta ' | TM')")
+            if len(meta.get("descricao", "")) > MAX_DESCRICAO:
+                raise ValueError(f"{path.name}: 'descricao' passa de {MAX_DESCRICAO} caracteres")
+            if meta.get("servico") and meta["servico"] not in SERVICOS:
+                raise ValueError(f"{path.name}: serviço '{meta['servico']}' não existe. Use um de: {', '.join(SERVICOS)}")
             post = Post(
                 slug=slug,
                 titulo=meta["titulo"],
@@ -230,6 +316,9 @@ def load_posts(incluir_rascunhos: bool) -> list[Post]:
                 rascunho=str(meta.get("rascunho", "false")).lower() in ("true", "sim", "1"),
                 grafico=parse_grafico(meta.get("grafico", []), path),
                 grafico_centro=meta.get("grafico_centro", ""),
+                titulo_seo=meta.get("titulo_seo", ""),
+                descricao=meta.get("descricao", ""),
+                servico=meta.get("servico") or SERVICO_DA_CATEGORIA[meta["categoria"]],
                 html=render_markdown(body),
                 palavras=len(re.findall(r"\w+", body)),
             )
@@ -259,37 +348,68 @@ def data_curta(d: date) -> str:
     return f"{d.day:02d} {MESES[d.month - 1][:3]} {d.year}"
 
 
-def header() -> str:
+def link_wa(msg: str = MSG_PADRAO) -> str:
+    return f"{WHATSAPP}?text={e(quote_wa(msg))}"
+
+
+def endereco_html() -> str:
+    return f"{RUA}<br>{COMPLEMENTO}<br>Uberaba/MG, CEP {CEP}"
+
+
+def header(wa: str, ativo: str = "") -> str:
+    """Cabeçalho de todas as páginas. wa: link do WhatsApp com a mensagem da página."""
+    servicos = "\n".join(f'            <li><a href="/{s}/">{nome}</a></li>' for s, (nome, _) in SERVICOS.items())
+    def item(rotulo: str, href: str) -> str:
+        cls = ' class="is-active"' if ativo == href else ""
+        return f'      <li><a href="{href}"{cls}>{rotulo}</a></li>'
     return f"""<header class="site-header">
   <div class="wrap nav">
     <a class="brand" href="/" aria-label="{SITE_NAME}"><span class="brand-mark">TM<span>.</span></span><span class="brand-name">Controladoria e<br>Soluções Contábeis</span></a>
     <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
     <ul class="nav-links" id="navLinks">
-      <li><a href="/#servicos">Serviços</a></li>
-      <li><a href="/#reforma">Reforma Tributária</a></li>
-      <li><a href="/#pessoa-fisica">Pessoa Física</a></li>
-      <li><a href="/blog/" class="is-active">Blog</a></li>
-      <li><a href="/parceiros.html">Parceiros</a></li>
+      <li>
+        <details class="nav-sub">
+          <summary>Serviços</summary>
+          <ul>
+{servicos}
+          </ul>
+        </details>
+      </li>
+{item("Reforma Tributária", "/reforma-tributaria/")}
+{item("Pessoa Física", "/imposto-de-renda-pessoa-fisica/")}
+{item("Blog", "/blog/")}
+{item("Parceiros", "/parceiros.html")}
       <li class="nav-only-mobile"><a href="/#contato">Contato</a></li>
-      <li class="nav-only-mobile nav-menu-cta"><a class="btn btn--gold" href="{WHATSAPP}" target="_blank" rel="noopener">Falar no WhatsApp</a></li>
+      <li class="nav-only-mobile nav-menu-cta"><a class="btn btn--gold" href="{wa}" target="_blank" rel="noopener">Falar no WhatsApp</a></li>
     </ul>
     <div class="nav-cta">
       <a class="btn btn--ghost" href="/#contato">Contato</a>
-      <a class="btn btn--gold" href="{WHATSAPP}" target="_blank" rel="noopener">Fale conosco</a>
+      <a class="btn btn--gold" href="{wa}" target="_blank" rel="noopener">Fale conosco</a>
     </div>
   </div>
 </header>"""
 
 
-def footer() -> str:
+def footer(wa: str) -> str:
+    """Rodapé, botão fixo do WhatsApp e script de todas as páginas."""
     cats = "\n".join(f'          <li><a href="/blog/categoria/{s}/">{e(c)}</a></li>' for c, s in CATEGORIES.items())
+    servicos = "\n".join(f'          <li><a href="/{s}/">{nome}</a></li>' for s, (nome, _) in SERVICOS.items())
+    crc = f" · {e(CRC_EMPRESA)}" if CRC_EMPRESA else ""
+    cookies = '<button type="button" data-cookies>Preferências de cookies</button>' if GA4_ID else ""
+    ga = f' data-ga="{e(GA4_ID)}"' if GA4_ID else ""
     return f"""<footer class="site-footer">
   <div class="wrap">
-    <div class="footer-grid">
+    <div class="footer-grid footer-grid--4">
       <div>
         <a class="brand brand--footer" href="/" aria-label="{SITE_NAME}"><span class="brand-mark">TM<span>.</span></span><span class="brand-name">Controladoria e<br>Soluções Contábeis</span></a>
-        <p style="margin-top:14px;max-width:38ch">TM Controladoria e Soluções Contábeis LTDA. Contabilidade, controladoria e assessoria tributária para empresas e pessoas físicas.</p>
-        <p style="font-size:.85rem"><a href="/feed.xml">Assine o feed RSS do blog</a></p>
+        <p style="margin-top:14px;max-width:38ch">Contabilidade, controladoria e assessoria tributária para empresas e pessoas físicas em Uberaba/MG.</p>
+        <p class="footer-dados">{RAZAO_SOCIAL}<br>CNPJ {CNPJ}{crc}</p>
+      </div>
+      <div>
+        <h4>Serviços</h4>
+        <ul>
+{servicos}
+        </ul>
       </div>
       <div>
         <h4>Blog</h4>
@@ -300,33 +420,109 @@ def footer() -> str:
       <div>
         <h4>Contato</h4>
         <ul>
-          <li><a href="{WHATSAPP}" target="_blank" rel="noopener">(34) 3325-3919</a></li>
-          <li><a href="mailto:contabilidade@tmcontroladoria.com.br">contabilidade@tmcontroladoria.com.br</a></li>
-          <li>Praça Rui Barbosa, 300, Sala 30<br>Uberaba/MG, CEP 38010-240</li>
+          <li><a href="{TELEFONE_LINK}">{TELEFONE}</a></li>
+          <li><a href="{wa}" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><a href="mailto:{EMAIL}">{EMAIL}</a></li>
+          <li><a href="{MAPA}" target="_blank" rel="noopener">{endereco_html()}</a></li>
+          <li>{HORARIO}</li>
+          <li><a href="{INSTAGRAM}" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="{LINKEDIN}" target="_blank" rel="noopener">LinkedIn</a></li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© {datetime.now(BRT).year} TM Controladoria e Soluções Contábeis LTDA. Todos os direitos reservados.</span>
-      <span>tmcontroladoria.com.br</span>
+      <span>© {datetime.now(BRT).year} {RAZAO_SOCIAL}. Todos os direitos reservados.</span>
+      <span><a href="/#sobre">A empresa</a><a href="/feed.xml">RSS do blog</a><a href="/politica-de-privacidade/">Política de privacidade</a>{cookies}</span>
     </div>
   </div>
 </footer>
 
-<a class="wa" href="{WHATSAPP}" target="_blank" rel="noopener" aria-label="Fale no WhatsApp">✆ <span>Fale no WhatsApp</span></a>
+<a class="wa" href="{wa}" target="_blank" rel="noopener" aria-label="Fale no WhatsApp">✆ <span>Fale no WhatsApp</span></a>
 
-<script>
-  var t = document.getElementById('navToggle'), n = document.getElementById('navLinks');
-  t.addEventListener('click', function () {{
-    var open = n.classList.toggle('is-open');
-    t.setAttribute('aria-expanded', open);
-  }});
-</script>"""
+<script src="/site.js"{ga}></script>"""
+
+
+def dados_empresa() -> str:
+    """Dados estruturados da página inicial (AccountingService e WebSite)."""
+    cidades = ["Uberaba", "Uberlândia", "Araguari", "Araxá"]
+    turnos = [("08:00", "11:30"), ("13:30", "18:00")]
+    empresa = {
+        "@context": "https://schema.org",
+        "@type": "AccountingService",
+        "name": RAZAO_SOCIAL,
+        "url": SITE_URL + "/",
+        "image": OG_IMAGE,
+        "logo": SITE_URL + "/assets/icon-512.png",
+        "telephone": TELEFONE_LINK.removeprefix("tel:"),
+        "email": EMAIL,
+        "taxID": CNPJ,
+        "address": {"@type": "PostalAddress", "streetAddress": f"{RUA}, {COMPLEMENTO}", "addressLocality": "Uberaba",
+                    "addressRegion": "MG", "postalCode": CEP, "addressCountry": "BR"},
+        "geo": {"@type": "GeoCoordinates", "latitude": -19.7501, "longitude": -47.9365},
+        "hasMap": MAPA,
+        "sameAs": [INSTAGRAM, LINKEDIN],
+        "openingHoursSpecification": [
+            {"@type": "OpeningHoursSpecification", "opens": a, "closes": f,
+             "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"]} for a, f in turnos],
+        "areaServed": [{"@type": "City", "name": c} for c in cidades] + [
+            {"@type": "AdministrativeArea", "name": "Triângulo Mineiro"}, {"@type": "Country", "name": "Brasil"}],
+        "knowsAbout": ["Simples Nacional", "Reforma Tributária", "CBS e IBS", "Imposto de Renda",
+                       "Folha de pagamento", "Contabilidade digital"],
+        "description": "Contabilidade para empresas do Simples Nacional, adequação de CNPJ à Reforma Tributária "
+                       "(CBS e IBS) e assessoria a pessoas físicas, em Uberaba-MG e, de forma digital, em todo o Brasil.",
+    }
+    site = {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "TM Controladoria",
+        "alternateName": ["TM Contabilidade", "TM Controladoria e Soluções Contábeis"],
+        "url": SITE_URL + "/",
+    }
+    return "\n".join(f'<script type="application/ld+json">\n{json.dumps(d, ensure_ascii=False, indent=2)}\n</script>'
+                     for d in (empresa, site))
+
+
+def formulario() -> str:
+    if not WEB3FORMS_KEY:
+        return ""
+    return f"""<form class="form-diag" id="diagnostico" data-form action="https://api.web3forms.com/submit" method="POST">
+      <h3>Solicite o diagnóstico tributário</h3>
+      <p style="margin:0;color:var(--slate)">Conte o básico da sua empresa. Respondemos pelo WhatsApp que você informar.</p>
+      <input type="hidden" name="access_key" value="{e(WEB3FORMS_KEY)}">
+      <input type="hidden" name="subject" value="Pedido de diagnóstico pelo site">
+      <input type="hidden" name="from_name" value="Site TM Controladoria">
+      <input type="checkbox" name="botcheck" class="form-mel" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="form-campos">
+        <div><label for="f-nome">Nome</label><input id="f-nome" name="nome" autocomplete="name" required></div>
+        <div><label for="f-wa">WhatsApp</label><input id="f-wa" name="whatsapp" type="tel" autocomplete="tel" inputmode="tel" placeholder="(34) 90000-0000" required></div>
+        <div class="largo"><label for="f-emp">Empresa</label><input id="f-emp" name="empresa" autocomplete="organization"></div>
+        <div class="largo"><label for="f-msg">Mensagem</label><textarea id="f-msg" name="mensagem" rows="4" required></textarea></div>
+      </div>
+      <p class="form-nota">Usamos esses dados só para responder ao seu pedido. Veja a <a href="/politica-de-privacidade/">política de privacidade</a>.</p>
+      <button type="submit" class="btn btn--green">Enviar pedido</button>
+      <p class="form-aviso" role="status"></p>
+    </form>"""
+
+
+def montar_estatica(conteudo: str, ativo: str = "") -> str:
+    """Páginas em HTML estático: põe topo, rodapé, endereço, formulário e dados da empresa."""
+    m = re.search(re.escape(WHATSAPP) + r'\?text=[^"]+', conteudo)
+    wa = m.group(0) if m else link_wa()
+    trocas = {"<!-- TOPO -->": header(wa, ativo), "<!-- RODAPE -->": footer(wa), "<!-- ENDERECO -->": endereco_html(),
+              "<!-- FORMULARIO -->": formulario(), "<!-- DADOS:EMPRESA -->": dados_empresa()}
+    for marca, novo in trocas.items():
+        conteudo = conteudo.replace(marca, novo)
+    if not WEB3FORMS_KEY:
+        conteudo = conteudo.replace('href="#diagnostico"', 'href="#contato"')
+    return conteudo
 
 
 def page(*, title: str, description: str, path: str, body: str, og_type: str = "website",
-         extra_head: str = "", og_image: str = OG_IMAGE, og_image_alt: str = SITE_NAME) -> str:
+         extra_head: str = "", og_image: str = OG_IMAGE, og_image_alt: str = SITE_NAME,
+         og_title: str = "", wa: str = "", ativo: str = "/blog/", indexar: bool = True) -> str:
     url = SITE_URL + path
+    wa = wa or link_wa()
+    canonical = f'<link rel="canonical" href="{url}">' if indexar else '<meta name="robots" content="noindex">'
     return f"""<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -335,9 +531,9 @@ def page(*, title: str, description: str, path: str, body: str, og_type: str = "
 <title>{e(title)}</title>
 <meta name="description" content="{e(description)}">
 <meta name="theme-color" content="#1D5C3A">
-<link rel="canonical" href="{url}">
+{canonical}
 <meta property="og:type" content="{og_type}">
-<meta property="og:title" content="{e(title)}">
+<meta property="og:title" content="{e(og_title or title)}">
 <meta property="og:description" content="{e(description)}">
 <meta property="og:url" content="{url}">
 <meta property="og:locale" content="pt_BR">
@@ -357,11 +553,11 @@ def page(*, title: str, description: str, path: str, body: str, og_type: str = "
 </head>
 <body>
 
-{header()}
+{header(wa, ativo)}
 
 {body}
 
-{footer()}
+{footer(wa)}
 </body>
 </html>
 """
@@ -440,9 +636,19 @@ def listing_pages(posts: list[Post], base: str, titulo: str, subtitulo: str,
   </div>
 </section>"""
         titulo_txt = re.sub(r"<[^>]+>", "", titulo)
-        pages[path] = page(title=f"{titulo_txt}{sufixo} | Blog {SITE_NAME}", description=re.sub(r"<[^>]+>", "", subtitulo),
+        pages[path] = page(title=f"{titulo_txt}{sufixo} | Blog TM", description=re.sub(r"<[^>]+>", "", subtitulo),
                            path=path, body=body)
     return pages
+
+
+def com_link_de_servico(p: Post) -> str:
+    """Põe a chamada para a página de serviço na primeira metade do artigo, antes de um subtítulo."""
+    chamada = SERVICOS[p.servico][1].replace("{a}", f'<a href="/{p.servico}/">').replace("{/a}", "</a>")
+    if not chamada:
+        return p.html
+    pos = [m.start() for m in re.finditer(r"<h2", p.html) if 0 < m.start() < len(p.html) * 0.45]
+    corte = pos[min(1, len(pos) - 1)] if pos else p.html.find("</p>") + 4
+    return f'{p.html[:corte]}\n<p class="svc-inline">{chamada}</p>\n{p.html[corte:]}'
 
 
 def post_page(p: Post, relacionados: list[Post]) -> str:
@@ -481,6 +687,7 @@ def post_page(p: Post, relacionados: list[Post]) -> str:
     }
     extra = (f'<meta property="article:published_time" content="{p.data.isoformat()}">\n'
              f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>')
+    wa = link_wa(f"Olá! Li o artigo “{p.titulo}” no blog e gostaria de conversar.")
     body = f"""<section class="hero hero--post">
   <div class="wrap wrap--post">
     <nav class="breadcrumb" aria-label="Você está em"><a href="/">Início</a> / <a href="/blog/">Blog</a> / <a href="/blog/categoria/{p.cat_slug}/">{e(p.categoria)}</a></nav>
@@ -493,7 +700,7 @@ def post_page(p: Post, relacionados: list[Post]) -> str:
 <article class="section section--post">
   <div class="wrap wrap--post">
     <div class="prose">
-{p.html}
+{com_link_de_servico(p)}
     </div>
     {tags}
 
@@ -508,13 +715,16 @@ def post_page(p: Post, relacionados: list[Post]) -> str:
     <div class="post-cta">
       <h2>Quer saber como isso afeta a sua empresa?</h2>
       <p>Conte a sua situação. A gente analisa e diz o que faria, sem proposta genérica.</p>
-      <a class="btn btn--gold" href="{WHATSAPP}?text={e(quote_wa('Olá! Li o artigo “' + p.titulo + '” no blog e gostaria de conversar.'))}" target="_blank" rel="noopener">Falar no WhatsApp</a>
+      <div class="cta-actions">
+        <a class="btn btn--gold" href="{wa}" target="_blank" rel="noopener">Falar no WhatsApp</a>
+        <a class="btn btn--ghost" href="/{p.servico}/">Conhecer o serviço</a>
+      </div>
     </div>
   </div>
 </article>
 
 {rel}"""
-    return page(title=f"{p.titulo} | {SITE_NAME}", description=p.resumo, path=p.url,
+    return page(title=p.tag_title, og_title=f"{p.titulo} | {SITE_NAME}", description=p.meta_descricao, path=p.url, wa=wa,
                 body=body, og_type="article", extra_head=extra,
                 og_image=imagem, og_image_alt=p.titulo if p.tem_capa else SITE_NAME)
 
@@ -531,6 +741,96 @@ def fonte_html(f: str) -> str:
         if url.startswith("http"):
             return f'<a href="{e(url)}" target="_blank" rel="noopener">{e(desc)}</a>'
     return e(f)
+
+
+def pagina_privacidade() -> str:
+    if WEB3FORMS_KEY:
+        form = ("<li><strong>Formulário do site:</strong> nome, WhatsApp, empresa e a mensagem que você escreve. Servem para "
+                "responder ao seu pedido. O envio passa pelo Web3Forms, serviço que entrega a mensagem no nosso e-mail.</li>")
+    else:
+        form = ""
+    if GA4_ID:
+        ga = ("<li><strong>Google Analytics:</strong> páginas visitadas, cliques em contato, tipo de aparelho e região "
+              "aproximada, por meio de cookies. Serve para saber quais conteúdos ajudam mais. Só é ativado se você clicar em "
+              "“Aceitar” no aviso de cookies.</li>")
+        cookies = ("<h2>Cookies</h2><p>Os cookies de medição ficam bloqueados até o seu aceite. Se você recusar, o site funciona "
+                   "do mesmo jeito. Para mudar de ideia, use “Preferências de cookies”, no rodapé de qualquer página. A sua "
+                   "escolha fica guardada só no seu navegador.</p>")
+    else:
+        ga = ""
+        cookies = "<h2>Cookies</h2><p>Hoje este site não usa cookies de medição nem de publicidade.</p>"
+    body = f"""<section class="hero hero--post">
+  <div class="wrap wrap--post">
+    <h1>Política de privacidade</h1>
+    <p class="lead lead--light">Quais dados este site coleta, para que servem e como pedir a exclusão.</p>
+    <p class="post-byline">Atualizada em {data_br(PRIVACIDADE_EM)}</p>
+  </div>
+</section>
+
+<section class="section section--post">
+  <div class="wrap wrap--post">
+    <div class="prose">
+<h2>Quem é o responsável</h2>
+<p>{RAZAO_SOCIAL}, CNPJ {CNPJ}, {RUA}, {COMPLEMENTO}, Uberaba/MG, CEP {CEP}. Contato para assuntos de privacidade: <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
+<h2>Quais dados coletamos e para quê</h2>
+<ul>
+{form}
+<li><strong>WhatsApp, telefone e e-mail:</strong> o seu contato e o que você nos escreve ou conta. Servem para atender você e, se for o caso, preparar uma proposta. A conversa pelo WhatsApp também segue as regras de privacidade do próprio aplicativo.</li>
+{ga}
+<li><strong>Dados técnicos de acesso:</strong> o site fica hospedado no GitHub Pages e usa fontes do Google. Esses serviços recebem o endereço IP de quem acessa, como acontece em qualquer página da internet, para entregar o conteúdo e manter a segurança.</li>
+</ul>
+<p>Não vendemos dados pessoais.</p>
+{cookies}
+<h2>Por quanto tempo guardamos</h2>
+<p>Pelo tempo necessário para responder ao seu contato. Se você se tornar cliente, os documentos seguem os prazos de guarda exigidos pela legislação.</p>
+<h2>Como pedir acesso, correção ou exclusão</h2>
+<p>Escreva para <a href="mailto:{EMAIL}?subject=Privacidade">{EMAIL}</a> com o assunto “Privacidade” e diga o que deseja: saber quais dados temos, corrigir ou excluir. Podemos pedir uma confirmação de identidade antes de atender. Alguns dados podem ser mantidos quando a lei obrigar, e nesse caso explicamos o motivo.</p>
+<p>Esses direitos estão na Lei Geral de Proteção de Dados (<a href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm" target="_blank" rel="noopener">Lei 13.709/2018</a>). Você também pode procurar a Autoridade Nacional de Proteção de Dados (ANPD).</p>
+    </div>
+  </div>
+</section>"""
+    return page(title="Política de privacidade | TM", description="Quais dados o site da TM Controladoria coleta, para que "
+                "servem e como pedir acesso, correção ou exclusão.", path="/politica-de-privacidade/", body=body, ativo="")
+
+
+def pagina_404() -> str:
+    links = "\n".join(f'      <a href="/{s}/">{nome}</a>' for s, (nome, _) in SERVICOS.items())
+    body = f"""<section class="hero hero--blog">
+  <div class="wrap">
+    <span class="eyebrow">Erro 404</span>
+    <h1>Página <em>não encontrada</em></h1>
+    <p class="lead lead--light">O endereço pode ter mudado ou ter sido digitado errado. Escolha um dos caminhos abaixo.</p>
+    <div class="hero-actions">
+      <a class="btn btn--gold" href="/">Ir para a página inicial</a>
+      <a class="btn btn--ghost" href="{link_wa()}" target="_blank" rel="noopener">Falar no WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="wrap center">
+    <h2>Nossos serviços</h2>
+    <div class="svc-outros">
+{links}
+      <a href="/blog/">Artigos do blog</a>
+    </div>
+  </div>
+</section>"""
+    return page(title="Página não encontrada | TM", description="Página não encontrada no site da TM Controladoria.",
+                path="/404.html", body=body, ativo="", indexar=False)
+
+
+def tirar_links_sem_destino(posts: list[Post]) -> None:
+    """Link para artigo que não está no ar (rascunho, data futura ou inexistente) vira texto comum.
+    Quando o artigo for publicado, o link volta sozinho no build seguinte."""
+    no_ar = {p.slug for p in posts}
+    for p in posts:
+        def troca(m: re.Match) -> str:
+            if m.group(1) in no_ar:
+                return m.group(0)
+            print(f"Aviso: {p.slug} cita /blog/{m.group(1)}/, que não está no ar; o link saiu e o texto ficou.")
+            return m.group(2)
+        p.html = re.sub(r'<a href="/blog/([a-z0-9-]+)/?(?:#[^"]*)?"[^>]*>(.*?)</a>', troca, p.html, flags=re.S)
 
 
 def home_section(posts: list[Post]) -> str:
@@ -747,6 +1047,7 @@ def write(path: str, content: str) -> None:
 # --------------------------------------------------------------------------- #
 def build(incluir_rascunhos: bool = False) -> list[Post]:
     posts = load_posts(incluir_rascunhos)
+    tirar_links_sem_destino(posts)
     if OUT.exists():
         shutil.rmtree(OUT)
     OUT.mkdir()
@@ -754,8 +1055,9 @@ def build(incluir_rascunhos: bool = False) -> list[Post]:
     for name in STATIC_FILES:
         src = ROOT / name
         if name == "index.html":
-            conteudo = src.read_text(encoding="utf-8").replace("<!-- BLOG:ULTIMOS -->", home_section(posts))
-            (OUT / name).write_text(with_base(conteudo), encoding="utf-8")
+            write("/", montar_estatica(src.read_text(encoding="utf-8").replace("<!-- BLOG:ULTIMOS -->", home_section(posts))))
+        elif name.endswith(".html"):
+            write("/" + name, montar_estatica(src.read_text(encoding="utf-8"), "/" + name))
         else:
             shutil.copy2(src, OUT / name)
     shutil.copytree(ROOT / "assets", OUT / "assets")
@@ -764,13 +1066,16 @@ def build(incluir_rascunhos: bool = False) -> list[Post]:
     for src in list(ROOT.glob("google*.html")) + list(ROOT.glob("BingSiteAuth.xml")):
         shutil.copy2(src, OUT / src.name)
 
-    # Páginas de serviço (pastas estáticas) copiadas como estão
+    # Páginas de serviço
     paginas_servico = [s for s in PAGINAS_SERVICO if (ROOT / s / "index.html").exists()]
     for slug in paginas_servico:
-        shutil.copytree(ROOT / slug, OUT / slug)
+        write(f"/{slug}/", montar_estatica((ROOT / slug / "index.html").read_text(encoding="utf-8"), f"/{slug}/"))
 
     contagem = {c: sum(1 for p in posts if p.categoria == c) for c in CATEGORIES}
     listados = ["/", "/parceiros.html", "/blog/"] + [f"/{s}/" for s in paginas_servico]
+    listados.append("/politica-de-privacidade/")
+    write("/politica-de-privacidade/", pagina_privacidade())
+    write("/404.html", pagina_404())
 
     for path, content in listing_pages(
             posts, "/blog/", "Contabilidade <em>sem complicação</em>",

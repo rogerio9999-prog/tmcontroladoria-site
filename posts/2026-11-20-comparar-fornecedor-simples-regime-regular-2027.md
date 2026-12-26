@@ -1,6 +1,7 @@
 ---
 titulo: "Fornecedor do Simples ou do regime regular em 2027: como comparar o custo real da compra"
 resumo: Com IBS e CBS, o preço na nota não é o custo da compra: o crédito muda o resultado. Veja, com um exemplo ilustrativo, como comparar dois fornecedores e quais perguntas fazer antes de fechar contrato.
+titulo_seo: "Fornecedor do Simples ou regime regular: comparação"
 data: 2026-11-20
 categoria: Reforma Tributária
 tags: [IBS, CBS, crédito, fornecedores, Simples Nacional, compras, 2027]

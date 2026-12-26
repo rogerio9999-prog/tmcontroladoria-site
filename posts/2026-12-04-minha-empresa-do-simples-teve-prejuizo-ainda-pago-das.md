@@ -1,6 +1,7 @@
 ---
 titulo: "Minha empresa do Simples teve prejuízo no mês. Ainda preciso pagar o DAS?"
 resumo: Sim, se houve faturamento. O DAS incide sobre a receita, não sobre o lucro. Veja a conta com exemplo, o que muda quando não há venda e o que olhar para o prejuízo não se repetir.
+titulo_seo: "Empresa do Simples com prejuízo paga DAS?"
 data: 2026-12-04
 categoria: Simples Nacional
 tags: [Simples Nacional, DAS, prejuízo, receita bruta, PGDAS-D, margem, pergunta de cliente]

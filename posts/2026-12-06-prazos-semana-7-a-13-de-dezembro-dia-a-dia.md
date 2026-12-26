@@ -1,6 +1,7 @@
 ---
 titulo: "Semana de 7 a 13 de dezembro de 2026, dia a dia: o que fazer em cada manhã"
 resumo: Um plano por dia útil para a semana que começa segunda, 7/12, com as pendências de novembro, o aviso de férias coletivas e a preparação para o 13º e o DAS.
+titulo_seo: "Prazos de 7 a 13 de dezembro, dia a dia"
 data: 2026-12-06
 categoria: Prazos e Agenda
 tags: [prazos, dezembro 2026, agenda, planejamento semanal, folha, 13º salário]

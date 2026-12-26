@@ -6,7 +6,8 @@ Público: donos de pequenas e médias empresas (Simples Nacional, Presumido), ME
 ## Estrutura
 
 - `index.html`, `parceiros.html`, `styles.css` — páginas institucionais (HTML estático, editadas à mão).
-- `blog.css` — estilos do blog.
+- `blog.css` — estilos do blog. `site.js` — menu, eventos de contato, formulário e aviso de cookies.
+- **Topo, rodapé e dados da empresa saem do `build.py`** (constantes no começo do arquivo e funções `header`/`footer`). Nas páginas estáticas, os marcadores `<!-- TOPO -->`, `<!-- RODAPE -->`, `<!-- ENDERECO -->`, `<!-- FORMULARIO -->` e `<!-- DADOS:EMPRESA -->` são trocados no build. Nunca escreva endereço, CNPJ ou telefone à mão em uma página. `CRC_EMPRESA`, `GA4_ID` e `WEB3FORMS_KEY` vazios ficam desligados e não aparecem no site.
 - `posts/*.md` — um arquivo por artigo. **É aqui que o conteúdo diário entra.**
 - `build.py` — gera o site completo em `_site/` (listagem, categorias, artigos, RSS, sitemap e os 3 últimos posts na home, no marcador `<!-- BLOG:ULTIMOS -->` do index.html).
 - `capas.py` — 12 estilos de capa que se alternam (posts do mesmo dia nunca repetem estilo). Gera as imagens de capa de cada post no build: `capa.jpg` (1200x630, prévia de link) e `instagram.jpg` (1080x1350, feed do Instagram e do Facebook, também no RSS). O `instagram.jpg` usa 5 modelos próprios (editorial escuro, claro minimalista, dados claro, textura com vidro e dados escuro), alternados entre os posts do dia sem repetir. No Instagram, 1 post por dia vai para o feed (o "Guia definitivo" do dia) com o layout fixo da marca (`feed.jpg`, base em `assets/feed-base.jpg`), e os outros 4 vão para os Stories (`story.jpg`, 1080x1920). O Facebook continua com o `instagram.jpg` em todos. Fontes em `fonts/`. Não precisa fazer nada por post: a capa sai do título, da categoria e do resumo. Só posts com `data` a partir de 28/11/2026 (`CAPAS_A_PARTIR` no build.py) ganham capa; os anteriores usam a imagem padrão do site.
@@ -23,6 +24,8 @@ Nome do arquivo: `posts/AAAA-MM-DD-slug-curto.md` (o slug vira a URL `/blog/slug
 ---
 titulo: "Título claro, com o benefício ou a dúvida do leitor"
 resumo: Uma ou duas frases (até ~200 caracteres). Vira a meta description e o texto do card.
+titulo_seo: Título curto para o Google (até 55 caracteres)
+descricao: Descrição para o Google (até 155 caracteres)
 data: 2026-11-15
 categoria: Simples Nacional
 tags: [tag 1, tag 2, tag 3]
@@ -37,6 +40,8 @@ Texto em Markdown, começando direto pelo gancho (sem repetir o título).
 
 - Use aspas no título quando ele tiver dois-pontos no início ou caracteres especiais.
 - Categorias válidas (exatamente assim): `Reforma Tributária`, `Simples Nacional`, `MEI`, `Prazos e Agenda`, `Pessoa Física`, `Trabalhista e Folha`, `Gestão e Controladoria`.
+- `titulo_seo` (até 55 caracteres, sem "| TM", que o build acrescenta) e `descricao` (até 155): **preencha sempre em posts novos**. São o título e o texto que aparecem no Google. O `titulo_seo` não pode repetir o de outro post. O `titulo` completo continua na página, nas redes e no feed.
+- `servico` (opcional): pasta da página de serviço que o artigo recomenda. Sem ele, vale a da categoria. Em artigos sobre abrir empresa, use `servico: abertura-de-empresa`. O link para o serviço é inserido pelo build: não escreva outro.
 - Campos opcionais: `atualizado: AAAA-MM-DD`, `rascunho: true`, `autor`, `slug`.
 - Campo opcional `grafico` (2 a 5 linhas `Rótulo | valor`) e `grafico_centro` (texto curto no meio): quando o post tem um exemplo que divide um total em partes (ex.: lucro dividido entre reserva e sócios), a imagem do Instagram vira um gráfico de rosca. Use só números que estão no texto do post. Exemplo:
   ```

@@ -1,6 +1,7 @@
 ---
 titulo: "Contratar estagiário: regras da Lei do Estágio, custos e o que transforma estágio em vínculo"
 resumo: Jornada máxima, duração de dois anos, bolsa, recesso, seguro e limite de estagiários por empresa. Veja como contratar dentro da lei e quanto custa, com um exemplo.
+titulo_seo: "Contratar estagiário: regras, custos e vínculo"
 data: 2026-11-15
 categoria: Trabalhista e Folha
 tags: [estágio, estagiário, Lei do Estágio, contratação, vínculo empregatício]

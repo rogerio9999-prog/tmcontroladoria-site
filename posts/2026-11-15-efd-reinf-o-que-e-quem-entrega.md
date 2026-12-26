@@ -1,6 +1,8 @@
 ---
 titulo: "EFD-Reinf: o que é, quem precisa entregar e qual o prazo"
 resumo: A EFD-Reinf reúne as retenções e informações fiscais que não estão no eSocial: INSS retido em serviços, IR retido de terceiros e, desde 2026, informações de lucros e dividendos. Veja quem entrega e quando.
+titulo_seo: "EFD-Reinf: o que é, quem entrega e qual o prazo"
+descricao: "A EFD-Reinf reúne INSS retido em serviços, IR retido de terceiros e, desde 2026, lucros e dividendos. Veja quem entrega e quando."
 data: 2026-11-15
 categoria: Trabalhista e Folha
 tags: [EFD-Reinf, retenções, DCTFWeb, IRRF, obrigações acessórias]

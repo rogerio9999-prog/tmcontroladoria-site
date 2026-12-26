@@ -1,6 +1,7 @@
 ---
 titulo: "Guia definitivo: markup e margem, como formar o preço de venda sem trabalhar de graça"
 resumo: A diferença entre markup e margem faz muita empresa vender com lucro menor do que imagina. Veja o método do divisor, um exemplo completo com números, os custos que as pessoas esquecem e como revisar o preço.
+titulo_seo: "Markup e margem: como formar o preço de venda"
 data: 2026-12-10
 categoria: Gestão e Controladoria
 tags: [preço de venda, markup, margem, precificação, custos, Simples Nacional, guia]

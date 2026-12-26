@@ -1,6 +1,8 @@
 ---
 titulo: "Posso pagar o curso ou a faculdade de um funcionário sem isso virar salário?"
 resumo: A CLT lista a educação entre as utilidades que não são salário. Veja o que entra (matrícula, mensalidade, livros), o que fica de fora e os cuidados de contrato e de encargos antes de oferecer o benefício.
+titulo_seo: "Pagar curso ou faculdade do funcionário vira salário?"
+descricao: "A CLT lista a educação entre as utilidades que não são salário. Veja o que entra, o que fica de fora e os cuidados antes de oferecer o benefício."
 data: 2026-12-22
 categoria: Trabalhista e Folha
 tags: [benefícios, educação, curso, faculdade, salário, folha de pagamento, CLT]

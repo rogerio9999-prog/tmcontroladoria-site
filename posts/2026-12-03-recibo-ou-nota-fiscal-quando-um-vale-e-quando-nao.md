@@ -1,6 +1,8 @@
 ---
 titulo: "Recibo ou nota fiscal: quando o recibo basta e quando só a nota resolve"
 resumo: Muita gente entrega um recibo achando que cumpriu a obrigação. Veja a diferença entre os dois documentos, quando cada um serve e o que fazer para não ter problema com cliente, banco ou fiscalização.
+titulo_seo: "Recibo ou nota fiscal: quando usar cada um"
+descricao: "A diferença entre recibo e nota fiscal, quando cada um serve e o que fazer para não ter problema com cliente, banco ou fiscalização."
 data: 2026-12-03
 categoria: Gestão e Controladoria
 tags: [recibo, nota fiscal, documentos, obrigações, pequena empresa]

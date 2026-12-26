@@ -1,6 +1,7 @@
 ---
 titulo: "Imposto sobre ações: swing trade, day trade e a isenção de R$ 20 mil explicados"
 resumo: Vendas de ações de até R$ 20 mil no mês são isentas no swing trade. Day trade paga 20% sempre. Veja como calcular, como compensar prejuízos, como pagar o DARF e o que mudou com os dividendos em 2026.
+titulo_seo: "Imposto no swing trade e no day trade: como calcular"
 data: 2026-11-15
 categoria: Pessoa Física
 tags: [ações, bolsa, day trade, swing trade, DARF]

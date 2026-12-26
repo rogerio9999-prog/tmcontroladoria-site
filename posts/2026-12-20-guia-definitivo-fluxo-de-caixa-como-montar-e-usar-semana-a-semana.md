@@ -1,6 +1,8 @@
 ---
 titulo: "Guia definitivo: fluxo de caixa para pequena empresa, como montar e usar semana a semana"
 resumo: Lucro no papel não paga a folha. Veja como montar um fluxo de caixa de quatro a treze semanas, com exemplo numérico, como definir o caixa mínimo e quais erros fazem o saldo acabar antes do mês.
+titulo_seo: "Fluxo de caixa semanal: como montar e usar"
+descricao: "Como montar um fluxo de caixa de quatro a treze semanas, com exemplo numérico, definir o caixa mínimo e evitar que o saldo acabe antes do mês."
 data: 2026-12-20
 categoria: Gestão e Controladoria
 tags: [fluxo de caixa, capital de giro, planejamento, caixa mínimo, gestão financeira, pequena empresa]

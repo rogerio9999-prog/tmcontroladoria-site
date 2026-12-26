@@ -1,6 +1,7 @@
 ---
 titulo: "FGTS Digital: como funciona, prazo do dia 20 e os erros que geram guia em atraso"
 resumo: O FGTS agora é calculado a partir do eSocial e pago por Pix no FGTS Digital, com vencimento no dia 20. Veja como a guia é gerada, o que muda em feriados e como evitar pendências.
+titulo_seo: "FGTS Digital: como funciona, prazo e erros comuns"
 data: 2026-11-15
 categoria: Trabalhista e Folha
 tags: [FGTS Digital, FGTS, eSocial, Pix, folha de pagamento]

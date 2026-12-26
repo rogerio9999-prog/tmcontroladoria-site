@@ -1,6 +1,7 @@
 ---
 titulo: "Prazos de dezembro para MEI, autônomo e quem recebe aluguel: o que vence em 21/12 e em 31/12"
 resumo: O DAS-MEI de novembro vence na segunda, 21/12, e o carnê-leão de novembro no último dia útil do ano. Veja as datas com o dia da semana conferido e como não perder nenhuma.
+titulo_seo: "Prazos de dezembro para MEI, autônomo e aluguel"
 data: 2026-11-27
 categoria: Prazos e Agenda
 tags: [MEI, DAS-MEI, carnê-leão, autônomo, aluguel, dezembro, prazos]

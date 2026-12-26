@@ -1,6 +1,7 @@
 ---
 titulo: "PGDAS-D atualizado: em novembro e dezembro, informe a folha dos últimos 12 meses (FS12)"
 resumo: A Receita atualizou o programa que gera o DAS para acompanhar a Reforma Tributária. Segundo o noticiado, até o fim do ano o campo da folha de 12 meses passa a ser pedido para todas as atividades. Veja o que é e como se preparar.
+titulo_seo: "PGDAS-D: como informar a folha de 12 meses (FS12)"
 data: 2026-11-20
 categoria: Simples Nacional
 tags: [PGDAS-D, FS12, folha de salários, Fator R, Simples Nacional, Receita Federal]

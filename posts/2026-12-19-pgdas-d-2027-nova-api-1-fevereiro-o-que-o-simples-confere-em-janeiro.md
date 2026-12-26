@@ -1,6 +1,7 @@
 ---
 titulo: "PGDAS-D 2027: a nova API só chega em 1º de fevereiro. O que a empresa do Simples confere em janeiro"
 resumo: A Receita publicou a documentação da nova API do PGDAS-D, ligada à reforma tributária. Ela começa a valer em 1º/02/2027 para a declaração de janeiro. Veja o que isso muda para quem usa sistema e o que perguntar ao contador.
+titulo_seo: "PGDAS-D 2027: o que conferir no Simples em janeiro"
 data: 2026-12-19
 categoria: Reforma Tributária
 tags: [PGDAS-D, Simples Nacional, API, reforma tributária, 2027, classificação de atividades, software]

@@ -1,6 +1,7 @@
 ---
 titulo: "MEI caminhoneiro: limite de R$ 251,6 mil, DAS de 2026 e as regras para o transportador autônomo de cargas"
 resumo: O caminhoneiro pode ser MEI com limite anual de R$ 251.600 e contribuição de 12% do salário mínimo ao INSS. Veja quanto custa o DAS em 2026, o limite proporcional, o que conta como faturamento e quando a figura deixa de compensar.
+titulo_seo: "MEI caminhoneiro: limite, valor do DAS e regras"
 data: 2026-11-15
 categoria: MEI
 tags: [MEI, caminhoneiro, transportador autônomo de cargas, DAS, frete]

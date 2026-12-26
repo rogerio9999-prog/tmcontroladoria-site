@@ -1,6 +1,7 @@
 ---
 titulo: "Vai comprar máquina, forno ou veículo para a empresa? Como fica o crédito de IBS e CBS nos bens de capital"
 resumo: No regime regular, a compra de bens do ativo imobilizado pode gerar crédito integral e imediato de IBS e CBS. Veja a regra, o exemplo de um forno, o limite do uso pessoal e como fica quem está no Simples.
+titulo_seo: "Crédito de IBS e CBS na compra de máquina e veículo"
 data: 2026-12-13
 categoria: Reforma Tributária
 tags: [reforma tributária, crédito, ativo imobilizado, bens de capital, uso pessoal, IBS, CBS]

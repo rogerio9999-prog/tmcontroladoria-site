@@ -1,6 +1,7 @@
 ---
 titulo: "De MEI para microempresa: o que muda no imposto, nas obrigações e na rotina quando o negócio cresce"
 resumo: Sair do MEI não exige abrir outro CNPJ, mas troca o DAS fixo por um percentual do faturamento e traz declarações novas. Veja quando a mudança é obrigatória, a partir de quando vale e um exemplo de quanto o imposto sobe.
+titulo_seo: "De MEI para microempresa: o que muda"
 data: 2026-11-15
 categoria: Simples Nacional
 tags: [MEI, microempresa, desenquadramento, Simples Nacional, PGDAS-D]

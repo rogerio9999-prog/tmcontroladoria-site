@@ -1,6 +1,7 @@
 ---
 titulo: "Prazos de 10 a 24 de dezembro de 2026: três datas novas e as de sempre, com o dia da semana conferido"
 resumo: De hoje até a véspera do Natal, a Receita prorrogou duas datas (consulta pública e opção das cooperativas) e o fim de semana mexe no 13º e no DAS. Veja cada data na ordem, com o dia da semana.
+titulo_seo: "Prazos de 10 a 24 de dezembro de 2026"
 data: 2026-12-10
 categoria: Prazos e Agenda
 tags: [prazos, dezembro 2026, 13º salário, DAS, Simples Nacional, consulta pública, cooperativas]

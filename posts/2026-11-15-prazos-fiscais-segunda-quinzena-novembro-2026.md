@@ -1,6 +1,7 @@
 ---
 titulo: "O que vence até 30 de novembro de 2026: DAS, 13º, carnê-leão e o feriado do dia 20"
 resumo: O dia 20 de novembro de 2026 cai numa sexta-feira e é feriado nacional. Veja a agenda até 30/11, com as datas ajustadas, para não pagar multa por contar o prazo errado.
+titulo_seo: "O que vence até 30 de novembro de 2026"
 data: 2026-11-15
 atualizado: 2026-11-15
 categoria: Prazos e Agenda

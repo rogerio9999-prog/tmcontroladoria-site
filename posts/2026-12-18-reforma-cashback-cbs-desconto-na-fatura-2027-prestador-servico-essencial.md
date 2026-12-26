@@ -1,6 +1,7 @@
 ---
 titulo: "Reforma tributária: o cashback da CBS na fatura de 2027 e o que o prestador de serviço essencial precisa preparar"
 resumo: A Receita publicou o comunicado do Cashback Desconto da CBS: valem as faturas emitidas a partir de 1º/01/2027, com limite de R$ 37 por documento fiscal. Veja as regras e um exemplo de cálculo.
+titulo_seo: "Cashback da CBS na fatura: o que o prestador prepara"
 data: 2026-12-18
 categoria: Reforma Tributária
 tags: [cashback, CBS, nota fiscal, energia, água, gás, telecomunicações, 2027, reforma tributária]

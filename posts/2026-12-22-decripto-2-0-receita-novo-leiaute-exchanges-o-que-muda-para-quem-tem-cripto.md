@@ -1,6 +1,7 @@
 ---
 titulo: "DeCripto 2.0: a Receita mudou o leiaute das corretoras de cripto. O que isso muda para quem investe?"
 resumo: A Receita publicou a versão 2.0 do leiaute da DeCripto, declaração das empresas que prestam serviços com criptoativos. A mudança é das plataformas, mas ajuda a entender por que seus registros precisam bater.
+titulo_seo: "DeCripto 2.0: o que muda para quem investe em cripto"
 data: 2026-12-22
 categoria: Pessoa Física
 tags: [DeCripto, criptoativos, Receita Federal, exchanges, imposto de renda, CARF]

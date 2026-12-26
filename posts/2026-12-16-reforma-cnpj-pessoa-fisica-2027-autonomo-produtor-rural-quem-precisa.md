@@ -1,6 +1,7 @@
 ---
 titulo: "CNPJ da pessoa física em 2027: autônomo, produtor rural e dono de imóvel precisam?"
 resumo: A Receita criou uma página para orientar quem pode precisar do CNPJ técnico a partir de 1º/01/2027, para fins de IBS e CBS. Veja quem entra, quem não entra e como testar seu caso.
+titulo_seo: "CNPJ da pessoa física em 2027: quem precisa?"
 data: 2026-12-16
 categoria: Reforma Tributária
 tags: [CNPJ técnico, CNPJ da pessoa física, IBS, CBS, autônomo, produtor rural, nanoempreendedor]

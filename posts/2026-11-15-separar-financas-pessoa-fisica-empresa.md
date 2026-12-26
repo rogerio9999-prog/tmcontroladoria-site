@@ -1,6 +1,7 @@
 ---
 titulo: Como separar as finanças da pessoa física e da empresa sem complicar a sua rotina
 resumo: Pagar contas pessoais com o dinheiro da empresa distorce o lucro, atrapalha o imposto e pode colocar o seu patrimônio em risco. Veja um método prático, com exemplo, para separar as duas contas.
+titulo_seo: "Como separar as finanças pessoais e da empresa"
 data: 2026-11-15
 categoria: Gestão e Controladoria
 tags: [finanças pessoais, pró-labore, distribuição de lucros, confusão patrimonial, gestão financeira]

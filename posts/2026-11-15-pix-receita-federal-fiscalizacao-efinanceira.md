@@ -1,6 +1,7 @@
 ---
 titulo: "Pix e Receita Federal: o que a e-Financeira informa e por que receber no CPF é um risco para a empresa"
 resumo: Pix não é tributado, mas bancos e instituições de pagamento informam à Receita o total movimentado nas contas. Veja como funciona a e-Financeira, o que mudou com as fintechs e um exemplo ilustrativo do risco.
+titulo_seo: "Pix e Receita Federal: o que a e-Financeira informa"
 data: 2026-11-15
 categoria: Gestão e Controladoria
 tags: [Pix, e-Financeira, Receita Federal, fiscalização, fintechs, malha fiscal]

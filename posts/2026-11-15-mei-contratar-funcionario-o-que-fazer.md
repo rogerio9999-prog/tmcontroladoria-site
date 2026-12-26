@@ -1,6 +1,7 @@
 ---
 titulo: "Sou MEI e contratei um funcionário: e agora? Custos, obrigações e o que fazer no primeiro mês"
 resumo: O MEI pode ter um empregado, mas isso traz INSS patronal, FGTS e eSocial. Veja as regras, um exemplo de custo mensal e os passos para contratar sem errar.
+titulo_seo: "MEI contratou funcionário: custos e obrigações"
 data: 2026-11-15
 categoria: MEI
 tags: [MEI, funcionário, eSocial, FGTS, contratação]

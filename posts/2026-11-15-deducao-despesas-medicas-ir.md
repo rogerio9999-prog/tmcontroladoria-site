@@ -1,6 +1,7 @@
 ---
 titulo: "Despesas médicas no imposto de renda: o que pode deduzir, sem limite, e o que leva à malha"
 resumo: Consultas, exames, plano de saúde e dentista podem ser deduzidos sem teto. Remédios, óculos e nutricionista, não. Veja a lista, os comprovantes exigidos e quanto a dedução vale em dinheiro.
+titulo_seo: "Despesas médicas no IR: o que pode e o que não pode"
 data: 2026-11-15
 categoria: Pessoa Física
 tags: [despesas médicas, dedução, IRPF, plano de saúde, Receita Saúde]

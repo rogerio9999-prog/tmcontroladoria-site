@@ -1,6 +1,7 @@
 ---
 titulo: "Jovem aprendiz: quem é obrigado a cumprir a cota, como calcular e quanto custa"
 resumo: Empresas médias e grandes devem ter de 5% a 15% de aprendizes nas funções que exigem formação profissional. ME e EPP são dispensadas. Veja o cálculo da cota e o custo de um aprendiz em 2026.
+titulo_seo: "Cota de jovem aprendiz: quem é obrigado e o cálculo"
 data: 2026-11-15
 categoria: Trabalhista e Folha
 tags: [jovem aprendiz, cota de aprendizagem, contratação, FGTS, CLT]

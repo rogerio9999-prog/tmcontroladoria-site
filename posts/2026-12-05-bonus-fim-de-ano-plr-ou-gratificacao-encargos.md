@@ -1,6 +1,7 @@
 ---
 titulo: "Bônus de fim de ano para a equipe: PLR ou gratificação, e qual a diferença nos encargos"
 resumo: Dar um bônus em dezembro parece simples, mas o jeito de pagar muda INSS, FGTS e a conta do mês seguinte. Veja a diferença entre PLR e gratificação e o que o contador precisa saber antes.
+titulo_seo: "Bônus de fim de ano: PLR ou gratificação?"
 data: 2026-12-05
 categoria: Trabalhista e Folha
 tags: [PLR, bônus, gratificação, folha, encargos, dezembro 2026]

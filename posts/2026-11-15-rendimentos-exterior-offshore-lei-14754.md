@@ -1,6 +1,7 @@
 ---
 titulo: "Investimentos no exterior e offshores: como funciona a tributação da Lei 14.754"
 resumo: Desde 2024, rendimentos de aplicações no exterior pagam 15% uma vez por ano, na declaração. Offshores podem ser tributadas mesmo sem distribuir lucro. Veja as regras e um exemplo com compensação de perdas.
+titulo_seo: "Investimentos no exterior: imposto da Lei 14.754"
 data: 2026-11-15
 categoria: Pessoa Física
 tags: [investimentos no exterior, offshore, Lei 14.754, IRPF, variação cambial]

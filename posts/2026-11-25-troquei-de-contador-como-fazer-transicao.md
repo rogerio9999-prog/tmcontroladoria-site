@@ -1,6 +1,7 @@
 ---
 titulo: "Quero trocar de contador: o que pedir, o que levar e como fazer a mudança sem deixar nada para trás"
 resumo: Trocar de contador no meio do ano ou na virada exige entrega de documentos, procurações e acessos. Veja o roteiro para fazer a mudança sem perder prazo nem histórico.
+titulo_seo: "Quero trocar de contador: o que pedir e o que levar"
 data: 2026-11-25
 categoria: Gestão e Controladoria
 tags: [contador, troca de contador, contabilidade, e-CAC, certificado digital, documentos]

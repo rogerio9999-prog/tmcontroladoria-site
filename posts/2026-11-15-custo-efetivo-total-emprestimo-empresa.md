@@ -1,6 +1,7 @@
 ---
 titulo: "Empréstimo para empresa: por que a taxa de juros mais baixa nem sempre é a mais barata"
 resumo: Duas propostas de crédito, uma com juros menores e outra com menos tarifas. O Custo Efetivo Total (CET) mostra qual pesa menos no caixa. Veja o cálculo com um exemplo ilustrativo.
+titulo_seo: "Empréstimo para empresa: como comparar pelo CET"
 data: 2026-11-15
 categoria: Gestão e Controladoria
 tags: [empréstimo, CET, capital de giro, juros, gestão financeira]

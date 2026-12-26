@@ -1,6 +1,8 @@
 ---
 titulo: "Guia definitivo: o que enviar ao contador todo mês e como montar uma rotina de fechamento sem correria"
 resumo: Notas, extratos, folha, comprovantes e a data certa de cada envio. Um roteiro mensal para o dono da empresa que quer entregar tudo a tempo, evitar retrabalho e conferir o fechamento.
+titulo_seo: "Rotina de fechamento mensal com o contador"
+descricao: "Notas, extratos, folha e comprovantes: um roteiro mensal com a data certa de cada envio, para evitar retrabalho e conferir o fechamento."
 data: 2026-12-14
 categoria: Gestão e Controladoria
 tags: [contador, fechamento mensal, documentos, rotina, organização financeira, Simples Nacional]

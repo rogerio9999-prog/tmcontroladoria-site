@@ -1,6 +1,7 @@
 ---
 titulo: "Receita amplia a transação tributária: crédito judicial para quitar dívida e negociação simplificada até R$ 10 milhões"
 resumo: A Portaria RFB nº 767/2026 muda as regras da transação no contencioso administrativo. Veja o que a Receita divulgou, quem pode ser afetado e o que fazer se sua empresa discute débito grande.
+titulo_seo: "Transação tributária: o que muda na Portaria RFB 767"
 data: 2026-12-14
 categoria: Gestão e Controladoria
 tags: [transação tributária, dívida com a Receita, contencioso administrativo, crédito judicial, regularização fiscal]

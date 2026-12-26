@@ -1,6 +1,7 @@
 ---
 titulo: "Salário mínimo de 2026 (R$ 1.621): o que ele muda na folha, no MEI e no INSS"
 resumo: O salário mínimo de 2026 é de R$ 1.621,00, com valor diário de R$ 54,04 e horário de R$ 7,37. Veja os efeitos na folha, no DAS do MEI, no pró-labore e nos benefícios, e prepare a virada para 2027.
+titulo_seo: "Salário mínimo de 2026: efeito na folha, MEI e INSS"
 data: 2026-11-15
 categoria: Trabalhista e Folha
 tags: [salário mínimo, folha de pagamento, MEI, INSS, 2026]

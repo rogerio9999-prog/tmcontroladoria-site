@@ -1,6 +1,7 @@
 ---
 titulo: "Paguei uma despesa da empresa com o meu cartão pessoal. Posso ser reembolsado?"
 resumo: Acontece com todo dono de empresa pequena: a conta da empresa estava sem saldo e o cartão pessoal resolveu. Veja como reembolsar sem bagunçar a contabilidade e o que evitar.
+titulo_seo: "Despesa da empresa no cartão pessoal: como reembolsar"
 data: 2026-12-09
 categoria: Gestão e Controladoria
 tags: [reembolso, cartão pessoal, conta PJ, contabilidade, nota fiscal, controle financeiro]

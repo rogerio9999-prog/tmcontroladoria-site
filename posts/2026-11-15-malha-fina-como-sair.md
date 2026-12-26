@@ -1,6 +1,8 @@
 ---
 titulo: "Caí na malha fina: como descobrir o motivo e sair sem multa pesada"
 resumo: A declaração retida não é condenação. Veja como consultar a pendência no e-CAC, quando retificar, quando apresentar documentos e quanto custa corrigir antes ou depois de uma intimação.
+titulo_seo: "Caí na malha fina: como descobrir o motivo e sair"
+descricao: "Veja como consultar a pendência no e-CAC, quando retificar, quando apresentar documentos e quanto custa corrigir antes de uma intimação."
 data: 2026-11-15
 categoria: Pessoa Física
 tags: [malha fina, IRPF, e-CAC, retificação, multa]

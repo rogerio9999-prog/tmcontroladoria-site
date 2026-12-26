@@ -1,6 +1,7 @@
 ---
 titulo: "Emprestei dinheiro do meu bolso para a empresa: como registrar e como devolver"
 resumo: Sócio que cobre o caixa da empresa com dinheiro pessoal precisa decidir se foi aporte ou empréstimo, e registrar isso. Veja as diferenças, como devolver e o que acontece sem documento.
+titulo_seo: "Emprestei dinheiro para a empresa: como registrar"
 data: 2026-11-21
 categoria: Gestão e Controladoria
 tags: [empréstimo do sócio, aporte de capital, mútuo, contabilidade, retirada, sócio]

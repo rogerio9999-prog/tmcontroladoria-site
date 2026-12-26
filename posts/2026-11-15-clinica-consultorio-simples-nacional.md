@@ -1,6 +1,7 @@
 ---
 titulo: "Clínica e consultório no Simples Nacional: anexo de médicos, dentistas, psicólogos e fisioterapeutas"
 resumo: Medicina, odontologia, psicologia, fisioterapia, laboratórios e diagnóstico por imagem pagam pelo Anexo III ou V conforme o Fator R. Veja o que pesa numa clínica e um exemplo com consultório odontológico.
+titulo_seo: "Clínica e consultório no Simples: qual o anexo"
 data: 2026-11-15
 categoria: Simples Nacional
 tags: [Simples Nacional, clínica, consultório, saúde, Fator R, Anexo V]

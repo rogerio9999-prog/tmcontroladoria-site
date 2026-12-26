@@ -1,6 +1,7 @@
 ---
 titulo: "Cashback do IBS e da CBS: quem recebe, quanto volta e o que muda para o comércio"
 resumo: Famílias do CadÚnico com renda de até meio salário mínimo por pessoa vão receber de volta parte da CBS e do IBS pagos no consumo. Veja os percentuais da lei, quando começa e por que a nota fiscal com CPF importa.
+titulo_seo: "Cashback do IBS e da CBS: quem recebe e quanto"
 data: 2026-11-15
 categoria: Reforma Tributária
 tags: [cashback, devolução de tributos, CadÚnico, CBS, IBS, baixa renda]

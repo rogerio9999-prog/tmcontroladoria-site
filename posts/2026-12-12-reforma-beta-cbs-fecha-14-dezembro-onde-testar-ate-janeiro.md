@@ -1,6 +1,7 @@
 ---
 titulo: "Ambiente Beta da CBS fecha na segunda, 14/12: onde continuar testando a nota e o cálculo até janeiro"
 resumo: A Receita fecha o ambiente Beta da CBS em 14 de dezembro para preparar a entrada em produção. O Piloto, o simulador e as APIs seguem no ar. Veja o que isso muda para quem testa e um roteiro de testes para a semana.
+titulo_seo: "Beta da CBS fecha em 14/12: onde continuar testando"
 data: 2026-12-12
 categoria: Reforma Tributária
 tags: [reforma tributária, CBS, ambiente beta, ambiente piloto, simulador, DeRE, 2027]

@@ -1,6 +1,7 @@
 ---
 titulo: "Black Friday na sua loja: nota fiscal, DAS e caixa do mês em que você mais vende"
 resumo: Hoje é Black Friday. Quem vende bem em novembro paga mais imposto e recebe parte do dinheiro só depois. Veja o que fazer com nota fiscal, devoluções, limite do MEI e o caixa do DAS.
+titulo_seo: "Black Friday: nota fiscal, DAS e caixa da loja"
 data: 2026-11-27
 categoria: Gestão e Controladoria
 tags: [Black Friday, Simples Nacional, MEI, nota fiscal, fluxo de caixa, DAS, e-commerce]

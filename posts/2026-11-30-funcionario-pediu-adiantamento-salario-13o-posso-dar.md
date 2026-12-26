@@ -1,6 +1,7 @@
 ---
 titulo: "Meu funcionário pediu adiantamento do salário ou do 13º em dezembro: posso dar?"
 resumo: Pode, com cuidado. O adiantamento precisa ser combinado, registrado e descontado corretamente na folha. Veja como não transformar um favor de fim de ano em problema trabalhista.
+titulo_seo: "Adiantamento de salário ou 13º: a empresa pode dar?"
 data: 2026-11-30
 categoria: Trabalhista e Folha
 tags: [adiantamento, 13º salário, salário, folha de pagamento, desconto, CLT]

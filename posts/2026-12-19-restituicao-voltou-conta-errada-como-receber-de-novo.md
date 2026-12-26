@@ -1,6 +1,7 @@
 ---
 titulo: "Informei a conta errada na declaração e a restituição não caiu: como receber de novo?"
 resumo: Se a restituição do IRPF não entrou porque a conta ou a chave Pix estava errada, o dinheiro não some. Veja o que a Receita diz sobre reagendar o pagamento no banco e o que fazer depois de um ano.
+titulo_seo: "Restituição do IR em conta errada: como receber"
 data: 2026-12-19
 categoria: Pessoa Física
 tags: [restituição, IRPF, conta errada, Pix, Banco do Brasil, e-CAC, pessoa física]

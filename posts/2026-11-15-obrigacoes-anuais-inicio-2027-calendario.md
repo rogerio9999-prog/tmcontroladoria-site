@@ -1,6 +1,7 @@
 ---
 titulo: "Calendário das obrigações anuais de 2027: o que vence de janeiro a julho"
 resumo: Opção do MEI até 29/01, informes de rendimentos em fevereiro, DEFIS em março, IRPF e DASN-SIMEI em maio, ECD e ECF no meio do ano. Veja o calendário de 2027 com os dias da semana conferidos.
+titulo_seo: "Obrigações anuais de 2027: calendário até julho"
 data: 2026-11-15
 categoria: Prazos e Agenda
 tags: [agenda 2027, obrigações anuais, DEFIS, DASN-SIMEI, IRPF, ECD, ECF, SIMEI]

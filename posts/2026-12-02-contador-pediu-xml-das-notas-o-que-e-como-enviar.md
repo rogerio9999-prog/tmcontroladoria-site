@@ -1,6 +1,7 @@
 ---
 titulo: "Meu contador pediu os XMLs das notas fiscais. O que é isso e como eu envio?"
 resumo: O XML é o arquivo oficial da nota fiscal eletrônica, e o PDF é só uma cópia para leitura. Veja onde pegar o XML das notas de venda e de compra, como enviar e por quanto tempo guardar.
+titulo_seo: "XML da nota fiscal: o que é e como enviar ao contador"
 data: 2026-12-02
 categoria: Gestão e Controladoria
 tags: [XML, nota fiscal, NF-e, contador, documentos, rotina]

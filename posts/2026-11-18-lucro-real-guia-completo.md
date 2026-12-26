@@ -1,6 +1,8 @@
 ---
 titulo: "Lucro Real: guia completo de como funciona, quando é obrigatório e quando pode compensar"
 resumo: O Lucro Real tributa o lucro efetivo da empresa, não uma presunção. Veja quem é obrigado, como se calcula IRPJ, CSLL, PIS e Cofins, com exemplo numérico, e quando vale comparar com o Presumido.
+titulo_seo: "Lucro Real: como funciona e quando é obrigatório"
+descricao: "O Lucro Real tributa o lucro efetivo da empresa. Veja quem é obrigado, como se calcula IRPJ, CSLL, PIS e Cofins, com exemplo numérico."
 data: 2026-11-18
 categoria: Gestão e Controladoria
 tags: [Lucro Real, IRPJ, CSLL, PIS, Cofins, regime tributário, planejamento tributário]

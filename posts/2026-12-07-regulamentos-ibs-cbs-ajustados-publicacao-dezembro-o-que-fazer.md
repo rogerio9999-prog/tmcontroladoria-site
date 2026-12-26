@@ -1,6 +1,7 @@
 ---
 titulo: "Regulamentos do IBS e da CBS foram ajustados no início de dezembro: o que o dono de empresa precisa fazer (e o que pode esperar)"
 resumo: Segundo o noticiário especializado, os ajustes aprovados em novembro viraram norma publicada em 2 de dezembro. Veja o que isso muda na prática para quem emite nota fiscal e como separar o que é urgente do que é ruído.
+titulo_seo: "Ajustes nos regulamentos do IBS e da CBS: o que fazer"
 data: 2026-12-07
 categoria: Reforma Tributária
 tags: [IBS, CBS, regulamento, Comitê Gestor do IBS, reforma tributária, 2027, nota fiscal]

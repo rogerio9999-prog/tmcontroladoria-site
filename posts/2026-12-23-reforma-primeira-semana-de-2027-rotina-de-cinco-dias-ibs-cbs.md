@@ -1,6 +1,8 @@
 ---
 titulo: "Reforma tributária: a primeira semana útil de 2027 em cinco dias, uma conferência por dia"
 resumo: Uma rotina curta para a primeira semana de janeiro de 2027: nota, compras, preço, contrato e conversa com o contador, sempre com um exemplo numérico e sem depender de alíquota que ainda pode mudar.
+titulo_seo: "IBS e CBS: roteiro para a primeira semana de 2027"
+descricao: "Uma rotina curta para a primeira semana de janeiro de 2027: nota, compras, preço, contrato e conversa com o contador, com exemplo numérico."
 data: 2026-12-23
 categoria: Reforma Tributária
 tags: [reforma tributária, IBS, CBS, 2027, rotina, nota fiscal, janeiro]

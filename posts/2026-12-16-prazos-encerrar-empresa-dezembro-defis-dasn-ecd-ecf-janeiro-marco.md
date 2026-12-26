@@ -1,6 +1,7 @@
 ---
 titulo: "Vai encerrar, incorporar ou fundir a empresa em dezembro? Os prazos que disparam em janeiro e março"
 resumo: Evento de extinção, incorporação, fusão ou cisão em dezembro abre prazos próprios na Receita: Defis, DASN-SIMEI, ECD e ECF. Veja cada data com o dia da semana conferido e um exemplo de calendário.
+titulo_seo: "Encerrar empresa em dezembro: prazos até março"
 data: 2026-12-16
 categoria: Prazos e Agenda
 tags: [prazos, encerramento de empresa, Defis, DASN-SIMEI, ECD, ECF, DCTFWeb, MIT, janeiro 2027]

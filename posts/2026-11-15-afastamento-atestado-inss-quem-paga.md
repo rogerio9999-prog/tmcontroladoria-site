@@ -1,6 +1,7 @@
 ---
 titulo: "Empregado afastado por atestado: quem paga, a empresa ou o INSS?"
 resumo: A empresa paga os primeiros 15 dias de afastamento por doença; a partir do 16º, o INSS assume, se houver direito ao benefício. Veja como somar atestados, o que muda em acidente de trabalho e como informar no eSocial.
+titulo_seo: "Afastado por atestado: quem paga, a empresa ou o INSS?"
 data: 2026-11-15
 categoria: Trabalhista e Folha
 tags: [atestado médico, afastamento, INSS, auxílio por incapacidade, eSocial]

@@ -1,6 +1,8 @@
 ---
 titulo: "Como acompanhar as mudanças de norma que afetam a sua empresa sem virar especialista"
 resumo: Todo mês sai uma resolução, uma instrução ou uma nota técnica nova. Veja onde olhar, como separar o que muda o seu caixa do que é ruído e o que fazer quando uma regra muda.
+titulo_seo: "Como acompanhar mudanças de norma na sua empresa"
+descricao: "Veja onde olhar, como separar o que muda o seu caixa do que é ruído e o que fazer quando uma regra muda."
 data: 2026-11-28
 categoria: Gestão e Controladoria
 tags: [normas, legislação, Receita Federal, Diário Oficial, Simples Nacional, rotina]

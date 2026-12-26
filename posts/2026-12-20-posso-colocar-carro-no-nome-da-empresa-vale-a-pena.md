@@ -1,6 +1,7 @@
 ---
 titulo: "Posso comprar o meu carro no nome da empresa? O que ganha, o que arrisca e quando compensa"
 resumo: Colocar o carro no CNPJ não dá desconto automático de imposto e pode misturar o patrimônio da empresa com o seu. Veja quando o veículo é da atividade, quando não é e como evitar problema.
+titulo_seo: "Carro no nome da empresa: vale a pena?"
 data: 2026-12-20
 categoria: Gestão e Controladoria
 tags: [carro da empresa, veículo, despesa dedutível, confusão patrimonial, Simples Nacional, Lucro Presumido, sócio]

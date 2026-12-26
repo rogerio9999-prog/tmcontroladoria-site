@@ -1,6 +1,7 @@
 ---
 titulo: "Senado fixa a CBS de 2027 em 10,5%: o que esse número muda (e o que ainda não muda) para a sua empresa"
 resumo: O Senado aprovou em 9 de dezembro a alíquota de referência da CBS para 2027, abaixo da calculada pelo TCU. Veja a quem o número se aplica, quem do Simples não sente de imediato e como usá-lo na simulação de preço.
+titulo_seo: "CBS de 10,5% em 2027: o que muda no seu preço"
 data: 2026-12-12
 categoria: Reforma Tributária
 tags: [reforma tributária, CBS, alíquota de referência, Senado, 2027, preço de venda]

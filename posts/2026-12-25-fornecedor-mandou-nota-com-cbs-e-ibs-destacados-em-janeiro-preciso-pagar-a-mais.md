@@ -1,6 +1,7 @@
 ---
 titulo: "Meu fornecedor mandou a nota com CBS e IBS destacados em janeiro: preciso pagar esse valor a mais?"
 resumo: Não. Até 28/02/2027 o destaque de CBS e IBS na nota é só teste, sem cobrança. Veja como ler a nota, o que conferir com o fornecedor e quando a conta muda de verdade, em 1º de março.
+titulo_seo: "Nota com CBS e IBS destacados: preciso pagar a mais?"
 data: 2026-12-25
 categoria: Reforma Tributária
 tags: [pergunta de cliente, nota fiscal, CBS, IBS, fornecedor, teste, 2027]

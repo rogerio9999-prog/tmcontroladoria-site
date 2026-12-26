@@ -1,6 +1,7 @@
 ---
 titulo: "Receita muda a estrutura interna a partir de 30/12: o que isso muda para quem atende pelo e-CAC"
 resumo: Um novo Regimento Interno da Receita Federal passa a valer em 30 de dezembro de 2026. A notícia fala em delegacias especializadas e mais atendimento digital. Veja o que o dono de empresa deve conferir antes da virada.
+titulo_seo: "Receita muda estrutura em 30/12: efeito no e-CAC"
 data: 2026-12-21
 categoria: Gestão e Controladoria
 tags: [Receita Federal, e-CAC, atendimento digital, Simples Nacional, procuração eletrônica, Portaria MF 3.709]

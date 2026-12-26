@@ -1,6 +1,7 @@
 ---
 titulo: "Simulador da Receita para IBS e CBS: como testar uma operação antes de emitir a nota"
 resumo: A Receita mantém um simulador online gratuito de IBS e CBS, o mesmo motor usado pelos emissores de nota. Veja o que ele pede, o que devolve e como usar o resultado para conferir preço e enquadramento.
+titulo_seo: "Simulador de IBS e CBS da Receita: como usar"
 data: 2026-12-10
 categoria: Reforma Tributária
 tags: [Calculadora de Tributos, simulador, IBS, CBS, cClassTrib, nota fiscal, Reforma Tributária]

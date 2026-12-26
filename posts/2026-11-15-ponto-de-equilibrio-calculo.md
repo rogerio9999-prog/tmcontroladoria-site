@@ -1,6 +1,7 @@
 ---
 titulo: "Ponto de equilíbrio: quanto a sua empresa precisa vender por mês para não ter prejuízo"
 resumo: O ponto de equilíbrio mostra o faturamento mínimo que paga todos os custos. Veja a fórmula, um exemplo ilustrativo passo a passo e como usar o número para decidir preço, contratação e metas.
+titulo_seo: "Ponto de equilíbrio: quanto a empresa precisa vender"
 data: 2026-11-15
 categoria: Gestão e Controladoria
 tags: [ponto de equilíbrio, margem de contribuição, custos fixos, gestão financeira, metas de venda]

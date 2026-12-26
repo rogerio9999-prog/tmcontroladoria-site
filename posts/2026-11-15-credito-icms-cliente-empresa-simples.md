@@ -1,6 +1,7 @@
 ---
 titulo: "Meu cliente pede crédito de ICMS na nota. Empresa do Simples pode dar?"
 resumo: A empresa do Simples pode transferir crédito de ICMS ao cliente que revende ou industrializa, mas só no percentual que ela realmente pagou no DAS. Veja como calcular e o que escrever na nota.
+titulo_seo: "Empresa do Simples pode dar crédito de ICMS?"
 data: 2026-11-15
 categoria: Simples Nacional
 tags: [Simples Nacional, ICMS, crédito de ICMS, nota fiscal, CSOSN]

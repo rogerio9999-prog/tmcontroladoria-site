@@ -1,6 +1,8 @@
 ---
 titulo: "Prazos do primeiro trimestre de 2027: onde feriado e fim de semana mudam o DAS e a folha"
 resumo: Dia 20 cai em sábado em fevereiro e março de 2027. Veja, mês a mês, o que o DAS prorroga, o que a folha antecipa e onde o Carnaval e a Sexta-feira Santa pedem confirmação.
+titulo_seo: "DAS e folha no 1º trimestre de 2027: datas ajustadas"
+descricao: "O dia 20 cai em sábado em fevereiro e março de 2027. Veja, mês a mês, o que o DAS prorroga e o que a folha antecipa."
 data: 2026-12-24
 categoria: Prazos e Agenda
 tags: [prazos, 2027, DAS, FGTS, DCTFWeb, EFD-Reinf, feriados, calendário]

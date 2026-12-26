@@ -1,6 +1,8 @@
 ---
 titulo: "Pró-labore: guia completo para o sócio que trabalha na empresa"
 resumo: O que é pró-labore, quem é obrigado a ter, quanto se paga de INSS e Imposto de Renda em 2026, a diferença para a distribuição de lucros e como definir um valor que se sustente.
+titulo_seo: "Pró-labore: quanto pagar, INSS e imposto de renda"
+descricao: "Quem é obrigado a ter pró-labore, quanto se paga de INSS e Imposto de Renda em 2026 e a diferença para a distribuição de lucros."
 data: 2026-11-15
 categoria: Gestão e Controladoria
 tags: [pró-labore, INSS, imposto de renda, distribuição de lucros, sócios]

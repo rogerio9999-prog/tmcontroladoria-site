@@ -1,6 +1,7 @@
 ---
 titulo: "Prazos de 18 de dezembro a 15 de janeiro: pagamentos da semana, domingo do Simples e eSocial da nova jornada"
 resumo: Sexta, 18/12, concentra 13º, INSS e FGTS. O DAS passa para segunda, 21. O prazo do Simples cai no domingo, 20. E o eSocial da nova jornada vence em 15/01/2027. Veja cada data com o dia da semana.
+titulo_seo: "Prazos de 18/12 a 15/1: Simples, eSocial e jornada"
 data: 2026-12-17
 categoria: Prazos e Agenda
 tags: [prazos, dezembro 2026, janeiro 2027, DAS, FGTS, 13º salário, eSocial, jornada de 42 horas, Simples Nacional]

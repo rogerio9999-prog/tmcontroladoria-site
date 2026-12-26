@@ -1,6 +1,7 @@
 ---
 titulo: "Prazos de 7 a 21 de dezembro de 2026: cada vencimento com o dia da semana conferido"
 resumo: Aviso de férias coletivas na quarta, 9; folha e EFD-Reinf na terça, 15; 13º na sexta, 18; DAS na segunda, 21. Veja a tabela com as datas ajustadas e o que organizar antes de cada uma.
+titulo_seo: "Prazos de 7 a 21/12 com o dia da semana"
 data: 2026-11-28
 categoria: Prazos e Agenda
 tags: [prazos, dezembro 2026, 13º salário, DAS, DAS-MEI, férias coletivas, EFD-Reinf]

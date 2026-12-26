@@ -1,6 +1,7 @@
 ---
 titulo: "Caixa de dezembro: como reservar o dinheiro de salário, 13º e DAS entre 4 e 21 de dezembro"
 resumo: Salário de novembro, segunda parcela do 13º e DAS caem em três semanas. Veja as datas com o dia da semana conferido e um exemplo numérico de quanto reservar, com a data segura de cada pagamento.
+titulo_seo: "Caixa de dezembro: como reservar salário, 13º e DAS"
 data: 2026-12-02
 categoria: Prazos e Agenda
 tags: [prazos, dezembro 2026, 13º salário, DAS, salário, fluxo de caixa]

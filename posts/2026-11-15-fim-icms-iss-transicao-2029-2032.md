@@ -1,6 +1,7 @@
 ---
 titulo: "Fim do ICMS e do ISS: como funciona a transição de 2029 a 2032"
 resumo: Entre 2029 e 2032, ICMS e ISS serão cobrados com alíquotas reduzidas a 90%, 80%, 70% e 60%, enquanto o IBS cresce. Veja o que isso significa na apuração, nos benefícios fiscais e no planejamento da empresa.
+titulo_seo: "Fim do ICMS e do ISS: a transição de 2029 a 2032"
 data: 2026-11-15
 categoria: Reforma Tributária
 tags: [ICMS, ISS, IBS, transição, 2029, 2033]

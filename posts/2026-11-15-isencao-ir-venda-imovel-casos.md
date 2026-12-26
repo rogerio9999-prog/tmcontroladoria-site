@@ -1,6 +1,7 @@
 ---
 titulo: "Isenção de IR na venda de imóvel: os casos em que você não paga ganho de capital"
 resumo: Único imóvel até R$ 440 mil, recompra em 180 dias, imóveis antigos e permuta. Veja as condições de cada isenção, os detalhes que fazem a Receita negar o benefício e um exemplo de isenção parcial.
+titulo_seo: "Isenção de IR na venda de imóvel: quando se aplica"
 data: 2026-11-15
 categoria: Pessoa Física
 tags: [ganho de capital, isenção, venda de imóvel, 180 dias, IRPF]

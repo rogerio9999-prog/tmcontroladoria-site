@@ -1,6 +1,7 @@
 ---
 titulo: "Parcelamento do Simples Nacional: como dividir os DAS atrasados em até 60 vezes sem perder o regime"
 resumo: Débitos do Simples podem ser parcelados em até 60 meses, com parcela mínima e correção pela Selic. Veja quem pode pedir, como calcular o número de parcelas e o que faz o parcelamento cair.
+titulo_seo: "Parcelamento do Simples Nacional em até 60 vezes"
 data: 2026-11-15
 categoria: Simples Nacional
 tags: [Simples Nacional, parcelamento, DAS atrasado, débitos, Selic]

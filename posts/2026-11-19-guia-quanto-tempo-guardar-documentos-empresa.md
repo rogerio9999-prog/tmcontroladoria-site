@@ -1,6 +1,8 @@
 ---
 titulo: "Quanto tempo guardar documentos da empresa: guia completo por tipo de documento"
 resumo: Nota fiscal, livros contábeis, folha, contratos e guias: por quanto tempo guardar cada documento, o que a lei diz sobre decadência e prescrição, e como organizar o arquivo sem virar um depósito.
+titulo_seo: "Quanto tempo guardar os documentos da empresa"
+descricao: "Nota fiscal, livros contábeis, folha, contratos e guias: por quanto tempo guardar cada documento e como organizar o arquivo."
 data: 2026-11-19
 categoria: Gestão e Controladoria
 tags: [guarda de documentos, prazo, notas fiscais, folha de pagamento, contabilidade, fiscalização]

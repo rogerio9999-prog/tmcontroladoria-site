@@ -1,6 +1,7 @@
 ---
 titulo: "Contrato social: o que ele deve dizer, quando alterar e o que acontece quando ninguém lê"
 resumo: O contrato social é o documento que decide quem manda, quem lucra e como alguém sai da empresa. Veja as cláusulas que mais geram briga, quando alterar e como registrar a mudança em Minas Gerais.
+titulo_seo: "Contrato social: cláusulas e quando alterar"
 data: 2026-11-22
 categoria: Gestão e Controladoria
 tags: [contrato social, sociedade limitada, alteração contratual, sócios, Junta Comercial, JUCEMG, governança]

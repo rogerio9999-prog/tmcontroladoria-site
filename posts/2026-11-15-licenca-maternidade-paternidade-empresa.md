@@ -1,6 +1,7 @@
 ---
 titulo: "Licença-maternidade e licença-paternidade: o que a empresa paga e o que muda em 2027"
 resumo: Licença-maternidade de 120 dias, prorrogação por internação, estabilidade e Empresa Cidadã. E a novidade: com a Lei nº 15.371/2026, a licença-paternidade passa a 10 dias em 2027, com salário-paternidade.
+titulo_seo: "Licença-maternidade e paternidade: o que a empresa paga"
 data: 2026-11-15
 categoria: Trabalhista e Folha
 tags: [licença-maternidade, licença-paternidade, salário-maternidade, salário-paternidade, Empresa Cidadã]

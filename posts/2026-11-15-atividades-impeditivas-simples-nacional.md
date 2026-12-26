@@ -1,6 +1,7 @@
 ---
 titulo: "Atividades impeditivas do Simples Nacional: quem não pode optar e as armadilhas do quadro societário"
 resumo: Não é só o faturamento que tira uma empresa do Simples. Algumas atividades, certos sócios e até a participação em outra empresa impedem a opção. Veja a lista e um exemplo de soma de receitas.
+titulo_seo: "Atividades impeditivas do Simples: quem não pode optar"
 data: 2026-11-15
 categoria: Simples Nacional
 tags: [Simples Nacional, vedações, CNAE, quadro societário, opção]

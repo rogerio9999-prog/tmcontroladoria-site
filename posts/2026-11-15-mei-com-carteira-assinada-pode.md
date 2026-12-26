@@ -1,6 +1,8 @@
 ---
 titulo: "Tenho carteira assinada: posso ser MEI ao mesmo tempo? O que muda no INSS, no Imposto de Renda e no seguro-desemprego"
 resumo: Quem trabalha com carteira assinada pode abrir um MEI, mas precisa entender os efeitos no INSS, na declaração de Imposto de Renda e num eventual pedido de seguro-desemprego. Veja as regras e um exemplo de cálculo.
+titulo_seo: "Quem tem carteira assinada pode ser MEI?"
+descricao: "Quem tem carteira assinada pode abrir um MEI, mas precisa entender os efeitos no INSS, no Imposto de Renda e no seguro-desemprego."
 data: 2026-11-15
 categoria: MEI
 tags: [MEI, CLT, carteira assinada, Imposto de Renda, seguro-desemprego]

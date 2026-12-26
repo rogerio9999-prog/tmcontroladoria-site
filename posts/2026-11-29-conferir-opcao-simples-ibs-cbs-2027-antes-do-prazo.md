@@ -1,6 +1,7 @@
 ---
 titulo: "Como conferir se a sua opção do Simples e do IBS/CBS para 2027 ficou como você queria"
 resumo: Antes de a janela de cancelamento fechar, vale confirmar no portal o que está registrado para 2027. Veja o passo a passo da conferência, os sinais de que algo ficou diferente do combinado e o que perguntar ao contador.
+titulo_seo: "Opção do Simples e do IBS/CBS 2027: como conferir"
 data: 2026-11-29
 categoria: Simples Nacional
 tags: [Simples Nacional, 2027, IBS, CBS, regime regular, opção, conferência]

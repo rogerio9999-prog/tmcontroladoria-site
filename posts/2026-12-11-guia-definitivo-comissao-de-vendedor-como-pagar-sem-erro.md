@@ -1,6 +1,8 @@
 ---
 titulo: "Guia definitivo: comissão de vendedor, como combinar, calcular e pagar sem criar problema trabalhista"
 resumo: Comissão mal combinada vira dívida na rescisão. Veja como a Lei 3.207/1957 trata o vendedor empregado, quando a comissão é devida, o prazo de pagamento, o que acontece se o cliente não paga e como montar uma regra por escrito.
+titulo_seo: "Comissão de vendedor: como combinar, calcular e pagar"
+descricao: "Comissão mal combinada vira dívida na rescisão. Veja quando ela é devida, o prazo de pagamento e como montar uma regra por escrito."
 data: 2026-12-11
 categoria: Trabalhista e Folha
 tags: [comissão, vendedor, folha de pagamento, remuneração variável, Lei 3.207, rescisão, CLT]

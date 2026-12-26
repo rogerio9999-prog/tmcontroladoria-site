@@ -1,6 +1,7 @@
 ---
 titulo: "Fator R: como sair do Anexo V e pagar até 7 pontos a menos no Simples Nacional"
 resumo: Prestadores de serviço com folha igual ou maior que 28% do faturamento são tributados pelo Anexo III, não pelo V. Veja o cálculo com números reais e quando aumentar o pró-labore compensa.
+titulo_seo: "Fator R: como sair do Anexo V do Simples Nacional"
 data: 2026-11-15
 categoria: Simples Nacional
 tags: [Simples Nacional, fator R, pró-labore, Anexo III, Anexo V]

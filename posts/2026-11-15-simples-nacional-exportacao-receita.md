@@ -1,6 +1,8 @@
 ---
 titulo: "Exportação no Simples Nacional: limite extra, menos tributos no DAS e como declarar"
 resumo: Quem vende mercadorias ou presta serviços para o exterior tem um limite adicional de receita e não paga PIS, Cofins, ICMS, ISS e IPI no DAS sobre essa receita. Veja as regras e um exemplo com números.
+titulo_seo: "Exportação no Simples Nacional: limite e tributos"
+descricao: "Quem exporta tem limite adicional de receita e não paga PIS, Cofins, ICMS, ISS e IPI no DAS sobre essa parte. Veja as regras e um exemplo."
 data: 2026-11-15
 categoria: Simples Nacional
 tags: [Simples Nacional, exportação, exportação de serviços, PGDAS-D, limite de receita]

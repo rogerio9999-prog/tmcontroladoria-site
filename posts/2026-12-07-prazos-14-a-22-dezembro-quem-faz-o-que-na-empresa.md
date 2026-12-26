@@ -1,6 +1,8 @@
 ---
 titulo: "Prazos de 14 a 22 de dezembro de 2026: quem na empresa faz o que, dia a dia"
 resumo: Hoje é segunda, 7/12. A semana decisiva do mês começa em 14/12. Veja a ordem dos dias, com o domingo dia 20 já ajustado, e o que cabe ao dono, ao RH e ao financeiro em cada data.
+titulo_seo: "Prazos de 14 a 22/12: quem faz o quê na empresa"
+descricao: "A semana decisiva do mês começa em 14/12. Veja a ordem dos dias e o que cabe ao dono, ao RH e ao financeiro em cada data."
 data: 2026-12-07
 categoria: Prazos e Agenda
 tags: [prazos, dezembro 2026, 13º salário, DAS, eSocial, EFD-Reinf, agenda]

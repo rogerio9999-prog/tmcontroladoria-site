@@ -1,6 +1,7 @@
 ---
 titulo: "O cliente pediu desconto para não receber nota fiscal: posso aceitar?"
 resumo: Vender "sem nota" parece vantagem para os dois lados, mas o risco costuma custar mais do que o desconto. Veja a conta com números fictícios, o que muda para o comprador e como negociar preço sem abrir mão da nota.
+titulo_seo: "Cliente pediu desconto sem nota: posso aceitar?"
 data: 2026-11-28
 categoria: Gestão e Controladoria
 tags: [nota fiscal, desconto, sonegação, Simples Nacional, MEI, vendas, risco]

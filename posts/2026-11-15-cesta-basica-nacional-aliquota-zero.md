@@ -1,6 +1,7 @@
 ---
 titulo: "Cesta Básica Nacional: quais alimentos terão IBS e CBS zerados"
 resumo: A Reforma Tributária zerou IBS e CBS para uma lista fechada de alimentos, como arroz, feijão, leite, carnes e pão francês. Veja o que está na lista, o que ficou de fora e o cuidado que mercados e atacadistas precisam ter.
+titulo_seo: "Cesta Básica Nacional: alimentos com IBS e CBS zero"
 data: 2026-11-15
 categoria: Reforma Tributária
 tags: [cesta básica, alíquota zero, alimentos, supermercado, IBS, CBS]

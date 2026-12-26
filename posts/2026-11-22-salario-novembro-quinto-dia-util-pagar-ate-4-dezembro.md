@@ -1,6 +1,7 @@
 ---
 titulo: "Salário de novembro: pague até sexta, 4 de dezembro, e não dependa do quinto dia útil"
 resumo: O salário de novembro tem prazo até o quinto dia útil de dezembro, e o calendário de 2026 gera dúvida sobre o sábado. Veja as datas, a conta e a regra prática para não atrasar.
+titulo_seo: "Salário de novembro: por que pagar até 4/12"
 data: 2026-11-22
 categoria: Prazos e Agenda
 tags: [salário, quinto dia útil, folha de pagamento, dezembro 2026, prazos, CLT]

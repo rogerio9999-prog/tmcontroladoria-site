@@ -1,6 +1,8 @@
 ---
 titulo: "Contratei um autônomo para o fim de ano. Preciso reter INSS e emitir RPA?"
 resumo: Pagar um autônomo pessoa física exige recibo (RPA) e, em regra, retenção de 11% de INSS pela empresa, além de contribuição da própria empresa em alguns casos. Veja o raciocínio com exemplo e o que confirmar antes de pagar.
+titulo_seo: "Contratei um autônomo: preciso reter INSS e fazer RPA?"
+descricao: "Pagar um autônomo pessoa física exige recibo (RPA) e, em regra, retenção de 11% de INSS pela empresa. Veja o raciocínio com exemplo."
 data: 2026-12-23
 categoria: Trabalhista e Folha
 tags: [autônomo, RPA, INSS, contribuinte individual, eSocial, prestador pessoa física]

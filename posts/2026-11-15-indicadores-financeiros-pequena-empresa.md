@@ -1,6 +1,7 @@
 ---
 titulo: "Indicadores financeiros da pequena empresa: os 7 números que o dono deveria olhar todo mês"
 resumo: Margem, liquidez, endividamento e prazos cabem numa folha e mostram a saúde da empresa antes que o problema apareça no caixa. Veja como calcular cada um, com exemplo ilustrativo.
+titulo_seo: "7 indicadores financeiros para olhar todo mês"
 data: 2026-11-15
 categoria: Gestão e Controladoria
 tags: [indicadores financeiros, liquidez, margem, endividamento, gestão, balanço]

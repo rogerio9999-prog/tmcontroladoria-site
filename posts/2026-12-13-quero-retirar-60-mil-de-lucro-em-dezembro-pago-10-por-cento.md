@@ -1,6 +1,7 @@
 ---
 titulo: "Quero retirar R$ 60 mil de lucro da empresa em dezembro. Vou pagar 10% de imposto?"
 resumo: Pela Lei 15.270/2025, a empresa retém 10% quando paga mais de R$ 50 mil de lucros no mês à mesma pessoa física. Veja a conta do exemplo, por que dividir o valor no mesmo mês não muda nada e o que perguntar ao contador.
+titulo_seo: "Retirar R$ 60 mil de lucro: pago 10% de imposto?"
 data: 2026-12-13
 categoria: Pessoa Física
 tags: [dividendos, distribuição de lucros, retenção na fonte, IRPF, sócio, Lei 15.270]

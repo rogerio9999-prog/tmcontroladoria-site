@@ -1,6 +1,8 @@
 ---
 titulo: "Guia definitivo: recebi uma notificação fiscal. O que fazer, passo a passo"
 resumo: Intimação, aviso de cobrança ou auto de infração: veja como confirmar se a notificação é verdadeira, ler o que ela cobra, juntar documentos e escolher entre pagar, corrigir ou se defender, sem pânico.
+titulo_seo: "Recebi uma notificação fiscal: o que fazer?"
+descricao: "Veja como confirmar se a notificação é verdadeira, ler o que ela cobra, juntar documentos e escolher entre pagar, corrigir ou se defender."
 data: 2026-12-02
 categoria: Gestão e Controladoria
 tags: [notificação fiscal, Receita Federal, malha fiscal, defesa, Simples Nacional, regularização]

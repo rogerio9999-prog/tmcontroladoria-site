@@ -1,6 +1,7 @@
 ---
 titulo: "Margem de contribuição: o cálculo que mostra quais produtos realmente sustentam a sua empresa"
 resumo: O produto que mais vende nem sempre é o que mais contribui para pagar as contas. Veja como calcular a margem de contribuição de cada item, com exemplo ilustrativo, e o que fazer com o resultado.
+titulo_seo: "Margem de contribuição: como calcular, com exemplo"
 data: 2026-11-15
 categoria: Gestão e Controladoria
 tags: [margem de contribuição, custos, mix de produtos, precificação, gestão]

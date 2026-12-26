@@ -1,6 +1,7 @@
 ---
 titulo: "Anexo IV do Simples: por que a construtora paga o INSS patronal fora do DAS"
 resumo: Construção civil, vigilância, limpeza e advocacia ficam no Anexo IV, com alíquota inicial baixa e a contribuição patronal sobre a folha recolhida à parte. Veja a conta completa.
+titulo_seo: "Anexo IV: por que a construtora paga INSS à parte"
 data: 2026-11-15
 categoria: Simples Nacional
 tags: [Simples Nacional, Anexo IV, construção civil, CPP, INSS patronal]

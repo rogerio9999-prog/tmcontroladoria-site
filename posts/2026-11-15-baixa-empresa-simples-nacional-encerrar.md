@@ -1,6 +1,7 @@
 ---
 titulo: "Como encerrar uma empresa do Simples Nacional: passo a passo da baixa e o que fica para os sócios"
 resumo: A ME ou EPP pode dar baixa mesmo com débitos, mas os sócios passam a responder por eles. Veja a ordem certa dos passos, as declarações de encerramento, os prazos da Defis de extinção e um exemplo.
+titulo_seo: "Encerrar empresa do Simples Nacional: passo a passo"
 data: 2026-11-15
 categoria: Simples Nacional
 tags: [Simples Nacional, baixa de empresa, encerramento, Defis, Redesim]

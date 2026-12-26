@@ -1,6 +1,7 @@
 ---
 titulo: "Reforma Tributária: como conversar com o cliente sobre preço em janeiro, com roteiro pronto"
 resumo: Se o seu preço pode mudar em 2027, o cliente precisa ouvir isso de você antes de ver na nota. Um roteiro de conversa, com exemplo numérico hipotético e o que não prometer.
+titulo_seo: "Reforma e preço: como conversar com o cliente"
 data: 2026-12-06
 categoria: Reforma Tributária
 tags: [reforma tributária, preço, cliente, CBS, IBS, 2027, comunicação]

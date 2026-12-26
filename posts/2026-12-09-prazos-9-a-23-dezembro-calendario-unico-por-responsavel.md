@@ -1,6 +1,8 @@
 ---
 titulo: "Prazos de 9 a 23 de dezembro de 2026 em um quadro só: data, dia da semana e quem cuida de cada um"
 resumo: Hoje é quarta, 9/12. Um quadro único com as datas até 23/12, o dia da semana conferido, o domingo 20 já ajustado e o responsável sugerido por cada tarefa, para imprimir e colar na parede.
+titulo_seo: "Prazos de 9 a 23/12: quem cuida de cada um"
+descricao: "Um quadro único com as datas até 23/12, o dia da semana conferido e o responsável sugerido por cada tarefa, para imprimir e colar na parede."
 data: 2026-12-09
 categoria: Prazos e Agenda
 tags: [prazos, dezembro 2026, agenda, 13º salário, DAS, eSocial, férias coletivas]

@@ -1,6 +1,7 @@
 ---
 titulo: "Cronograma da Reforma Tributária: o que muda em cada ano, de 2026 a 2033"
 resumo: A troca de PIS, Cofins, IPI, ICMS e ISS por CBS, IBS e Imposto Seletivo acontece em etapas. Veja o calendário ano a ano e o que sua empresa precisa ter pronto em cada fase.
+titulo_seo: "Cronograma da reforma tributária: 2026 a 2033"
 data: 2026-11-15
 categoria: Reforma Tributária
 tags: [Reforma Tributária, cronograma, CBS, IBS, transição, 2027]

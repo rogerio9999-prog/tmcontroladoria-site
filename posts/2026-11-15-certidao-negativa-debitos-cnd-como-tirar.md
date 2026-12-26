@@ -1,6 +1,7 @@
 ---
 titulo: "Certidão negativa de débitos (CND): quais a empresa precisa, onde tirar e o que fazer se sair positiva"
 resumo: Licitação, financiamento ou contrato grande pedem certidões federal, estadual, municipal, trabalhista e do FGTS. Veja onde emitir cada uma, a validade e como resolver quando a certidão não sai.
+titulo_seo: "Certidão negativa de débitos (CND): como tirar"
 data: 2026-11-15
 categoria: Gestão e Controladoria
 tags: [CND, certidão negativa, regularidade fiscal, licitação, FGTS, CNDT]

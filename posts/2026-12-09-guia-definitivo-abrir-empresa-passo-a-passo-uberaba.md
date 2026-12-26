@@ -1,6 +1,8 @@
 ---
 titulo: "Guia definitivo: como abrir uma empresa, do zero ao CNPJ ativo, em ordem"
 resumo: O passo a passo para abrir empresa no Brasil, com o que decidir antes, os documentos, a ordem dos registros e os erros que mais atrasam. Escrito para quem está em Uberaba e no Triângulo Mineiro, mas válido em geral.
+titulo_seo: "Abrir empresa do zero ao CNPJ ativo: a ordem certa"
+servico: abertura-de-empresa
 data: 2026-12-09
 categoria: Gestão e Controladoria
 tags: [abrir empresa, CNPJ, Junta Comercial, alvará, MEI, Simples Nacional, guia]

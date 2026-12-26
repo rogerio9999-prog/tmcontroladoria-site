@@ -1,6 +1,7 @@
 ---
 titulo: "Perdi o prazo do carnê-leão: como pago em atraso e quanto custa a multa?"
 resumo: Carnê-leão pago depois do vencimento leva multa de 0,33% por dia, limitada a 20%, mais juros. Veja como a conta funciona com um exemplo de R$ 450 e o que fazer para regularizar sem esperar a declaração anual.
+titulo_seo: "Carnê-leão em atraso: como pagar, multa e juros"
 data: 2026-12-21
 categoria: Pessoa Física
 tags: [carnê-leão, atraso, multa de mora, juros Selic, Darf, imposto de renda, aluguel]

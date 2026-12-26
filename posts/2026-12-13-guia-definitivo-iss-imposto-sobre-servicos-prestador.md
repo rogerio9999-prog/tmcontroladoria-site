@@ -1,6 +1,8 @@
 ---
 titulo: "Guia definitivo do ISS: quem paga, quanto é, onde é devido e como fica no Simples e na Reforma Tributária"
 resumo: O ISS é o imposto municipal do prestador de serviços. Veja o fato gerador, a base de cálculo, o piso de 2% e o teto de 5%, o município que recebe o imposto, a retenção pelo tomador e o que muda com a Reforma.
+titulo_seo: "ISS: quem paga, quanto é e para qual cidade vai"
+descricao: "O ISS é o imposto municipal do prestador de serviços. Veja a base de cálculo, o piso de 2%, o teto de 5%, a retenção e qual cidade recebe."
 data: 2026-12-13
 categoria: Gestão e Controladoria
 tags: [ISS, imposto sobre serviços, nota fiscal de serviço, retenção, Simples Nacional, reforma tributária, Uberaba]

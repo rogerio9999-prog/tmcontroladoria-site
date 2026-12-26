@@ -1,6 +1,7 @@
 ---
 titulo: "DAS do MEI atrasado: o que acontece se você não pagar e como parcelar a dívida"
 resumo: DAS-MEI em atraso gera multa e juros, pode virar dívida ativa no CPF, tira a proteção do INSS e leva à exclusão do Simei. Veja as contas, como parcelar com parcela mínima de R$ 50 e por onde começar.
+titulo_seo: "DAS do MEI atrasado: consequências e parcelamento"
 data: 2026-11-15
 categoria: MEI
 tags: [MEI, DAS atrasado, parcelamento, dívida ativa, exclusão do Simei]

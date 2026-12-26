@@ -1,6 +1,7 @@
 ---
 titulo: "Receita unifica as regras para pedir regime especial e benefício fiscal: o que a IN RFB 2.352 muda para a sua empresa"
 resumo: A Instrução Normativa RFB 2.352/2026 cria um roteiro único para habilitação em regimes especiais, benefícios fiscais e créditos financeiros. Veja o que a Receita informou, o que ainda não está claro e como se preparar.
+titulo_seo: "IN RFB 2.352: como pedir regime especial e benefício"
 data: 2026-12-20
 categoria: Gestão e Controladoria
 tags: [Receita Federal, IN RFB 2.352, regime especial, benefício fiscal, habilitação, e-CAC]

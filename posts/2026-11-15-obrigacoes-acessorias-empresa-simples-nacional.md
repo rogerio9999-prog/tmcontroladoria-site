@@ -1,6 +1,8 @@
 ---
 titulo: "Obrigações acessórias da empresa do Simples Nacional: a lista completa, mês a mês e no ano"
 resumo: Estar no Simples não dispensa declarações. Veja o que a ME e a EPP entregam todo mês e todo ano, os livros obrigatórios, o que muda quando há funcionário e quanto custa atrasar o PGDAS-D.
+titulo_seo: "Obrigações acessórias do Simples: lista completa"
+descricao: "Estar no Simples não dispensa declarações. Veja o que a ME e a EPP entregam todo mês e todo ano e quanto custa atrasar o PGDAS-D."
 data: 2026-11-15
 categoria: Simples Nacional
 tags: [Simples Nacional, obrigações acessórias, PGDAS-D, DEFIS, DeSTDA, livro caixa]

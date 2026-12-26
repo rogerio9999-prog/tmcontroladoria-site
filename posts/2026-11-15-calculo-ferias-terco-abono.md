@@ -1,6 +1,7 @@
 ---
 titulo: "Cálculo de férias: terço constitucional, abono pecuniário e prazos de pagamento"
 resumo: Como calcular as férias do empregado, quando vender 10 dias vale a pena, como dividir em até três períodos e qual o prazo para pagar. Com exemplo de salário de R$ 3.000.
+titulo_seo: "Cálculo de férias: terço, abono e prazo de pagamento"
 data: 2026-11-15
 categoria: Trabalhista e Folha
 tags: [férias, abono pecuniário, terço constitucional, CLT, folha de pagamento]

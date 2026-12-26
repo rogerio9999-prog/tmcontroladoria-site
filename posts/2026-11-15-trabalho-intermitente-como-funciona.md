@@ -1,6 +1,7 @@
 ---
 titulo: "Trabalho intermitente: como funciona, como convocar e como pagar"
 resumo: O contrato intermitente permite chamar o empregado só quando há demanda, com registro em carteira. Veja as regras de convocação, o que é pago a cada período e um exemplo de cálculo.
+titulo_seo: "Trabalho intermitente: como convocar e pagar"
 data: 2026-11-15
 categoria: Trabalhista e Folha
 tags: [trabalho intermitente, contrato intermitente, CLT, eSocial, folha de pagamento]

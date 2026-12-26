@@ -1,6 +1,7 @@
 ---
 titulo: "Segunda, 30 de novembro: vence o carnê-leão e o imposto sobre ganho de capital de outubro"
 resumo: Quem recebeu de pessoa física, aluguel ou do exterior em outubro, ou vendeu bem com lucro, tem recolhimento até segunda, 30/11. Veja quem paga, como emitir a guia e o que acontece se atrasar.
+titulo_seo: "Carnê-leão e ganho de capital vencem em 30/11"
 data: 2026-11-26
 categoria: Prazos e Agenda
 tags: [carnê-leão, ganho de capital, DARF, imposto de renda, prazos, novembro]

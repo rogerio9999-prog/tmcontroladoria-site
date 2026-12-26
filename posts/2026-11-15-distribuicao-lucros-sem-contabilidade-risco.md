@@ -1,6 +1,7 @@
 ---
 titulo: "Distribuir lucros sem contabilidade: até quanto é isento e qual é o risco de passar do limite"
 resumo: Sem escrituração contábil, a isenção dos lucros fica limitada a uma presunção calculada sobre a receita. Veja a regra no Simples e no Presumido, um exemplo ilustrativo e o que muda com a retenção de 2026.
+titulo_seo: "Distribuir lucros sem contabilidade: limite e risco"
 data: 2026-11-15
 categoria: Gestão e Controladoria
 tags: [distribuição de lucros, dividendos, escrituração contábil, Simples Nacional, Lucro Presumido]

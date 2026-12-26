@@ -1,6 +1,7 @@
 ---
 titulo: "DCTFWeb: o que é, quem entrega, qual o prazo e como ela vira o DARF do INSS"
 resumo: A DCTFWeb é a declaração que confessa o INSS da folha e, desde 2025, também outros tributos federais. Entrega até o último dia útil do mês seguinte, pagamento até o dia 20. Veja como funciona.
+titulo_seo: "DCTFWeb: o que é, quem entrega e qual o prazo"
 data: 2026-11-15
 categoria: Trabalhista e Folha
 tags: [DCTFWeb, INSS, eSocial, EFD-Reinf, MIT]

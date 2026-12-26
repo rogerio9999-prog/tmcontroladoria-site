@@ -1,6 +1,8 @@
 ---
 titulo: "DAS vence segunda, 23/11: o que fazer neste fim de semana para não atrasar"
 resumo: O feriado de 20/11 empurrou o DAS para segunda-feira. Um checklist de sábado e domingo para gerar a guia, conferir o valor e deixar o pagamento agendado, mais o que vem logo depois, em 30/11.
+titulo_seo: "DAS de 23/11: o que fazer no fim de semana"
+descricao: "O feriado de 20/11 empurrou o DAS para segunda-feira. Um checklist para gerar a guia, conferir o valor e deixar o pagamento agendado."
 data: 2026-11-21
 categoria: Prazos e Agenda
 tags: [DAS, DAS-MEI, prazos, 23 de novembro, 30 de novembro, DCTFWeb, carnê-leão]

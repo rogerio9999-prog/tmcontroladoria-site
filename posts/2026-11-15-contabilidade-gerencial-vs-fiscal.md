@@ -1,6 +1,7 @@
 ---
 titulo: "Contabilidade gerencial e contabilidade fiscal: qual a diferença e por que a sua empresa precisa das duas"
 resumo: A contabilidade fiscal cumpre obrigações e calcula impostos. A gerencial organiza os mesmos dados para decidir preço, corte e investimento. Veja a diferença com um exemplo ilustrativo.
+titulo_seo: "Contabilidade gerencial e fiscal: qual a diferença"
 data: 2026-11-15
 categoria: Gestão e Controladoria
 tags: [contabilidade gerencial, controladoria, contabilidade fiscal, gestão, DRE por unidade]

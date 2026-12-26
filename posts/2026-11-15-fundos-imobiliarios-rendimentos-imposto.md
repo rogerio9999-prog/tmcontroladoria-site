@@ -1,6 +1,7 @@
 ---
 titulo: "Fundos imobiliários: quando os rendimentos são isentos e como pagar o imposto na venda"
 resumo: Os rendimentos mensais de FII são isentos para pessoa física se o fundo e o cotista cumprirem requisitos. A venda com lucro paga 20%, sem isenção. Veja as condições, um exemplo e como declarar.
+titulo_seo: "Fundos imobiliários: isenção e imposto na venda"
 data: 2026-11-15
 categoria: Pessoa Física
 tags: [fundos imobiliários, FII, isenção, ganho de capital, renda variável]

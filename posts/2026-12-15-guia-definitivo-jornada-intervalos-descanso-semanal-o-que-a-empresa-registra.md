@@ -1,6 +1,7 @@
 ---
 titulo: "Guia definitivo: jornada de trabalho, intervalos e descanso semanal, o que a lei exige e o que a empresa precisa registrar"
 resumo: Limite diário de 8 horas, intervalo de 15 minutos ou 1 hora, 11 horas entre jornadas e 24 horas de descanso por semana. Veja o que a CLT diz, quem fica fora do controle de ponto, um exemplo de custo de intervalo suprimido e o que registrar.
+titulo_seo: "Jornada, intervalos e descanso semanal: o que registrar"
 data: 2026-12-15
 categoria: Trabalhista e Folha
 tags: [jornada de trabalho, intervalo intrajornada, descanso semanal, controle de ponto, CLT, horas extras, folha de pagamento]

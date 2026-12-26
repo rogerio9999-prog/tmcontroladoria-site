@@ -1,6 +1,7 @@
 ---
 titulo: "Dia 30/12: quem vendeu bem, ação ou cripto em novembro paga o imposto nessa data, e não só o carnê-leão"
 resumo: A Agenda da Receita para quarta, 30/12, traz carnê-leão, ganho de capital, bolsa e cripto de novembro, além de DCTFWeb e DeCripto. Veja quem paga o quê, o que fazer entre hoje e a volta do recesso e quanto custa atrasar.
+titulo_seo: "DARF de 30/12: ganho de capital, ações e cripto"
 data: 2026-12-22
 categoria: Prazos e Agenda
 tags: [prazos, agenda tributária, ganho de capital, carnê-leão, bolsa, criptoativos, dezembro 2026, recesso]

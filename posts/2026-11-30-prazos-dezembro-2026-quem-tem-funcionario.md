@@ -1,6 +1,7 @@
 ---
 titulo: "Prazos de dezembro de 2026 para quem tem funcionário: salário, férias coletivas, eSocial e 13º"
 resumo: Quem tem empregado em dezembro lida com salário no quinto dia útil, aviso de férias coletivas, eventos do eSocial e a segunda parcela do 13º. Veja as datas na ordem, com os dias da semana conferidos.
+titulo_seo: "Prazos de dezembro para quem tem funcionário"
 data: 2026-11-30
 categoria: Prazos e Agenda
 tags: [prazos, dezembro 2026, folha de pagamento, 13º salário, eSocial, FGTS, férias coletivas]

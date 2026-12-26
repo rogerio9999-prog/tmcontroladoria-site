@@ -1,6 +1,7 @@
 ---
 titulo: "ITCMD em Minas Gerais: quanto custa herança e doação, isenções e o que pode mudar"
 resumo: Em Minas, o imposto sobre herança e doação (ITCD) é de 5%, com isenções em Ufemg e desconto para pagamento rápido. A Reforma Tributária obriga alíquotas progressivas. Veja as regras atuais e um exemplo.
+titulo_seo: "ITCMD em Minas Gerais: herança, doação e isenções"
 data: 2026-11-15
 categoria: Pessoa Física
 tags: [ITCMD, ITCD, herança, doação, Minas Gerais]

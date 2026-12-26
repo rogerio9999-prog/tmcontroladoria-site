@@ -1,6 +1,7 @@
 ---
 titulo: "Exclusão do Simples Nacional por dívida: como saber se a sua empresa foi notificada e o que ainda dá para fazer"
 resumo: Quem tem débitos recebe um Termo de Exclusão no DTE-SN e, desde a LC 216/2025, tem 90 dias para regularizar. Veja como consultar, como parcelar e o que fazer se o prazo já passou.
+titulo_seo: "Exclusão do Simples por dívida: como regularizar"
 data: 2026-11-15
 categoria: Simples Nacional
 tags: [Simples Nacional, exclusão, débitos, DTE-SN, parcelamento]

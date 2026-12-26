@@ -1,6 +1,7 @@
 ---
 titulo: "Reforma tributária para quem vende ao consumidor final no Simples: o que muda no balcão"
 resumo: Loja, restaurante e salão que vendem para pessoa física no Simples Nacional perguntam se o preço vai subir em 2027. Veja como pensar o assunto, com exemplo concreto, sem depender de alíquotas ainda em discussão.
+titulo_seo: "Reforma no varejo: o que muda na venda ao consumidor"
 data: 2026-11-22
 categoria: Reforma Tributária
 tags: [reforma tributária, varejo, consumidor final, Simples Nacional, CBS, IBS, precificação]

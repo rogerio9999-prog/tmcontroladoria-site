@@ -1,6 +1,7 @@
 ---
 titulo: "Férias coletivas no fim do ano: se começam em 24 de dezembro, o aviso precisa sair até 9 de dezembro"
 resumo: A empresa que vai parar no Natal precisa avisar com antecedência, pagar as férias antes e respeitar as regras de períodos. Veja o calendário de 2026, um exemplo de cálculo e o que fazer com quem não tem férias vencidas.
+titulo_seo: "Férias coletivas de fim de ano: prazo do aviso"
 data: 2026-11-24
 categoria: Prazos e Agenda
 tags: [férias coletivas, fim de ano, CLT, prazos, folha de pagamento, recesso, dezembro 2026]

@@ -1,6 +1,7 @@
 ---
 titulo: "Meu funcionário faltou sem avisar: posso descontar o dia e demitir por justa causa?"
 resumo: Falta injustificada permite descontar o dia e, em regra, o descanso semanal. Demitir por justa causa exige gradação, prova e, no abandono, ausência prolongada. Veja o raciocínio e um exemplo de desconto.
+titulo_seo: "Funcionário faltou sem avisar: posso descontar o dia?"
 data: 2026-12-01
 categoria: Trabalhista e Folha
 tags: [falta injustificada, desconto, justa causa, abandono de emprego, folha de pagamento, CLT]

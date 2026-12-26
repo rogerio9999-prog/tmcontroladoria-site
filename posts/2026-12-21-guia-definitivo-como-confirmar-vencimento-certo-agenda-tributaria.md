@@ -1,6 +1,7 @@
 ---
 titulo: "Guia definitivo: como confirmar o dia certo de um vencimento (Agenda Tributária, dia útil, antecipa ou prorroga)"
 resumo: Um tributo vence no dia 20, outro no último dia útil, e quando o dia cai em feriado ou domingo uns adiam e outros adiantam. Veja como ler a Agenda Tributária da Receita e montar um calendário que não falha.
+titulo_seo: "Agenda Tributária: como confirmar um vencimento"
 data: 2026-12-21
 categoria: Prazos e Agenda
 tags: [agenda tributária, vencimento, dia útil, antecipa, prorroga, DAS, DARF, calendário]

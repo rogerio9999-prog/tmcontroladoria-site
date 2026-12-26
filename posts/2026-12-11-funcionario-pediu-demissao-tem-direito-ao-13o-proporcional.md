@@ -1,6 +1,7 @@
 ---
 titulo: "Meu funcionário pediu demissão no meio do ano. Preciso pagar 13º proporcional?"
 resumo: Sim, o 13º proporcional é devido mesmo no pedido de demissão, na proporção de 1/12 por mês trabalhado, contando o mês com 15 dias ou mais. Veja a conta, com o abatimento da parcela já paga.
+titulo_seo: "Pediu demissão: tem direito ao 13º proporcional?"
 data: 2026-12-11
 categoria: Trabalhista e Folha
 tags: [13º salário, pedido de demissão, rescisão, folha de pagamento, verbas rescisórias, Lei 4.090]

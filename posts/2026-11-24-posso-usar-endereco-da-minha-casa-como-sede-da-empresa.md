@@ -1,6 +1,8 @@
 ---
 titulo: "Posso usar o endereço da minha casa como sede da empresa? O que olhar antes de abrir o CNPJ"
 resumo: Em geral dá para registrar a empresa no endereço residencial, mas a prefeitura define se aquela atividade é permitida no local. Veja o que conferir em Uberaba e quando vale usar outro endereço.
+titulo_seo: "Endereço de casa como sede da empresa: posso usar?"
+servico: abertura-de-empresa
 data: 2026-11-24
 categoria: Gestão e Controladoria
 tags: [endereço, CNPJ, abertura de empresa, home office, alvará, viabilidade, Uberaba]

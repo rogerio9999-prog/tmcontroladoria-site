@@ -1,6 +1,7 @@
 ---
 titulo: "MEI passou do limite de R$ 81 mil em 2026? O que fazer antes de 31 de dezembro"
 resumo: Ultrapassar o teto do MEI não é crime, mas o tamanho do excesso muda tudo. Até 20% acima, a saída é tranquila; acima disso, o desenquadramento volta para janeiro. Veja o passo a passo.
+titulo_seo: "MEI passou do limite de R$ 81 mil: o que fazer?"
 data: 2026-11-15
 categoria: MEI
 tags: [MEI, limite de faturamento, desenquadramento, Simples Nacional, DASN-SIMEI]

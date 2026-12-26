@@ -1,6 +1,8 @@
 ---
 titulo: "Guia definitivo: quanto custa de verdade um funcionário (13º, férias, FGTS e o que o salário não mostra)"
 resumo: O salário combinado é só parte do custo mensal. Veja as provisões de 13º, férias e FGTS, um exemplo com salário de R$ 3.000 e as diferenças entre o Simples e os outros regimes.
+titulo_seo: "Custo real de um funcionário: 13º, férias e FGTS"
+descricao: "O salário é só parte do custo mensal. Veja as provisões de 13º, férias e FGTS e um exemplo com salário de R$ 3.000."
 data: 2026-11-26
 categoria: Trabalhista e Folha
 tags: [custo do funcionário, folha de pagamento, 13º salário, férias, FGTS, encargos, guia completo]

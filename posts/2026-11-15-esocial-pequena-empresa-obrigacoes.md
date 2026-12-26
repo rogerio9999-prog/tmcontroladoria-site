@@ -1,6 +1,7 @@
 ---
 titulo: "eSocial para pequena empresa: o que informar, quando e o que acontece se atrasar"
 resumo: Admissão, folha, férias, afastamentos, saúde e segurança e desligamento. Veja os principais eventos do eSocial, os prazos de cada um e a rotina mínima para uma empresa com poucos empregados.
+titulo_seo: "eSocial para pequena empresa: o que informar"
 data: 2026-11-15
 categoria: Trabalhista e Folha
 tags: [eSocial, folha de pagamento, admissão, SST, obrigações acessórias]

@@ -1,6 +1,7 @@
 ---
 titulo: "O cliente não pagou a nota e eu já paguei o DAS em cima dela: dá para recuperar esse imposto?"
 resumo: No Simples Nacional, o DAS segue o faturamento, e a falta de pagamento do cliente não devolve o imposto automaticamente. Veja quando o valor pode ser corrigido (cancelamento ou devolução) e quando não.
+titulo_seo: "Cliente não pagou a nota: dá para recuperar o DAS?"
 data: 2026-11-26
 categoria: Simples Nacional
 tags: [DAS, inadimplência, Simples Nacional, PGDAS-D, nota fiscal, regime de competência]

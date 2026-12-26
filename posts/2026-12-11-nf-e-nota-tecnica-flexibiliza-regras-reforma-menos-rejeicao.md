@@ -1,6 +1,7 @@
 ---
 titulo: "NF-e ganha regras mais flexíveis na transição da reforma: o que a nova nota técnica muda para quem emite"
 resumo: A Receita publicou em 4 de dezembro a Nota Técnica 2025.002 da NF-e, que relaxa validações para evitar rejeições indevidas no começo do IBS e da CBS. Veja o que isso significa na prática para a sua empresa.
+titulo_seo: "NF-e na reforma: nota técnica flexibiliza as regras"
 data: 2026-12-11
 categoria: Reforma Tributária
 tags: [NF-e, nota técnica, IBS, CBS, rejeição de nota, Reforma Tributária, emissor de nota]

@@ -1,6 +1,8 @@
 ---
 titulo: "DASN-SIMEI: como fazer a declaração anual do MEI sem erro (e por que começar a organizar em dezembro)"
 resumo: Todo MEI entrega a DASN-SIMEI até 31 de maio, mesmo sem faturamento. Veja o que ela pede, como separar comércio e serviço, o que acontece se você passou do limite e o prazo de 2027.
+titulo_seo: "DASN-SIMEI: como fazer a declaração anual do MEI"
+descricao: "Todo MEI entrega a DASN-SIMEI até 31 de maio, mesmo sem faturamento. Veja o que ela pede e o que acontece se você passou do limite."
 data: 2026-11-15
 categoria: MEI
 tags: [MEI, DASN-SIMEI, declaração anual, faturamento, prazo]

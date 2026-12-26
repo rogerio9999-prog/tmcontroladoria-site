@@ -1,6 +1,7 @@
 ---
 titulo: "Como conferir o crédito de IBS e CBS nas notas de compra: a rotina mensal do financeiro em 2027"
 resumo: Em 2027 o crédito dependerá do que o fornecedor destacar na nota e recolher. Veja uma rotina simples para conferir cada compra, com um exemplo numérico fictício, e o que cobrar de quem vende para você.
+titulo_seo: "Crédito de IBS e CBS: como conferir nas compras"
 data: 2026-11-24
 categoria: Reforma Tributária
 tags: [IBS, CBS, crédito, notas de compra, contas a pagar, fornecedor, reforma tributária, financeiro]

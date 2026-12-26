@@ -1,6 +1,7 @@
 ---
 titulo: "Alíquota da CBS em 2027: o Senado decide até 15 de dezembro, e o seu preço de venda depende desse número"
 resumo: O TCU calculou 11,3% para a CBS de 2027 e o Senado tem até 15/12 para fixar o valor. Veja o que já se sabe, o que ainda pode mudar e como deixar a planilha de preços pronta para qualquer resultado.
+titulo_seo: "Alíquota da CBS em 2027: a decisão do Senado"
 data: 2026-11-26
 categoria: Reforma Tributária
 tags: [CBS, alíquota de referência, Senado, TCU, precificação, 2027]

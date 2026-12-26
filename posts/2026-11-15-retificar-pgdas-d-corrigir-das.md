@@ -1,6 +1,8 @@
 ---
 titulo: "Errei no PGDAS-D: como retificar a declaração e corrigir o DAS"
 resumo: Esqueceu uma nota, marcou o anexo errado ou pagou a mais? Veja como funciona a retificação do PGDAS-D, por que ela mexe nos meses seguintes e quando a correção não entra sozinha no sistema.
+titulo_seo: "Como retificar o PGDAS-D e corrigir o DAS"
+descricao: "Esqueceu uma nota, marcou o anexo errado ou pagou a mais? Veja como retificar o PGDAS-D e por que isso mexe nos meses seguintes."
 data: 2026-11-15
 categoria: Simples Nacional
 tags: [Simples Nacional, PGDAS-D, retificação, DAS complementar, restituição]

@@ -1,6 +1,8 @@
 ---
 titulo: "Dezembro de 2026 dia a dia: segunda parcela do 13º, DAS, Natal e fim de ano com as datas ajustadas"
 resumo: O dia 20 de dezembro cai num domingo e o Natal numa sexta. Veja quais datas mudam para a segunda parcela do 13º, o DAS e os pagamentos do fim de ano, com os dias da semana conferidos.
+titulo_seo: "Calendário de dezembro de 2026: 13º, DAS e feriados"
+descricao: "O dia 20 de dezembro cai num domingo e o Natal numa sexta. Veja quais datas mudam para a segunda parcela do 13º, o DAS e o fim de ano."
 data: 2026-11-23
 categoria: Prazos e Agenda
 tags: [prazos, dezembro, 13º salário, DAS, feriados, calendário, Natal]

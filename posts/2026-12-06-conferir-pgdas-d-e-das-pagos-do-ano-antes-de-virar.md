@@ -1,6 +1,8 @@
 ---
 titulo: "Conferir o PGDAS-D e os DAS pagos do ano em 20 minutos, antes de virar o calendário"
 resumo: Um roteiro simples para a empresa do Simples cruzar o que declarou, o que pagou e o que faturou em 2026, e achar diferenças enquanto ainda dá tempo de corrigir.
+titulo_seo: "Como conferir PGDAS-D e DAS pagos no ano"
+descricao: "Um roteiro para a empresa do Simples cruzar o que declarou, pagou e faturou em 2026, enquanto ainda dá tempo de corrigir."
 data: 2026-12-06
 categoria: Simples Nacional
 tags: [PGDAS-D, DAS, Simples Nacional, conferência, fim de ano, extrato]

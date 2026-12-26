@@ -1,6 +1,7 @@
 ---
 titulo: "Posso registrar meu cônjuge, meu filho ou outro parente como funcionário da minha empresa?"
 resumo: Pode, desde que haja trabalho de verdade, com horário, tarefas e salário compatível. Veja o que a lei exige, os cuidados com filhos menores de 18 anos e os sinais que fazem a fiscalização desconfiar.
+titulo_seo: "Posso registrar cônjuge ou filho como funcionário?"
 data: 2026-11-29
 categoria: Trabalhista e Folha
 tags: [parente, cônjuge, filho, contratação, CLT, eSocial, menor de idade]

@@ -1,6 +1,7 @@
 ---
 titulo: "Guia definitivo: como montar o orçamento de 2027 da sua empresa em uma tarde"
 resumo: Metas de venda, custos fixos, margem, reserva e imposto num único quadro. Um método passo a passo, com exemplo numérico hipotético, para a pequena empresa chegar a janeiro com plano.
+titulo_seo: "Como montar o orçamento de 2027 em uma tarde"
 data: 2026-12-06
 categoria: Gestão e Controladoria
 tags: [orçamento, planejamento, 2027, fluxo de caixa, metas, guia completo, gestão]

@@ -1,6 +1,7 @@
 ---
 titulo: "Marcou isenção ou imunidade no PGDAS-D? Por que a Receita está olhando esses campos e como corrigir"
 resumo: Notícias recentes apontam bloqueios na transmissão do PGDAS-D por marcações sem base legal. Entenda quando esses campos podem ser usados, o risco de errar e como retificar a declaração.
+titulo_seo: "Isenção ou imunidade no PGDAS-D: como corrigir"
 data: 2026-11-23
 categoria: Simples Nacional
 tags: [PGDAS-D, imunidade, isenção, retificação, malha, DAS, Simples Nacional]
