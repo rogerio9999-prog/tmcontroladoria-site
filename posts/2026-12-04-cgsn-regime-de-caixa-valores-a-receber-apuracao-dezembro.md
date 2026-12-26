@@ -1,6 +1,8 @@
 ---
 titulo: "Regime de caixa no Simples: o que a nova resolução do CGSN muda para o que você ainda não recebeu até 31 de dezembro"
 resumo: Pelo noticiário sobre a nova resolução do Comitê Gestor do Simples, quem apura pelo regime de caixa deve incluir em dezembro de 2026 o que vendeu e não recebeu. Veja quem é afetado e como se preparar.
+titulo_seo: "Regime de caixa no Simples: valores a receber"
+descricao: "Quem apura pelo regime de caixa deve ficar atento ao que vendeu e não recebeu até dezembro de 2026. Veja quem é afetado e como se preparar."
 data: 2026-12-04
 categoria: Simples Nacional
 tags: [Simples Nacional, regime de caixa, CGSN, PGDAS-D, 2027, virada do ano, vendas a prazo]

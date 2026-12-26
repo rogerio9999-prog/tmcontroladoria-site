@@ -1,6 +1,7 @@
 ---
 titulo: "Prazos de 24 de dezembro a 8 de janeiro: o que pagar antes do Natal e o que sobra para a virada"
 resumo: Datas com o dia da semana conferido, do último dia útil antes do Natal até o salário de dezembro em janeiro. Mostra o que pagar na segunda, 28/12, o que deixar agendado e o que cai só em 7 e 8 de janeiro.
+titulo_seo: "Prazos de 24/12 a 8/1: o que pagar antes do Natal"
 data: 2026-12-23
 categoria: Prazos e Agenda
 tags: [prazos, dezembro 2026, janeiro 2027, salário, carnê-leão, Natal, caixa]

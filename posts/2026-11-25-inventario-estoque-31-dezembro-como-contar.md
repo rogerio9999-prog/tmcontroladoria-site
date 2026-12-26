@@ -1,6 +1,7 @@
 ---
 titulo: "Inventário de estoque em 31 de dezembro: como contar, avaliar e o que a diferença faz com o seu resultado"
 resumo: A contagem do estoque no fim do ano afeta o balanço, o lucro contábil e a distribuição de lucros. Veja como organizar a contagem, calcular o custo das mercadorias vendidas e tratar as sobras e faltas.
+titulo_seo: "Inventário de estoque em 31/12: contar e avaliar"
 data: 2026-11-25
 categoria: Gestão e Controladoria
 tags: [inventário, estoque, CMV, fim de ano, balanço, comércio]

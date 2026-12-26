@@ -1,6 +1,7 @@
 ---
 titulo: "Prazos de 14 a 21 de dezembro de 2026: qual guia pagar em cada vencimento (DAS, Darf, DAE ou FGTS Digital)"
 resumo: Na semana que vem, cada pagamento sai por uma guia diferente e tem regra própria para o dia 20, que cai num domingo. Veja o quadro com dia da semana, a guia de cada obrigação e como evitar pagar no lugar errado.
+titulo_seo: "DAS, Darf, DAE ou FGTS: qual guia pagar até 21/12"
 data: 2026-12-12
 categoria: Prazos e Agenda
 tags: [prazos, dezembro 2026, DAS, Darf, DAE, FGTS Digital, 13º salário]

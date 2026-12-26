@@ -1,6 +1,7 @@
 ---
 titulo: "Agenda de dezembro de 2026: o dia 20 cai num domingo e o Natal numa sexta"
 resumo: Em dezembro de 2026, o 13º e os tributos da folha vencem na sexta, 18/12, o DAS fica para segunda, 21/12, e o PIS e a Cofins são antecipados para 24/12. Veja a agenda com as datas ajustadas.
+titulo_seo: "Agenda de obrigações de dezembro de 2026"
 data: 2026-11-15
 categoria: Prazos e Agenda
 tags: [prazos, agenda fiscal, dezembro, DAS, 13º salário, DCTFWeb, carnê-leão]

@@ -1,6 +1,7 @@
 ---
 titulo: "Retenção de ISS na empresa do Simples Nacional: qual alíquota informar na nota e como não pagar duas vezes"
 resumo: Quando o cliente retém o ISS, a empresa do Simples deve informar na nota a alíquota efetiva de ISS do mês anterior e excluir esse valor do DAS. Veja o cálculo com exemplo e os erros mais comuns.
+titulo_seo: "Retenção de ISS no Simples: qual alíquota informar"
 data: 2026-11-15
 categoria: Simples Nacional
 tags: [Simples Nacional, ISS, retenção, NFS-e, prestador de serviços]

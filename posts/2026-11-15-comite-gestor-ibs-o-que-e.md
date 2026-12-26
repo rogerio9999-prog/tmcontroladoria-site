@@ -1,6 +1,7 @@
 ---
 titulo: "Comitê Gestor do IBS: o que é, o que faz e por que sua empresa vai lidar com ele"
 resumo: Criado pela Lei Complementar nº 227/2026, o Comitê Gestor do IBS reúne estados e municípios para regulamentar, arrecadar e distribuir o novo imposto. Veja como ele funciona e o que muda na relação com o fisco.
+titulo_seo: "Comitê Gestor do IBS: o que é e o que faz"
 data: 2026-11-15
 categoria: Reforma Tributária
 tags: [Comitê Gestor, CGIBS, IBS, LC 227/2026, estados e municípios]

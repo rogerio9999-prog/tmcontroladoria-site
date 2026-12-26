@@ -1,6 +1,8 @@
 ---
 titulo: "Reforma Tributária: seis conferências para fazer na primeira nota fiscal de 2027, antes de o cliente reclamar"
 resumo: A primeira nota emitida em janeiro de 2027 é o teste de verdade. Veja seis conferências simples (sistema, cadastro, regime, destaque, pagamento e arquivo) com um exemplo numérico, para o erro aparecer na sua mão e não na do cliente.
+titulo_seo: "Primeira nota fiscal de 2027: seis conferências"
+descricao: "Seis conferências para a primeira nota de janeiro de 2027: sistema, cadastro, regime, destaque, pagamento e arquivo, com um exemplo numérico."
 data: 2026-12-20
 categoria: Reforma Tributária
 tags: [reforma tributária, CBS, IBS, nota fiscal, janeiro 2027, Simples Nacional, checklist]

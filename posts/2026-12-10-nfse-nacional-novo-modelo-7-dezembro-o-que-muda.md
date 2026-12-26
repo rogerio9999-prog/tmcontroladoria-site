@@ -1,6 +1,7 @@
 ---
 titulo: "Nota de serviço nacional ganha novo modelo: o que muda para quem emite NFS-e agora em dezembro"
 resumo: A Receita informou que a NFS-e padrão nacional passou a usar, desde 7 de dezembro, um novo modelo com as regras de IBS e CBS. Veja quem é afetado, o que muda para o Simples e o que perguntar ao fornecedor do seu sistema.
+titulo_seo: "Novo modelo da NFS-e nacional: o que muda"
 data: 2026-12-10
 categoria: Reforma Tributária
 tags: [NFS-e, nota fiscal de serviço, IBS, CBS, Reforma Tributária, Simples Nacional, procuração eletrônica]

@@ -1,6 +1,7 @@
 ---
 titulo: "MEI tem direito a aposentadoria e auxílio-doença? O que os R$ 81,05 do DAS garantem no INSS"
 resumo: O DAS-MEI inclui contribuição ao INSS que dá direito a aposentadoria por idade, auxílio por incapacidade, salário-maternidade e pensão aos dependentes. Veja as carências, o valor dos benefícios e quando complementar.
+titulo_seo: "MEI tem direito a aposentadoria e auxílio-doença?"
 data: 2026-11-15
 categoria: MEI
 tags: [MEI, INSS, aposentadoria, auxílio-doença, salário-maternidade]

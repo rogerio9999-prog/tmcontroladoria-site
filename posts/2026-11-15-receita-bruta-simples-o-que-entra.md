@@ -1,6 +1,7 @@
 ---
 titulo: "Receita bruta no Simples Nacional: o que entra e o que fica fora do DAS"
 resumo: Rendimento de aplicação, venda de um carro da empresa, juros de cliente atrasado, gorjeta, brinde. Veja o que a Receita considera receita bruta no Simples, com exemplo de quanto custa errar.
+titulo_seo: "Receita bruta no Simples: o que entra e o que não"
 data: 2026-11-15
 categoria: Simples Nacional
 tags: [Simples Nacional, receita bruta, DAS, PGDAS-D, base de cálculo]

@@ -1,6 +1,7 @@
 ---
 titulo: 'Formação de preço com markup: por que "custo vezes dois" pode estar tirando o seu lucro'
 resumo: Multiplicar o custo por um número fixo é prático, mas ignora impostos, taxas e despesas fixas. Veja como calcular o markup certo, com exemplo ilustrativo, e conferir se o preço fecha a conta.
+titulo_seo: "Formação de preço com markup: como calcular"
 data: 2026-11-15
 categoria: Gestão e Controladoria
 tags: [markup, formação de preço, precificação, margem, custos]

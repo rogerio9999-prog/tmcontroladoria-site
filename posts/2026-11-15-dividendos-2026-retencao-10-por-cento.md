@@ -1,6 +1,7 @@
 ---
 titulo: "Dividendos em 2026: a retenção de 10% acima de R$ 50 mil por mês e o imposto mínimo de quem ganha mais"
 resumo: Desde janeiro, lucros acima de R$ 50 mil pagos no mês ao mesmo sócio sofrem retenção de 10%. Entenda a regra, quem é afetado de verdade e como organizar as retiradas até o fim do ano.
+titulo_seo: "Dividendos em 2026: a retenção de 10%"
 data: 2026-11-15
 categoria: Pessoa Física
 tags: [dividendos, distribuição de lucros, IRPF, imposto mínimo, Lei 15.270]

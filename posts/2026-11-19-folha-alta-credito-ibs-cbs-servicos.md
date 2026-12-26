@@ -1,6 +1,7 @@
 ---
 titulo: "Folha alta, pouco crédito: por que empresa de serviços sente a reforma tributária de outro jeito"
 resumo: Em empresa de serviços, a maior despesa é gente, e salário não gera crédito de IBS e CBS. Veja com um exemplo numérico por que o efeito da reforma depende do que sua empresa compra.
+titulo_seo: "Folha alta e pouco crédito: serviços na reforma"
 data: 2026-11-19
 categoria: Reforma Tributária
 tags: [reforma tributária, IBS, CBS, crédito, folha de pagamento, serviços, simples nacional]

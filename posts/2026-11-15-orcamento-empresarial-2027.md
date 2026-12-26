@@ -1,6 +1,7 @@
 ---
 titulo: "Orçamento empresarial 2027: como montar o seu em uma tarde, com três cenários"
 resumo: Orçamento não é previsão perfeita, é um plano para comparar com a realidade. Veja um roteiro em seis passos para pequenas empresas, com exemplo ilustrativo de três cenários e os pontos de 2027 que pesam na conta.
+titulo_seo: "Orçamento empresarial 2027 com três cenários"
 data: 2026-11-15
 categoria: Gestão e Controladoria
 tags: [orçamento, planejamento, 2027, cenários, gestão financeira, metas]

@@ -1,6 +1,7 @@
 ---
 titulo: "Semana de 14 a 18 de dezembro: roteiro dia a dia para chegar à segunda, 21/12, com tudo pago e conferido"
 resumo: A semana que começa amanhã concentra conferência de folha, 13º, INSS da folha e a preparação do DAS. Veja um roteiro de segunda a sexta, com o que fazer em cada dia e o exemplo de caixa de uma empresa pequena.
+titulo_seo: "Prazos de 14 a 18 de dezembro, dia a dia"
 data: 2026-12-13
 categoria: Prazos e Agenda
 tags: [prazos, dezembro 2026, 13º salário, INSS, DAS, roteiro semanal]

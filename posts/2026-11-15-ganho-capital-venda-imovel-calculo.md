@@ -1,6 +1,7 @@
 ---
 titulo: "Ganho de capital na venda de imóvel: como calcular o imposto passo a passo"
 resumo: Vendeu um imóvel por mais do que pagou? O lucro paga de 15% a 22,5% de IR, mas fatores de redução e custos comprováveis diminuem bastante a conta. Veja um exemplo completo.
+titulo_seo: "Ganho de capital na venda de imóvel: como calcular"
 data: 2026-11-15
 categoria: Pessoa Física
 tags: [ganho de capital, venda de imóvel, IRPF, GCAP, fator de redução]

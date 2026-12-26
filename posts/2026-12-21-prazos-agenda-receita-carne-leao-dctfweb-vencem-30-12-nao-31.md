@@ -1,6 +1,7 @@
 ---
 titulo: "Carnê-leão e DCTFWeb de novembro: pela Agenda da Receita, o prazo é quarta, 30/12, e não quinta, 31/12"
 resumo: A Agenda Tributária da Receita lista carnê-leão, DCTFWeb e quotas de IRPJ e CSLL em 30/12, e só a DOI em 31/12. Veja as datas de 21 a 31 de dezembro, com o dia da semana conferido, e o que fazer antes do recesso.
+titulo_seo: "Carnê-leão e DCTFWeb de novembro vencem em 30/12"
 data: 2026-12-21
 categoria: Prazos e Agenda
 tags: [prazos, agenda tributária, carnê-leão, DCTFWeb, IRPJ, CSLL, dezembro 2026]

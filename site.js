@@ -1,0 +1,132 @@
+/* TM Controladoria: menu, eventos de contato, formulário e aviso de cookies.
+   O ID do Google Analytics vem do atributo data-ga da tag <script> (build.py, GA4_ID).
+   Sem ID, nada de medição é carregado e o aviso de cookies não aparece. */
+(function () {
+  var GA = document.currentScript.getAttribute('data-ga') || '';
+  var CHAVE = 'tm-cookies';
+
+  /* --- Menu --- */
+  var botao = document.getElementById('navToggle'), menu = document.getElementById('navLinks');
+  if (botao && menu) {
+    botao.addEventListener('click', function () {
+      botao.setAttribute('aria-expanded', menu.classList.toggle('is-open'));
+    });
+    menu.addEventListener('click', function (ev) {
+      if (ev.target.tagName === 'A') {
+        menu.classList.remove('is-open');
+        botao.setAttribute('aria-expanded', 'false');
+      }
+    });
+  }
+  var sub = document.querySelector('.nav-sub');
+  if (sub) {
+    document.addEventListener('click', function (ev) { if (!sub.contains(ev.target)) sub.open = false; });
+    document.addEventListener('keydown', function (ev) {
+      if (ev.key === 'Escape' && sub.open) { sub.open = false; sub.querySelector('summary').focus(); }
+    });
+  }
+
+  /* --- Google Analytics: só carrega depois do aceite --- */
+  var ligado = false;
+  function lerEscolha() { try { return localStorage.getItem(CHAVE); } catch (err) { return null; } }
+  function gravarEscolha(v) { try { localStorage.setItem(CHAVE, v); } catch (err) {} }
+  function gtag() { window.dataLayer.push(arguments); }
+  if (GA) {
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = gtag;
+    gtag('consent', 'default', {
+      analytics_storage: 'denied', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied'
+    });
+  }
+  function ligarAnalytics() {
+    if (!GA) return;
+    window['ga-disable-' + GA] = false;
+    gtag('consent', 'update', { analytics_storage: 'granted' });
+    if (ligado) return;
+    ligado = true;
+    gtag('js', new Date());
+    gtag('config', GA);
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(GA);
+    document.head.appendChild(s);
+  }
+  function desligarAnalytics() {
+    if (!GA) return;
+    window['ga-disable-' + GA] = true;
+    gtag('consent', 'update', { analytics_storage: 'denied' });
+    document.cookie.split(';').forEach(function (c) {
+      var nome = c.split('=')[0].trim();
+      if (nome.indexOf('_ga') !== 0) return;
+      ['', '; domain=' + location.hostname, '; domain=.' + location.hostname].forEach(function (d) {
+        document.cookie = nome + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/' + d;
+      });
+    });
+  }
+  function evento(nome, dados) {
+    if (GA && lerEscolha() === 'aceito') gtag('event', nome, dados || {});
+  }
+
+  /* --- Eventos de contato --- */
+  document.addEventListener('click', function (ev) {
+    var a = ev.target.closest && ev.target.closest('a[href]');
+    if (!a) return;
+    var h = a.getAttribute('href'), dados = { pagina: location.pathname, texto_link: a.textContent.trim().slice(0, 80) };
+    if (h.indexOf('https://wa.me/') === 0) evento('clique_whatsapp', dados);
+    else if (h.indexOf('tel:') === 0) evento('clique_telefone', dados);
+    else if (h.indexOf('mailto:') === 0) evento('clique_email', dados);
+  });
+
+  /* --- Aviso de cookies --- */
+  function mostrarAviso() {
+    if (document.getElementById('avisoCookies')) return;
+    var d = document.createElement('div');
+    d.id = 'avisoCookies';
+    d.className = 'cookies';
+    d.setAttribute('role', 'region');
+    d.setAttribute('aria-label', 'Aviso de cookies');
+    d.innerHTML = '<p>Usamos cookies do Google Analytics para saber quais páginas ajudam mais. Eles só são ativados se você aceitar. ' +
+      '<a href="/politica-de-privacidade/">Política de privacidade</a></p>' +
+      '<div class="cookies-acoes"><button type="button" class="btn btn--green" data-escolha="recusado">Recusar</button>' +
+      '<button type="button" class="btn btn--green" data-escolha="aceito">Aceitar</button></div>';
+    d.addEventListener('click', function (ev) {
+      var v = ev.target.getAttribute('data-escolha');
+      if (!v) return;
+      gravarEscolha(v);
+      if (v === 'aceito') ligarAnalytics(); else desligarAnalytics();
+      d.remove();
+    });
+    document.body.appendChild(d);
+  }
+  if (GA) {
+    var escolha = lerEscolha();
+    if (escolha === 'aceito') ligarAnalytics();
+    else if (escolha !== 'recusado') mostrarAviso();
+    document.querySelectorAll('[data-cookies]').forEach(function (b) { b.addEventListener('click', mostrarAviso); });
+  }
+
+  /* --- Formulário de diagnóstico (Web3Forms) --- */
+  var form = document.querySelector('form[data-form]');
+  if (form && window.fetch) {
+    form.addEventListener('submit', function (ev) {
+      ev.preventDefault();
+      var aviso = form.querySelector('.form-aviso'), enviar = form.querySelector('button[type=submit]');
+      enviar.disabled = true;
+      aviso.className = 'form-aviso';
+      aviso.textContent = 'Enviando...';
+      fetch(form.action, { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(form) })
+        .then(function (r) { return r.json().then(function (j) { if (!r.ok || !j.success) throw new Error(); }); })
+        .then(function () {
+          form.reset();
+          aviso.className = 'form-aviso is-ok';
+          aviso.textContent = 'Recebemos a sua mensagem. Vamos responder pelo WhatsApp que você informou.';
+          evento('envio_formulario', { pagina: location.pathname });
+        })
+        .catch(function () {
+          aviso.className = 'form-aviso is-erro';
+          aviso.textContent = 'Não foi possível enviar agora. Tente de novo ou fale com a gente pelo WhatsApp (34) 3325-3919.';
+        })
+        .then(function () { enviar.disabled = false; });
+    });
+  }
+})();

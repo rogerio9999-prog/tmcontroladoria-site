@@ -1,6 +1,8 @@
 ---
 titulo: "Vendo bolo, roupa e artesanato pelo Instagram e WhatsApp sem CNPJ: posso continuar assim?"
 resumo: Vender de vez em quando é uma coisa. Vender todo mês, com clientes recorrentes e anúncio, é atividade empresarial. Veja onde está a linha, o que muda com o MEI e como formalizar sem susto.
+titulo_seo: "Vender pelo Instagram sem CNPJ: posso?"
+servico: abertura-de-empresa
 data: 2026-12-03
 categoria: MEI
 tags: [MEI, vendas online, Instagram, WhatsApp, abrir CNPJ, informalidade, Pix]

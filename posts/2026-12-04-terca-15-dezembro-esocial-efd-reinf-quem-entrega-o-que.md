@@ -1,6 +1,7 @@
 ---
 titulo: "Terça, 15 de dezembro: eSocial, EFD-Reinf e o que mais confirmar antes do meio do mês"
 resumo: Dia 15 de dezembro cai numa terça e concentra obrigações de quem tem funcionário ou paga serviços. Veja quem entrega o quê, o que preparar já na segunda, 7/12, e o que fazer se algo ficar para trás.
+titulo_seo: "eSocial e EFD-Reinf em 15/12: quem entrega o quê"
 data: 2026-12-04
 categoria: Prazos e Agenda
 tags: [prazos, dezembro 2026, eSocial, EFD-Reinf, DCTFWeb, folha, agenda]

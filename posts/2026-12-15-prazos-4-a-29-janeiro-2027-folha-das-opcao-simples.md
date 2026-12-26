@@ -1,6 +1,8 @@
 ---
 titulo: "Prazos de 4 a 29 de janeiro de 2027: salário, DAS, 15 e 20 e a última chance de optar pelo Simples"
 resumo: O primeiro mês do ano concentra o salário de dezembro até o 5º dia útil, as entregas do dia 15, o DAS e o FGTS no dia 20 e a janela de opção pelo Simples até 29/01. Veja cada data com o dia da semana conferido.
+titulo_seo: "Prazos de janeiro de 2027: folha, DAS e Simples"
+descricao: "Salário até o 5º dia útil, entregas do dia 15, DAS e FGTS no dia 20 e opção pelo Simples até 29/01. Veja cada data com o dia da semana."
 data: 2026-12-15
 categoria: Prazos e Agenda
 tags: [prazos, janeiro 2027, DAS, FGTS Digital, opção pelo Simples, salário, calendário]

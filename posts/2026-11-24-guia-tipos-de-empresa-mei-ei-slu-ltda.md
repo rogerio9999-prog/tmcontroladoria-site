@@ -1,6 +1,8 @@
 ---
 titulo: "Guia definitivo dos tipos de empresa: MEI, empresário individual, SLU e Ltda., qual escolher"
 resumo: MEI, empresário individual, sociedade limitada unipessoal e Ltda. não são regimes de imposto, são formas de existir. Veja o que cada uma significa, como fica a responsabilidade do dono, quando trocar e o que perguntar ao contador.
+titulo_seo: "MEI, EI, SLU ou Ltda.: qual tipo de empresa escolher"
+servico: abertura-de-empresa
 data: 2026-11-24
 categoria: Gestão e Controladoria
 tags: [tipos de empresa, MEI, empresário individual, SLU, Ltda, natureza jurídica, abertura de empresa, responsabilidade]

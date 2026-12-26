@@ -1,6 +1,7 @@
 ---
 titulo: "Como conferir se a nota fiscal do fornecedor é válida antes de lançar na contabilidade"
 resumo: Nota com chave de acesso errada, cancelada ou de outro CNPJ vira dor de cabeça no fechamento. Veja como consultar a NF-e em poucos minutos e o que olhar em cada campo antes de pagar.
+titulo_seo: "Como conferir se a nota do fornecedor é válida"
 data: 2026-11-30
 categoria: Gestão e Controladoria
 tags: [NF-e, chave de acesso, fornecedor, conferência, fechamento, contas a pagar]

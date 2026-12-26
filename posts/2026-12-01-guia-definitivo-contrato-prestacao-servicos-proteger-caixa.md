@@ -1,6 +1,8 @@
 ---
 titulo: "Guia definitivo: contrato de prestação de serviços para a pequena empresa, e as cláusulas que protegem o seu caixa"
 resumo: Prazo de pagamento, multa, reajuste, rescisão e nota fiscal: as cláusulas de contrato que mais afetam o caixa de quem presta serviço, explicadas em linguagem simples e com um exemplo numérico.
+titulo_seo: "Contrato de prestação de serviços: cláusulas-chave"
+descricao: "Prazo de pagamento, multa, reajuste, rescisão e nota fiscal: as cláusulas que mais afetam o caixa de quem presta serviço, com exemplo."
 data: 2026-12-01
 categoria: Gestão e Controladoria
 tags: [contrato, prestação de serviços, cláusulas, inadimplência, reajuste, nota fiscal, fluxo de caixa]

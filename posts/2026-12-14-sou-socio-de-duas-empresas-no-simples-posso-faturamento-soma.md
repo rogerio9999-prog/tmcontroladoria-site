@@ -1,6 +1,7 @@
 ---
 titulo: "Sou sócio de duas empresas no Simples Nacional: o faturamento das duas soma?"
 resumo: Ter participação em duas empresas do Simples é permitido, mas há um teto que olha as duas juntas. Veja a regra da Lei Complementar 123, um exemplo com números e o que conferir antes de abrir a segunda empresa.
+titulo_seo: "Sócio de duas empresas no Simples: faturamento soma?"
 data: 2026-12-14
 categoria: Simples Nacional
 tags: [Simples Nacional, sócio em duas empresas, limite de faturamento, desenquadramento, LC 123]

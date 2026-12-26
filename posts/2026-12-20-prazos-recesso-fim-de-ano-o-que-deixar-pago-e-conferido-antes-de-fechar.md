@@ -1,6 +1,8 @@
 ---
 titulo: "Vai fechar a empresa no recesso? O que deixar pago e conferido entre hoje, domingo 20/12, e a volta, segunda 4/1"
 resumo: Entre o Natal e o Ano-Novo as datas se espremem. Veja, dia a dia, o que vence ou fecha de 20 de dezembro a 4 de janeiro, o que pagar antes de parar e uma lista de saída para entregar ao contador.
+titulo_seo: "Recesso de fim de ano: o que pagar antes de fechar"
+descricao: "Veja, dia a dia, o que vence de 20 de dezembro a 4 de janeiro, o que pagar antes de parar e uma lista de saída para entregar ao contador."
 data: 2026-12-20
 categoria: Prazos e Agenda
 tags: [prazos, recesso, fim de ano, DAS, carnê-leão, restituição, Simples Nacional, dezembro 2026]

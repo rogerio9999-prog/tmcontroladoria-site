@@ -1,6 +1,7 @@
 ---
 titulo: "Carnê-leão: quem precisa pagar todo mês e como evitar multa"
 resumo: Recebe de pessoa física ou do exterior? Então o imposto não é retido por ninguém e o recolhimento mensal é seu. Veja quem paga, o que pode deduzir e um cálculo com a tabela de 2026.
+titulo_seo: "Carnê-leão: quem precisa pagar todo mês"
 data: 2026-11-15
 categoria: Pessoa Física
 tags: [carnê-leão, IRPF, autônomo, livro caixa, aluguel]

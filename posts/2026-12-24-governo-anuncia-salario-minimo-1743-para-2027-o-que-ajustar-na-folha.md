@@ -1,6 +1,7 @@
 ---
 titulo: "Governo anuncia salário mínimo de R$ 1.743 para 2027: o que a empresa precisa ajustar na folha"
 resumo: O valor anunciado para 2027 é R$ 1.743, mas o decreto ainda não foi conferido no Diário Oficial. Veja o impacto na folha, nos encargos e no pró-labore, com conta pronta para refazer quando o decreto sair.
+titulo_seo: "Salário mínimo de 2027: o que ajustar na folha"
 data: 2026-12-24
 categoria: Trabalhista e Folha
 tags: [salário mínimo, 2027, folha de pagamento, FGTS, decreto, MEI]

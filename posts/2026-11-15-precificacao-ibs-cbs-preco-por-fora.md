@@ -1,6 +1,7 @@
 ---
 titulo: 'Precificação com IBS e CBS: como calcular o preço "por fora" sem perder margem'
 resumo: Com a Reforma Tributária, o imposto deixa de ficar escondido no preço e passa a ser somado por fora. Veja, com um exemplo passo a passo, como refazer a tabela de preços e onde entra o crédito das compras.
+titulo_seo: "Preço com IBS e CBS por fora: como calcular"
 data: 2026-11-15
 categoria: Reforma Tributária
 tags: [precificação, IBS, CBS, preço por fora, margem, crédito]

@@ -1,6 +1,8 @@
 ---
 titulo: Quanto custa um funcionário CLT? A conta completa no Simples e no Lucro Presumido
 resumo: O salário é só o começo. Veja como calcular FGTS, férias, 13º e contribuição patronal, com um exemplo de salário de R$ 2.500 no Simples Nacional e no Lucro Presumido.
+titulo_seo: "Quanto custa um funcionário CLT: conta completa"
+descricao: "Como calcular FGTS, férias, 13º e contribuição patronal, com um exemplo de salário de R$ 2.500 no Simples Nacional e no Lucro Presumido."
 data: 2026-11-15
 categoria: Trabalhista e Folha
 tags: [custo do funcionário, encargos trabalhistas, folha de pagamento, FGTS, Simples Nacional]

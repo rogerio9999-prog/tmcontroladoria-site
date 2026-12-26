@@ -1,6 +1,7 @@
 ---
 titulo: "Prazos de 21 de dezembro a 4 de janeiro: do DAS à virada do ano, com o dia da semana de cada data"
 resumo: DAS na segunda, 21/12; carnê-leão e ganho de capital na quinta, 31/12; primeiro dia útil do ano na segunda, 4/1. Veja o que vence entre o Natal e a virada e como organizar o caixa.
+titulo_seo: "Prazos de 21/12 a 4/1: do DAS à virada do ano"
 data: 2026-12-03
 categoria: Prazos e Agenda
 tags: [prazos, dezembro 2026, janeiro 2027, DAS, carnê-leão, ganho de capital, virada do ano]

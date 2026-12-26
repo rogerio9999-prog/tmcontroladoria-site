@@ -1,6 +1,7 @@
 ---
 titulo: "Vou mudar ou incluir um CNAE na empresa do Simples. O que muda no imposto?"
 resumo: Incluir uma atividade no CNPJ pode mudar o anexo, trazer o Fator R para a conta ou até tirar a empresa do Simples. Veja o que conferir antes de alterar o CNAE e um exemplo do impacto no DAS.
+titulo_seo: "Alterar o CNAE no Simples: o que muda no imposto"
 data: 2026-11-15
 categoria: Simples Nacional
 tags: [Simples Nacional, CNAE, alteração contratual, anexos, exclusão do Simples]

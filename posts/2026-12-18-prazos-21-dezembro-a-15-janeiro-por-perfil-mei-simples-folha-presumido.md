@@ -1,6 +1,8 @@
 ---
 titulo: "Prazos de 21 de dezembro a 15 de janeiro por perfil: MEI, Simples, empresa com folha e Lucro Presumido"
 resumo: Sexta, 18/12, é o último dia útil antes do fim de semana do DAS. Veja o que vence entre 21/12 e 15/01 para cada tipo de empresa, com o dia da semana conferido e o que cada um precisa fazer antes do Natal.
+titulo_seo: "Prazos de 21/12 a 15/1 para MEI, Simples e Presumido"
+descricao: "Veja o que vence entre 21/12 e 15/01 para cada tipo de empresa, com o dia da semana conferido, e o que fazer antes do Natal."
 data: 2026-12-18
 categoria: Prazos e Agenda
 tags: [prazos, dezembro 2026, janeiro 2027, DAS, DAS-MEI, carnê-leão, EFD-Contribuições, eSocial, calendário por perfil]

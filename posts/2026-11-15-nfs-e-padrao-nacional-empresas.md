@@ -1,6 +1,7 @@
 ---
 titulo: "NFS-e padrão nacional: o que muda para a empresa que emite nota de serviço"
 resumo: Desde 2026 os municípios precisam aceitar a nota fiscal de serviço no padrão nacional, com campos para IBS e CBS. Veja o que muda na emissão, o que conferir no seu sistema e os cuidados para Uberaba.
+titulo_seo: "NFS-e padrão nacional: o que muda para empresas"
 data: 2026-11-15
 categoria: Gestão e Controladoria
 tags: [NFS-e, nota fiscal de serviço, padrão nacional, ISS, Reforma Tributária, Uberaba]

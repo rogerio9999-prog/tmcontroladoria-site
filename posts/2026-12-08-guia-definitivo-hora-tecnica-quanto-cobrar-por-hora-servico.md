@@ -1,6 +1,8 @@
 ---
 titulo: "Guia definitivo: como calcular quanto cobrar por hora do seu serviço (hora técnica)"
 resumo: Passo a passo para chegar ao valor da sua hora a partir dos custos da empresa, da retirada que você precisa, das horas realmente vendáveis, do imposto e de uma reserva. Com exemplo completo.
+titulo_seo: "Hora técnica: como calcular quanto cobrar por hora"
+descricao: "Como chegar ao valor da sua hora a partir dos custos, da retirada que você precisa, das horas vendáveis, do imposto e de uma reserva."
 data: 2026-12-08
 categoria: Gestão e Controladoria
 tags: [hora técnica, precificação, prestador de serviço, custos, margem, DAS, pró-labore]

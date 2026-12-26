@@ -1,6 +1,7 @@
 ---
 titulo: "Recebi uma mensagem da \"Receita Federal\" cobrando dívida da minha empresa. É golpe?"
 resumo: Mensagens falsas com a marca da Receita e links de pagamento circulam por e-mail, SMS e WhatsApp. Veja como conferir se a cobrança é real, onde ver pendências de verdade e o que fazer se você já clicou.
+titulo_seo: "Mensagem da Receita Federal cobrando dívida: é golpe?"
 data: 2026-11-23
 categoria: Gestão e Controladoria
 tags: [golpe, Receita Federal, DAS, e-CAC, DTE-SN, segurança, MEI, Simples Nacional]

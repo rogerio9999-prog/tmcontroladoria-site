@@ -1,6 +1,7 @@
 ---
 titulo: "Isenção do IR até R$ 5 mil em 2026: como funciona a redução e quem ganha com ela"
 resumo: Desde janeiro, quem recebe até R$ 5 mil por mês não paga IR na fonte, e há desconto parcial até R$ 7.350. Veja os cálculos oficiais, o efeito na declaração de 2027 e as armadilhas de quem tem duas fontes de renda.
+titulo_seo: "Isenção do IR até R$ 5 mil em 2026: como funciona"
 data: 2026-11-15
 categoria: Pessoa Física
 tags: [IRPF, isenção, Lei 15.270, tabela 2026, salário]

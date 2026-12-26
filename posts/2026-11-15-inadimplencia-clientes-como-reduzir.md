@@ -1,6 +1,7 @@
 ---
 titulo: "Inadimplência de clientes: como reduzir o calote sem perder vendas"
 resumo: Cada venda não recebida custa a mercadoria, o imposto e o tempo de cobrança. Veja quanto a inadimplência pesa no resultado, com exemplo ilustrativo, e as medidas que funcionam antes, durante e depois do vencimento.
+titulo_seo: "Inadimplência de clientes: como reduzir o calote"
 data: 2026-11-15
 categoria: Gestão e Controladoria
 tags: [inadimplência, cobrança, crédito, protesto, fluxo de caixa, gestão]

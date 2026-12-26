@@ -1,6 +1,8 @@
 ---
 titulo: "Certificado digital A1 ou A3: qual a sua empresa precisa e o que muda com o novo selo eletrônico"
 resumo: O e-CNPJ assina notas, declarações e acessos à Receita. Veja a diferença entre A1 e A3, validade, cuidados de segurança e o que a ICP-Brasil já decidiu para os certificados de empresas até 2029.
+titulo_seo: "Certificado digital A1 ou A3: qual escolher"
+descricao: "Veja a diferença entre A1 e A3, validade, cuidados de segurança e o que a ICP-Brasil já decidiu para os certificados de empresas até 2029."
 data: 2026-11-15
 categoria: Gestão e Controladoria
 tags: [certificado digital, e-CNPJ, A1, A3, ICP-Brasil, selo eletrônico]

@@ -1,6 +1,8 @@
 ---
 titulo: "Sou servidor público e tenho (ou quero abrir) uma empresa: posso?"
 resumo: Servidor público pode ser sócio de empresa, mas em regra não pode administrá-la. Entenda a diferença, por que o MEI costuma ser problema e o que conferir no estatuto do seu órgão.
+titulo_seo: "Servidor público pode ter empresa?"
+servico: abertura-de-empresa
 data: 2026-11-19
 categoria: Gestão e Controladoria
 tags: [servidor público, empresa, sócio, administrador, MEI, Lei 8.112]

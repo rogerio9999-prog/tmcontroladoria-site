@@ -1,6 +1,7 @@
 ---
 titulo: "Meu cliente quer reter IR, CSLL, PIS e Cofins da minha nota. Empresa do Simples sofre essa retenção?"
 resumo: A lei dispensa de certas retenções federais as empresas optantes pelo Simples Nacional, mas o cliente costuma pedir uma declaração. Veja como funciona, o que não muda e como evitar desconto indevido no pagamento.
+titulo_seo: "Empresa do Simples sofre retenção de IR, PIS e Cofins?"
 data: 2026-12-23
 categoria: Simples Nacional
 tags: [Simples Nacional, retenção na fonte, CSLL, PIS, Cofins, prestador de serviços, nota fiscal]

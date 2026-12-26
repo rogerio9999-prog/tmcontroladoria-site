@@ -1,6 +1,7 @@
 ---
 titulo: "Lote residual da restituição do IRPF 2026: consulta abre terça, 22/12, e o pagamento sai em 30/12"
 resumo: A Receita abre na terça, 22/12, às 9h, a consulta ao último lote de restituição de 2026, com 141.594 restituições. Veja como consultar, quem recebeu prioridade e o que fazer se o seu nome não aparecer.
+titulo_seo: "Lote residual do IRPF 2026: consulta e pagamento"
 data: 2026-12-19
 categoria: Pessoa Física
 tags: [restituição, IRPF 2026, lote residual, Imposto de Renda, pessoa física, malha fina]

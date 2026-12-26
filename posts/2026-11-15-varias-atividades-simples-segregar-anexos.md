@@ -1,6 +1,7 @@
 ---
 titulo: "Empresa com várias atividades no Simples: como separar as receitas entre os anexos"
 resumo: Quem vende produto e presta serviço no mesmo CNPJ paga cada receita pela tabela do seu anexo, mas todas usam o mesmo faturamento de 12 meses. Veja o cálculo e os erros mais comuns.
+titulo_seo: "Várias atividades no Simples: como separar por anexo"
 data: 2026-11-15
 categoria: Simples Nacional
 tags: [Simples Nacional, segregação de receitas, anexos, PGDAS-D, DAS]

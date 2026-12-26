@@ -1,6 +1,8 @@
 ---
 titulo: "Guia definitivo: férias na CLT, quando conceder, como fracionar e o que fazer com férias vencidas"
 resumo: Regras da CLT para conceder férias: prazo de 12 meses, aviso de 30 dias, fracionamento em até três períodos, proibição de início perto de feriado e o pagamento em dobro quando o prazo é perdido.
+titulo_seo: "Férias na CLT: prazo, fracionamento e férias vencidas"
+descricao: "Regras da CLT para férias: prazo de 12 meses, aviso de 30 dias, fracionamento em até três períodos e pagamento em dobro quando o prazo é perdido."
 data: 2026-12-25
 categoria: Trabalhista e Folha
 tags: [férias, CLT, fracionamento de férias, férias vencidas, pagamento em dobro, folha de pagamento, RH]

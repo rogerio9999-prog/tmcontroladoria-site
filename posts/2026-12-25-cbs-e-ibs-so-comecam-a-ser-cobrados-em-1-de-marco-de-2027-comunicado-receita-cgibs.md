@@ -1,6 +1,7 @@
 ---
 titulo: "CBS e IBS só começam a ser cobrados em 1º de março de 2027: o que o comunicado da Receita e do Comitê Gestor muda para a sua empresa"
 resumo: Receita Federal e Comitê Gestor do IBS adiaram para 1º/03/2027 a cobrança de CBS, IBS e Imposto Seletivo. Até 28/02, PIS/Cofins e IPI seguem como hoje e as notas com CBS/IBS valem como teste.
+titulo_seo: "CBS e IBS só serão cobrados a partir de 1º/3/2027"
 data: 2026-12-25
 categoria: Reforma Tributária
 tags: [CBS, IBS, Imposto Seletivo, 2027, adiamento, PIS/Cofins, nota fiscal, Simples Nacional]

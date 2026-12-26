@@ -1,6 +1,7 @@
 ---
 titulo: "Segunda, 14/12: EFD-Contribuições vence hoje para Presumido e Real, e as datas até 15 de janeiro"
 resumo: A escrituração de PIS e Cofins de outubro tem prazo no 10º dia útil de dezembro, que é hoje. Veja também o Darf da folha (18/12) e a próxima entrega, em 15/01/2027, com o dia da semana de cada data.
+titulo_seo: "EFD-Contribuições: vencimento de 14/12 e próximas datas"
 data: 2026-12-14
 categoria: Prazos e Agenda
 tags: [prazos, EFD-Contribuições, Lucro Presumido, Lucro Real, Darf, janeiro 2027]

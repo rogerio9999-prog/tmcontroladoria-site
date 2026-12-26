@@ -1,6 +1,7 @@
 ---
 titulo: "Prazos de 21 a 31 de dezembro de 2026, dia a dia: DAS na segunda, restituição na terça e carnê-leão na virada"
 resumo: Do DAS de segunda, 21/12, ao carnê-leão de quinta, 31/12, passando pela consulta da restituição na terça e pelo crédito de quarta, 30/12. Cada data com o dia da semana conferido e o que antecipa por causa do Natal.
+titulo_seo: "Prazos de 21 a 31 de dezembro de 2026, dia a dia"
 data: 2026-12-19
 categoria: Prazos e Agenda
 tags: [prazos, dezembro 2026, DAS, carnê-leão, restituição, Natal, calendário]

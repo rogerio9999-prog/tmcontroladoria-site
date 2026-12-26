@@ -1,6 +1,7 @@
 ---
 titulo: "Como preparar o sistema emissor de notas para 2027: checklist da Reforma Tributária"
 resumo: Em janeiro de 2027, a CBS passa a valer de verdade e o Simples começa a informar IBS e CBS na nota. Veja um checklist prático para revisar o emissor, o cadastro e os relatórios antes da virada do ano.
+titulo_seo: "Emissor de notas para 2027: checklist da reforma"
 data: 2026-11-15
 categoria: Reforma Tributária
 tags: [NF-e, NFC-e, NFS-e, sistema emissor, 2027, checklist, Simples Nacional]

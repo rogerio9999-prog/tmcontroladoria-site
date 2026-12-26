@@ -1,6 +1,7 @@
 ---
 titulo: "Prazos de 23 a 30 de novembro de 2026: o que vence para MEI, empresa do Simples, quem tem funcionário e autônomo"
 resumo: Depois do feriado de sexta, 20/11, a agenda aperta na segunda, 23/11, e no fim do mês. Veja o que cada perfil precisa pagar ou entregar, com as datas já ajustadas.
+titulo_seo: "Prazos de 23 a 30/11 para MEI, Simples e autônomo"
 data: 2026-11-17
 categoria: Prazos e Agenda
 tags: [prazos, DAS, MEI, 13º salário, DCTFWeb, carnê-leão, novembro 2026]

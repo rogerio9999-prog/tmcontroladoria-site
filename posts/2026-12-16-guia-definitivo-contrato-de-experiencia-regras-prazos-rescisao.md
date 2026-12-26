@@ -1,6 +1,7 @@
 ---
 titulo: "Guia definitivo do contrato de experiência: prazo, prorrogação, rescisão e o que a empresa não pode esquecer"
 resumo: O contrato de experiência tem teto de 90 dias, uma prorrogação e regras de rescisão próprias. Veja como contar os prazos, o que acontece se encerrar antes ou se passar do limite, com exemplos numéricos.
+titulo_seo: "Contrato de experiência: prazo, prorrogação e rescisão"
 data: 2026-12-16
 categoria: Trabalhista e Folha
 tags: [contrato de experiência, contrato por prazo determinado, admissão, rescisão, CLT, folha de pagamento]

@@ -1,6 +1,8 @@
 ---
 titulo: "Meu funcionário vai trabalhar no Natal e no Ano-Novo. Preciso pagar em dobro?"
 resumo: Em 2026, o Natal e o 1º de janeiro caem em sextas-feiras. Veja quando o trabalho no feriado vira pagamento em dobro, quando a folga compensa, e o que conferir na convenção coletiva antes de escalar a equipe.
+titulo_seo: "Trabalho no Natal e Ano-Novo: pago em dobro?"
+descricao: "Veja quando o trabalho no feriado vira pagamento em dobro, quando a folga compensa e o que conferir na convenção coletiva antes da escala."
 data: 2026-12-07
 categoria: Trabalhista e Folha
 tags: [feriado, Natal, Ano-Novo, trabalho em feriado, pagamento em dobro, folga compensatória, CLT]

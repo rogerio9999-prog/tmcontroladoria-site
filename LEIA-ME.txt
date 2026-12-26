@@ -25,25 +25,13 @@ BLOG
   O campo "checagem" de cada post lista o que precisa ser conferido;
   ele não aparece no site.
 
-O QUE PRECISA SER SUBSTITUÍDO ANTES DE PUBLICAR
-
-  JÁ PREENCHIDO
-    Telefone e WhatsApp .... (34) 3325-3919  ->  wa.me/553433253919
-    E-mail ................. contabilidade@tmcontroladoria.com.br
-    Endereço ............... Praça Rui Barbosa, 300 - Sala 30
-                             Uberaba/MG
-
-  AINDA FALTA (destacados em amarelo no rodapé)
-    [CNPJ]     CNPJ da empresa
-    [CRC/MG]   registro no CRC-MG
-
-  Para tirar o destaque amarelo depois de preencher, troque
-      <span class="ph">texto</span>
-  por apenas
-      texto
-
-  OPCIONAL: incluir o CEP no endereço e no bloco JSON-LD do index.html
-  (campo "postalCode") melhora o resultado no Google Meu Negócio.
+DADOS DA EMPRESA
+  Razão social, CNPJ, CRC, endereço, telefone, e-mail, horário, mapa e redes
+  ficam no começo do build.py e valem para todas as páginas de uma vez.
+  Vazios por enquanto (não aparecem no site):
+    CRC_EMPRESA     registro da empresa no CRC/MG
+    GA4_ID          ID do Google Analytics (G-...), liga medição e cookies
+    WEB3FORMS_KEY   chave do formulário, liga o formulário de diagnóstico
 
 RESPONSIVIDADE
   Testado sem rolagem horizontal em 320, 360, 390, 414, 600, 768, 900,

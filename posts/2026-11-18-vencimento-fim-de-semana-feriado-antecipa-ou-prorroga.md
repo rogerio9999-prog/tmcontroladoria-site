@@ -1,6 +1,7 @@
 ---
 titulo: "Vencimento em fim de semana ou feriado: o que é antecipado e o que é prorrogado (com as datas de dezembro de 2026)"
 resumo: DAS, INSS, FGTS, DCTFWeb e EFD-Reinf reagem de forma diferente a sábados, domingos e feriados. Veja a regra de cada um e como ela vale para novembro e dezembro de 2026.
+titulo_seo: "Vencimento no fim de semana: antecipa ou prorroga?"
 data: 2026-11-18
 categoria: Prazos e Agenda
 tags: [prazos, agenda fiscal, DAS, FGTS, DCTFWeb, EFD-Reinf, dezembro de 2026]

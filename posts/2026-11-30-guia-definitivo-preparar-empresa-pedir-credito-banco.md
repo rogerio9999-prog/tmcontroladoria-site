@@ -1,6 +1,7 @@
 ---
 titulo: "Guia definitivo: como preparar a empresa para pedir crédito no banco"
 resumo: Banco olha faturamento, regularidade fiscal, balanço e a separação entre sócio e empresa. Veja os documentos que costumam ser pedidos, como organizar a contabilidade antes e erros que fazem o crédito ser negado.
+titulo_seo: "Como preparar a empresa para pedir crédito no banco"
 data: 2026-11-30
 categoria: Gestão e Controladoria
 tags: [crédito, banco, financiamento, capital de giro, balanço, certidão negativa, faturamento]

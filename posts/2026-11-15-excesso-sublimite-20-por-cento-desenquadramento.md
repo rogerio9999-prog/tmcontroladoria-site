@@ -1,6 +1,7 @@
 ---
 titulo: "Passou de R$ 4,8 milhões? A regra dos 20% que decide quando a empresa sai do Simples Nacional"
 resumo: Ultrapassar o limite do Simples não tira a empresa do regime no mesmo dia. Até 20% de excesso, a saída é em janeiro; acima disso, no mês seguinte. Veja as contas, o caso da empresa nova e os prazos.
+titulo_seo: "Passou de R$ 4,8 milhões: a regra dos 20% no Simples"
 data: 2026-11-15
 categoria: Simples Nacional
 tags: [Simples Nacional, limite de faturamento, exclusão, sublimite, empresa de pequeno porte]

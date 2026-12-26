@@ -1,6 +1,8 @@
 ---
 titulo: "Rescisão de contrato de trabalho: verbas rescisórias, prazos e um cálculo completo"
 resumo: O que o empregado recebe em cada tipo de desligamento (sem justa causa, pedido de demissão, acordo e justa causa), o prazo de 10 dias para pagar e um exemplo calculado passo a passo.
+titulo_seo: "Rescisão de contrato: verbas, prazos e cálculo"
+descricao: "O que o empregado recebe em cada tipo de desligamento, o prazo de 10 dias para pagar e um exemplo calculado passo a passo."
 data: 2026-11-15
 categoria: Trabalhista e Folha
 tags: [rescisão, verbas rescisórias, demissão, aviso prévio, FGTS]

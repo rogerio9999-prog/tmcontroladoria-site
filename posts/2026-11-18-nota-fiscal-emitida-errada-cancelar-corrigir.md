@@ -1,6 +1,8 @@
 ---
 titulo: "Emiti a nota fiscal errada: posso cancelar, corrigir ou preciso emitir outra?"
 resumo: Valor errado, cliente trocado, CNPJ com erro. Veja o que a carta de correção resolve, quando cancelar, quando emitir nota de devolução e como o erro mexe no DAS.
+titulo_seo: "Nota fiscal errada: cancelar, corrigir ou emitir outra?"
+descricao: "Valor errado, cliente trocado, CNPJ com erro: veja o que a carta de correção resolve, quando cancelar e quando emitir nota de devolução."
 data: 2026-11-18
 categoria: Gestão e Controladoria
 tags: [nota fiscal, NF-e, NFS-e, carta de correção, cancelamento de nota, DAS]

@@ -1,6 +1,8 @@
 ---
 titulo: "Horas extras e banco de horas: limites, adicional de 50% e como compensar sem risco"
 resumo: Quantas horas extras a lei permite por dia, como calcular o adicional e o reflexo no DSR, e as três formas de banco de horas (mensal, semestral e anual), com um exemplo numérico.
+titulo_seo: "Horas extras e banco de horas: limites e cálculo"
+descricao: "Quantas horas extras a lei permite por dia, como calcular o adicional e o DSR e as três formas de banco de horas, com exemplo numérico."
 data: 2026-11-15
 categoria: Trabalhista e Folha
 tags: [horas extras, banco de horas, jornada de trabalho, DSR, CLT]

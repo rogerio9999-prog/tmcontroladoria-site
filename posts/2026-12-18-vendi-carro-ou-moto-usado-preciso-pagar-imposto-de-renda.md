@@ -1,6 +1,7 @@
 ---
 titulo: "Vendi meu carro (ou moto) usado: preciso pagar Imposto de Renda sobre a venda?"
 resumo: Se você vendeu um veículo por mais do que ele custou, existe ganho de capital, mas vendas de até R$ 35 mil no mês são isentas. Veja a regra, três exemplos com números e o prazo do imposto de uma venda feita em dezembro.
+titulo_seo: "Vendi meu carro: preciso pagar imposto de renda?"
 data: 2026-12-18
 categoria: Pessoa Física
 tags: [ganho de capital, venda de veículo, Imposto de Renda, pessoa física, bens de pequeno valor, Darf 4600]

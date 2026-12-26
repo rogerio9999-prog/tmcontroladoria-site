@@ -1,6 +1,7 @@
 ---
 titulo: "Sou MEI: eu preciso mesmo de contador?"
 resumo: O MEI pode abrir e pagar o DAS sozinho, mas existem momentos em que sozinho sai caro. Veja o que dá para fazer sem contador e quando vale pedir ajuda.
+titulo_seo: "MEI precisa de contador?"
 data: 2026-12-06
 categoria: MEI
 tags: [MEI, contador, DAS-MEI, DASN-SIMEI, nota fiscal, organização]

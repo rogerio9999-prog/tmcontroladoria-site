@@ -1,6 +1,7 @@
 ---
 titulo: "Antecipação de recebíveis do cartão: quanto ela custa de verdade e quando vale a pena"
 resumo: Antecipar as vendas parceladas no cartão resolve o caixa do dia, mas pode levar uma fatia grande da margem. Veja como calcular o custo real, com exemplo ilustrativo, e o que olhar antes de contratar.
+titulo_seo: "Antecipação de recebíveis do cartão: quanto custa"
 data: 2026-11-15
 categoria: Gestão e Controladoria
 tags: [antecipação de recebíveis, cartão de crédito, capital de giro, maquininha, gestão financeira]

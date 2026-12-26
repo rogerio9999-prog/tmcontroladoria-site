@@ -1,6 +1,7 @@
 ---
 titulo: "Orçamento que vale até janeiro: como escrever a cláusula de preço com a Reforma Tributária"
 resumo: Orçamento feito em dezembro e entregue em 2027 atravessa a mudança tributária. Veja como definir validade, preço com ou sem tributos e revisão, com um exemplo numérico hipotético.
+titulo_seo: "Cláusula de preço no orçamento com a reforma"
 data: 2026-12-02
 categoria: Reforma Tributária
 tags: [reforma tributária, orçamento, contrato, preço, CBS, IBS, 2027]

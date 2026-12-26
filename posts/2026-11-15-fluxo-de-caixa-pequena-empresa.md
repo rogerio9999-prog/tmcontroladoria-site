@@ -1,6 +1,8 @@
 ---
 titulo: "Fluxo de caixa na pequena empresa: como montar o seu e enxergar o aperto antes que ele chegue"
 resumo: A empresa vende bem e mesmo assim falta dinheiro no dia 20? Veja como montar um fluxo de caixa semanal simples, com exemplo numérico, e usar o resultado para decidir antes do aperto.
+titulo_seo: "Fluxo de caixa para pequena empresa: como fazer"
+descricao: "A empresa vende bem e mesmo assim falta dinheiro no dia 20? Veja como montar um fluxo de caixa semanal simples, com exemplo numérico."
 data: 2026-11-15
 categoria: Gestão e Controladoria
 tags: [fluxo de caixa, gestão financeira, capital de giro, pequena empresa, planejamento]

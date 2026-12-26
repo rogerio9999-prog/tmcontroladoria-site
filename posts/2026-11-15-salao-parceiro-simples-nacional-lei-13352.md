@@ -1,6 +1,7 @@
 ---
 titulo: "Salão parceiro no Simples Nacional: como a Lei 13.352 reduz o faturamento tributável do salão"
 resumo: Com contrato de parceria nos termos da Lei 13.352/2016, a parte repassada a cabeleireiros, manicures e esteticistas não entra na receita bruta do salão. Veja os requisitos e o efeito no DAS.
+titulo_seo: "Salão parceiro no Simples: como funciona a lei"
 data: 2026-11-15
 categoria: Simples Nacional
 tags: [Simples Nacional, salão de beleza, salão parceiro, Lei 13.352, MEI]

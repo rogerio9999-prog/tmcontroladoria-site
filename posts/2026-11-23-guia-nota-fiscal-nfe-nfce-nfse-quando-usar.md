@@ -1,6 +1,7 @@
 ---
 titulo: "Guia definitivo da nota fiscal: NF-e, NFC-e e NFS-e, quando usar cada uma e os erros mais comuns"
 resumo: Vendeu produto, prestou serviço ou atendeu no balcão? Cada operação pede um tipo de nota. Veja a diferença entre NF-e, NFC-e e NFS-e, quem emite o quê, como o MEI se encaixa e como evitar erros.
+titulo_seo: "NF-e, NFC-e e NFS-e: quando usar cada nota"
 data: 2026-11-23
 categoria: Gestão e Controladoria
 tags: [nota fiscal, NF-e, NFC-e, NFS-e, MEI, Simples Nacional, ICMS, ISS, Uberaba]

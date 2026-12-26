@@ -1,6 +1,7 @@
 ---
 titulo: "Imposto mínimo para quem ganha mais de R$ 600 mil: como funciona o IRPFM"
 resumo: A partir da declaração de 2027, quem teve renda total acima de R$ 600 mil em 2026 pode pagar um imposto mínimo de até 10%. Veja o que entra na conta, o que fica de fora e dois exemplos com números.
+titulo_seo: "IRPFM: imposto mínimo para renda acima de R$ 600 mil"
 data: 2026-11-15
 categoria: Pessoa Física
 tags: [IRPFM, imposto mínimo, altas rendas, dividendos, Lei 15.270]

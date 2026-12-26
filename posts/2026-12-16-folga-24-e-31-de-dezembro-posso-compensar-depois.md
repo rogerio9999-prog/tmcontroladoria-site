@@ -1,6 +1,7 @@
 ---
 titulo: "Dei folga em 24 e 31 de dezembro: posso compensar as horas depois ou descontar do salário?"
 resumo: Liberar a equipe nas quintas 24 e 31/12 tem regra. Sem acordo antes, compensar ou descontar é arriscado. Veja o que a CLT permite no banco de horas e um exemplo de compensação em janeiro.
+titulo_seo: "Folga em 24 e 31/12: compensar depois ou descontar?"
 data: 2026-12-16
 categoria: Trabalhista e Folha
 tags: [folga de fim de ano, banco de horas, compensação de jornada, CLT, 24 de dezembro, 31 de dezembro]

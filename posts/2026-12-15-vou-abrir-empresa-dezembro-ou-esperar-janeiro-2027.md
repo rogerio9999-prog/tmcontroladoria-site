@@ -1,6 +1,8 @@
 ---
 titulo: "Vou abrir minha empresa: melhor em dezembro ou esperar janeiro de 2027?"
 resumo: Abrir em dezembro não custa imposto a mais, mas muda o limite de faturamento do primeiro ano, as declarações e o prazo da opção pelo Simples. Veja a regra da Lei Complementar 123 e o que conferir antes de decidir a data.
+titulo_seo: "Abrir empresa em dezembro ou esperar janeiro?"
+servico: abertura-de-empresa
 data: 2026-12-15
 categoria: Simples Nacional
 tags: [abrir empresa, dezembro, janeiro 2027, Simples Nacional, MEI, opção pelo Simples, limite proporcional]

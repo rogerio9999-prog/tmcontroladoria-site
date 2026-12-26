@@ -1,6 +1,7 @@
 ---
 titulo: "Benefícios fiscais de ICMS na Reforma: o que acontece e quem pode pedir compensação"
 resumo: Os incentivos de ICMS vão diminuir de 2029 a 2032 e acabam com o imposto em 2033. Parte deles pode ser compensada por um fundo federal, mas só para quem se habilitar a tempo. Veja as regras.
+titulo_seo: "Benefícios fiscais de ICMS: compensação na reforma"
 data: 2026-11-15
 categoria: Reforma Tributária
 tags: [benefícios fiscais, ICMS, fundo de compensação, incentivos, habilitação]

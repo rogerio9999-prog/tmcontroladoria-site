@@ -1,6 +1,7 @@
 ---
 titulo: "O cliente pagou no Pix da minha conta pessoal: isso é problema para a empresa?"
 resumo: Receber o pagamento de um serviço ou venda na conta pessoal é comum e tem riscos. Veja o que muda para a nota fiscal, o imposto, a contabilidade e como corrigir daqui para frente.
+titulo_seo: "Recebi Pix da empresa na conta pessoal: é problema?"
 data: 2026-11-22
 categoria: Gestão e Controladoria
 tags: [Pix, conta pessoal, conta PJ, receita, nota fiscal, e-Financeira, MEI, Simples Nacional]

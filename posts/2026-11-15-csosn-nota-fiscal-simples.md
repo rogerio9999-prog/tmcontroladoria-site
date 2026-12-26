@@ -1,6 +1,7 @@
 ---
 titulo: "CSOSN na nota fiscal do Simples: qual código usar em cada venda"
 resumo: O CSOSN diz ao fisco como o ICMS foi tratado em cada item da nota da empresa do Simples. Veja o que significa cada código, os casos mais comuns no comércio e os erros que custam caro.
+titulo_seo: "CSOSN: qual código usar na nota do Simples"
 data: 2026-11-15
 categoria: Simples Nacional
 tags: [Simples Nacional, CSOSN, NF-e, ICMS, nota fiscal]

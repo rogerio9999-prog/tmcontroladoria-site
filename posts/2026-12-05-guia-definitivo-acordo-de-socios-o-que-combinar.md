@@ -1,6 +1,7 @@
 ---
 titulo: "Guia definitivo: acordo de sócios, o que combinar antes que a sociedade vire briga"
 resumo: Contrato social registra quem são os sócios. O que evita conflito é o que se combina além dele: retirada, decisões, saída, morte e impasse. Veja os pontos que todo acordo de sócios deve cobrir.
+titulo_seo: "Acordo de sócios: o que combinar antes da briga"
 data: 2026-12-05
 categoria: Gestão e Controladoria
 tags: [sócios, acordo de sócios, contrato social, sociedade, governança, gestão]

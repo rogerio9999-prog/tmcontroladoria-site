@@ -1,6 +1,7 @@
 ---
 titulo: "De 26 de novembro a 10 de dezembro de 2026: três datas que não podem passar e o que organizar em cada uma"
 resumo: Fim do 13º adiantado na segunda, 30/11, salário de novembro até sexta, 4/12, e aviso de férias coletivas até quarta, 9/12. Os dias da semana foram conferidos, com um roteiro para as próximas duas semanas.
+titulo_seo: "Prazos de 26/11 a 10/12: três datas-chave"
 data: 2026-11-25
 categoria: Prazos e Agenda
 tags: [prazos, dezembro, 13º salário, folha de pagamento, férias coletivas, agenda]

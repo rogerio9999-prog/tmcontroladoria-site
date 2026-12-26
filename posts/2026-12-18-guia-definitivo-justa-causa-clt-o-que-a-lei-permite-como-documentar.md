@@ -1,6 +1,8 @@
 ---
 titulo: "Guia definitivo: demissão por justa causa, o que a CLT permite, como documentar e o que o empregado perde"
 resumo: A justa causa só vale nas hipóteses do art. 482 da CLT e exige prova. Veja a lista em português claro, o que a empresa deve registrar, o que se paga e o que deixa de ser pago, com um exemplo numérico e o prazo do acerto.
+titulo_seo: "Demissão por justa causa: motivos, provas e verbas"
+descricao: "A justa causa só vale nas hipóteses do art. 482 da CLT e exige prova. Veja a lista, o que registrar e o que se paga, com exemplo numérico."
 data: 2026-12-18
 categoria: Trabalhista e Folha
 tags: [justa causa, CLT, art. 482, rescisão, demissão, advertência, verbas rescisórias, FGTS, folha de pagamento]

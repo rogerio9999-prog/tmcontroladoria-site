@@ -1,6 +1,7 @@
 ---
 titulo: "Consulta pública sobre dividendos e imposto mínimo termina hoje, 13/12: o que a Receita está definindo e o que sócio precisa saber"
 resumo: A Receita prorrogou até hoje a consulta sobre a minuta que regulamenta o imposto mínimo de altas rendas e a tributação de lucros e dividendos. Veja o que está em discussão e o que não muda.
+titulo_seo: "Consulta pública sobre dividendos: o que está em jogo"
 data: 2026-12-13
 categoria: Pessoa Física
 tags: [dividendos, lucros, IRPF, imposto mínimo, consulta pública, Lei 15.270]

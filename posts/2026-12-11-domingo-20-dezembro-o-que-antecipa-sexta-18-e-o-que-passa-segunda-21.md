@@ -1,6 +1,8 @@
 ---
 titulo: "Domingo, 20 de dezembro: o que antecipa para sexta, 18, e o que passa para segunda, 21"
 resumo: O dia 20 cai num domingo e as regras não são iguais: contribuições do INSS e FGTS tendem a antecipar, o DAS passa para segunda e o 13º tem limite legal no dia 20. Veja cada pagamento com o dia da semana.
+titulo_seo: "20/12 no domingo: o que antecipa e o que prorroga"
+descricao: "Com o dia 20 no domingo, INSS e FGTS tendem a antecipar, o DAS passa para segunda e o 13º tem limite legal no dia 20. Veja cada pagamento."
 data: 2026-12-11
 categoria: Prazos e Agenda
 tags: [prazos, dezembro 2026, DAS, INSS, FGTS, 13º salário, DCTFWeb, agenda tributária]

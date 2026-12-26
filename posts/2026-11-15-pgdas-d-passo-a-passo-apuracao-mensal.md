@@ -1,6 +1,8 @@
 ---
 titulo: "PGDAS-D passo a passo: como fazer a apuração mensal do Simples Nacional sem errar"
 resumo: O que informar em cada tela do PGDAS-D, como segregar as receitas, o que muda nas apurações de novembro e dezembro de 2026 e um exemplo de quanto custa declarar tudo como receita comum.
+titulo_seo: "PGDAS-D: como fazer a apuração mensal passo a passo"
+descricao: "O que informar em cada tela do PGDAS-D, como segregar as receitas e um exemplo de quanto custa declarar tudo como receita comum."
 data: 2026-11-15
 categoria: Simples Nacional
 tags: [Simples Nacional, PGDAS-D, DAS, apuração mensal, folha de salários]

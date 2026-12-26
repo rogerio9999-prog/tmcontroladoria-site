@@ -1,6 +1,7 @@
 ---
 titulo: "Criptomoedas no imposto de renda: quando paga, quanto paga e o que mudou com a DeCripto"
 resumo: Em corretora brasileira, vendas de até R$ 35 mil no mês são isentas e o ganho acima disso paga DARF mensal. Em corretora estrangeira, a regra é anual, de 15%. Veja exemplos e as novas obrigações de 2026.
+titulo_seo: "Criptomoedas no imposto de renda: quando pagar"
 data: 2026-11-15
 categoria: Pessoa Física
 tags: [criptoativos, bitcoin, ganho de capital, DeCripto, IRPF]

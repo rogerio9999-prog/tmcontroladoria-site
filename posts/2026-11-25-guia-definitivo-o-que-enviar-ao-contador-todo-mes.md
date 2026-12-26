@@ -1,6 +1,7 @@
 ---
 titulo: "Guia definitivo: o que enviar ao contador todo mês (e o que acontece quando o material chega tarde ou incompleto)"
 resumo: A contabilidade só é tão boa quanto o material que chega ao escritório. Veja a lista completa do que enviar, em que formato, em que dia, e como montar uma rotina simples que evita multa, erro e retrabalho.
+titulo_seo: "O que enviar ao contador todo mês"
 data: 2026-11-25
 categoria: Gestão e Controladoria
 tags: [contabilidade, rotina mensal, documentos, notas fiscais, fechamento, pequena empresa]

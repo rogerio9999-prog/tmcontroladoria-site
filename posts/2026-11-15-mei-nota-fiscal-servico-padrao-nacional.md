@@ -1,6 +1,7 @@
 ---
 titulo: "Nota fiscal de serviço do MEI: como emitir a NFS-e no padrão nacional, quando é obrigatória e erros comuns"
 resumo: Desde setembro de 2023, o MEI que presta serviço emite a NFS-e pelo Emissor Nacional, e não mais pelo site da prefeitura. Veja quando a nota é obrigatória, o passo a passo e como ela conversa com o seu limite anual.
+titulo_seo: "Nota fiscal de serviço do MEI: como emitir a NFS-e"
 data: 2026-11-15
 categoria: MEI
 tags: [MEI, NFS-e, nota fiscal de serviço, Emissor Nacional, prestador de serviço]

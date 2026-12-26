@@ -1,6 +1,7 @@
 ---
 titulo: "DEFIS: o que é a declaração anual do Simples Nacional e como se preparar para entregar até 31 de março"
 resumo: Toda microempresa e EPP do Simples precisa entregar a DEFIS, inclusive sem movimento. Veja o que ela informa, o prazo de 2027 e por que o lucro distribuído aos sócios é o campo mais sensível.
+titulo_seo: "DEFIS: o que é e como entregar até 31 de março"
 data: 2026-11-15
 categoria: Simples Nacional
 tags: [Simples Nacional, DEFIS, declaração anual, distribuição de lucros, obrigações acessórias]

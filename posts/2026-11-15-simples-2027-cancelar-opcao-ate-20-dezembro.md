@@ -1,6 +1,7 @@
 ---
 titulo: "Simples Nacional 2027: dá para cancelar a opção até 20 de dezembro (e o 20 cai num domingo)"
 resumo: A Resolução CGSN nº 194/2026 abriu a janela de 3/11 a 20/12/2026 para cancelar as opções de 2027. Veja quem deve olhar o assunto agora e por que o ideal é decidir até sexta, 18/12.
+titulo_seo: "Simples 2027: cancelar a opção até 20 de dezembro"
 data: 2026-11-15
 categoria: Simples Nacional
 tags: [Simples Nacional, CGSN, regime regular IBS CBS, 2027, opção]

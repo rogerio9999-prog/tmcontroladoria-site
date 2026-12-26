@@ -1,6 +1,9 @@
 ---
 titulo: "Como abrir uma empresa em Uberaba: o passo a passo completo, do planejamento ao primeiro imposto"
 resumo: Do tipo de empresa ao CNPJ, alvará e primeiro DAS: guia atemporal com a ordem certa das etapas, os erros que travam a abertura e as decisões que custam caro depois.
+titulo_seo: "Como abrir uma empresa em Uberaba: passo a passo"
+descricao: "Do tipo de empresa ao CNPJ, alvará e primeiro DAS: a ordem certa das etapas para abrir empresa em Uberaba e os erros que travam a abertura."
+servico: abertura-de-empresa
 data: 2026-11-15
 categoria: Gestão e Controladoria
 tags: [abertura de empresa, CNPJ, Uberaba, Simples Nacional, alvará, Redesim]

@@ -1,6 +1,8 @@
 ---
 titulo: "Tenho uma microempresa com dois funcionários: existe prazo maior para a jornada de 42 horas e as duas folgas?"
 resumo: Por enquanto, não. O Ministério do Trabalho informa que as datas valem para todos, inclusive MEI, microempresa e empresa de pequeno porte, até que uma lei complementar crie medidas transitórias. Veja como organizar a escala e o custo de não mudar.
+titulo_seo: "Jornada de 42 horas: microempresa tem prazo maior?"
+descricao: "Por enquanto, não: segundo o Ministério do Trabalho, as datas valem para todos, inclusive MEI e microempresa. Veja como organizar a escala."
 data: 2026-12-17
 categoria: Trabalhista e Folha
 tags: [microempresa, pequena empresa, escala 6x1, jornada de 42 horas, MEI, repouso semanal, hora extra, dupla visita]

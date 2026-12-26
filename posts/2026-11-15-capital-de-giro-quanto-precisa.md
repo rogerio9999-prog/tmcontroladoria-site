@@ -1,6 +1,7 @@
 ---
 titulo: "Capital de giro: como calcular quanto dinheiro a sua empresa precisa para rodar"
 resumo: Empresa com lucro que vive sem caixa geralmente tem um problema de prazo, não de venda. Veja como calcular o ciclo financeiro e a necessidade de capital de giro, com exemplo ilustrativo.
+titulo_seo: "Capital de giro: como calcular o que você precisa"
 data: 2026-11-15
 categoria: Gestão e Controladoria
 tags: [capital de giro, ciclo financeiro, prazo médio, fluxo de caixa, gestão financeira]

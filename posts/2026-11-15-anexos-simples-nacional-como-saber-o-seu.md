@@ -1,6 +1,7 @@
 ---
 titulo: "Anexos do Simples Nacional: como descobrir em qual a sua empresa está (e por que isso muda o imposto)"
 resumo: O Simples tem cinco tabelas, e a mesma receita pode pagar de 5% a mais de 16% conforme o anexo. Veja como identificar o seu pela atividade e quando o Fator R entra na conta.
+titulo_seo: "Anexos do Simples Nacional: como saber qual é o seu"
 data: 2026-11-15
 categoria: Simples Nacional
 tags: [Simples Nacional, anexos, CNAE, alíquota, Fator R]

@@ -1,6 +1,7 @@
 ---
 titulo: "Saldo credor de IBS e CBS: o que acontece quando o crédito é maior do que o imposto a pagar"
 resumo: Empresa que compra mais do que vende em certo período pode acumular crédito de IBS e CBS. Entenda a lógica de compensação e ressarcimento e o que organizar desde já.
+titulo_seo: "Saldo credor de IBS e CBS: o que fazer"
 data: 2026-11-16
 categoria: Reforma Tributária
 tags: [IBS, CBS, crédito, saldo credor, ressarcimento, Reforma Tributária]

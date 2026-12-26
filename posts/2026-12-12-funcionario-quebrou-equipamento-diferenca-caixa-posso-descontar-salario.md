@@ -1,6 +1,8 @@
 ---
 titulo: "Meu funcionário quebrou um equipamento (ou deu diferença no caixa): posso descontar do salário?"
 resumo: A regra geral da CLT é não descontar, e as exceções são estreitas. Veja o que o dono pode fazer quando há prejuízo causado por empregado, o que precisa estar combinado por escrito e por que o desconto "no susto" costuma virar processo.
+titulo_seo: "Posso descontar do salário equipamento quebrado?"
+descricao: "A regra geral da CLT é não descontar, e as exceções são estreitas. Veja o que precisa estar combinado por escrito e o que o dono pode fazer."
 data: 2026-12-12
 categoria: Trabalhista e Folha
 tags: [desconto no salário, CLT, dano ao equipamento, diferença de caixa, folha de pagamento, trabalhista]

@@ -1,6 +1,8 @@
 ---
 titulo: "Guia definitivo do Simples Nacional: quem pode entrar, como o DAS é calculado e o que a empresa precisa fazer todo ano"
 resumo: Tudo o que o dono de pequena empresa precisa saber sobre o Simples Nacional: limites, anexos, cálculo do DAS com exemplo, obrigações, quando sair e o que a Reforma Tributária muda em 2027.
+titulo_seo: "Simples Nacional: como funciona e quem pode entrar"
+descricao: "Limites, anexos, cálculo do DAS com exemplo, obrigações, quando sair e o que a Reforma Tributária muda no Simples Nacional em 2027."
 data: 2026-11-17
 categoria: Simples Nacional
 tags: [Simples Nacional, DAS, anexos, limite de faturamento, ME, EPP, guia completo]

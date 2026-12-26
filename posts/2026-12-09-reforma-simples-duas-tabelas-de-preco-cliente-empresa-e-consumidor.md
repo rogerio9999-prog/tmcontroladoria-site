@@ -1,6 +1,7 @@
 ---
 titulo: "Reforma Tributária: vale ter duas tabelas de preço em 2027, uma para cliente empresa e outra para consumidor?"
 resumo: Quem está no Simples e vende para empresas e para pessoas físicas pode ver o crédito de IBS e CBS pesar na negociação. Veja como pensar duas tabelas, com um exemplo numérico hipotético e o que confirmar antes.
+titulo_seo: "Duas tabelas de preço em 2027: vale a pena no Simples?"
 data: 2026-12-09
 categoria: Reforma Tributária
 tags: [Reforma Tributária, IBS, CBS, Simples Nacional, precificação, crédito, B2B]

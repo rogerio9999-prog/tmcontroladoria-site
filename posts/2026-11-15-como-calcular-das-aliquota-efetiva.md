@@ -1,6 +1,8 @@
 ---
 titulo: "Como calcular o DAS do Simples Nacional: a alíquota efetiva explicada com números"
 resumo: A alíquota da tabela não é a que você paga. Veja a fórmula da alíquota efetiva, um cálculo completo de DAS mês a mês e a regra especial para empresas abertas há menos de 12 meses.
+titulo_seo: "Como calcular o DAS: a alíquota efetiva do Simples"
+descricao: "A alíquota da tabela não é a que você paga. Veja a fórmula da alíquota efetiva e um cálculo completo de DAS mês a mês."
 data: 2026-11-15
 categoria: Simples Nacional
 tags: [Simples Nacional, DAS, alíquota efetiva, RBT12, PGDAS-D]

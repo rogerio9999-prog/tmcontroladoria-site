@@ -1,6 +1,7 @@
 ---
 titulo: "Como fica a DRE com IBS e CBS: o imposto sai da receita e o crédito sai do custo"
 resumo: Com o IBS e a CBS cobrados por fora, a receita da DRE passa a mostrar o preço sem o tributo. Veja, com um exemplo numérico hipotético, o que muda na receita, no custo e no lucro de uma empresa do regime regular.
+titulo_seo: "DRE com IBS e CBS: como fica a receita líquida"
 data: 2026-11-29
 categoria: Reforma Tributária
 tags: [DRE, IBS, CBS, receita líquida, crédito, margem, reforma tributária]

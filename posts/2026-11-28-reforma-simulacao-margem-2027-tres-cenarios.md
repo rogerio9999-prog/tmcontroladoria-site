@@ -1,6 +1,8 @@
 ---
 titulo: "Simulação de margem para 2027: como testar três cenários de alíquota antes de mexer na tabela de preços"
 resumo: Ninguém sabe ainda a alíquota final. Em vez de esperar, monte três cenários numa planilha e veja o que acontece com o preço ao cliente, o imposto a recolher e o crédito das compras. Exemplo com números fictícios.
+titulo_seo: "Simulação de margem para 2027 em três cenários"
+descricao: "Monte três cenários numa planilha e veja o que acontece com o preço ao cliente, o imposto a recolher e o crédito das compras."
 data: 2026-11-28
 categoria: Reforma Tributária
 tags: [reforma tributária, simulação, margem, precificação, crédito, IBS, CBS]

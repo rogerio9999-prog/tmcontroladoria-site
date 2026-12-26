@@ -1,6 +1,7 @@
 ---
 titulo: "PGDAS-D ganha módulo de receitas anteriores: confira seus 12 meses antes de 20 de dezembro"
 resumo: A Receita colocou no ar um módulo do PGDAS-D para confirmar a receita e a folha de meses anteriores, que alimentam o cálculo do DAS em 2027. Veja quem deve abrir, o que conferir e como corrigir.
+titulo_seo: "Receitas anteriores no PGDAS-D: como conferir"
 data: 2026-12-08
 categoria: Simples Nacional
 tags: [PGDAS-D, Simples Nacional, receita bruta, RBT12, alíquota efetiva, 2027, Receita Federal]

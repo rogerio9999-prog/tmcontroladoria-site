@@ -1,6 +1,7 @@
 ---
 titulo: "Prazos: o calendário da reforma de 1º de janeiro a 16 de abril de 2027, com o dia da semana de cada data"
 resumo: Com o adiamento da cobrança de CBS e IBS para 1º/03/2027, as datas mudaram. Veja em ordem 01/01, 04/01, 15/01, 15/02, 28/02, 01/03 e 16/04, o que cada uma exige e qual cai em dia útil.
+titulo_seo: "Calendário da reforma: janeiro a abril de 2027"
 data: 2026-12-25
 categoria: Prazos e Agenda
 tags: [prazos, calendário, reforma tributária, CBS, IBS, janeiro 2027, março 2027]

@@ -1,6 +1,8 @@
 ---
 titulo: "Guia definitivo: como admitir o primeiro funcionário, da vaga ao primeiro pagamento"
 resumo: Exame, registro no eSocial, contrato, FGTS, vale-transporte e folha: o roteiro completo para contratar com CLT sem tropeçar, com custo estimado e a ordem certa das etapas.
+titulo_seo: "Como admitir o primeiro funcionário passo a passo"
+descricao: "Exame, registro no eSocial, contrato, FGTS, vale-transporte e folha: o roteiro para contratar com CLT, com custo estimado e a ordem das etapas."
 data: 2026-11-20
 categoria: Trabalhista e Folha
 tags: [admissão, primeiro funcionário, CLT, eSocial, FGTS, contrato de experiência, guia]

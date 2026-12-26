@@ -1,6 +1,7 @@
 ---
 titulo: Imposto de renda sobre aluguel recebido em 2026, com exemplo de cálculo
 resumo: Aluguel recebido de pessoa física vai para o carnê-leão; de empresa, tem retenção na fonte. Veja o que pode ser abatido, como a redução da Lei 15.270 afeta o aluguel e o que muda com a Reforma Tributária.
+titulo_seo: "Imposto de renda sobre aluguel: quem paga e quanto"
 data: 2026-11-15
 categoria: Pessoa Física
 tags: [aluguel, carnê-leão, IRPF, locação, Lei 15.270]

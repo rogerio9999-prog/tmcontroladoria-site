@@ -1,6 +1,7 @@
 ---
 titulo: "PLR no fim do ano: como pagar participação nos lucros sem virar salário"
 resumo: Pagar um bônus de fim de ano sem regra pode transformar o valor em salário, com encargos e passivo trabalhista. Veja os pontos que a Lei da PLR exige e o que organizar antes de pagar.
+titulo_seo: "PLR no fim do ano: como pagar sem virar salário"
 data: 2026-11-21
 categoria: Trabalhista e Folha
 tags: [PLR, participação nos lucros, bônus, folha de pagamento, encargos, fim de ano]

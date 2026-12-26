@@ -1,6 +1,7 @@
 ---
 titulo: "Sublimite do Simples Nacional: o que acontece com o ICMS e o ISS quando a empresa passa de R$ 3,6 milhões"
 resumo: A empresa pode continuar no Simples até R$ 4,8 milhões, mas acima de R$ 3,6 milhões o ICMS e o ISS saem do DAS. Entenda a regra dos 20%, os prazos e como se preparar.
+titulo_seo: "Sublimite do Simples: ICMS e ISS após R$ 3,6 milhões"
 data: 2026-11-15
 categoria: Simples Nacional
 tags: [Simples Nacional, sublimite, ICMS, ISS, empresa de pequeno porte]

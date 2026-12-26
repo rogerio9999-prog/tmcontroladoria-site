@@ -1,6 +1,8 @@
 ---
 titulo: "Prazos de 30 de novembro a 15 de dezembro de 2026, na ordem em que você precisa agir"
 resumo: Segunda, 30, tem carnê-leão e ganho de capital; sexta, 4, é a data segura do salário; quarta, 9, fecha o aviso das férias coletivas; terça, 15, concentra eSocial, EFD-Reinf e INSS. Veja o que fazer em cada dia.
+titulo_seo: "Prazos de 30/11 a 15/12 por ordem de urgência"
+descricao: "Carnê-leão em 30/11, salário até 4/12, aviso de férias coletivas em 9/12 e eSocial em 15/12. Veja o que fazer em cada dia."
 data: 2026-11-29
 categoria: Prazos e Agenda
 tags: [prazos, dezembro 2026, carnê-leão, salário, férias coletivas, EFD-Reinf, eSocial]

@@ -1,6 +1,8 @@
 ---
 titulo: "Guia definitivo: como ler um holerite e conferir a folha de pagamento que o contador manda"
 resumo: Proventos, descontos, bases de cálculo e FGTS: o que cada linha do holerite significa, o que o empregado paga, o que a empresa paga por fora e como fazer a conferência antes de aprovar a folha.
+titulo_seo: "Como ler um holerite e conferir a folha"
+descricao: "Proventos, descontos, bases de cálculo e FGTS: o que cada linha do holerite significa e como conferir antes de aprovar a folha."
 data: 2026-11-27
 categoria: Trabalhista e Folha
 tags: [holerite, folha de pagamento, contracheque, FGTS, INSS, IRRF, horas extras, guia]

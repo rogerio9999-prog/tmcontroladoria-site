@@ -1,6 +1,7 @@
 ---
 titulo: "Não vou conseguir pagar o 13º até 20 de dezembro. E agora?"
 resumo: Se o caixa não fecha para a segunda parcela do 13º, o pior caminho é esperar. Veja o que a lei diz sobre o prazo, o que fazer antes do vencimento e como conversar com a equipe e com o contador.
+titulo_seo: "Não consegui pagar o 13º no prazo: e agora?"
 data: 2026-12-05
 categoria: Trabalhista e Folha
 tags: [13º salário, atraso, folha, dezembro 2026, caixa, pergunta de cliente]

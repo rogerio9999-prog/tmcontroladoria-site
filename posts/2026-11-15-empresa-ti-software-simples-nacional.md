@@ -1,6 +1,7 @@
 ---
 titulo: "Empresa de TI e software no Simples Nacional: Fator R, licenciamento e o risco da alocação de profissionais"
 resumo: Desenvolvimento, licenciamento de software, sites e suporte técnico ficam no Anexo III ou V conforme o Fator R. Veja o cálculo para uma software house e os cuidados com alocação de equipe e exportação.
+titulo_seo: "Empresa de TI no Simples Nacional: anexo e Fator R"
 data: 2026-11-15
 categoria: Simples Nacional
 tags: [Simples Nacional, tecnologia da informação, software, Fator R, Anexo V, exportação]

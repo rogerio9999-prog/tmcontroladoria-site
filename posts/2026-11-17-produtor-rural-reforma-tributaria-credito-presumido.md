@@ -1,6 +1,7 @@
 ---
 titulo: "Produtor rural e Reforma Tributária: quem fica fora do IBS e da CBS e o que muda para quem compra dele"
 resumo: A lei prevê tratamento próprio para o produtor rural e um crédito presumido para quem compra dele. Entenda a lógica, com exemplo numérico, e o que organizar na propriedade e na empresa compradora.
+titulo_seo: "Produtor rural na reforma: quem fica fora do IBS"
 data: 2026-11-17
 categoria: Reforma Tributária
 tags: [produtor rural, agro, IBS, CBS, crédito presumido, Uberaba, Triângulo Mineiro]

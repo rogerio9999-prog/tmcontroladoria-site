@@ -1,6 +1,7 @@
 ---
 titulo: "Contratei um MEI para prestar serviço na minha empresa. Preciso recolher INSS por ele?"
 resumo: Contratar MEI é comum e legítimo, mas em alguns serviços a empresa contratante paga a contribuição previdenciária patronal sobre a nota. Veja quando isso acontece e como evitar o vínculo disfarçado.
+titulo_seo: "Contratei um MEI: preciso recolher INSS por ele?"
 data: 2026-11-18
 categoria: MEI
 tags: [MEI, contratação de MEI, INSS patronal, cessão de mão de obra, pejotização]

@@ -1,6 +1,8 @@
 ---
 titulo: "Conciliação bancária: como conferir o extrato com o seu controle em 30 minutos por mês"
 resumo: O saldo do banco não bate com o do seu controle? Veja como fazer a conciliação bancária mensal, quais diferenças são normais e o que investigar quando o número não fecha.
+titulo_seo: "Conciliação bancária em 30 minutos por mês"
+descricao: "O saldo do banco não bate com o seu controle? Veja como fazer a conciliação mensal, quais diferenças são normais e o que investigar."
 data: 2026-11-22
 categoria: Gestão e Controladoria
 tags: [conciliação bancária, fluxo de caixa, controle financeiro, extrato, pequena empresa]

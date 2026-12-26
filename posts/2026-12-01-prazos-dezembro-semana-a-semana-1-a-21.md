@@ -1,6 +1,7 @@
 ---
 titulo: "Dezembro semana a semana: o que pagar, entregar e decidir de 1º a 21 de dezembro de 2026"
 resumo: Salário, férias coletivas, eSocial, 13º, DAS e a decisão sobre o Simples para 2027 caem em dias diferentes. Veja a agenda por semana, com o dia da semana conferido e os domingos ajustados.
+titulo_seo: "Dezembro de 2026 semana a semana: o que vence"
 data: 2026-12-01
 categoria: Prazos e Agenda
 tags: [prazos, dezembro 2026, agenda, 13º salário, DAS, Simples Nacional, eSocial]

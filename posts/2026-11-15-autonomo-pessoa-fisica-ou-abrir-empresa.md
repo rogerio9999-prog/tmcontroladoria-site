@@ -1,6 +1,8 @@
 ---
 titulo: "Autônomo: continuar como pessoa física ou abrir empresa? A conta com números de 2026"
 resumo: Um profissional que fatura R$ 15 mil por mês como pessoa física pode perder mais de 25% em IR e INSS. Numa empresa do Simples, a carga pode cair para perto de 9%. Veja a simulação e quando a conta não fecha.
+titulo_seo: "Autônomo: pessoa física ou abrir empresa?"
+servico: abertura-de-empresa
 data: 2026-11-15
 categoria: Pessoa Física
 tags: [autônomo, pessoa física, abrir empresa, Simples Nacional, Fator R]

@@ -1,6 +1,7 @@
 ---
 titulo: "Guia definitivo: e-CAC, o que o dono da empresa deve conferir sozinho (caixa postal, procuração e situação fiscal)"
 resumo: O e-CAC é o portal da Receita onde chegam comunicações e onde se acompanha a situação da empresa. Veja o que olhar, com que frequência, como dar acesso ao contador sem passar a senha e quais sinais pedem ajuda.
+titulo_seo: "e-CAC: o que o dono da empresa deve conferir"
 data: 2026-12-12
 categoria: Gestão e Controladoria
 tags: [e-CAC, caixa postal, procuração eletrônica, situação fiscal, Receita Federal, gov.br, controle fiscal]

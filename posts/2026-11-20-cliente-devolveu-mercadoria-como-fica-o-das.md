@@ -1,6 +1,7 @@
 ---
 titulo: "O cliente devolveu a mercadoria: como fica a nota e o DAS na empresa do Simples?"
 resumo: Venda cancelada ou devolvida reduz a receita bruta, mas o ajuste depende de nota fiscal correta e do mês certo. Veja o passo a passo e um exemplo com números.
+titulo_seo: "Cliente devolveu a mercadoria: como fica o DAS?"
 data: 2026-11-20
 categoria: Simples Nacional
 tags: [devolução, nota fiscal, DAS, PGDAS-D, receita bruta, Simples Nacional]

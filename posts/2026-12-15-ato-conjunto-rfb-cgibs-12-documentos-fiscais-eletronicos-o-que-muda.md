@@ -1,6 +1,7 @@
 ---
 titulo: "Ato Conjunto RFB/CGIBS nº 12: as regras dos documentos fiscais eletrônicos da reforma em um só texto"
 resumo: Receita Federal e Comitê Gestor do IBS reuniram em um único ato as regras de emissão de NF-e, NFC-e, NFS-e, CT-e e outros 14 documentos. Veja o que muda para quem emite nota e o que ainda não dá para afirmar.
+titulo_seo: "Ato Conjunto RFB/CGIBS 12: regras da nota eletrônica"
 data: 2026-12-15
 categoria: Reforma Tributária
 tags: [Reforma Tributária, nota fiscal eletrônica, Ato Conjunto, CGIBS, NF-e, NFS-e, cancelamento de nota]

@@ -1,6 +1,7 @@
 ---
 titulo: "Quem pode ser MEI em 2026: limite de faturamento, ocupações permitidas e os impedimentos que pouca gente conhece"
 resumo: Para ser MEI é preciso faturar até R$ 81 mil por ano, exercer uma ocupação da lista oficial e não ser sócio de outra empresa. Veja todas as condições, o limite proporcional e quem deve pensar duas vezes.
+titulo_seo: "Quem pode ser MEI em 2026: limite e ocupações"
 data: 2026-11-15
 categoria: MEI
 tags: [MEI, formalização, ocupações permitidas, limite de faturamento, Simei]

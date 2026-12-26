@@ -1,6 +1,7 @@
 ---
 titulo: 13º salário 2026: prazos, cálculo e os encargos que pegam a empresa de surpresa
 resumo: Primeira parcela até 30 de novembro, segunda até 18 de dezembro (o dia 20 cai num domingo). Veja como calcular, o que incide em cada parcela e onde as empresas mais erram.
+titulo_seo: "13º salário 2026: prazos, cálculo e encargos"
 data: 2026-11-15
 categoria: Trabalhista e Folha
 tags: [13º salário, folha de pagamento, eSocial, FGTS]

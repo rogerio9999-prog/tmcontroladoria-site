@@ -1,6 +1,8 @@
 ---
 titulo: "Guia definitivo: como trocar de contador sem perder prazo, documento nem informação"
 resumo: Passo a passo para mudar de escritório de contabilidade com segurança: o que pedir ao contador atual, o que entregar ao novo, como trocar a procuração na Receita e como evitar a virada de ano com obrigação sem dono.
+titulo_seo: "Como trocar de contador sem perder prazo nem documento"
+descricao: "Como mudar de contador com segurança: o que pedir ao atual, o que entregar ao novo e como trocar a procuração na Receita sem perder prazo."
 data: 2026-12-19
 categoria: Gestão e Controladoria
 tags: [trocar de contador, contabilidade, procuração eletrônica, e-CAC, certificado digital, fechamento do ano, organização]

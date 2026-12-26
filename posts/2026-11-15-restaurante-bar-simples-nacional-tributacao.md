@@ -1,6 +1,7 @@
 ---
 titulo: "Restaurante e bar no Simples Nacional: anexo, bebidas monofásicas e a polêmica da gorjeta"
 resumo: Restaurantes e bares do Simples pagam pelo Anexo I, mas as bebidas revendidas podem ter PIS, Cofins e ICMS excluídos do DAS. Veja o cálculo, o cuidado com insumos e o que se discute sobre os 10%.
+titulo_seo: "Restaurante e bar no Simples: anexo e tributação"
 data: 2026-11-15
 categoria: Simples Nacional
 tags: [Simples Nacional, restaurante, bar, bebidas, monofásico, gorjeta]

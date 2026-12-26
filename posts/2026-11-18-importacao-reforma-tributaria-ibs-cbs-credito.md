@@ -1,6 +1,7 @@
 ---
 titulo: "Importação e Reforma Tributária: como IBS e CBS entram na compra de fora e quando viram crédito"
 resumo: Com a Reforma, IBS e CBS passam a incidir sobre a importação de bens e serviços. Veja como o imposto pago na entrada vira crédito na revenda, com um exemplo numérico.
+titulo_seo: "Importação na reforma: IBS, CBS e crédito"
 data: 2026-11-18
 categoria: Reforma Tributária
 tags: [importação, IBS, CBS, crédito, comércio exterior, Reforma Tributária]

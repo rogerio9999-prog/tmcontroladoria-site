@@ -1,6 +1,7 @@
 ---
 titulo: "Estoque parado: quanto ele custa por mês e como calcular o giro do seu estoque"
 resumo: Mercadoria encalhada não aparece como despesa, mas consome caixa todo mês. Veja como calcular o custo do estoque parado e o giro de estoque, com exemplo ilustrativo, e o que fazer com o excesso.
+titulo_seo: "Estoque parado: quanto custa e como calcular o giro"
 data: 2026-11-15
 categoria: Gestão e Controladoria
 tags: [estoque, giro de estoque, capital de giro, comércio, gestão financeira]

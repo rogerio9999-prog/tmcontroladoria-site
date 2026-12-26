@@ -1,6 +1,7 @@
 ---
 titulo: "Reforma tributária: o prazo de 20/12 passou, como conferir se a sua opção no Simples ficou como você queria"
 resumo: O cancelamento das opções pelo Simples e pelo regime regular de IBS e CBS terminou em 20/12. Veja o que a Receita informou sobre cada escolha e uma conferência rápida para fazer antes da virada.
+titulo_seo: "Simples puro ou híbrido: como conferir a sua opção"
 data: 2026-12-24
 categoria: Reforma Tributária
 tags: [Simples Nacional, IBS, CBS, opção, regime regular, 2027, reforma tributária]

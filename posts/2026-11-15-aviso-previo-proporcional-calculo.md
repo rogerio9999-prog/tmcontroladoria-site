@@ -1,6 +1,7 @@
 ---
 titulo: "Aviso prévio proporcional: de 30 a 90 dias, como contar e como calcular"
 resumo: A cada ano completo na empresa, o empregado ganha 3 dias a mais de aviso prévio, até o limite de 90 dias. Veja a tabela, como contar o tempo, a diferença entre aviso trabalhado e indenizado e um exemplo.
+titulo_seo: "Aviso prévio proporcional: como contar e calcular"
 data: 2026-11-15
 categoria: Trabalhista e Folha
 tags: [aviso prévio, aviso prévio proporcional, rescisão, demissão, CLT]

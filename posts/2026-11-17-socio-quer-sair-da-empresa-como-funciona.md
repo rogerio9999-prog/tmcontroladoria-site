@@ -1,6 +1,8 @@
 ---
 titulo: "Meu sócio quer sair da empresa. Como funciona a saída sem fechar o CNPJ?"
 resumo: Quando um sócio decide sair, a empresa pode continuar. Veja como funciona a notificação, o cálculo do que ele recebe, o que muda no contrato social e na contabilidade, com exemplo numérico.
+titulo_seo: "Sócio quer sair da empresa: como funciona?"
+descricao: "Quando um sócio sai, a empresa pode continuar. Veja a notificação, o cálculo do que ele recebe e o que muda no contrato social."
 data: 2026-11-17
 categoria: Gestão e Controladoria
 tags: [sócio, saída de sócio, apuração de haveres, contrato social, alteração contratual, Junta Comercial]

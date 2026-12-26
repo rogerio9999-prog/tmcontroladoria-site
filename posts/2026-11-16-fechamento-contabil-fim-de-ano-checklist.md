@@ -1,6 +1,7 @@
 ---
 titulo: "Fechamento do ano na empresa: o checklist de dezembro que evita surpresa na contabilidade"
 resumo: Conciliação, estoque, 13º, notas fora do mês e adiantamentos aos sócios. Um roteiro prático para organizar a empresa antes de 31 de dezembro e entregar tudo em ordem ao contador.
+titulo_seo: "Fechamento contábil do ano: checklist de dezembro"
 data: 2026-11-16
 categoria: Gestão e Controladoria
 tags: [fechamento contábil, balanço, fim de ano, conciliação bancária, controladoria]

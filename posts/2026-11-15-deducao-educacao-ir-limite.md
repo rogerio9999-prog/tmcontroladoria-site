@@ -1,6 +1,7 @@
 ---
 titulo: "Dedução de educação no IR: limite de R$ 3.561,50 e o que entra (e o que não entra)"
 resumo: Escola, faculdade e pós podem ser deduzidas até R$ 3.561,50 por pessoa no ano. Curso de inglês, material e transporte, não. Veja as regras, um exemplo com dois filhos e quando a dedução compensa.
+titulo_seo: "Dedução de educação no IR: limite e o que entra"
 data: 2026-11-15
 categoria: Pessoa Física
 tags: [educação, dedução, IRPF, escola, dependentes]

@@ -1,6 +1,7 @@
 ---
 titulo: "Contratação para o fim de ano: temporário, prazo determinado ou experiência?"
 resumo: Para reforçar a equipe em dezembro, a empresa pode usar trabalho temporário (via empresa especializada) ou contrato por prazo determinado da CLT. Veja as diferenças, os prazos e os custos de encerrar antes.
+titulo_seo: "Contratação de fim de ano: qual contrato usar"
 data: 2026-11-15
 categoria: Trabalhista e Folha
 tags: [trabalho temporário, contrato por prazo determinado, fim de ano, contratação, CLT]

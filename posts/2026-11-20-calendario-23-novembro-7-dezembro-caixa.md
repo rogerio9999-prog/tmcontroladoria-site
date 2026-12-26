@@ -1,6 +1,7 @@
 ---
 titulo: "Calendário de 23 de novembro a 7 de dezembro de 2026: o que sai do caixa e quando"
 resumo: Duas semanas de pagamentos concentrados: DAS, 13º, DCTFWeb e a folha de novembro. Veja dia a dia, com os dias da semana conferidos, e o cuidado com o quinto dia útil do salário.
+titulo_seo: "Calendário de 23/11 a 7/12: o que sai do caixa"
 data: 2026-11-20
 categoria: Prazos e Agenda
 tags: [prazos, caixa, 13º salário, DAS, DCTFWeb, folha de pagamento, novembro 2026, dezembro 2026]

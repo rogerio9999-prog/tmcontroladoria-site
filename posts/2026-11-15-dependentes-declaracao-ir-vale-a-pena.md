@@ -1,6 +1,7 @@
 ---
 titulo: "Dependentes na declaração do IR: quando vale a pena incluir e quando sai mais caro"
 resumo: Cada dependente reduz a base em R$ 2.275,08 por ano e traz suas despesas médicas e de educação. Mas a renda e os bens dele vêm junto. Veja quem pode ser dependente e dois exemplos com números.
+titulo_seo: "Dependentes no IR: quando vale a pena incluir"
 data: 2026-11-15
 categoria: Pessoa Física
 tags: [dependentes, IRPF, dedução, declaração, filhos]

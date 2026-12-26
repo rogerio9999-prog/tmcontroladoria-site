@@ -1,6 +1,7 @@
 ---
 titulo: "Como dar baixa no MEI: passo a passo, o que acontece com as dívidas e o que fazer depois"
 resumo: Encerrar o MEI é gratuito e feito pela internet, mas a baixa não apaga os DAS em atraso nem dispensa a declaração de extinção. Veja o passo a passo, um exemplo de dívida que fica no CPF e quando não é preciso dar baixa.
+titulo_seo: "Como dar baixa no MEI: passo a passo e dívidas"
 data: 2026-11-15
 categoria: MEI
 tags: [MEI, baixa, encerramento, DASN-SIMEI, dívidas]

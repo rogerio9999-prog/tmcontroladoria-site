@@ -1,6 +1,7 @@
 ---
 titulo: "Guia definitivo: receita bruta no Simples Nacional, o que conta, o que não conta e como isso define o seu DAS"
 resumo: A receita bruta decide a sua alíquota, o seu limite e o seu risco de desenquadramento. Veja o que entra, o que sai, como funciona a RBT12 e uma conta completa de alíquota efetiva com a tabela do Anexo I.
+titulo_seo: "Receita bruta no Simples: o que conta no DAS"
 data: 2026-12-07
 categoria: Simples Nacional
 tags: [Simples Nacional, receita bruta, RBT12, DAS, alíquota efetiva, limite, sublimite, guia]

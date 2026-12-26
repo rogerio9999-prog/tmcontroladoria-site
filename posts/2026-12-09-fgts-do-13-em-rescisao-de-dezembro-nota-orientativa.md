@@ -1,6 +1,7 @@
 ---
 titulo: "Demissão em dezembro: o FGTS do 13º não espera mais janeiro. O que mudou na orientação do FGTS Digital"
 resumo: Para quem desliga um funcionário em dezembro ou janeiro, o depósito do FGTS sobre o 13º tende a seguir o prazo da rescisão, e não o dia 20 de janeiro. Veja o que a orientação do FGTS Digital diz e o que conferir com o contador.
+titulo_seo: "Rescisão em dezembro: prazo do FGTS sobre o 13º"
 data: 2026-12-09
 categoria: Trabalhista e Folha
 tags: [FGTS Digital, 13º salário, rescisão, FGTS, eSocial, demissão]

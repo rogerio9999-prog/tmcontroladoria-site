@@ -1,6 +1,7 @@
 ---
 titulo: "Minha empresa do Simples está parada, sem vender nada. Preciso pagar DAS e entregar declaração?"
 resumo: Sem faturamento, normalmente não há DAS a pagar, mas a declaração mensal e a anual continuam obrigatórias. Veja o que fazer e quando é melhor dar baixa na empresa.
+titulo_seo: "Empresa sem faturamento paga DAS e declara?"
 data: 2026-11-16
 categoria: Simples Nacional
 tags: [empresa sem movimento, PGDAS-D, DEFIS, Simples Nacional, empresa parada]

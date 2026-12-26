@@ -1,6 +1,7 @@
 ---
 titulo: "CBS e IBS: o que são e o que mudam para o dono de empresa"
 resumo: Os dois novos tributos sobre consumo substituem PIS, Cofins, ICMS e ISS. Entenda quem cobra cada um, como funciona o crédito e o que muda no seu preço e na sua nota fiscal.
+titulo_seo: "CBS e IBS: o que são e o que mudam na empresa"
 data: 2026-11-15
 categoria: Reforma Tributária
 tags: [CBS, IBS, Reforma Tributária, não cumulatividade, crédito]

@@ -1,6 +1,7 @@
 ---
 titulo: "Restituição do IR: como consultar o lote, por que ainda não caiu e como corrigir"
 resumo: Em 2026 foram quatro lotes regulares, de maio a agosto, e lotes residuais mensais depois disso. Veja como consultar, quem tem prioridade, como a restituição é corrigida e o que fazer se ela está retida.
+titulo_seo: "Restituição do IR: como consultar o lote"
 data: 2026-11-15
 categoria: Pessoa Física
 tags: [restituição, IRPF, lotes, malha fina, Receita Federal]

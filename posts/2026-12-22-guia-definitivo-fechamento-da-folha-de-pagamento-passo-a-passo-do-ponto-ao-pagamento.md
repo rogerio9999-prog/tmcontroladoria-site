@@ -1,6 +1,8 @@
 ---
 titulo: "Guia definitivo: fechamento da folha de pagamento, do ponto ao pagamento, passo a passo"
 resumo: Um roteiro para o dono de pequena empresa entender o que acontece entre o último dia do mês e o pagamento dos funcionários: dados que o contador precisa, conferências, eSocial, guias e o prazo do 5º dia útil.
+titulo_seo: "Fechamento da folha de pagamento passo a passo"
+descricao: "Do último dia do mês ao pagamento: os dados que o contador precisa, as conferências, o eSocial, as guias e o prazo do 5º dia útil."
 data: 2026-12-22
 categoria: Trabalhista e Folha
 tags: [folha de pagamento, fechamento, eSocial, FGTS Digital, DCTFWeb, holerite, 5º dia útil, guia definitivo]
