@@ -887,9 +887,17 @@ def _modelo_instagram(p: Post, posts: list[Post]) -> int:
     return usados[p.slug]
 
 
+# Dias em que um post vai para o feed do Instagram (0 = segunda): terça e quinta.
+# Nos outros dias úteis, todos os posts vão para os Stories. Vale a partir da data abaixo.
+DIAS_FEED_INSTAGRAM = (1, 3)
+DIAS_FEED_A_PARTIR = date(2026, 12, 28)
+
+
 def _no_feed_do_instagram(p: Post, posts: list[Post]) -> bool:
-    """Um post por dia vai para o feed do Instagram (o 'Guia definitivo' do dia, ou o primeiro
-    em ordem alfabética se não houver guia); os outros vão para os Stories."""
+    """Nos dias de feed, um post vai para o feed do Instagram (o 'Guia definitivo' do dia, ou o
+    primeiro em ordem alfabética se não houver guia); todos os outros vão para os Stories."""
+    if p.data >= DIAS_FEED_A_PARTIR and p.data.weekday() not in DIAS_FEED_INSTAGRAM:
+        return False
     do_dia = sorted((r for r in posts if r.data == p.data and r.tem_capa), key=lambda r: r.slug)
     guias = [r for r in do_dia if r.slug.startswith("guia-definitivo") or
              r.titulo.lower().startswith("guia definitivo")]
