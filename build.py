@@ -70,7 +70,7 @@ LINKEDIN = "https://www.linkedin.com/company/tmcontabilidade/"
 
 # --- Integrações. Vazio = desligado: sem GA4_ID não há medição nem aviso de cookies, e sem
 # WEB3FORMS_KEY o formulário não aparece (o botão "Solicitar diagnóstico" leva a #contato).
-GA4_ID = "G-5NEV5DPDGW"   # propriedade ligada ao contêiner GTM-PX7BWJHN; não instale o GTM junto (contaria em dobro)
+GA4_ID = "G-GR2FC4B93C"   # propriedade "Tm controladoria" no Google Analytics
 WEB3FORMS_KEY = ""      # chave pública do formulário, criada em web3forms.com
 PRIVACIDADE_EM = date(2026, 12, 26)   # data da última revisão da política de privacidade
 
