@@ -1,6 +1,8 @@
 ---
 titulo: "Guia definitivo: fechamento do ano da empresa, o que conferir em janeiro para o balanço e as declarações"
 resumo: O que o dono da empresa separa e confere entre 1º de janeiro e o envio ao contador: banco, estoque, notas, folha, sócios e bens. Um roteiro em 8 etapas para o balanço e as declarações anuais saírem certos.
+titulo_seo: "Fechamento do ano da empresa: o que conferir em janeiro"
+descricao: "Banco, estoque, notas, folha, sócios e bens: um roteiro em 8 etapas para o balanço e as declarações anuais da empresa saírem certos."
 data: 2026-12-26
 categoria: Gestão e Controladoria
 tags: [fechamento anual, balanço, conciliação bancária, estoque, inventário, DEFIS, contador, janeiro]

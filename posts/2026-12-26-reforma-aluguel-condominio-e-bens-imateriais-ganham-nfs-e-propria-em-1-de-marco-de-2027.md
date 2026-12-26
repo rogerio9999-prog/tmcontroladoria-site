@@ -1,6 +1,8 @@
 ---
 titulo: "Reforma na prática: aluguel, condomínio e bens imateriais terão NFS-e própria a partir de 1º de março de 2027"
 resumo: O cronograma da Receita e do Comitê Gestor marca 01/03/2027 para a NFS-e de locações, de condomínios e de bens imateriais. Veja quem se prepara, o exemplo de um aluguel mensal e o que perguntar ao sistema e ao contador.
+titulo_seo: "NFS-e de aluguel e condomínio: início em 1º/3/2027"
+descricao: "O cronograma marca 01/03/2027 para a NFS-e de locações, condomínios e bens imateriais. Veja quem se prepara e o exemplo de um aluguel mensal."
 data: 2026-12-26
 categoria: Reforma Tributária
 tags: [reforma tributária, NFS-e, locação, aluguel, condomínio, bens imateriais, cronograma, março 2027]

@@ -46,6 +46,7 @@ PAGINAS_SERVICO = [
     "folha-de-pagamento",
     "controladoria",
     "contabilidade-digital",
+    "trocar-de-contador-em-uberaba",
 ]
 
 SITE_URL = "https://tmcontroladoria.com.br"
@@ -91,6 +92,8 @@ SERVICOS = {
     "controladoria": ("Controladoria",
         "Quer ver margem, caixa e resultado da sua empresa em um relatório claro? Conheça a {a}controladoria da TM{/a}, em Uberaba ou online."),
     "contabilidade-digital": ("Contabilidade digital", ""),
+    "trocar-de-contador-em-uberaba": ("Trocar de contador",
+        "Vai mudar de escritório? Veja como funciona {a}trocar de contador em Uberaba{/a} com a TM e o que assumimos nos primeiros 30 dias."),
 }
 SERVICO_DA_CATEGORIA = {
     "Simples Nacional": "contabilidade-simples-nacional",

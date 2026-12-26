@@ -1,6 +1,8 @@
 ---
 titulo: "Vou comprar um equipamento em dezembro para reduzir o imposto do ano: isso funciona?"
 resumo: Depende do regime. No Simples e no Lucro Presumido o imposto nasce da receita, e a compra não o reduz. Só no Lucro Real o gasto entra no resultado, e mesmo assim nem toda compra vira despesa do ano.
+titulo_seo: "Comprar equipamento em dezembro reduz imposto?"
+descricao: "Depende do regime. No Simples e no Lucro Presumido, a compra não reduz o imposto. Só no Lucro Real o gasto entra no resultado."
 data: 2026-12-26
 categoria: Gestão e Controladoria
 tags: [Simples Nacional, Lucro Presumido, Lucro Real, planejamento, compra de equipamento, fim de ano, caixa]

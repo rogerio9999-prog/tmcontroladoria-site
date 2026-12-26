@@ -433,3 +433,8 @@ p{margin:0 0 1rem}
 .nav-links a,.nav-sub summary,.nav-cta .btn{white-space:nowrap}
 @media (min-width:901px) and (max-width:1100px){.nav-links{gap:20px}.nav .brand-name{display:none}}
 .contact-item a{overflow-wrap:anywhere}
+
+.prose-svc h2{margin-bottom:16px}
+.prose-svc ul{color:var(--slate);font-size:1.02rem;margin:0 0 1.2rem;padding-left:1.2rem}
+.prose-svc li{margin-bottom:.55rem}
+.svc-fontes{font-size:.88rem;color:var(--slate);margin-top:28px}
