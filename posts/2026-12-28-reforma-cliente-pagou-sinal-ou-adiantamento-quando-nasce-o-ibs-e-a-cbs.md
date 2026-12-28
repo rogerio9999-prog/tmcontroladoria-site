@@ -36,7 +36,7 @@ Uma marcenaria de Uberaba fecha um móvel sob encomenda por R$ 20.000. O cliente
 |---|---|---|---|
 | Sinal | R$ 8.000 | 25% × 8.000 | R$ 2.000 |
 | Entrega, valor definitivo | R$ 20.000 | 25% × 20.000 | R$ 5.000 |
-| Diferença na entrega | | 5.000 − 2.000 | R$ 3.000 |
+| Diferença na entrega | | 5.000 menos 2.000 | R$ 3.000 |
 
 Total: R$ 2.000 + R$ 3.000 = R$ 5.000. O imposto não muda, mas **o momento** muda: R$ 2.000 já saem no mês do sinal, e o resto na entrega.
 
