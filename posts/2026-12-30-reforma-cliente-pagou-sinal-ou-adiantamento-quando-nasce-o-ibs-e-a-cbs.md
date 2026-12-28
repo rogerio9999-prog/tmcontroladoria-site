@@ -3,7 +3,7 @@ titulo: "Reforma: seu cliente pagou sinal ou adiantamento. Quando nasce o IBS e 
 resumo: Pela Lei Complementar 214, o pagamento antes da entrega gera uma antecipação de IBS e CBS na data do pagamento, e o acerto final vem no fornecimento. Veja a regra com um exemplo numérico.
 titulo_seo: Sinal e adiantamento na reforma: quando nasce IBS e CBS
 descricao: Cliente pagou sinal antes da entrega? A LC 214 prevê antecipação de IBS e CBS no pagamento e acerto na entrega. Veja a regra e um exemplo.
-data: 2026-12-28
+data: 2026-12-30
 categoria: Reforma Tributária
 tags: [reforma tributária, IBS, CBS, sinal, adiantamento, pagamento antecipado, fato gerador, LC 214]
 fontes:

@@ -3,7 +3,7 @@ titulo: "O cliente quer a nota com data de dezembro de uma venda que será entre
 resumo: A nota deve refletir o dia em que a operação aconteceu. Emitir antes ou depois para encaixar no mês ou no ano do cliente cria risco de multa, DAS errado e problema de crédito. Veja o que fazer.
 titulo_seo: Nota com data de dezembro para entrega em janeiro
 descricao: Cliente pede nota datada de dezembro para venda entregue em janeiro? Veja por que a data da nota importa e o que fazer sem correr risco.
-data: 2026-12-28
+data: 2026-12-29
 categoria: Gestão e Controladoria
 tags: [nota fiscal, fim de ano, data da nota, Simples Nacional, receita bruta, competência, faturamento]
 fontes:

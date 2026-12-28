@@ -1,16 +1,16 @@
 ---
-titulo: "Guia definitivo: alteração do contrato social, quando fazer, quem precisa concordar e passo a passo"
+titulo: "Alteração do contrato social: quando fazer, quem precisa concordar e passo a passo"
 resumo: Mudar sócio, capital, objeto, sede ou administrador exige alterar o contrato social e registrar. Veja o que o Código Civil diz sobre quem precisa concordar, o passo a passo e os erros que custam caro.
 titulo_seo: Alteração do contrato social: guia completo
 descricao: Quando alterar o contrato social, quem precisa concordar (Código Civil arts. 997, 999 e 1.003), o passo a passo e o que atualizar depois.
-data: 2026-12-28
+data: 2026-12-31
 categoria: Gestão e Controladoria
 tags: [contrato social, alteração contratual, sócios, capital social, endereço, objeto social, Junta Comercial, Código Civil]
 fontes:
   - Código Civil (Lei nº 10.406/2002), arts. 997, 999, 1.002, 1.003 e 1.032, Planalto | https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm
   - Lei Complementar nº 123/2006 (Simples Nacional), Planalto | https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm
 checagem:
-  - A exigência de unanimidade ou de maioria no art. 999 foi lida no texto do Planalto; confirmar a redação atual e o que o contrato social da empresa do leitor prevê sobre quórum
+  - Quórum da limitada (arts. 1.057, 1.071, 1.076 e 1.077) conferido no texto compilado do Planalto em 28/12/2026
   - O texto trata de forma geral do registro na Junta Comercial (em Minas Gerais, a JUCEMG) e da Redesim; confirmar o fluxo e as taxas vigentes no site da Junta antes de orientar um caso
   - Confirmar a regra para sociedade limitada unipessoal e para sociedade simples (registro no cartório de pessoas jurídicas, em vez da Junta), pois o texto cita só o caso geral
   - O prazo de 2 anos de responsabilidade do sócio que sai (arts. 1.003, parágrafo único, e 1.032) foi lido no Código Civil; confirmar com o contador a aplicação ao caso concreto
@@ -46,12 +46,18 @@ Mudou qualquer item dessa lista, o contrato precisa mudar.
 
 ## Quem precisa concordar
 
-É aqui que nascem as brigas. O art. 999 do Código Civil separa dois grupos:
+É aqui que nascem as brigas. A regra depende do tipo de sociedade, que aparece no próprio contrato.
 
-- Mudanças sobre **matéria do art. 997** (os itens da lista acima) dependem do consentimento de **todos os sócios**;
-- As **demais** podem ser decididas por maioria absoluta de votos, se o contrato não exigir unanimidade.
+**Sociedade limitada (Ltda.), o caso mais comum.** Pelos arts. 1.071 e 1.076 do Código Civil, a alteração do contrato é aprovada por votos que representem **mais da metade do capital social**. Não é preciso unanimidade, a menos que o contrato exija. Com dois sócios de 50% cada, nenhum passa da metade sozinho: na prática, os dois precisam concordar.
 
-Além disso, o art. 1.002 diz que o sócio não pode ser substituído no exercício das suas funções sem o consentimento dos demais, expresso em alteração do contrato. E o art. 1.003 trata da cessão de quotas: sem a alteração do contrato e o consentimento dos demais, ela não tem eficácia perante os outros sócios e a sociedade.
+Para a **venda de quotas**, vale o que o contrato disser. Se ele não disser nada, o art. 1.057 permite:
+
+- vender a quem já é sócio, sem consultar os outros;
+- vender a uma pessoa de fora, desde que não haja oposição de sócios com mais de um quarto do capital.
+
+**Sociedade simples.** O art. 999 é mais rígido: mudanças nos itens da lista do art. 997 dependem de **todos os sócios**, e as demais, de maioria absoluta, se o contrato não pedir unanimidade.
+
+O sócio que não concorda com a mudança na limitada pode sair da sociedade nos 30 dias seguintes à reunião (art. 1.077).
 
 Releia o seu contrato: ele pode ter quórum próprio, com regras mais rígidas.
 
@@ -64,7 +70,7 @@ Quando um sócio cede suas quotas, o parágrafo único do art. 1.003 prevê que,
 1. **Combine tudo por escrito.** Quem entra, quem sai, valor das quotas, quem administra.
 2. **Reúna os documentos.** Documentos pessoais dos sócios, comprovante de endereço da sede e dados do contrato atual.
 3. **Elabore a alteração.** O contador ou o advogado redige o documento, com o contrato consolidado.
-4. **Todos assinam.** Para as mudanças de unanimidade, é obrigatório que todos assinem.
+4. **Aprove e assine.** Assinam os sócios necessários para atingir o quórum da lei ou do contrato. Quando todos assinam, o processo é mais simples.
 5. **Registre.** Em geral, na Junta Comercial (em Minas, a JUCEMG). Sociedades simples registram no cartório de pessoas jurídicas.
 6. **Atualize o CNPJ.** O cadastro na Receita Federal acompanha as mudanças de endereço, sócios e atividades.
 7. **Atualize o resto:** alvará, inscrição municipal e estadual, certificado digital, conta bancária e emissor de notas.
@@ -73,9 +79,10 @@ Quando um sócio cede suas quotas, o parágrafo único do art. 1.003 prevê que,
 
 A empresa Alfa Comércio, de Uberaba, tem dois sócios, com 50% das quotas cada, e capital de R$ 100.000. O sócio B quer vender suas quotas por R$ 60.000 a uma terceira pessoa.
 
-- A venda das quotas **só vale entre eles** até a alteração do contrato, com o consentimento do sócio A.
-- Depois do registro, o sócio B continua respondendo pelas obrigações que tinha, por até dois anos.
-- Se o contrato exige unanimidade para entrada de sócio novo, qualquer um dos sócios pode barrar.
+- A empresa é uma limitada e o contrato não trata da venda de quotas. Como A tem 50%, mais de um quarto do capital, a oposição dele impede a venda a alguém de fora.
+- Se A concorda, a venda só vale perante a empresa e terceiros depois de registrada.
+- Depois do registro, B continua respondendo pelas obrigações que tinha como sócio, por até dois anos.
+- Se o contrato tiver regra própria para a entrada de sócio, é ela que vale.
 
 Para uma mudança de atividade, veja o [impacto de alterar o CNAE no Simples](/blog/alterar-cnae-simples-nacional-impactos/).
 
