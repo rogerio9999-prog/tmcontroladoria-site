@@ -753,7 +753,7 @@ def _story(arte: Image.Image) -> Image.Image:
     d = ImageDraw.Draw(fundo)
     base = y + cartao.height + 130
     f = _sans(40, "SemiBold")
-    texto = "Artigo completo no link da bio"
+    texto = "Leia em tmcontroladoria.com.br/blog"
     w = f.getlength(texto) + 90
     d.rounded_rectangle([(W - w) / 2, base - 42, (W + w) / 2, base + 42], radius=42, fill=DOURADO)
     d.text((W / 2, base), texto, font=f, fill=VERDE_NOITE, anchor="mm")

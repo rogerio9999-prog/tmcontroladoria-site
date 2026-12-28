@@ -10,7 +10,7 @@ Público: donos de pequenas e médias empresas (Simples Nacional, Presumido), ME
 - **Topo, rodapé e dados da empresa saem do `build.py`** (constantes no começo do arquivo e funções `header`/`footer`). Nas páginas estáticas, os marcadores `<!-- TOPO -->`, `<!-- RODAPE -->`, `<!-- ENDERECO -->`, `<!-- FORMULARIO -->` e `<!-- DADOS:EMPRESA -->` são trocados no build. Nunca escreva endereço, CNPJ ou telefone à mão em uma página. `CRC_EMPRESA`, `GA4_ID` e `WEB3FORMS_KEY` vazios ficam desligados e não aparecem no site.
 - `posts/*.md` — um arquivo por artigo. **É aqui que o conteúdo diário entra.**
 - `build.py` — gera o site completo em `_site/` (listagem, categorias, artigos, RSS, sitemap e os 3 últimos posts na home, no marcador `<!-- BLOG:ULTIMOS -->` do index.html).
-- `capas.py` — 12 estilos de capa que se alternam (posts do mesmo dia nunca repetem estilo). Gera as imagens de capa de cada post no build: `capa.jpg` (1200x630, prévia de link) e `instagram.jpg` (1080x1350, feed do Instagram e do Facebook, também no RSS). O `instagram.jpg` usa 5 modelos próprios (editorial escuro, claro minimalista, dados claro, textura com vidro e dados escuro), alternados entre os posts do dia sem repetir. No Instagram, 1 post por dia vai para o feed (o "Guia definitivo" do dia) com o layout fixo da marca (`feed.jpg`, base em `assets/feed-base.jpg`), e os outros 4 vão para os Stories (`story.jpg`, 1080x1920). O Facebook continua com o `instagram.jpg` em todos. Fontes em `fonts/`. Não precisa fazer nada por post: a capa sai do título, da categoria e do resumo. Só posts com `data` a partir de 28/11/2026 (`CAPAS_A_PARTIR` no build.py) ganham capa; os anteriores usam a imagem padrão do site.
+- `capas.py` — 12 estilos de capa que se alternam (posts do mesmo dia nunca repetem estilo). Gera as imagens de capa de cada post no build: `capa.jpg` (1200x630, prévia de link) e `instagram.jpg` (1080x1350, feed do Instagram e do Facebook, também no RSS). O `instagram.jpg` usa 5 modelos próprios (editorial escuro, claro minimalista, dados claro, textura com vidro e dados escuro), alternados entre os posts do dia sem repetir. Nas redes, o artigo de segunda, quarta e sexta vai para o feed: Instagram com o layout fixo da marca (`feed.jpg`, base em `assets/feed-base.jpg`), Facebook e LinkedIn com o `instagram.jpg`. O de terça e quinta vai para os Stories do Instagram e do Facebook (`story.jpg`, 1080x1920) e não sai no LinkedIn, que não tem Stories. Os dias ficam em `DIAS_FEED_REDES`, no build.py, e o Make decide pelo nome do arquivo. Fontes em `fonts/`. Não precisa fazer nada por post: a capa sai do título, da categoria e do resumo. Só posts com `data` a partir de 28/11/2026 (`CAPAS_A_PARTIR` no build.py) ganham capa; os anteriores usam a imagem padrão do site.
 - `.github/workflows/deploy.yml` — publica no GitHub Pages a cada push na `main` e todo dia às 06:00.
 
 Comandos: `python build.py` (gera), `python build.py --serve` (gera e serve em localhost:8000), `python build.py --rascunhos` (inclui rascunhos e datas futuras).
@@ -52,20 +52,32 @@ Texto em Markdown, começando direto pelo gancho (sem repetir o título).
   ```
 - `checagem` **não aparece no site**: serve só para a revisão. Liste nele toda afirmação de que você não tem certeza absoluta (alíquotas, prazos, números de normas, links).
 - Post com `data` futura só aparece no site a partir daquele dia (o deploy roda diariamente às 06:00).
-- Na arte e na legenda do Instagram, o "Guia definitivo" do começo do título é retirado automaticamente (`titulo_instagram` no build.py). No blog o título continua começando com "Guia definitivo": o Make depende disso para escolher o post do LinkedIn.
+- Na arte e na legenda do Instagram, o "Guia definitivo" do começo do título é retirado automaticamente (`titulo_instagram` no build.py). Não é preciso usar "Guia definitivo" no título.
 - As redes sociais (Instagram, Facebook e LinkedIn) recebem só os posts com `data` de segunda a sexta. Os de sábado e domingo saem normalmente no blog, mas ficam fora de `/instagram.xml` e `/facebook.xml`.
 
-## Rotina diária: 5 posts
+## Rotina: 1 artigo por dia útil
 
-Todo dia, produzir **5 posts**, um de cada linha editorial abaixo, em **um único Pull Request** (`posts/AAAA-MM-DD`) para revisão. **Nunca fazer push direto na `main`.**
+De segunda a sexta, produzir **1 artigo**, em **um Pull Request** (`posts/AAAA-MM-DD`) para revisão. Sábado e domingo não há artigo. **Nunca fazer push direto na `main`.**
 
-1. **Notícia do dia.** Uma norma, decisão ou mudança publicada recentemente (DOU, Receita Federal, CGSN, Comitê Gestor do IBS, SEF-MG, Prefeitura de Uberaba, eSocial). Explicar o que muda e para quem. Se não houver novidade relevante, trocar por mais um guia prático.
-2. **Reforma Tributária na prática.** Série contínua sobre CBS/IBS: cronograma, NF-e, cClassTrib, créditos, Simples × regime regular, split payment, precificação, contratos. Sempre com exemplo concreto.
-3. **Prazos e agenda.** O que vence nos próximos 7 a 15 dias (DAS, DCTFWeb, FGTS, EFD-Reinf, DEFIS, DASN-SIMEI, IRPF, 13º etc.), com as datas já ajustadas para fins de semana e feriados.
-4. **Pergunta de cliente.** Uma dúvida real e específica respondida de forma direta ("Sou MEI e contratei um funcionário, e agora?").
-5. **Guia definitivo.** Conteúdo atemporal e mais longo sobre um tema muito buscado (Fator R, pró-labore, abertura de empresa, carnê-leão, ganho de capital).
+Com poucos artigos, cada um precisa ser o mais relevante possível. O tema não segue linha fixa: é escolhido todo dia por comparação.
 
-Antes de escrever, **liste os arquivos em `posts/`** e não repita temas já cobertos nos últimos 60 dias. Se um tema antigo mudou, prefira atualizar o post existente (campo `atualizado`) a criar um novo.
+### Como escolher o tema
+
+1. Leia títulos e resumos de **todos** os arquivos em `posts/`. Tema já coberto não se repete: se a regra mudou, prefira outro tema e registre no PR qual artigo antigo precisa de atualização.
+2. Levante **pelo menos 5 candidatos**, misturando novidades oficiais dos últimos 7 dias, dúvidas comuns de quem tem empresa e temas locais de Uberaba.
+3. Dê nota de 0 a 3 a cada um em:
+   - **Alcance:** quantos donos de pequena empresa, MEIs ou pessoas físicas do público são afetados.
+   - **Consequência:** quanto dinheiro, multa ou decisão depende disso.
+   - **Procura:** é uma pergunta que alguém digitaria no Google ou faria ao contador.
+   - **Uberaba:** ajuda quem procura contador na cidade ou trata de regra local (Prefeitura, SEF-MG, Triângulo Mineiro).
+   - **Duração:** continua útil daqui a um ano.
+4. Escreva o de maior nota que você consiga confirmar em fonte oficial. Notícia só vence quando muda algo que o leitor precisa fazer ou decidir.
+5. Não repita a categoria do artigo do dia útil anterior, e publique ao menos **1 tema local de Uberaba por semana**.
+6. Segunda, quarta e sexta o artigo vai para o feed das redes: nesses dias, em empate, prefira o tema de maior alcance.
+
+**Não escrever:** agenda de vencimentos ("prazos da semana", "o que vence de X a Y"), notícia sem efeito prático, detalhe técnico que só interessa a contador, variação de tema já publicado.
+
+Temas locais para começar, quando ainda não houver artigo sobre eles: quanto custa um contador em Uberaba e o que muda o preço; como alterar o contabilista na SEF-MG; ISS em Uberaba, alíquotas e nota de serviço; alvará de funcionamento em Uberaba, passo a passo; abrir clínica ou consultório em Uberaba; MEI em Uberaba, quando virar microempresa; produtor rural na região de Uberaba, CPF ou CNPJ em 2027; Imposto de Renda 2027, documentos para separar.
 
 ### Regras de conteúdo (obrigatórias)
 
@@ -81,7 +93,7 @@ Antes de escrever, **liste os arquivos em `posts/`** e não repita temas já cob
 - Português do Brasil, tom de contador experiente conversando com um dono de empresa: claro, direto, sem juridiquês. Explicar siglas na primeira vez.
 - **Nunca use travessão (— ou –)**, em nenhuma parte do post (título, resumo, texto, fontes). Use vírgula, dois-pontos, parênteses ou ponto final. O texto deve soar escrito por uma pessoa. O `build.py` recusa posts com travessão. O hífen comum (-) em palavras compostas continua permitido.
 - Evite também outros vícios de texto gerado por IA: frases de efeito vazias ("Não é só X, é Y"), listas de três adjetivos, "Em resumo", "Vale ressaltar", "É importante destacar". Prefira frases curtas e concretas.
-- 700 a 1.300 palavras (guia definitivo: até 2.000).
+- 900 a 1.800 palavras, conforme o tema pedir. Sem encher.
 - Abrir com o problema do leitor, não com definição de dicionário.
 - Use subtítulos `##`, listas curtas, **um exemplo numérico** sempre que houver cálculo e tabelas quando houver comparação.
 - Linkar 1 ou 2 posts relacionados do próprio blog (`/blog/slug/`).
@@ -90,20 +102,20 @@ Antes de escrever, **liste os arquivos em `posts/`** e não repita temas já cob
 
 ### Revisão final (obrigatória, antes de abrir o PR)
 
-Os posts são **publicados automaticamente ao meio-dia** se ninguém intervier. Por isso, depois de escrever os 5 posts, releia cada um como revisor:
+O artigo é **publicado automaticamente ao meio-dia** se ninguém intervier. Por isso, depois de escrever, releia-o como revisor:
 
 1. Para **cada** número, alíquota, valor, prazo e número de norma citado, confirme na fonte oficial (WebFetch). Se não confirmar, corrija ou reescreva o trecho sem depender do número.
 2. Refaça as contas dos exemplos numéricos com Python.
 3. Confira que cada link em `fontes` abre (WebFetch) e trata do assunto citado.
 4. Classifique o que sobrou em `checagem`:
    - **Detalhe menor** (ex.: confirmar link alternativo, redação): o post segue normalmente.
-   - **Dúvida relevante** (um número, prazo, regra ou alcance da norma que você não conseguiu confirmar e que pode levar o leitor a erro): **não use `rascunho: true`**. Todos os 5 posts devem ir ao ar no horário. Reescreva o trecho para que ele não dependa da informação não confirmada (explique a regra de forma geral, sem o número, e oriente o leitor a confirmar com o contador) ou retire o trecho. Se o post inteiro depender dela, troque o tema por outro da mesma linha editorial que você consiga confirmar. Registre o ponto em `checagem`.
+   - **Dúvida relevante** (um número, prazo, regra ou alcance da norma que você não conseguiu confirmar e que pode levar o leitor a erro): **não use `rascunho: true`**. O artigo deve ir ao ar no horário. Reescreva o trecho para que ele não dependa da informação não confirmada (explique a regra de forma geral, sem o número, e oriente o leitor a confirmar com o contador) ou retire o trecho. Se o post inteiro depender dela, troque pelo segundo candidato da lista. Registre o ponto em `checagem`.
 
-Os posts da rotina diária nunca são marcados como rascunho: prefira um texto mais geral e correto a um texto específico e duvidoso.
+O artigo da rotina nunca é marcado como rascunho: prefira um texto mais geral e correto a um texto específico e duvidoso.
 
 ### Pull Request
 
-Título: `Posts de DD/MM/AAAA`. No corpo, para cada post: título, linha editorial, resumo em uma frase, os pontos que foram reescritos de forma geral por falta de confirmação, se houver, e a lista `checagem` copiada do arquivo, para o revisor ir direto aos pontos de risco.
+Título: `Posts de DD/MM/AAAA`. No corpo: título, resumo em uma frase, **a lista dos candidatos com as notas e por que este venceu**, os pontos que foram reescritos de forma geral por falta de confirmação, se houver, e a lista `checagem` copiada do arquivo, para o revisor ir direto aos pontos de risco.
 
 ### Publicação automática
 

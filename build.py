@@ -887,9 +887,17 @@ def _modelo_instagram(p: Post, posts: list[Post]) -> int:
     return usados[p.slug]
 
 
-def _no_feed_do_instagram(p: Post, posts: list[Post]) -> bool:
-    """Um post por dia vai para o feed do Instagram (o 'Guia definitivo' do dia, ou o primeiro
-    em ordem alfabética se não houver guia); os outros vão para os Stories."""
+# Dias em que o artigo vai para o feed das redes (0 = segunda): segunda, quarta e sexta.
+# Na terça e na quinta ele vira Stories no Instagram e no Facebook. Vale a partir da data abaixo.
+DIAS_FEED_REDES = (0, 2, 4)
+DIAS_FEED_A_PARTIR = date(2026, 12, 28)
+
+
+def _no_feed_das_redes(p: Post, posts: list[Post]) -> bool:
+    """Nos dias de feed, um post vai para o feed das redes (se houver mais de um no dia, o
+    'Guia definitivo', ou o primeiro em ordem alfabética); os outros vão para os Stories."""
+    if p.data >= DIAS_FEED_A_PARTIR and p.data.weekday() not in DIAS_FEED_REDES:
+        return False
     do_dia = sorted((r for r in posts if r.data == p.data and r.tem_capa), key=lambda r: r.slug)
     guias = [r for r in do_dia if r.slug.startswith("guia-definitivo") or
              r.titulo.lower().startswith("guia definitivo")]
@@ -989,11 +997,13 @@ def feed_social(posts: list[Post], rede: str = "instagram") -> str:
     for p in [p for p in posts if p.tem_capa][:20]:
         if p.data.weekday() >= 5:  # sábado ou domingo
             continue
-        # Instagram: o post do feed usa o layout fixo (feed.jpg); os outros vão para os
-        # Stories (story.jpg, 1080x1920). O Make decide pelo nome do arquivo. Facebook: instagram.jpg.
-        arquivo, alt = "instagram.jpg", 1350
-        if rede == "instagram":
-            arquivo, alt = ("feed.jpg", 1350) if _no_feed_do_instagram(p, posts) else ("story.jpg", 1920)
+        # O Make decide pelo nome do arquivo: story.jpg (1080x1920) vai para os Stories; feed.jpg
+        # (Instagram) e instagram.jpg (Facebook e LinkedIn) vão para o feed.
+        no_feed = _no_feed_das_redes(p, posts)
+        if rede == "facebook":
+            no_feed = no_feed or p.data < DIAS_FEED_A_PARTIR
+        arquivo, alt = ("story.jpg", 1920) if not no_feed else (
+            "instagram.jpg" if rede == "facebook" else "feed.jpg", 1350)
         img = f"{SITE_URL}{p.url}{arquivo}"
         itens.append(f"""  <item>
     <title>{e(p.titulo)}</title>
