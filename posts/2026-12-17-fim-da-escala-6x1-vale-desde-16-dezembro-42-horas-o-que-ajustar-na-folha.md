@@ -3,6 +3,7 @@ titulo: "Fim da escala 6x1 vale desde 16 de dezembro: 42 horas, duas folgas e o 
 resumo: A Emenda Constitucional 141 passou a valer em 16/12/2026. O limite semanal caiu para 42 horas, o descanso virou de dois dias e o divisor da hora mudou. Veja o que a empresa ajusta agora e o prazo do eSocial.
 titulo_seo: "Fim da escala 6x1: o que ajustar na folha"
 data: 2026-12-17
+atualizado: 2026-12-29
 categoria: Trabalhista e Folha
 tags: [escala 6x1, jornada de 42 horas, Emenda Constitucional 141, repouso semanal, eSocial, folha de pagamento, hora extra]
 fontes:
@@ -15,7 +16,7 @@ checagem:
   - Confirmar a data de início (16/12/2026). Ela vem da página do Ministério do Trabalho e do eSocial. O art. 10 da EC 141 fala em dois meses após a publicação de 16/10/2026
   - Confirmar na página do Ministério do Trabalho e nas Portarias MTE 2.041, 2.141 e 2.184/2026 as regras de folga aos domingos e de limite de dias seguidos de trabalho, que o texto cita só de forma geral
   - O texto não detalha como recalcular a hora de quem recebe por hora, comissão ou tarefa, nem o tratamento de escalas 12x36 e turnos: depende do contrato e da convenção coletiva
-  - Acompanhar o andamento das ações no STF contra a emenda (ADI 8.041, relator ministro Flávio Dino, citada pelo Ministério do Trabalho). O texto não afirma resultado de julgamento
+  - Jornada de 8h24 conferida em 29/12/2026 na página do Ministério do Trabalho (perguntas 2, 15 e 39), que cita a ADI 8.041, item 94, II, do voto do relator, mantido pelo colegiado. O acórdão do STF não foi lido
   - Os valores do exemplo (salário de R$ 3.000) são ilustrativos
   - O guia de jornada publicado em 15/12/2026 neste blog foi escrito com o limite anterior de 44 horas semanais. Vale revisar esse post
 ---
@@ -34,7 +35,21 @@ A emenda proíbe a redução de salário por causa da mudança. Vale para os con
 
 ## O que não mudou
 
-O limite de 8 horas por dia continua. O intervalo mínimo de 11 horas entre uma jornada e outra também. Jornada diária maior que 8 horas só com acordo de compensação, senão o excedente é hora extra. Para os detalhes de intervalos e registro de ponto, o [guia de jornada, intervalos e descanso semanal](/blog/guia-definitivo-jornada-intervalos-descanso-semanal-o-que-a-empresa-registra/) continua útil, mas ele foi escrito com o limite de 44 horas: para o teto semanal, vale o que está neste texto.
+O limite geral de 8 horas por dia continua, com uma exceção na transição, explicada logo abaixo. O intervalo mínimo de 11 horas entre uma jornada e outra também continua. Para os detalhes de intervalos e registro de ponto, o [guia de jornada, intervalos e descanso semanal](/blog/guia-definitivo-jornada-intervalos-descanso-semanal-o-que-a-empresa-registra/) continua útil, mas ele foi escrito com o limite de 44 horas: para o teto semanal, vale o que está neste texto.
+
+## Posso fazer 8h24 por dia para fechar as 42 horas?
+
+Sim, até 15/12/2027. Dividir 42 horas por cinco dias dá 8 horas e 24 minutos. Segundo o Ministério do Trabalho, com base na decisão do Supremo Tribunal Federal (STF) na ADI 8.041, a empresa pode adotar cinco dias de 8h24 **sem pagar hora extra pelos 24 minutos** e sem um novo acordo coletivo.
+
+As condições são estas:
+
+- **Não pode haver acordo ou convenção coletiva prevendo outra distribuição.** Se houver, vale o que foi negociado, desde que respeite as novas regras.
+- **As horas têm que ser iguais nos cinco dias.** Para fazer 9 horas em um dia e menos em outro, é preciso negociação coletiva.
+- **Atividade insalubre tem exigências próprias.** Confira antes de mudar o horário.
+
+Também é possível fazer cinco dias de 8 horas, que somam 40 horas por semana, sem reduzir o salário.
+
+*Atualização de 29/12/2026: a primeira versão deste texto dizia que passar de 8 horas por dia sem acordo sempre gerava hora extra. Corrigimos com a orientação do Ministério do Trabalho.*
 
 ## A conta da hora: o divisor mudou
 
@@ -63,7 +78,7 @@ No eSocial, a regra jurídica já vale, mas o **envio** tem prazo até **sexta, 
 ## O que fazer agora
 
 1. Liste cada empregado, a escala atual, os dias de folga e as horas semanais.
-2. Monte uma escala com duas folgas e no máximo 42 horas, sem reduzir salário.
+2. Monte uma escala com duas folgas e no máximo 42 horas, em cinco dias de 8 horas ou de 8h24, sem reduzir salário.
 3. Peça ao contador para trocar o divisor de 220 para 210 na folha de dezembro e conferir o recibo de quem recebe por hora ou comissão.
 4. Leia a convenção coletiva da sua categoria e fale com o sindicato se houver cláusula incompatível.
 5. Comunique a nova jornada por escrito e guarde o registro.
