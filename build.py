@@ -765,7 +765,8 @@ def load_videos(incluir_rascunhos: bool) -> list[dict]:
                 raise ValueError(f"{path.name}: nome do arquivo ou 'duracao' (em segundos) inválido")
             v = {**meta, "slug": path.stem, "url": f"/videos/{path.stem}/", "data": parse_date(meta["data"], path, "data"),
                  "duracao": int(meta["duracao"]), "html": render_markdown(corpo)}
-            v["fontes"] = meta["fontes"] if isinstance(meta.get("fontes", []), list) else [meta["fontes"]]
+            fontes = meta.get("fontes", [])
+            v["fontes"] = fontes if isinstance(fontes, list) else [fontes]
             if incluir_rascunhos or v["data"] <= hoje:
                 videos.append(v)
         except ValueError as erro:
