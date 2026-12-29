@@ -3,6 +3,7 @@ titulo: "Vender em 31 de dezembro ou em 2 de janeiro? Em que ano a nota (e o imp
 resumo: A data da nota e a data do recebimento decidem em qual ano a venda conta para o limite do Simples e do MEI e para a declaração anual. Veja a regra geral, um exemplo com números e o que conferir antes da virada.
 titulo_seo: "Vender em 31/12 ou 2/1: em que ano cai o imposto?"
 data: 2026-11-24
+aviso: cbs-marco
 categoria: Simples Nacional
 tags: [virada de ano, nota fiscal, regime de caixa, regime de competência, Simples Nacional, MEI, limite de faturamento]
 fontes:

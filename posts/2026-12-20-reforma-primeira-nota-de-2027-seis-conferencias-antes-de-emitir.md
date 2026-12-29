@@ -4,6 +4,7 @@ resumo: A primeira nota emitida em janeiro de 2027 é o teste de verdade. Veja s
 titulo_seo: "Primeira nota fiscal de 2027: seis conferências"
 descricao: "Seis conferências para a primeira nota de janeiro de 2027: sistema, cadastro, regime, destaque, pagamento e arquivo, com um exemplo numérico."
 data: 2026-12-20
+aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [reforma tributária, CBS, IBS, nota fiscal, janeiro 2027, Simples Nacional, checklist]
 fontes:

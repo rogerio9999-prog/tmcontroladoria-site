@@ -3,6 +3,7 @@ titulo: "Reforma Tributária e aluguel: quando a pessoa física que aluga imóve
 resumo: Quem aluga imóveis como pessoa física só vira contribuinte de IBS e CBS se tiver mais de três imóveis alugados e receita acima de R$ 240 mil no ano. Veja as regras, o redutor social e um exemplo.
 titulo_seo: "Aluguel de pessoa física: quando paga IBS e CBS"
 data: 2026-11-15
+aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [aluguel, locação, pessoa física, IBS, CBS, imóveis, redutor social]
 fontes:

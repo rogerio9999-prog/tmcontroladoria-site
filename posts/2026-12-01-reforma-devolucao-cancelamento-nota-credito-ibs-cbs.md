@@ -3,6 +3,7 @@ titulo: "Reforma Tributária na prática: o que acontece com o crédito de IBS e
 resumo: Devolução e cancelamento de venda vão mexer no crédito de quem comprou e no débito de quem vendeu. Veja o raciocínio com um exemplo numérico e o que pedir ao seu sistema antes de 2027.
 titulo_seo: "Devolução de venda: como fica o crédito de IBS e CBS"
 data: 2026-12-01
+aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [reforma tributária, devolução, crédito, IBS, CBS, nota fiscal, regime regular]
 fontes:

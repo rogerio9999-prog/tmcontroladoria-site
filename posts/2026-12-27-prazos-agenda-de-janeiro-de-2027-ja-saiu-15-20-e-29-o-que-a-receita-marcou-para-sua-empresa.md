@@ -4,6 +4,7 @@ resumo: A Receita publicou a agenda de janeiro. Veja o que cai na sexta 15, na q
 titulo_seo: "Agenda de janeiro de 2027: o que vence em 15, 20 e 29"
 descricao: "A Agenda de janeiro de 2027 já saiu. Veja o que vence nos dias 15, 20 e 29 para Simples, MEI, folha e Lucro Presumido."
 data: 2026-12-27
+atualizado: 2026-12-29
 categoria: Prazos e Agenda
 tags: [prazos, agenda tributária, janeiro 2027, DAS, EFD-Reinf, DCTFWeb, DASN, calendário]
 fontes:
@@ -76,4 +77,4 @@ A conta: 5.200 + 3.100 + 640 = 8.940. Dois dos três pagamentos caem no mesmo di
 1. Marque 07/01, 15/01, 20/01 e 29/01 na agenda do financeiro.
 2. Peça ao contador a lista do que cabe na sua empresa nos dias 15 e 29.
 3. Confira FGTS e DAS-MEI nos portais deles, porque não estão na Agenda federal.
-4. Se a empresa está decidindo regime, veja a janela de janeiro em [prazos de 4 a 29 de janeiro](/blog/prazos-4-a-29-janeiro-2027-folha-das-opcao-simples/).
+4. Se você é MEI, veja o prazo de opção em [prazos de 4 a 29 de janeiro](/blog/prazos-4-a-29-janeiro-2027-folha-das-opcao-simples/).

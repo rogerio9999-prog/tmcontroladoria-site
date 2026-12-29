@@ -4,6 +4,7 @@ resumo: Para 2027, a opção pelo Simples passou para setembro de 2026, mas aind
 titulo_seo: "Planejamento tributário 2027: o que decidir agora"
 descricao: "A opção pelo Simples para 2027 foi em setembro, mas ainda há decisões no calendário: Presumido em abril e IBS/CBS em março. Veja o que comparar."
 data: 2026-11-15
+aviso: cbs-marco
 categoria: Gestão e Controladoria
 tags: [planejamento tributário, Simples Nacional, Lucro Presumido, regime tributário, 2027]
 fontes:

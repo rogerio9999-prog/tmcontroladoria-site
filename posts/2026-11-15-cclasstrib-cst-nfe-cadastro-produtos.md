@@ -3,6 +3,7 @@ titulo: "cClassTrib e CST do IBS e da CBS: como revisar o cadastro de produtos p
 resumo: A nota fiscal ganhou campos novos para CBS e IBS, e o sistema só calcula certo se cada produto estiver bem classificado. Veja o que é o cClassTrib, como ele se liga ao CST e como fazer a revisão do cadastro.
 titulo_seo: "cClassTrib e CST: como revisar o cadastro da NF-e"
 data: 2026-11-15
+aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [cClassTrib, CST, NF-e, cadastro de produtos, IBS, CBS]
 fontes:

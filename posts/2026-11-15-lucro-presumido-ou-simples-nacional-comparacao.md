@@ -3,6 +3,7 @@ titulo: "Lucro Presumido ou Simples Nacional? Uma comparação com números para
 resumo: O Simples nem sempre é o regime mais barato. Para serviços com folha baixa, o Lucro Presumido pode empatar ou sair na frente. Veja o cálculo completo, os custos escondidos e como decidir para 2027.
 titulo_seo: "Lucro Presumido ou Simples Nacional: comparação"
 data: 2026-11-15
+aviso: cbs-marco
 categoria: Simples Nacional
 tags: [Simples Nacional, Lucro Presumido, planejamento tributário, regime tributário, Anexo V]
 fontes:

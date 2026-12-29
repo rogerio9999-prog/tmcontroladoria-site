@@ -3,6 +3,7 @@ titulo: "Empresa do Simples Nacional é obrigada a ter contabilidade? O que diz 
 resumo: A legislação do Simples exige só o Livro Caixa para fins fiscais, mas o Código Civil exige escrituração de toda empresa que não seja MEI. Veja a diferença, o efeito na distribuição de lucros e um exemplo com números.
 titulo_seo: "Empresa do Simples é obrigada a ter contabilidade?"
 data: 2026-11-15
+atualizado: 2026-12-29
 categoria: Simples Nacional
 tags: [Simples Nacional, escrituração contábil, Livro Caixa, distribuição de lucros, balanço]
 fontes:
@@ -33,14 +34,14 @@ A lei também permite adotar **contabilidade simplificada**. O Conselho Federal 
 
 ## O que o Código Civil exige
 
-O art. 1.179 do Código Civil obriga **todo empresário e toda sociedade empresária** a manter escrituração contábil uniforme e a levantar todo ano o balanço patrimonial e o de resultado. A dispensa vale só para o **pequeno empresário**, que a LC 123 define como o empresário individual com receita de até R$ 81 mil por ano. Na prática, é o MEI.
+O art. 1.179 do Código Civil obriga **todo empresário e toda sociedade empresária** a manter escrituração contábil uniforme e a levantar todo ano o balanço patrimonial e o de resultado. A dispensa vale só para o **pequeno empresário**, que a LC 123 define como o empresário individual com receita até o limite do MEI (R$ 81 mil em 2026 e R$ 110 mil em 2027). Na prática, é o MEI.
 
 Juntando as duas leis:
 
 | Empresa | Escrituração contábil |
 |---|---|
 | MEI | Dispensada |
-| ME ou EPP do Simples (empresário individual acima de R$ 81 mil, Ltda., sociedade unipessoal) | Exigida pelo Código Civil, mesmo que o Simples peça só o Livro Caixa para fins fiscais |
+| ME ou EPP do Simples (empresário individual acima do limite do MEI, Ltda., sociedade unipessoal) | Exigida pelo Código Civil, mesmo que o Simples peça só o Livro Caixa para fins fiscais |
 
 A Receita Federal não multa a empresa do Simples só por não ter balanço. As consequências aparecem em outros lugares.
 

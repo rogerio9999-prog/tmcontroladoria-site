@@ -4,6 +4,7 @@ resumo: Quem trabalha com carteira assinada pode abrir um MEI, mas precisa enten
 titulo_seo: "Quem tem carteira assinada pode ser MEI?"
 descricao: "Quem tem carteira assinada pode abrir um MEI, mas precisa entender os efeitos no INSS, no Imposto de Renda e no seguro-desemprego."
 data: 2026-11-15
+atualizado: 2026-12-29
 categoria: MEI
 tags: [MEI, CLT, carteira assinada, Imposto de Renda, seguro-desemprego]
 fontes:
@@ -23,7 +24,7 @@ checagem:
 
 ## O que a lei exige
 
-As condições são as mesmas de qualquer MEI: faturamento de até R$ 81 mil por ano, ocupação da lista oficial, não ser sócio de outra empresa e ter no máximo um empregado. Detalhamos em [quem pode ser MEI](/blog/quem-pode-ser-mei-limite-ocupacoes/).
+As condições são as mesmas de qualquer MEI: faturamento dentro do limite (R$ 81 mil em 2026 e R$ 110 mil em 2027), ocupação da lista oficial, não ser sócio de outra empresa e ter no máximo um empregado (dois a partir de 2027). Detalhamos em [quem pode ser MEI](/blog/quem-pode-ser-mei-limite-ocupacoes/).
 
 Dois cuidados extras para quem é CLT:
 
@@ -71,7 +72,7 @@ Quem tem MEI ativo e faturando bem dificilmente receberá o seguro. Quem tem MEI
 
 ## Outras situações a considerar
 
-- **Quanto ganha o MEI.** Se o negócio cresce, o limite de R$ 81 mil chega rápido. Veja [MEI passou do limite](/blog/mei-excesso-faturamento-2026/).
+- **Quanto ganha o MEI.** Se o negócio cresce, o limite (R$ 110 mil em 2027) chega rápido. Veja [MEI passou do limite](/blog/mei-excesso-faturamento-2026/).
 - **Servidor público** tem regras próprias, que dependem do estatuto da carreira.
 - **Conta separada.** Misturar o salário com o dinheiro do MEI dificulta provar renda, despesas e lucro.
 

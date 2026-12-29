@@ -3,6 +3,7 @@ titulo: "Contratos de longo prazo e a Reforma Tributária: o que revisar antes d
 resumo: Contratos de prestação de serviço, fornecimento e locação vão atravessar a troca de PIS e Cofins pela CBS. Veja por que a cláusula "preço inclui todos os tributos" pode virar prejuízo e como ajustar.
 titulo_seo: "Contratos de longo prazo na reforma: o que revisar"
 data: 2026-11-15
+aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [contratos, Reforma Tributária, reequilíbrio, CBS, cláusula tributária]
 fontes:

@@ -4,6 +4,7 @@ resumo: A Lei Complementar 214 coloca as plataformas digitais como responsáveis
 titulo_seo: "Venda em marketplace: quem recolhe o IBS e a CBS?"
 descricao: "A LC 214 torna as plataformas responsáveis pelo imposto das vendas que intermediam, mas você continua obrigado a emitir nota. Veja um exemplo."
 data: 2026-12-15
+aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [Reforma Tributária, marketplace, plataformas digitais, e-commerce, IBS, CBS, comissão, nota fiscal]
 fontes:

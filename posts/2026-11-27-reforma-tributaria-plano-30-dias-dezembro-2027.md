@@ -3,6 +3,7 @@ titulo: "Reforma Tributária: um plano de cinco semanas, de 1º a 31 de dezembro
 resumo: Dezembro é o último mês para ajustar cadastro, sistema, preço e a escolha do regime antes da CBS e do IBS. Um roteiro semana a semana, com datas conferidas e uma conta de tempo para o cadastro de produtos.
 titulo_seo: "Reforma tributária: plano de cinco semanas para 2027"
 data: 2026-11-27
+aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [reforma tributária, CBS, IBS, 2027, planejamento, cadastro de produtos, sistema emissor]
 fontes:

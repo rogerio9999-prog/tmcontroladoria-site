@@ -3,6 +3,7 @@ titulo: "Redução de 30% de IBS e CBS para profissionais liberais: quem tem dir
 resumo: Advogados, engenheiros, arquitetos, contadores e outras 14 profissões regulamentadas têm redução de 30% no IBS e na CBS. Mas a sociedade precisa cumprir requisitos. Veja a lista e um exemplo.
 titulo_seo: "Redução de 30% do IBS e da CBS: profissões liberais"
 data: 2026-11-15
+aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [profissionais liberais, redução 30%, sociedade de profissionais, IBS, CBS, prestadores de serviço]
 fontes:

@@ -3,6 +3,7 @@ titulo: "Monofásico e substituição tributária no Simples: como segregar as r
 resumo: Farmácias, autopeças, perfumarias e distribuidoras de bebidas costumam pagar DAS a mais por não separar receitas monofásicas e com ICMS-ST. Veja como funciona a segregação, com exemplo de cálculo.
 titulo_seo: "Monofásico e ST no Simples: como segregar receitas"
 data: 2026-11-15
+aviso: cbs-marco
 categoria: Simples Nacional
 tags: [Simples Nacional, monofásico, substituição tributária, PIS e Cofins, ICMS-ST, PGDAS-D]
 fontes:

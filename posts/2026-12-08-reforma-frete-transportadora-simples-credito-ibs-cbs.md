@@ -3,6 +3,7 @@ titulo: "Reforma Tributária e o frete: o crédito de IBS e CBS muda conforme o 
 resumo: Se sua empresa contrata frete todo mês, o crédito de IBS e CBS depende de como a transportadora paga o imposto. Veja um exemplo numérico e o que perguntar a ela antes de janeiro.
 titulo_seo: "Frete na reforma: quando gera crédito de IBS e CBS"
 data: 2026-12-08
+aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [reforma tributária, IBS, CBS, frete, transporte, crédito, Simples Nacional]
 fontes:

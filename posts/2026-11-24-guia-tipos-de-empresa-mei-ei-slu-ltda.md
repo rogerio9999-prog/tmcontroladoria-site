@@ -4,6 +4,7 @@ resumo: MEI, empresário individual, sociedade limitada unipessoal e Ltda. não 
 titulo_seo: "MEI, EI, SLU ou Ltda.: qual tipo de empresa escolher"
 servico: abertura-de-empresa
 data: 2026-11-24
+atualizado: 2026-12-29
 categoria: Gestão e Controladoria
 tags: [tipos de empresa, MEI, empresário individual, SLU, Ltda, natureza jurídica, abertura de empresa, responsabilidade]
 fontes:
@@ -36,7 +37,7 @@ Uma Ltda. pode estar no Simples ou no Lucro Presumido. Um empresário individual
 É uma modalidade simplificada do empresário individual, para quem fatura pouco e exerce uma das ocupações permitidas.
 
 **Quando serve:**
-- você trabalha sozinho, ou com no máximo um empregado;
+- você trabalha sozinho, ou com no máximo um empregado (dois a partir de 2027);
 - o faturamento anual fica dentro do limite do MEI;
 - a atividade está na lista oficial de ocupações.
 

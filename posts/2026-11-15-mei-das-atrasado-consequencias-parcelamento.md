@@ -3,6 +3,7 @@ titulo: "DAS do MEI atrasado: o que acontece se você não pagar e como parcelar
 resumo: DAS-MEI em atraso gera multa e juros, pode virar dívida ativa no CPF, tira a proteção do INSS e leva à exclusão do Simei. Veja as contas, como parcelar com parcela mínima de R$ 50 e por onde começar.
 titulo_seo: "DAS do MEI atrasado: consequências e parcelamento"
 data: 2026-11-15
+atualizado: 2026-12-29
 categoria: MEI
 tags: [MEI, DAS atrasado, parcelamento, dívida ativa, exclusão do Simei]
 fontes:
@@ -10,6 +11,8 @@ fontes:
   - Lei Complementar nº 216/2025 (prazo de 90 dias para regularização) | https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp216.htm
   - Receita Federal: perguntas e respostas sobre parcelamento do MEI | https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/pagamentos-e-parcelamentos/parcelamento-microempreendedor-individual-1/perguntas-e-respostas-parcelamento-mei-final.pdf
   - Portal do Simples Nacional: PGMEI | https://www8.receita.fazenda.gov.br/SimplesNacional/
+  - PGFN, perguntas frequentes sobre o perdão do MEI | https://www.gov.br/pgfn/pt-br/servicos/perguntas-frequentes/perguntas-frequentes-perdao-do-mei
+  - Lei Complementar nº 238/2026 (perdão de débitos do MEI), Planalto | https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp238.htm
 checagem:
   - Confirmar a multa de mora de 0,33% ao dia, limitada a 20%, e os juros pela Selic para o DAS-MEI
   - Confirmar a regra atual de envio de débitos do MEI para a dívida ativa da União (PGFN) e os efeitos sobre o CPF
@@ -18,6 +21,20 @@ checagem:
 ---
 
 Um mês o dinheiro não deu, no outro você esqueceu, e quando viu já eram seis, oito, dez DAS em aberto. A situação é muito comum. Na operação de 2026, a Receita Federal notificou mais de 400 mil MEIs com débitos para exclusão do regime. O problema não é ter atrasado, é deixar a dívida crescer sem fazer nada.
+
+## Antes de tudo: parte da dívida será perdoada em 2027
+
+A Lei Complementar nº 238/2026 perdoou a **contribuição ao INSS do MEI vencida até 13 de outubro de 2026**, com juros e multa. Segundo a Procuradoria-Geral da Fazenda Nacional (PGFN), funciona assim:
+
+- **É automático.** A baixa começa em **1º de janeiro de 2027**, sem pedido. A exceção é a dívida discutida em ação judicial, que exige desistir da ação.
+- **Vale para dívida parcelada, em cobrança ou em dívida ativa.** Também alcança quem deixou de ser MEI, se a dívida é da época em que era.
+- **ICMS e ISS não entram.** Os valores fixos desses impostos no DAS continuam devidos.
+- **O que já foi pago não é devolvido.**
+- **Há uma condição para quem continua MEI:** pagar em dia as contribuições dos seis meses seguintes. Quem atrasar perde o perdão, e a dívida volta.
+
+O efeito sobre o tempo de contribuição ainda depende do INSS. Se a sua dívida é desse período, converse com um contador antes de parcelar. Desconfie de quem cobrar para "liberar" o perdão.
+
+O restante deste texto vale para os DAS vencidos **depois** de 13/10/2026 e para o que não foi perdoado.
 
 ## O que acontece quando o DAS-MEI atrasa
 
@@ -85,5 +102,5 @@ Se o negócio parou, o melhor caminho é **dar baixa**, em vez de deixar o CNPJ 
 
 1. Consulte o extrato no PGMEI e anote os meses em aberto.
 2. Veja no DTE-SN se há Termo de Exclusão e qual o prazo.
-3. Se couber no bolso, pague à vista os meses mais recentes. Se não couber, parcele tudo de uma vez.
+3. Separe o que venceu até 13/10/2026 (INSS coberto pelo perdão) do que venceu depois. O que venceu depois, pague à vista ou parcele.
 4. Coloque o DAS em débito automático para não voltar ao mesmo ponto.

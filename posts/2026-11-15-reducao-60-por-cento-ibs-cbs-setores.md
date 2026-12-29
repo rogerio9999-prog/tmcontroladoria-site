@@ -3,6 +3,7 @@ titulo: "Redução de 60% de IBS e CBS: quais setores têm direito e como confer
 resumo: Educação, saúde, medicamentos, alimentos, insumos agropecuários e outros setores pagam IBS e CBS com alíquota reduzida em 60%. Veja a lista da lei, as condições e um exemplo do efeito no preço.
 titulo_seo: "Redução de 60% do IBS e da CBS: quem tem direito"
 data: 2026-11-15
+aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [redução de alíquota, 60%, saúde, educação, alimentos, agro, IBS, CBS]
 fontes:

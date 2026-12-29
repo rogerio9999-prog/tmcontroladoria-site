@@ -3,6 +3,7 @@ titulo: "Salário mínimo de 2026 (R$ 1.621): o que ele muda na folha, no MEI e 
 resumo: O salário mínimo de 2026 é de R$ 1.621,00, com valor diário de R$ 54,04 e horário de R$ 7,37. Veja os efeitos na folha, no DAS do MEI, no pró-labore e nos benefícios, e prepare a virada para 2027.
 titulo_seo: "Salário mínimo de 2026: efeito na folha, MEI e INSS"
 data: 2026-11-15
+atualizado: 2026-12-29
 categoria: Trabalhista e Folha
 tags: [salário mínimo, folha de pagamento, MEI, INSS, 2026]
 fontes:
@@ -90,4 +91,4 @@ Para o planejamento, vale fazer a conta com uma margem: simule a folha de 2027 c
 
 ## O que fazer agora
 
-Confira se nenhum empregado está abaixo de R$ 1.621,00 ou do piso da sua convenção coletiva. Simule a folha de janeiro de 2027 com um reajuste estimado e inclua o impacto no FGTS, nas provisões e no vale-transporte. Se você é MEI, lembre que o boleto do DAS de janeiro virá com valor novo. Para entender o custo total de cada empregado, veja [Quanto custa um funcionário CLT](/blog/custo-funcionario-clt-calculo/).
+Confira se nenhum empregado está abaixo de R$ 1.621,00 ou do piso da sua convenção coletiva. Simule a folha de janeiro de 2027 com o novo mínimo, de [R$ 1.743](/blog/governo-anuncia-salario-minimo-1743-para-2027-o-que-ajustar-na-folha/), e inclua o impacto no FGTS, nas provisões e no vale-transporte. Se você é MEI, lembre que o boleto do DAS de janeiro virá com valor novo. Para entender o custo total de cada empregado, veja [Quanto custa um funcionário CLT](/blog/custo-funcionario-clt-calculo/).

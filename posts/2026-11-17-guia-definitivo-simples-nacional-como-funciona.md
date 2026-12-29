@@ -4,6 +4,7 @@ resumo: Tudo o que o dono de pequena empresa precisa saber sobre o Simples Nacio
 titulo_seo: "Simples Nacional: como funciona e quem pode entrar"
 descricao: "Limites, anexos, cálculo do DAS com exemplo, obrigações, quando sair e o que a Reforma Tributária muda no Simples Nacional em 2027."
 data: 2026-11-17
+aviso: cbs-marco
 categoria: Simples Nacional
 tags: [Simples Nacional, DAS, anexos, limite de faturamento, ME, EPP, guia completo]
 fontes:

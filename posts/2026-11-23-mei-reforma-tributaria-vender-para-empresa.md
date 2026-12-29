@@ -3,6 +3,7 @@ titulo: "Reforma Tributária e o MEI: quem vende para empresas vai perder client
 resumo: O MEI continua com a guia fixa, mas o cliente empresa olha o crédito de IBS e CBS na hora de comprar. Veja como esse raciocínio funciona, com um exemplo, e o que o MEI pode fazer para não ser comparado só pelo preço.
 titulo_seo: "MEI e reforma tributária: vou perder clientes?"
 data: 2026-11-23
+aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [MEI, IBS, CBS, crédito, reforma tributária, vender para empresa, Simples Nacional]
 fontes:

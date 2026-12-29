@@ -3,6 +3,7 @@ titulo: "Imposto Seletivo: o que é, quem paga e o que a MP 1.399/2026 definiu p
 resumo: O chamado "imposto do pecado" começa em 2027 sobre veículos, cigarros, bebidas alcoólicas e açucaradas, entre outros. Veja o que a medida provisória de novembro de 2026 fixou e quem precisa se preparar.
 titulo_seo: "Imposto Seletivo: o que é e quem paga em 2027"
 data: 2026-11-15
+aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [Imposto Seletivo, MP 1.399/2026, bebidas, veículos, 2027]
 fontes:

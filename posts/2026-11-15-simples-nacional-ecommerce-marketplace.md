@@ -3,6 +3,7 @@ titulo: "Vende em marketplace ou loja virtual? Como o Simples Nacional tributa o
 resumo: Quem vende pela internet no Simples paga DAS sobre o valor cheio da venda, não sobre o que sobra depois da comissão. Veja o cálculo, as notas exigidas, vendas para outros estados e o cruzamento de dados.
 titulo_seo: "Simples Nacional no e-commerce e no marketplace"
 data: 2026-11-15
+aviso: cbs-marco
 categoria: Simples Nacional
 tags: [Simples Nacional, e-commerce, marketplace, nota fiscal, vendas interestaduais]
 fontes:

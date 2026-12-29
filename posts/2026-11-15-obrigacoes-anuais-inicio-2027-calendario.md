@@ -3,6 +3,8 @@ titulo: "Calendário das obrigações anuais de 2027: o que vence de janeiro a j
 resumo: Opção do MEI até 29/01, informes de rendimentos em fevereiro, DEFIS em março, IRPF e DASN-SIMEI em maio, ECD e ECF no meio do ano. Veja o calendário de 2027 com os dias da semana conferidos.
 titulo_seo: "Obrigações anuais de 2027: calendário até julho"
 data: 2026-11-15
+aviso: cbs-marco
+atualizado: 2026-12-29
 categoria: Prazos e Agenda
 tags: [agenda 2027, obrigações anuais, DEFIS, DASN-SIMEI, IRPF, ECD, ECF, SIMEI]
 fontes:
@@ -26,9 +28,10 @@ O ano fiscal de uma empresa não termina em dezembro. Boa parte das declaraçõe
 
 | Data | Obrigação | Quem |
 |---|---|---|
-| Sexta, 01/01 | Feriado. Entram em vigor a CBS (no lugar de PIS e Cofins) e a apuração do Simples só por competência | Todas as empresas |
+| Sexta, 01/01 | Feriado. Começa a apuração do Simples só por competência | Empresas do Simples |
 | Até sexta, 29/01 | Opção pelo SIMEI | Quem quer ser MEI em 2027 |
 | Sexta, 26/02 | Comprovantes anuais de rendimentos aos empregados e beneficiários; DIMOB; DMED | Empresas que pagaram rendimentos; imobiliárias e construtoras; prestadores de saúde |
+| Segunda, 01/03 | Começa a cobrança da CBS, no lugar de PIS e Cofins (adiada de janeiro) | Todas as empresas |
 | Março | Janela para optar pelo regime regular de IBS e CBS no 2º semestre | Empresas do Simples |
 | Quarta, 31/03 | DEFIS referente a 2026 | Empresas do Simples Nacional |
 | Sexta, 30/04 | 1ª quota do IRPJ e da CSLL do 1º trimestre, que formaliza a opção pelo Lucro Presumido | Empresas fora do Simples |
@@ -41,7 +44,7 @@ O ano fiscal de uma empresa não termina em dezembro. Boa parte das declaraçõe
 
 Até 2026, janeiro era o mês de optar pelo Simples Nacional. **Para 2027, não é mais.** Segundo o Portal do Simples Nacional, a opção das empresas para 2027 foi feita em setembro de 2026 (Resolução CGSN nº 186/2026). Em janeiro de 2027 continua aberta apenas a **opção pelo SIMEI**, do microempreendedor individual, até o último dia útil do mês: como 31/01 é domingo, o prazo é **sexta, 29/01**.
 
-Janeiro também marca duas mudanças de regra que afetam o dia a dia: a CBS passa a substituir PIS e Cofins, e o Simples passa a ser apurado só por competência. Veja [regime de caixa ou de competência](/blog/regime-caixa-competencia-diferenca/).
+Em janeiro, o Simples passa a ser apurado só por competência. Já a troca de PIS e Cofins pela CBS, que seria em janeiro, foi [adiada para 1º de março](/blog/cbs-e-ibs-so-comecam-a-ser-cobrados-em-1-de-marco-de-2027-comunicado-receita-cgibs/). Veja [regime de caixa ou de competência](/blog/regime-caixa-competencia-diferenca/).
 
 ## Fevereiro: informes de rendimentos
 

@@ -3,6 +3,7 @@ titulo: "Receita anuncia pacote de transição para CBS e IBS em 2027: o que já
 resumo: A Receita Federal e o Comitê Gestor do IBS sinalizaram, na semana passada, novas medidas para a largada da CBS e do IBS em 2027. Veja o que está em andamento, o que depende do Congresso e o que a sua empresa pode fazer sem esperar.
 titulo_seo: "Pacote de transição da CBS e do IBS: o que já vale"
 data: 2026-11-17
+aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [CBS, IBS, Receita Federal, Comitê Gestor, regulamento, transição 2027]
 fontes:

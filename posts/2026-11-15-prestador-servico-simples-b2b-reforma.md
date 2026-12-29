@@ -3,6 +3,7 @@ titulo: "Prestador de serviço do Simples que atende empresas: o que muda com a 
 resumo: Se seus clientes são empresas do Lucro Presumido ou do Lucro Real, a partir de 2027 eles vão comparar quanto crédito de CBS e IBS sua nota gera. Veja o raciocínio, um exemplo e as opções do Simples.
 titulo_seo: "Prestador do Simples que atende empresas: a reforma"
 data: 2026-11-15
+aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [Simples Nacional, prestador de serviço, B2B, crédito, CBS, IBS]
 fontes:

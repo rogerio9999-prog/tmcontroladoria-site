@@ -4,6 +4,7 @@ resumo: Todo MEI entrega a DASN-SIMEI até 31 de maio, mesmo sem faturamento. Ve
 titulo_seo: "DASN-SIMEI: como fazer a declaração anual do MEI"
 descricao: "Todo MEI entrega a DASN-SIMEI até 31 de maio, mesmo sem faturamento. Veja o que ela pede e o que acontece se você passou do limite."
 data: 2026-11-15
+aviso: mei-2027
 categoria: MEI
 tags: [MEI, DASN-SIMEI, declaração anual, faturamento, prazo]
 fontes:
@@ -60,7 +61,7 @@ Total abaixo de R$ 81 mil: ela continua MEI em 2027. Na DASN, informa R$ 70 mil 
 
 Se a mesma MEI tivesse faturado **R$ 90 mil**, o excesso seria de R$ 9 mil (90.000 - 81.000), dentro da tolerância de 20% (até R$ 97.200). Nesse caso:
 
-- ela é desenquadrada do MEI a partir de 1º de janeiro de 2027;
+- com o novo limite de R$ 110 mil em 2027, ela volta ao MEI automaticamente em 1º de janeiro, segundo o Portal do Simples Nacional;
 - a própria DASN-SIMEI calcula e gera um **DAS complementar sobre o excesso**, com as alíquotas de microempresa do Simples.
 
 Acima de R$ 97.200, o desenquadramento é retroativo ao início do ano e todo o faturamento é recalculado como microempresa. Detalhamos os dois cenários em [MEI passou do limite em 2026](/blog/mei-excesso-faturamento-2026/).

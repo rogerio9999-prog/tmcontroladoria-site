@@ -3,6 +3,7 @@ titulo: "Reforma tributária: separe suas despesas por tipo de fornecedor para s
 resumo: Com CBS e IBS, o crédito depende de quem vende para você e do regime da sua empresa. Um exercício de duas horas com a lista de despesas já mostra onde está o risco de custo em 2027.
 titulo_seo: "Quais despesas podem gerar crédito de IBS e CBS"
 data: 2026-12-05
+aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [reforma tributária, CBS, IBS, crédito, despesas, fornecedores, 2027]
 fontes:

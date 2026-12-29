@@ -127,6 +127,19 @@ CATEGORIES = {
     "Gestão e Controladoria": "gestao",
 }
 REQUIRED = ["titulo", "resumo", "data", "categoria", "fontes"]
+# Avisos de mudança de regra, mostrados no início do artigo (campo `aviso` do post).
+AVISOS = {
+    "cbs-marco": ('<strong>Atualização de 29/12/2026:</strong> a cobrança de CBS, IBS e Imposto Seletivo foi adiada de '
+                  'janeiro para <strong>1º de março de 2027</strong>. Até 28/02, PIS, Cofins e IPI seguem como hoje, e a '
+                  'CBS e o IBS aparecem na nota só como teste. Onde este texto falar em janeiro ou no início de 2027, '
+                  'considere a nova data. No destaque em nota, a alíquota da CBS é de 10,4% e a do IBS, de 0,1%, antes de reduções. '
+                  '<a href="/blog/cbs-e-ibs-so-comecam-a-ser-cobrados-em-1-de-marco-de-2027-comunicado-receita-cgibs/">'
+                  'Entenda o adiamento</a>.'),
+    "mei-2027": ('<strong>Atualização de 29/12/2026:</strong> o limite do MEI sobe para <strong>R$ 110 mil em 2027</strong> '
+                 'e R$ 140 mil a partir de 2028 (Lei Complementar nº 238/2026). Para o faturamento de 2026, vale o limite '
+                 'de R$ 81 mil. <a href="/blog/mei-desenquadrado-por-excesso-em-2026-reenquadramento-automatico-ou-pedido-de-4-a-29-de-janeiro/">'
+                 'Veja quem passou do limite e pode continuar MEI</a>.'),
+}
 MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho",
          "agosto", "setembro", "outubro", "novembro", "dezembro"]
 
@@ -153,6 +166,7 @@ class Post:
     titulo_seo: str = ""
     descricao: str = ""
     servico: str = ""
+    aviso: str = ""
 
     @property
     def tag_title(self) -> str:
@@ -307,6 +321,8 @@ def load_posts(incluir_rascunhos: bool) -> list[Post]:
                 raise ValueError(f"{path.name}: 'descricao' passa de {MAX_DESCRICAO} caracteres")
             if meta.get("servico") and meta["servico"] not in SERVICOS:
                 raise ValueError(f"{path.name}: serviço '{meta['servico']}' não existe. Use um de: {', '.join(SERVICOS)}")
+            if meta.get("aviso") and meta["aviso"] not in AVISOS:
+                raise ValueError(f"{path.name}: aviso '{meta['aviso']}' não existe. Use um de: {', '.join(AVISOS)}")
             post = Post(
                 slug=slug,
                 titulo=meta["titulo"],
@@ -323,6 +339,7 @@ def load_posts(incluir_rascunhos: bool) -> list[Post]:
                 titulo_seo=meta.get("titulo_seo", ""),
                 descricao=meta.get("descricao", ""),
                 servico=meta.get("servico") or SERVICO_DA_CATEGORIA[meta["categoria"]],
+                aviso=meta.get("aviso", ""),
                 html=render_markdown(body),
                 palavras=len(re.findall(r"\w+", body)),
             )
@@ -671,6 +688,7 @@ def post_page(p: Post, relacionados: list[Post]) -> str:
 </section>"""
     atualizado = (f' · atualizado em <time datetime="{p.atualizado.isoformat()}">{data_br(p.atualizado)}</time>'
                   if p.atualizado else "")
+    aviso = f'<p class="post-aviso">{AVISOS[p.aviso]}</p>\n' if p.aviso else ""
     tags = ""
     if p.tags:
         tags = '<ul class="post-tags">' + "".join(f"<li>{e(t)}</li>" for t in p.tags) + "</ul>"
@@ -706,7 +724,7 @@ def post_page(p: Post, relacionados: list[Post]) -> str:
 <article class="section section--post">
   <div class="wrap wrap--post">
     <div class="prose">
-{com_link_de_servico(p)}
+{aviso}{com_link_de_servico(p)}
     </div>
     {tags}
 

@@ -4,6 +4,7 @@ resumo: Trabalho entre 22h e 5h tem adicional mínimo de 20% e hora reduzida. Ve
 titulo_seo: "Adicional noturno: horário, hora reduzida e cálculo"
 descricao: "Trabalho entre 22h e 5h tem adicional mínimo de 20% e hora reduzida. Veja o cálculo passo a passo e a prorrogação após as 5h."
 data: 2026-11-15
+atualizado: 2026-12-29
 categoria: Trabalhista e Folha
 tags: [adicional noturno, hora noturna, jornada de trabalho, folha de pagamento, CLT]
 fontes:
@@ -30,9 +31,9 @@ A hora reduzida é o ponto que mais gera erro. Na prática, das 22h às 5h há 7
 
 ## Como calcular, passo a passo
 
-> **Exemplo:** vigia com salário de R$ 2.200, jornada mensal de 220 horas, trabalha das 22h às 5h, 22 noites no mês.
+> **Exemplo:** vigia com salário de R$ 2.100, divisor de 210 horas (limite de 42 horas semanais, em vigor desde 16/12/2026), trabalha das 22h às 5h, 22 noites no mês.
 >
-> **1. Valor da hora normal:** R$ 2.200 ÷ 220 = R$ 10,00
+> **1. Valor da hora normal:** R$ 2.100 ÷ 210 = R$ 10,00
 >
 > **2. Horas noturnas por noite:** 7 horas de relógio = 420 minutos ÷ 52,5 = **8 horas noturnas**
 >

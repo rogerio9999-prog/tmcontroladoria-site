@@ -3,6 +3,7 @@ titulo: "MEI caminhoneiro: limite de R$ 251,6 mil, DAS de 2026 e as regras para 
 resumo: O caminhoneiro pode ser MEI com limite anual de R$ 251.600 e contribuição de 12% do salário mínimo ao INSS. Veja quanto custa o DAS em 2026, o limite proporcional, o que conta como faturamento e quando a figura deixa de compensar.
 titulo_seo: "MEI caminhoneiro: limite, valor do DAS e regras"
 data: 2026-11-15
+atualizado: 2026-12-29
 categoria: MEI
 tags: [MEI, caminhoneiro, transportador autônomo de cargas, DAS, frete]
 fontes:
@@ -24,7 +25,7 @@ Quem roda pelo Triângulo Mineiro levando grãos, adubo, gado ou carga fracionad
 
 | | MEI comum | MEI caminhoneiro |
 |---|---|---|
-| Limite de faturamento anual | R$ 81.000 | **R$ 251.600** |
+| Limite de faturamento anual | R$ 81.000 em 2026 e R$ 110.000 em 2027 | **R$ 251.600** |
 | Contribuição ao INSS | 5% do salário mínimo | **12% do salário mínimo** |
 | INSS no DAS em 2026 | R$ 81,05 | **R$ 194,52** |
 
@@ -68,7 +69,7 @@ A contribuição do caminhoneiro é maior que a do MEI comum: 12% do salário m�
 O MEI é barato, mas tem limites que pesam no transporte:
 
 - **Faturamento perto do teto.** Quem passa com frequência de R$ 21 mil por mês vai ser desenquadrado e precisa planejar a microempresa.
-- **Mais de um caminhão ou motorista.** O MEI admite só um empregado e não admite sócio.
+- **Mais de um caminhão ou motorista.** O MEI admite só um empregado em 2026 (até dois a partir de 2027) e não admite sócio.
 - **Contratos com grandes embarcadores.** Alguns exigem estrutura que o MEI não tem.
 - **Despesas altas não reduzem o DAS**, mas reduzem o lucro. Para o Imposto de Renda da pessoa física, guarde notas de combustível, manutenção e pedágio: elas ajudam a demonstrar o lucro real do negócio.
 

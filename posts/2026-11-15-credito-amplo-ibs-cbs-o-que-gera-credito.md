@@ -3,6 +3,7 @@ titulo: "Crédito amplo de IBS e CBS: o que gera crédito e o que não gera"
 resumo: Na Reforma Tributária, quase tudo o que a empresa compra para a atividade gera crédito de CBS e IBS. Veja as exceções de uso pessoal, a condição do pagamento pelo fornecedor e o prazo de cinco anos para usar.
 titulo_seo: "Crédito amplo de IBS e CBS: o que gera crédito"
 data: 2026-11-15
+aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [crédito, não cumulatividade, IBS, CBS, uso e consumo, Lucro Real, Lucro Presumido]
 fontes:

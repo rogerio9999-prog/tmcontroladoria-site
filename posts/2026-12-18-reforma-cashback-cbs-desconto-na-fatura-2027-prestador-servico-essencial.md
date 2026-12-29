@@ -1,8 +1,10 @@
 ---
 titulo: "Reforma tributária: o cashback da CBS na fatura de 2027 e o que o prestador de serviço essencial precisa preparar"
-resumo: A Receita publicou o comunicado do Cashback Desconto da CBS: valem as faturas emitidas a partir de 1º/01/2027, com limite de R$ 37 por documento fiscal. Veja as regras e um exemplo de cálculo.
+resumo: A Receita publicou o comunicado do Cashback Desconto da CBS: com o adiamento da CBS, ele vale para consumo a partir de março de 2027, com limite de R$ 37 por documento fiscal. Veja as regras e um exemplo de cálculo.
 titulo_seo: "Cashback da CBS na fatura: o que o prestador prepara"
 data: 2026-12-18
+aviso: cbs-marco
+atualizado: 2026-12-29
 categoria: Reforma Tributária
 tags: [cashback, CBS, nota fiscal, energia, água, gás, telecomunicações, 2027, reforma tributária]
 fontes:
@@ -16,7 +18,7 @@ checagem:
   - O texto vale até a Receita publicar o ato normativo definitivo. Conferir se saiu algo novo antes de implantar
 ---
 
-A partir de janeiro, parte da CBS pode voltar como **desconto na própria fatura** de luz, água, gás ou internet das famílias de baixa renda. Para o consumidor é uma boa notícia. Para a empresa que emite essa fatura, é mais uma regra no sistema de nota fiscal.
+A partir de março, parte da CBS pode voltar como **desconto na própria fatura** de luz, água, gás ou internet das famílias de baixa renda. Para o consumidor é uma boa notícia. Para a empresa que emite essa fatura, é mais uma regra no sistema de nota fiscal.
 
 Em 14/12/2026, a Receita Federal publicou o comunicado do **Cashback Desconto da CBS**, que orienta os prestadores a implementar esse desconto. Quem tem um provedor de internet, uma pequena empresa de telecomunicações ou presta serviço de água ou gás em escala regional precisa ler com atenção. Quem não presta esses serviços pode usar o texto para entender como a reforma chega ao caixa do cliente.
 
@@ -26,7 +28,7 @@ Segundo o comunicado:
 
 - **Quem emite o desconto:** prestadores de fornecimento domiciliar de energia elétrica, abastecimento de água, esgotamento sanitário, gás canalizado e telecomunicações. A telefonia móvel pré-paga fica de fora.
 - **Quem recebe:** famílias de baixa renda, identificadas pela Receita Federal.
-- **Quando vale:** para as faturas emitidas a partir de **1º de janeiro de 2027**. As orientações seguem valendo até a Receita publicar o ato normativo definitivo.
+- **Quando vale:** o comunicado de 14/12 previa as faturas emitidas a partir de 1º de janeiro de 2027. Com o adiamento da CBS, anunciado em 24/12, o cashback passou a valer para compras e serviços a partir de **março de 2027**. As orientações seguem valendo até a Receita publicar o ato normativo definitivo.
 
 Para entender quem tem direito ao cashback e como a lei trata o tema, veja o post [cashback do IBS e da CBS](/blog/cashback-ibs-cbs-baixa-renda/).
 

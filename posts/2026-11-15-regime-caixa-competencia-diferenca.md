@@ -3,6 +3,7 @@ titulo: "Regime de caixa ou de competência: a diferença e o que muda no Simple
 resumo: A Receita anunciou que, a partir de 2027, todas as apurações do Simples serão feitas por competência. Veja a diferença entre os dois regimes, um exemplo ilustrativo e como se preparar para o caixa apertar.
 titulo_seo: "Regime de caixa ou competência: qual a diferença"
 data: 2026-11-15
+aviso: cbs-marco
 categoria: Gestão e Controladoria
 tags: [regime de caixa, regime de competência, Simples Nacional, PGDAS-D, Reforma Tributária, 2027]
 fontes:

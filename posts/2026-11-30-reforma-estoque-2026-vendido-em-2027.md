@@ -4,6 +4,7 @@ resumo: O estoque de fim de ano atravessa a virada para o IBS e a CBS. Veja por 
 titulo_seo: "Estoque de 2026 vendido em 2027: como fica na reforma"
 descricao: "Por que a nota de compra de 2026 e a venda de 2027 seguem regras diferentes com o IBS e a CBS, e como controlar isso no estoque."
 data: 2026-11-30
+aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [reforma tributária, estoque, IBS, CBS, transição, 2027, comércio]
 fontes:

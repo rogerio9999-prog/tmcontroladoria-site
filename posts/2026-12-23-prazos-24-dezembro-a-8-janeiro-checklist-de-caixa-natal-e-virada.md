@@ -3,6 +3,7 @@ titulo: "Prazos de 24 de dezembro a 8 de janeiro: o que pagar antes do Natal e o
 resumo: Datas com o dia da semana conferido, do último dia útil antes do Natal até o salário de dezembro em janeiro. Mostra o que pagar na segunda, 28/12, o que deixar agendado e o que cai só em 7 e 8 de janeiro.
 titulo_seo: "Prazos de 24/12 a 8/1: o que pagar antes do Natal"
 data: 2026-12-23
+atualizado: 2026-12-29
 categoria: Prazos e Agenda
 tags: [prazos, dezembro 2026, janeiro 2027, salário, carnê-leão, Natal, caixa]
 fontes:
@@ -62,7 +63,7 @@ A soma é 650 + 3.800 + 9.200 = 13.650. A parte mais pesada, R$ 9.200, é a que 
 
 ## Para onde olhar depois
 
-O mês de janeiro tem as datas do dia 15, do dia 20 e a opção pelo Simples, todas em [prazos de 4 a 29 de janeiro de 2027](/blog/prazos-4-a-29-janeiro-2027-folha-das-opcao-simples/).
+O mês de janeiro tem as datas do dia 15, do dia 20 e a opção do MEI, todas em [prazos de 4 a 29 de janeiro de 2027](/blog/prazos-4-a-29-janeiro-2027-folha-das-opcao-simples/).
 
 ## O que fazer agora
 

@@ -3,6 +3,7 @@ titulo: "Ano teste 2026: o que é o destaque de CBS e IBS na nota e se você pre
 resumo: Em 2026, a nota fiscal mostra CBS de 0,9% e IBS de 0,1%, mas quem cumpre as obrigações acessórias não recolhe esses valores. Veja quem está obrigado, o que acontece com o erro e como usar o resto do ano.
 titulo_seo: "CBS e IBS na nota em 2026: precisa pagar?"
 data: 2026-11-15
+aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [ano teste, 2026, CBS, IBS, nota fiscal, obrigações acessórias]
 fontes:

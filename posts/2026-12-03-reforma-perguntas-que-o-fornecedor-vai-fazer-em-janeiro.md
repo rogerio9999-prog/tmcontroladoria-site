@@ -3,6 +3,7 @@ titulo: "Reforma Tributária: as perguntas que seus clientes e fornecedores vão
 resumo: Em 2027, quem compra de você vai querer saber qual é o seu regime e como o IBS e a CBS aparecem na nota. Veja a lista de perguntas mais prováveis e como montar uma folha de respostas em uma hora.
 titulo_seo: "Reforma: perguntas de clientes e fornecedores"
 data: 2026-12-03
+aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [Reforma Tributária, CBS, IBS, Simples Nacional, nota fiscal, crédito, fornecedores]
 fontes:

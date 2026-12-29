@@ -4,6 +4,7 @@ resumo: Dezembro é o último mês para corrigir o rumo de 2026 e preparar 2027.
 titulo_seo: "Dez perguntas para o contador antes do ano virar"
 descricao: "Dezembro é o último mês para corrigir o rumo de 2026. Veja dez perguntas para levar ao contador e o que cada resposta muda na empresa."
 data: 2026-12-02
+aviso: cbs-marco
 categoria: Gestão e Controladoria
 tags: [fim de ano, contador, planejamento, 2027, fechamento, gestão]
 fontes:

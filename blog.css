@@ -69,6 +69,7 @@
   background:var(--mint-50);border-radius:0 10px 10px 0;color:var(--ink);
 }
 .prose blockquote p:last-child{margin-bottom:0}
+.prose .post-aviso{margin:0 0 1.8em;padding:16px 20px;border:1px solid var(--gold-600);border-radius:10px;background:#fffaf0;font-size:.97rem}
 .prose hr{border:0;border-top:1px solid var(--line-dark);margin:2.4em 0}
 .table-wrap{overflow-x:auto;margin:1.4em 0 1.6em;border:1px solid var(--line-dark);border-radius:12px}
 .prose table{width:100%;border-collapse:collapse;font-size:.95rem;min-width:480px}

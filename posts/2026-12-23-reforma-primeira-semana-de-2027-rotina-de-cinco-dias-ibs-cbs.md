@@ -4,6 +4,7 @@ resumo: Uma rotina curta para a primeira semana de janeiro de 2027: nota, compra
 titulo_seo: "IBS e CBS: roteiro para a primeira semana de 2027"
 descricao: "Uma rotina curta para a primeira semana de janeiro de 2027: nota, compras, preço, contrato e conversa com o contador, com exemplo numérico."
 data: 2026-12-23
+aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [reforma tributária, IBS, CBS, 2027, rotina, nota fiscal, janeiro]
 fontes:

@@ -3,6 +3,7 @@ titulo: "Receita libera novas APIs da apuração de CBS: o que perguntar ao forn
 resumo: A Receita liberou consultas de débitos, créditos e pagamentos da CBS e a emissão de DARF por API. Veja o que isso significa para quem não programa e as perguntas certas para o fornecedor do ERP.
 titulo_seo: "APIs da CBS: o que perguntar ao fornecedor do sistema"
 data: 2026-12-14
+aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [reforma tributária, CBS, apuração assistida, API, DARF, ERP, 2027]
 fontes:

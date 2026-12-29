@@ -3,6 +3,7 @@ titulo: "Simples Nacional na Reforma: continuar no DAS ou recolher IBS e CBS por
 resumo: A partir de 2027, empresas do Simples poderão apurar IBS e CBS pelo regime regular para gerar crédito integral aos clientes. Para quem vende para outras empresas, essa pode ser a decisão mais importante dos próximos anos.
 titulo_seo: "Simples na reforma: DAS ou IBS e CBS por fora?"
 data: 2026-11-15
+aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [Reforma Tributária, CBS, IBS, Simples Nacional, crédito tributário, LC 214/2025]
 fontes:

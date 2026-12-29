@@ -3,6 +3,7 @@ titulo: "Comitê Gestor do IBS aprova ajustes no regulamento e prorroga a DeRE: 
 resumo: Em reunião de 10/11/2026, o Comitê Gestor do IBS aprovou ajustes ao regulamento do imposto e a prorrogação da DeRE. Veja o que é fato, o que ainda depende de publicação e o que checar com o contador.
 titulo_seo: "Comitê Gestor do IBS prorroga a DeRE: o que muda"
 data: 2026-11-19
+aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [Comitê Gestor do IBS, CGIBS, regulamento do IBS, DeRE, reforma tributária, 2027]
 fontes:
