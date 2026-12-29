@@ -33,6 +33,7 @@ except ImportError:
 
 ROOT = Path(__file__).resolve().parent
 POSTS_DIR = ROOT / "posts"
+VIDEOS_DIR = ROOT / "videos"   # cada vídeo: slug.md (texto), slug.mp4 e slug.jpg (capa), com o mesmo nome
 OUT = ROOT / "_site"
 STATIC_FILES = ["index.html", "parceiros.html", "styles.css", "blog.css", "site.js"]
 # Páginas de serviço: cada uma é uma pasta com index.html (HTML estático), incluída no sitemap.
@@ -381,6 +382,7 @@ def header(wa: str, ativo: str = "") -> str:
 {item("Reforma Tributária", "/reforma-tributaria/")}
 {item("Pessoa Física", "/imposto-de-renda-pessoa-fisica/")}
 {item("Blog", "/blog/")}
+{item("Vídeos", "/videos/") if any(VIDEOS_DIR.glob("*.md")) else ""}
 {item("Parceiros", "/parceiros.html")}
       <li class="nav-only-mobile"><a href="/#contato">Contato</a></li>
       <li class="nav-only-mobile nav-menu-cta"><a class="btn btn--gold" href="{wa}" target="_blank" rel="noopener">Falar no WhatsApp</a></li>
@@ -747,6 +749,106 @@ def fonte_html(f: str) -> str:
     return e(f)
 
 
+def load_videos(incluir_rascunhos: bool) -> list[dict]:
+    hoje, videos, erros = datetime.now(BRT).date(), [], []
+    for path in sorted(VIDEOS_DIR.glob("*.md")):
+        try:
+            raw = path.read_text(encoding="utf-8")
+            if "—" in raw or "–" in raw:
+                raise ValueError(f"{path.name}: tem travessão; use vírgula, dois-pontos ou ponto final")
+            meta, corpo = parse_front_matter(raw, path)
+            faltando = [k for k in ("titulo", "resumo", "data", "duracao") if not meta.get(k)]
+            faltando += [ext for ext in (".mp4", ".jpg") if not path.with_suffix(ext).exists()]
+            if faltando:
+                raise ValueError(f"{path.name}: falta {', '.join(faltando)}")
+            if path.stem != slugify(path.stem) or not str(meta["duracao"]).isdigit():
+                raise ValueError(f"{path.name}: nome do arquivo ou 'duracao' (em segundos) inválido")
+            v = {**meta, "slug": path.stem, "url": f"/videos/{path.stem}/", "data": parse_date(meta["data"], path, "data"),
+                 "duracao": int(meta["duracao"]), "html": render_markdown(corpo)}
+            v["fontes"] = meta["fontes"] if isinstance(meta.get("fontes", []), list) else [meta["fontes"]]
+            if incluir_rascunhos or v["data"] <= hoje:
+                videos.append(v)
+        except ValueError as erro:
+            erros.append(str(erro))
+    if erros:
+        sys.exit("Erros nos vídeos:\n  - " + "\n  - ".join(erros))
+    return sorted(videos, key=lambda v: (v["data"], v["slug"]), reverse=True)
+
+
+def video_card(v: dict) -> str:
+    return f"""<article class="video-card">
+  <a href="{v['url']}">
+    <span class="video-capa"><img src="{v['url']}capa.jpg" alt="" width="540" height="960" loading="lazy"><span class="video-play" aria-hidden="true"></span><span class="video-tempo">{v['duracao'] // 60}:{v['duracao'] % 60:02d}</span></span>
+    <h3>{e(v['titulo'])}</h3>
+    <span class="post-meta">{data_curta(v['data'])}</span>
+  </a>
+</article>"""
+
+
+def pagina_videos(videos: list[dict]) -> str:
+    cards = "\n".join(video_card(v) for v in videos)
+    body = f"""<section class="hero hero--blog">
+  <div class="wrap">
+    <span class="eyebrow">Vídeos TM Controladoria</span>
+    <h1>Contabilidade <em>em um minuto</em></h1>
+    <p class="lead lead--light">Vídeos curtos sobre impostos, golpes, MEI e gestão, para quem tem empresa e pouco tempo.</p>
+  </div>
+</section>
+
+<section class="section section--blog">
+  <div class="wrap">
+    <div class="video-grid">
+{cards}
+    </div>
+  </div>
+</section>"""
+    return page(title="Vídeos de contabilidade para sua empresa | TM", path="/videos/", ativo="/videos/", body=body,
+                description="Vídeos curtos da TM Controladoria, de Uberaba/MG, sobre impostos, golpes, MEI, Simples Nacional e gestão da empresa.")
+
+
+def pagina_video(v: dict, outros: list[dict]) -> str:
+    url = SITE_URL + v["url"]
+    ld = {"@context": "https://schema.org", "@type": "VideoObject", "name": v["titulo"], "description": v["resumo"],
+          "thumbnailUrl": [url + "capa.jpg"], "uploadDate": f"{v['data'].isoformat()}T12:00:00-03:00",
+          "duration": f"PT{v['duracao'] // 60}M{v['duracao'] % 60}S", "contentUrl": url + "video.mp4", "inLanguage": "pt-BR",
+          "publisher": {"@type": "Organization", "name": SITE_NAME, "url": SITE_URL}}
+    fontes = "".join(f"<li>{fonte_html(f)}</li>" for f in v["fontes"])
+    fontes = f'<aside class="post-sources"><h2>Fontes</h2><ul>{fontes}</ul></aside>' if fontes else ""
+    mais = ""
+    if outros:
+        mais = ('<section class="section section--tight soft"><div class="wrap"><h2 class="related-title">Mais vídeos</h2>'
+                '<div class="video-grid">' + "\n".join(video_card(o) for o in outros[:4]) + "</div></div></section>")
+    wa = link_wa(f"Olá! Vi o vídeo “{v['titulo']}” no site e gostaria de conversar.")
+    body = f"""<section class="hero hero--post">
+  <div class="wrap">
+    <nav class="breadcrumb" aria-label="Você está em"><a href="/">Início</a> / <a href="/videos/">Vídeos</a></nav>
+    <h1>{e(v['titulo'])}</h1>
+    <p class="lead lead--light">{e(v['resumo'])}</p>
+    <p class="post-byline"><time datetime="{v['data'].isoformat()}">{data_br(v['data'])}</time></p>
+  </div>
+</section>
+
+<section class="section section--post">
+  <div class="wrap video-pagina">
+    <video class="video-player" controls playsinline preload="none" poster="{v['url']}capa.jpg" width="720" height="1280">
+      <source src="{v['url']}video.mp4" type="video/mp4">
+    </video>
+    <div>
+      <div class="prose">
+{v['html']}
+      </div>
+      {fontes}
+      <p><a class="btn btn--green" href="{wa}" target="_blank" rel="noopener">Falar no WhatsApp</a></p>
+    </div>
+  </div>
+</section>
+
+{mais}"""
+    return page(title=encurtar(v["titulo"], MAX_TITULO - 5) + " | TM", description=encurtar(v["resumo"], MAX_DESCRICAO),
+                path=v["url"], body=body, wa=wa, ativo="/videos/", og_type="video.other", og_title=v["titulo"],
+                extra_head=f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>')
+
+
 def pagina_privacidade() -> str:
     if WEB3FORMS_KEY:
         form = ("<li><strong>Formulário do site:</strong> nome, WhatsApp, empresa e a mensagem que você escreve. Servem para "
@@ -1087,6 +1189,15 @@ def build(incluir_rascunhos: bool = False) -> list[Post]:
 
     contagem = {c: sum(1 for p in posts if p.categoria == c) for c in CATEGORIES}
     listados = ["/", "/parceiros.html", "/blog/"] + [f"/{s}/" for s in paginas_servico]
+    videos = load_videos(incluir_rascunhos)
+    if videos:
+        listados.append("/videos/")
+        write("/videos/", pagina_videos(videos))
+    for v in videos:
+        listados.append(v["url"])
+        write(v["url"], pagina_video(v, [o for o in videos if o is not v]))
+        shutil.copy2(VIDEOS_DIR / f"{v['slug']}.mp4", OUT / v["url"].strip("/") / "video.mp4")
+        shutil.copy2(VIDEOS_DIR / f"{v['slug']}.jpg", OUT / v["url"].strip("/") / "capa.jpg")
     listados.append("/politica-de-privacidade/")
     write("/politica-de-privacidade/", pagina_privacidade())
     write("/404.html", pagina_404())
