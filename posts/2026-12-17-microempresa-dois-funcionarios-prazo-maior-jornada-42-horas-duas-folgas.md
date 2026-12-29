@@ -4,6 +4,7 @@ resumo: Por enquanto, não. O Ministério do Trabalho informa que as datas valem
 titulo_seo: "Jornada de 42 horas: microempresa tem prazo maior?"
 descricao: "Por enquanto, não: segundo o Ministério do Trabalho, as datas valem para todos, inclusive MEI e microempresa. Veja como organizar a escala."
 data: 2026-12-17
+atualizado: 2026-12-29
 categoria: Trabalhista e Folha
 tags: [microempresa, pequena empresa, escala 6x1, jornada de 42 horas, MEI, repouso semanal, hora extra, dupla visita]
 fontes:
@@ -11,6 +12,7 @@ fontes:
   - Ministério do Trabalho e Emprego, página Fim da escala 6x1 | https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/fim-da-escala-6-x-1
   - Decreto nº 13.173, de 19 de novembro de 2026, art. 5º (divisor do salário-hora), Planalto | https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13173.htm
 checagem:
+  - Jornada de 8h24 conferida em 29/12/2026 na página do Ministério do Trabalho (perguntas 2, 15 e 39), que cita a ADI 8.041, item 94, II, do voto do relator, mantido pelo colegiado. O acórdão do STF não foi lido
   - Confirmar se já foi publicada a lei complementar prevista no art. 5º da EC 141 (medidas transitórias para MEI, microempresas e empresas de pequeno porte). A página do Ministério do Trabalho diz que, por enquanto, não há prazo diferenciado
   - A regra de dupla visita (90 dias de orientação) não vale para falta de registro, fraude ou embaraço à fiscalização. Confirmar o alcance na página do Ministério do Trabalho
   - Os valores do exemplo (salário de R$ 2.400, dois empregados) são ilustrativos
@@ -42,7 +44,7 @@ Se a loja abre de segunda a sábado, cada empregado passa a trabalhar cinco dias
 
 Nas segundas, só o empregado A atende. Nos sábados, só o B. É preciso que o dono, ou um terceiro, cubra os momentos em que a loja tem um funcionário só ou que o horário de atendimento seja ajustado.
 
-Cuidado com a conta das horas: 42 horas divididas em cinco dias dão 8,4 horas por dia (8 horas e 24 minutos). O limite diário continua sendo 8 horas. Para passar de 8 horas num dia é preciso um acordo de compensação. Sem o acordo, o excedente vira hora extra. Uma jornada de 8 horas em cinco dias fecha 40 horas e fica dentro do limite sem nenhum acordo.
+Cuidado com a conta das horas: 42 horas divididas em cinco dias dão 8,4 horas por dia (8 horas e 24 minutos). O limite geral é de 8 horas por dia, mas há uma exceção na transição: até 15/12/2027, segundo o Ministério do Trabalho, com base na decisão do Supremo Tribunal Federal (STF) na ADI 8.041, a empresa pode fazer cinco dias de 8h24 **sem pagar hora extra pelos 24 minutos**. Isso vale quando não há acordo ou convenção coletiva prevendo outra distribuição, e as horas precisam ser iguais nos cinco dias. Para distribuir de forma desigual, é preciso negociação coletiva. Uma jornada de 8 horas em cinco dias fecha 40 horas e fica dentro do limite sem nenhum acordo.
 
 ## O custo de não mudar
 
@@ -61,9 +63,11 @@ O MEI pode ter um empregado e as regras de jornada e repouso valem para ele igua
 ## O que fazer agora
 
 1. Anote a escala atual de cada empregado: dias, horários e folgas.
-2. Desenhe uma escala com dois dias de repouso e até 42 horas, sem passar de 8 horas por dia, ou formalize acordo de compensação.
+2. Desenhe uma escala com dois dias de repouso e cinco dias de 8 horas ou de 8h24. Antes, confira se a convenção da categoria prevê outra distribuição.
 3. Peça ao contador para trocar o divisor da folha de 220 para 210 e para enviar o evento de alteração de contrato ao eSocial até 15/01/2027.
 4. Comunique a mudança por escrito e peça a assinatura de ciência.
 5. Se a sua categoria tem convenção coletiva, leia as cláusulas de jornada e compensação antes de assinar qualquer acordo.
+
+*Atualização de 29/12/2026: a primeira versão deste texto dizia que passar de 8 horas por dia sem acordo sempre gerava hora extra. Corrigimos com a orientação do Ministério do Trabalho.*
 
 Para as regras gerais e a conta do divisor, leia [fim da escala 6x1: o que ajustar na folha](/blog/fim-da-escala-6x1-vale-desde-16-dezembro-42-horas-o-que-ajustar-na-folha/). Cada caso depende da atividade e da convenção: confirme com o seu contador.
