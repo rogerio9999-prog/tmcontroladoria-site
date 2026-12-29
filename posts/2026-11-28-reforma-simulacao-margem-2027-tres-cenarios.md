@@ -4,6 +4,7 @@ resumo: Ninguém sabe ainda a alíquota final. Em vez de esperar, monte três ce
 titulo_seo: "Simulação de margem para 2027 em três cenários"
 descricao: "Monte três cenários numa planilha e veja o que acontece com o preço ao cliente, o imposto a recolher e o crédito das compras."
 data: 2026-11-28
+aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [reforma tributária, simulação, margem, precificação, crédito, IBS, CBS]
 fontes:

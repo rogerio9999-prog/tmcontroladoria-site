@@ -3,6 +3,7 @@ titulo: "Lucro Presumido em 2027: PIS e Cofins saem, a CBS entra com crédito, e
 resumo: No Presumido, a CBS substitui PIS e Cofins e passa a permitir crédito sobre compras. Um exemplo numérico mostra quando a empresa paga menos e quando paga mais, e o que levantar agora.
 titulo_seo: "Lucro Presumido em 2027: a CBS no lugar de PIS/Cofins"
 data: 2026-11-26
+aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [Lucro Presumido, CBS, PIS, Cofins, crédito, Reforma Tributária, 2027]
 fontes:

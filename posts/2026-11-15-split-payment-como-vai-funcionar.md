@@ -3,6 +3,8 @@ titulo: "Split payment: como vai funcionar o recolhimento automático de IBS e C
 resumo: Com o split payment, o banco ou a maquininha separa o imposto no momento do pagamento e só repassa a você o valor líquido. Entenda a regra, o calendário ainda em definição e o efeito no seu caixa.
 titulo_seo: "Split payment: como vai funcionar o recolhimento"
 data: 2026-11-15
+aviso: cbs-marco
+atualizado: 2026-12-29
 categoria: Reforma Tributária
 tags: [split payment, IBS, CBS, capital de giro, Pix, cartão]
 fontes:
@@ -47,7 +49,7 @@ Pela LC 214/2025, o crédito de IBS e CBS do comprador depende, em regra, de o i
 
 Aqui está o ponto que ainda não tem resposta definitiva. A lei diz que a implantação será **gradual**, definida em ato conjunto da Receita Federal e do Comitê Gestor do IBS, podendo começar com adesão facultativa. O regulamento da CBS (Decreto nº 12.955/2026) prevê pelo menos duas etapas, a primeira facultativa.
 
-Em junho de 2026, a Receita e o Comitê Gestor publicaram a documentação técnica da plataforma que vai conversar com bancos e credenciadoras. Até a data deste texto, porém, não há ato oficial com a data em que o split payment passa a ser obrigatório para todos. A CBS será cobrada a partir de janeiro de 2027 de qualquer forma: enquanto o split não funcionar, o recolhimento segue pela apuração normal.
+Em junho de 2026, a Receita e o Comitê Gestor publicaram a documentação técnica da plataforma que vai conversar com bancos e credenciadoras. Até a data deste texto, porém, não há ato oficial com a data em que o split payment passa a ser obrigatório para todos. A CBS será cobrada a partir de 1º de março de 2027 de qualquer forma: enquanto o split não funcionar, o recolhimento segue pela apuração normal.
 
 ## O efeito no caixa: exemplo numérico
 

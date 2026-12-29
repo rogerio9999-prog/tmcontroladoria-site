@@ -3,14 +3,15 @@ titulo: "MEI passou do limite de R$ 81 mil em 2026? O que fazer antes de 31 de d
 resumo: Ultrapassar o teto do MEI não é crime, mas o tamanho do excesso muda tudo. Até 20% acima, a saída é tranquila; acima disso, o desenquadramento volta para janeiro. Veja o passo a passo.
 titulo_seo: "MEI passou do limite de R$ 81 mil: o que fazer?"
 data: 2026-11-15
+atualizado: 2026-12-29
 categoria: MEI
 tags: [MEI, limite de faturamento, desenquadramento, Simples Nacional, DASN-SIMEI]
 fontes:
   - Lei Complementar nº 123/2006, art. 18-A | https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm
   - Resolução CGSN nº 140/2018 | http://normas.receita.fazenda.gov.br/sijut2consulta/link.action?idAto=92278
   - Portal do Empreendedor | https://www.gov.br/empresas-e-negocios/pt-br/empreendedor
+  - Lei Complementar nº 238/2026 (novo limite do MEI e segundo empregado), Planalto | https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp238.htm
 checagem:
-  - Confirmar que o limite do MEI continua em R$ 81 mil em novembro de 2026 (há projetos no Congresso para elevá-lo)
   - Confirmar prazos de comunicação de desenquadramento e a forma de recolhimento do excesso (guia gerada na DASN-SIMEI)
 ---
 
@@ -27,11 +28,11 @@ O que conta é o **faturamento bruto**, ou seja, tudo o que entrou com as vendas
 Se o faturamento ficou **até R$ 97.200** (ou até 20% acima do seu limite proporcional):
 
 - você continua MEI até **31 de dezembro**;
-- a partir de **1º de janeiro de 2027**, passa a ser microempresa (ME) no Simples Nacional;
+- com o novo limite de R$ 110 mil, a volta ao MEI em **1º de janeiro de 2027** é **automática**, segundo o Portal do Simples Nacional;
 - paga um **DAS complementar sobre o valor que excedeu** o limite, calculado na declaração anual (DASN-SIMEI);
 - precisa comunicar o desenquadramento no Portal do Simples Nacional até o último dia útil de janeiro.
 
-É a saída mais tranquila: o imposto adicional incide só sobre o excesso, e você ganha tempo para se organizar como ME.
+É a saída mais tranquila: o imposto adicional incide só sobre o excesso.
 
 ## Cenário 2: excesso acima de 20%
 
@@ -40,7 +41,8 @@ Se o faturamento passou de **R$ 97.200**, a situação muda:
 - o desenquadramento é **retroativo a 1º de janeiro de 2026** (ou à data de abertura, se o MEI é deste ano);
 - todo o faturamento do ano passa a ser tributado como **microempresa do Simples**, e não pelo valor fixo do MEI;
 - os impostos devidos como ME são recalculados mês a mês, com **multa e juros** sobre o que deveria ter sido pago;
-- a comunicação deve ser feita até o último dia útil do mês seguinte ao excesso.
+- a comunicação deve ser feita até o último dia útil do mês seguinte ao excesso;
+- se o faturamento de 2026 ficou em até **R$ 110 mil**, dá para pedir a volta ao MEI entre **4 e 29 de janeiro de 2027**.
 
 Dependendo da atividade, a diferença pode chegar a milhares de reais.
 
@@ -57,6 +59,6 @@ Muita gente trata o desenquadramento como castigo. Não deveria. Como ME no Simp
 
 O ideal é fazer a transição **planejada**, escolhendo o anexo correto e, para serviços, verificando o [Fator R](/blog/fator-r-simples-nacional/) desde o primeiro mês.
 
-## Atenção às mudanças no limite
+## O limite mudou para 2027
 
-Há projetos no Congresso para aumentar o limite do MEI. Até a data deste artigo, o limite em vigor continua sendo de R$ 81 mil. Se houver mudança, atualizaremos este texto.
+A Lei Complementar nº 238/2026 elevou o limite do MEI para **R$ 110 mil em 2027** (R$ 9.166,67 por mês para quem abrir no ano) e **R$ 140 mil a partir de 2028**. Para o faturamento de 2026 continua valendo o limite de R$ 81 mil. O passo a passo da volta ao MEI está em [quem volta sozinho e quem precisa pedir](/blog/mei-desenquadrado-por-excesso-em-2026-reenquadramento-automatico-ou-pedido-de-4-a-29-de-janeiro/).

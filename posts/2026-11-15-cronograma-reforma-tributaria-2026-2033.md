@@ -3,6 +3,8 @@ titulo: "Cronograma da Reforma Tributária: o que muda em cada ano, de 2026 a 20
 resumo: A troca de PIS, Cofins, IPI, ICMS e ISS por CBS, IBS e Imposto Seletivo acontece em etapas. Veja o calendário ano a ano e o que sua empresa precisa ter pronto em cada fase.
 titulo_seo: "Cronograma da reforma tributária: 2026 a 2033"
 data: 2026-11-15
+aviso: cbs-marco
+atualizado: 2026-12-29
 categoria: Reforma Tributária
 tags: [Reforma Tributária, cronograma, CBS, IBS, transição, 2027]
 fontes:
@@ -38,7 +40,7 @@ Neste ano, a CBS aparece com alíquota de 0,9% e o IBS com 0,1%, destacados no d
 
 O objetivo é testar sistemas e notas fiscais. Para empresas fora do Simples Nacional, o preenchimento dos campos de CBS e IBS nos documentos fiscais passou a ser obrigatório em agosto de 2026, segundo o Ministério da Fazenda. Detalhes em [Ano teste 2026: o que é o destaque de CBS e IBS na nota](/blog/ano-teste-2026-cbs-ibs-destaque-nota/).
 
-## 2027: a virada federal
+## 2027: a virada federal, a partir de 1º de março
 
 É o ano da maior mudança para quem é do Lucro Presumido ou do Lucro Real:
 
@@ -88,7 +90,7 @@ Esses R$ 100 aparecem na nota, mas, cumprindo as obrigações acessórias, a emp
 ## O que fazer agora
 
 1. **Até dezembro de 2026:** confira se o seu emissor de notas já preenche corretamente os campos de CBS e IBS e se os produtos têm a classificação tributária correta.
-2. **Antes de janeiro de 2027:** refaça a tabela de preços considerando o fim do PIS e da Cofins e a entrada da CBS, assim que o Senado fixar a alíquota.
+2. **Antes de 1º de março de 2027:** refaça a tabela de preços considerando o fim do PIS e da Cofins e a entrada da CBS.
 3. **Revise contratos de longo prazo**, que vão atravessar todas essas fases.
 4. **Empresa do Simples:** avalie com seu contador se o DAS continua sendo a melhor opção para 2027.
 5. Monte com o seu contador um cronograma interno, com responsáveis por cadastro, sistema, preços e contratos.

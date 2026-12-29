@@ -3,6 +3,7 @@ titulo: "Reforma Tributária e o seu caixa: o que muda no dia em que o dinheiro 
 resumo: Com o recolhimento no momento do pagamento, parte do dinheiro que entra deixa de ser da empresa. Um exemplo com números hipotéticos mostra por que a Reforma Tributária mexe no capital de giro.
 titulo_seo: "Reforma e fluxo de caixa: exemplo com split payment"
 data: 2026-11-25
+aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [reforma tributária, split payment, capital de giro, fluxo de caixa, CBS, IBS]
 fontes:

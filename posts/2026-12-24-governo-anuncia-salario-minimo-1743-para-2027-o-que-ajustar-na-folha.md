@@ -1,24 +1,24 @@
 ---
-titulo: "Governo anuncia salário mínimo de R$ 1.743 para 2027: o que a empresa precisa ajustar na folha"
-resumo: O valor anunciado para 2027 é R$ 1.743, mas o decreto ainda não foi conferido no Diário Oficial. Veja o impacto na folha, nos encargos e no pró-labore, com conta pronta para refazer quando o decreto sair.
+titulo: "Salário mínimo de 2027 é de R$ 1.743: o que a empresa precisa ajustar na folha"
+resumo: O Decreto nº 13.219/2026 fixou o salário mínimo em R$ 1.743 a partir de 1º/01/2027. Veja o impacto na folha, nos encargos e no pró-labore, com a conta pronta.
 titulo_seo: "Salário mínimo de 2027: o que ajustar na folha"
 data: 2026-12-24
+atualizado: 2026-12-29
 categoria: Trabalhista e Folha
 tags: [salário mínimo, 2027, folha de pagamento, FGTS, decreto, MEI]
 fontes:
+  - Presidência da República, Decreto nº 13.219/2026 (salário mínimo de 2027) | https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13219.htm
   - Presidência da República, Decreto nº 12.797/2025 (salário mínimo de 2026, usado como base de comparação) | https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/D12797.htm
-  - Imprensa Nacional, Diário Oficial da União (onde o decreto de 2027 deve aparecer) | https://www.in.gov.br
   - INSS, Tabela de contribuição mensal | https://www.gov.br/inss/pt-br/direitos-e-deveres/inscricao-e-contribuicao/tabela-de-contribuicao-mensal
 checagem:
-  - O valor de R$ 1.743 vem de anúncio do governo noticiado pela imprensa; o decreto de 2027 não foi localizado publicado no DOU até a redação. Confirmar valor, número do decreto e data de vigência (1º de janeiro de 2027) antes de usar
-  - Valores diário e horário de 2027 não foram citados de propósito; calcular quando o decreto sair
+  - Decreto nº 13.219, de 23/12/2026, lido na íntegra no Planalto em 29/12/2026
   - Conferir se a faixa de 7,5% do INSS do empregado continua indo até o salário mínimo na tabela de 2027 (portaria própria, ainda não publicada)
   - Conferir convenção coletiva da categoria em Uberaba, que pode ter piso acima do mínimo
 ---
 
-Todo fim de ano a pergunta é a mesma: quanto vai custar o mínimo novo? Em dezembro de 2026, o governo anunciou que o salário mínimo de 2027 será de **R$ 1.743,00**. O decreto que oficializa o valor ainda não apareceu nas fontes que consultei, e é ele que vale. Por isso, trate o número como **valor anunciado**, e deixe a planilha pronta para ser refeita no dia em que o decreto sair.
+Todo fim de ano a pergunta é a mesma: quanto vai custar o mínimo novo? O Decreto nº 13.219, de 23 de dezembro de 2026, fixou o salário mínimo em **R$ 1.743,00** a partir de 1º de janeiro de 2027. O valor diário é de R$ 58,10 e o valor por hora, de **R$ 8,30** (divisor 210, da jornada de 42 horas semanais). A partir de 16/12/2027, com a jornada de 40 horas, a hora passa a R$ 8,72.
 
-Para comparação, o mínimo de 2026 é de R$ 1.621,00, fixado pelo Decreto nº 12.797/2025. A diferença, se o anúncio se confirmar, é de **R$ 122,00 por mês**, cerca de 7,5%.
+Para comparação, o mínimo de 2026 é de R$ 1.621,00, fixado pelo Decreto nº 12.797/2025. A diferença é de **R$ 122,00 por mês**, cerca de 7,5%.
 
 ## Onde o mínimo mexe na empresa
 
@@ -43,13 +43,13 @@ Fica de fora o vale-transporte e qualquer benefício que seja atrelado ao salár
 
 ## O que muda no desconto do empregado
 
-Na tabela de 2026, a primeira faixa do INSS vai até o salário mínimo, com alíquota de 7,5%. Se a tabela de 2027 mantiver o desenho, quem ganha R$ 1.743,00 teria desconto de cerca de R$ 130,73. A tabela de 2027 sai em portaria própria, depois do decreto, então não programe o sistema da folha só com este número.
+Na tabela de 2026, a primeira faixa do INSS vai até o salário mínimo, com alíquota de 7,5%. Se a tabela de 2027 mantiver o desenho, quem ganha R$ 1.743,00 teria desconto de cerca de R$ 130,73. A tabela de 2027 sai em portaria própria, então não programe o sistema da folha só com este número.
 
 ## O que fazer agora
 
 1. Liste quem ganha o piso e some o impacto com a conta acima.
 2. Confira a convenção coletiva da sua categoria: o piso dela pode ser maior.
-3. Deixe o reajuste lançado no sistema da folha para janeiro, mas só **confirme** o valor depois de ver o decreto no Diário Oficial.
+3. Lance o reajuste no sistema da folha a partir de janeiro.
 4. Avise o contador se o pró-labore do sócio está no mínimo.
 5. Para o salário de dezembro, que se paga em janeiro, mantenha o valor de 2026.
 

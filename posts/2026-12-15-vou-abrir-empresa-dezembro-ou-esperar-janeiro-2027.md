@@ -4,6 +4,7 @@ resumo: Abrir em dezembro não custa imposto a mais, mas muda o limite de fatura
 titulo_seo: "Abrir empresa em dezembro ou esperar janeiro?"
 servico: abertura-de-empresa
 data: 2026-12-15
+atualizado: 2026-12-29
 categoria: Simples Nacional
 tags: [abrir empresa, dezembro, janeiro 2027, Simples Nacional, MEI, opção pelo Simples, limite proporcional]
 fontes:
@@ -21,7 +22,7 @@ checagem:
 
 ## O que a lei diz sobre o primeiro ano
 
-A Lei Complementar nº 123/2006 prevê que, no caso de início de atividade no próprio ano-calendário, o **limite de receita bruta é proporcional ao número de meses** em que a empresa exerceu atividade, e os meses parciais contam (art. 3º, § 2º). Para a ME e a EPP, o limite anual de R$ 4,8 milhões equivale a R$ 400.000 por mês de atividade. Para o MEI, o limite de R$ 81 mil equivale a R$ 6.750 por mês.
+A Lei Complementar nº 123/2006 prevê que, no caso de início de atividade no próprio ano-calendário, o **limite de receita bruta é proporcional ao número de meses** em que a empresa exerceu atividade, e os meses parciais contam (art. 3º, § 2º). Para a ME e a EPP, o limite anual de R$ 4,8 milhões equivale a R$ 400.000 por mês de atividade. Para o MEI, o limite de R$ 81 mil em 2026 equivale a R$ 6.750 por mês; em 2027, o limite sobe para R$ 110 mil, ou R$ 9.166,67 por mês (Lei Complementar nº 238/2026).
 
 Como isso funciona na prática, com números fictícios:
 

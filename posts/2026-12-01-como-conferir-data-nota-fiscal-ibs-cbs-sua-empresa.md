@@ -3,6 +3,7 @@ titulo: "Nota fiscal com IBS e CBS: como descobrir qual prazo vale para a sua em
 resumo: O calendário das notas com IBS e CBS é escalonado por tipo de documento e por tipo de empresa. Veja um roteiro de três perguntas para saber se dezembro muda algo na sua rotina de emissão.
 titulo_seo: "Nota com IBS e CBS: qual prazo vale para sua empresa"
 data: 2026-12-01
+aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [nota fiscal, IBS, CBS, NF-e, NFS-e, cronograma, Simples Nacional]
 fontes:

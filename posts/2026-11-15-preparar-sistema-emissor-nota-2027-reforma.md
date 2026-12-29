@@ -1,8 +1,10 @@
 ---
 titulo: "Como preparar o sistema emissor de notas para 2027: checklist da Reforma Tributária"
-resumo: Em janeiro de 2027, a CBS passa a valer de verdade e o Simples começa a informar IBS e CBS na nota. Veja um checklist prático para revisar o emissor, o cadastro e os relatórios antes da virada do ano.
+resumo: Em 1º de março de 2027, a CBS passa a ser cobrada de verdade. Veja um checklist prático para revisar o emissor, o cadastro e os relatórios de notas antes disso.
 titulo_seo: "Emissor de notas para 2027: checklist da reforma"
 data: 2026-11-15
+aviso: cbs-marco
+atualizado: 2026-12-29
 categoria: Reforma Tributária
 tags: [NF-e, NFC-e, NFS-e, sistema emissor, 2027, checklist, Simples Nacional]
 fontes:
@@ -18,12 +20,12 @@ checagem:
   - O link do Portal Nacional da NF-e entrou em loop de redirecionamento na verificação automática; confirmar no navegador que abre (detalhe menor)
 ---
 
-Na primeira semana de janeiro, o seu emissor de notas vai precisar estar pronto para um cenário novo: PIS e Cofins extintos, CBS cobrada de verdade, IBS ainda simbólico e, para quem é do Simples Nacional, campos de IBS e CBS na nota pela primeira vez. Descobrir um problema de sistema no dia 4 de janeiro, com o caixa aberto e o cliente esperando a nota, é a pior forma de começar 2027.
+Em 1º de março de 2027, o seu emissor de notas vai precisar estar pronto para um cenário novo: PIS e Cofins extintos, CBS cobrada de verdade, IBS ainda simbólico e, para quem é do Simples Nacional, campos de IBS e CBS na nota pela primeira vez. Descobrir um problema de sistema com o caixa aberto e o cliente esperando a nota é a pior forma de começar. Janeiro e fevereiro servem para testar.
 
 ## O que muda na nota em 2027
 
 - **Empresas do Lucro Presumido e do Real** já informam CBS e IBS desde agosto de 2026, no ano teste. Em 2027, os valores deixam de ser simbólicos para a CBS, e os campos de PIS e Cofins perdem a função para fatos geradores novos.
-- **Optantes do Simples e MEI** ficaram dispensados em 2026. As notas técnicas preveem a exigência dos campos de IBS e CBS para eles a partir do início de janeiro de 2027, com regras próprias publicadas em outubro de 2026.
+- **Optantes do Simples e MEI** ficaram dispensados em 2026. Segundo o comunicado da Receita de 24/12/2026, quem está no Simples sem optar pelo regime regular não é obrigado a destacar CBS e IBS até 28/02/2027.
 - **Imposto Seletivo** entra para fabricantes e importadores de itens como bebidas, veículos e cigarros. Veja [Imposto Seletivo: o que é e quem paga](/blog/imposto-seletivo-o-que-e-quem-paga/).
 
 ## Checklist do sistema

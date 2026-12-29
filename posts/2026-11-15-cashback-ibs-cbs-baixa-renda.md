@@ -3,6 +3,8 @@ titulo: "Cashback do IBS e da CBS: quem recebe, quanto volta e o que muda para o
 resumo: Famílias do CadÚnico com renda de até meio salário mínimo por pessoa vão receber de volta parte da CBS e do IBS pagos no consumo. Veja os percentuais da lei, quando começa e por que a nota fiscal com CPF importa.
 titulo_seo: "Cashback do IBS e da CBS: quem recebe e quanto"
 data: 2026-11-15
+aviso: cbs-marco
+atualizado: 2026-12-29
 categoria: Reforma Tributária
 tags: [cashback, devolução de tributos, CadÚnico, CBS, IBS, baixa renda]
 fontes:
@@ -43,7 +45,7 @@ A devolução é calculada sobre o tributo que consta nos **documentos fiscais**
 
 ## Quando começa
 
-- **CBS:** devolução a partir de **janeiro de 2027**.
+- **CBS:** devolução para compras feitas a partir de **março de 2027** (a data original era janeiro).
 - **IBS:** devolução a partir de **janeiro de 2029**, quando o IBS começa a ganhar peso na transição.
 
 ## Exemplo numérico

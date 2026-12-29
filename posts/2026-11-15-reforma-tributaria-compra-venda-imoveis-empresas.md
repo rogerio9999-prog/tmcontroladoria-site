@@ -3,6 +3,7 @@ titulo: "Reforma Tributária na compra e venda de imóveis por empresas: reduç�
 resumo: Incorporadoras, loteadoras e empresas que vendem imóveis vão pagar IBS e CBS com alíquota reduzida em 50% e com redutores na base de cálculo. Entenda a lógica e por que documentar o valor dos imóveis agora.
 titulo_seo: "Compra e venda de imóveis na reforma: redutores"
 data: 2026-11-15
+aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [imóveis, incorporação, loteamento, IBS, CBS, redutor de ajuste, redutor social]
 fontes:

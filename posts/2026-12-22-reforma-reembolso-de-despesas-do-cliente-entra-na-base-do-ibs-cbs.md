@@ -3,6 +3,7 @@ titulo: "Reforma tributária: o reembolso de despesas que você cobra do cliente
 resumo: A Lei Complementar 214 deixa de fora da base o reembolso de valores pagos por conta e ordem de terceiros, desde que a nota esteja no nome dele. Veja como isso muda o preço e a nota de quem repassa despesas.
 titulo_seo: "Reembolso de despesas entra na base do IBS e da CBS?"
 data: 2026-12-22
+aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [reforma tributária, IBS, CBS, reembolso, base de cálculo, nota fiscal, prestador de serviço]
 fontes:

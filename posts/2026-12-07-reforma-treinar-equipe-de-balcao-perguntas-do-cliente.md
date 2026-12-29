@@ -3,6 +3,7 @@ titulo: "Reforma tributária: como preparar a equipe de balcão para as pergunta
 resumo: Em janeiro, o cliente vai perguntar por que a nota mudou ou se o preço sobe. Um roteiro de 20 minutos, com respostas curtas por tipo de empresa, evita improviso e promessa errada no atendimento.
 titulo_seo: "Reforma tributária: como treinar a equipe de balcão"
 data: 2026-12-07
+aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [reforma tributária, CBS, IBS, atendimento, equipe, 2027, nota fiscal, Simples Nacional]
 fontes:

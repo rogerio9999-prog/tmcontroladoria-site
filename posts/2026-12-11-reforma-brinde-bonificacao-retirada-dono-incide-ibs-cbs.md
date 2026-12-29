@@ -4,6 +4,7 @@ resumo: A LC 214/2025 diz que o IBS e a CBS também incidem sobre brindes, bonif
 titulo_seo: "Brinde e bonificação pagam IBS e CBS?"
 descricao: "A LC 214/2025 prevê IBS e CBS também sobre brindes, bonificações e o fornecimento a sócios e empregados. Veja o que muda no dia a dia."
 data: 2026-12-11
+aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [reforma tributária, IBS, CBS, brinde, bonificação, retirada de mercadoria, sócios, empregados]
 fontes:

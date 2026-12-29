@@ -3,6 +3,7 @@ titulo: "Cadastro de clientes e fornecedores antes de 2027: o que a nota fiscal 
 resumo: Com CBS e IBS na nota, um cadastro errado de cliente ou produto gera nota errada e crédito errado. Veja o que revisar no seu sistema em dezembro, com exemplo de uma loja de Uberaba.
 titulo_seo: "Cadastro de clientes e fornecedores para 2027"
 data: 2026-12-04
+aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [Reforma Tributária, NF-e, cadastro de clientes, cClassTrib, NCM, 2027, emissor de nota]
 fontes:

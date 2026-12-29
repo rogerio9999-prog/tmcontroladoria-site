@@ -3,6 +3,7 @@ titulo: "Imóveis de aluguel: manter na pessoa física ou passar para uma empres
 resumo: Com R$ 20 mil de aluguel por mês, a pessoa física paga cerca de 23% de IR; uma empresa no lucro presumido, perto de 11,3%. Mas há custos, ITBI, Reforma Tributária e a venda futura. Veja a conta completa.
 titulo_seo: "Imóvel de aluguel: pessoa física ou empresa?"
 data: 2026-11-15
+aviso: cbs-marco
 categoria: Pessoa Física
 tags: [holding patrimonial, aluguel, lucro presumido, imóveis, planejamento]
 fontes:

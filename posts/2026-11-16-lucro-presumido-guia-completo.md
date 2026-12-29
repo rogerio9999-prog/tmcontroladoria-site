@@ -3,6 +3,7 @@ titulo: "Lucro Presumido: guia completo de como funciona, quanto custa e quando 
 resumo: Entenda a base de cálculo presumida, os tributos que incidem, dois exemplos numéricos (serviço e comércio) e os cuidados antes de escolher esse regime.
 titulo_seo: "Lucro Presumido: como funciona e quanto custa"
 data: 2026-11-16
+aviso: cbs-marco
 categoria: Gestão e Controladoria
 tags: [Lucro Presumido, IRPJ, CSLL, PIS, COFINS, regime tributário]
 fontes:

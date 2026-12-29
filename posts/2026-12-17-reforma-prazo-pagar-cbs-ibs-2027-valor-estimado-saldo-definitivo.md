@@ -3,6 +3,7 @@ titulo: "Reforma tributária: novo prazo para pagar CBS e IBS em 2027, com valor
 resumo: O Ato Conjunto RFB/CGIBS nº 15 criou, só para janeiro a outubro de 2027, um pagamento em duas etapas da CBS e do IBS. Veja as datas, quem pode dispensar a estimativa e um exemplo com março e junho.
 titulo_seo: "Prazo para pagar CBS e IBS em 2027: como funciona"
 data: 2026-12-17
+aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [CBS, IBS, reforma tributária, prazo de pagamento, 2027, regime regular, valor estimado, Ato Conjunto RFB/CGIBS]
 fontes:
