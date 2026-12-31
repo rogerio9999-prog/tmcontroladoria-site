@@ -119,6 +119,22 @@
     }).observe(mapa);
   }
 
+  /* --- Pedido no topo da página inicial: monta a mensagem e abre o WhatsApp --- */
+  var pedido = document.querySelector('form[data-whatsapp]');
+  if (pedido) {
+    pedido.addEventListener('submit', function (ev) {
+      ev.preventDefault();
+      function campo(n) { return pedido.querySelector('[data-campo=' + n + ']').value.trim(); }
+      var empresa = campo('empresa');
+      var texto = 'Olá! Vim pelo site da TM e quero solicitar o diagnóstico tributário.\n\nNome: ' + campo('nome') +
+        (empresa ? '\nEmpresa: ' + empresa : '') + '\nO que preciso: ' + campo('mensagem');
+      var url = pedido.getAttribute('data-whatsapp') + '?text=' + encodeURIComponent(texto);
+      evento('envio_formulario', { pagina: location.pathname, canal: 'whatsapp' });
+      var aba = window.open(url, '_blank');
+      if (aba) aba.opener = null; else location.href = url;
+    });
+  }
+
   /* --- Formulário de diagnóstico (Web3Forms) --- */
   var form = document.querySelector('form[data-form]');
   if (form && window.fetch) {

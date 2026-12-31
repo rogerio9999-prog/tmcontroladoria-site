@@ -72,7 +72,7 @@ INSTAGRAM = "https://www.instagram.com/tm.ccontabilidade/"
 LINKEDIN = "https://www.linkedin.com/company/tmcontabilidade/"
 
 # --- Integrações. Vazio = desligado: sem GA4_ID não há medição nem aviso de cookies, e sem
-# WEB3FORMS_KEY o formulário não aparece (o botão "Solicitar diagnóstico" leva a #contato).
+# WEB3FORMS_KEY o formulário não aparece (o do topo, pelo WhatsApp, não depende dela).
 GA4_ID = "G-GR2FC4B93C"   # propriedade "Tm controladoria" no Google Analytics
 WEB3FORMS_KEY = ""      # chave pública do formulário, criada em web3forms.com
 PRIVACIDADE_EM = date(2026, 12, 31)   # data da última revisão da política de privacidade
@@ -581,6 +581,21 @@ def visita_home() -> str:
     </div>"""
 
 
+def pedido_whatsapp() -> str:
+    """Formulário do topo da página inicial: o site.js monta a mensagem e abre o WhatsApp da pessoa.
+    Nada é gravado nem enviado pelo site. Sem JavaScript, abre o WhatsApp só com o campo da mensagem."""
+    return f"""<form class="form-topo" data-whatsapp="{WHATSAPP}" action="{WHATSAPP}" method="GET" target="_blank">
+        <label for="t-nome">Nome</label>
+        <input id="t-nome" data-campo="nome" autocomplete="name" maxlength="80" required>
+        <label for="t-emp">Empresa <span>(se tiver)</span></label>
+        <input id="t-emp" data-campo="empresa" autocomplete="organization" maxlength="100">
+        <label for="t-msg">O que você precisa?</label>
+        <textarea id="t-msg" name="text" data-campo="mensagem" rows="2" maxlength="600" required></textarea>
+        <button type="submit" class="btn btn--green">Solicitar pelo WhatsApp</button>
+        <p class="form-topo-nota">O WhatsApp abre com a mensagem pronta. É só tocar em enviar.</p>
+      </form>"""
+
+
 def formulario() -> str:
     if not WEB3FORMS_KEY:
         return ""
@@ -609,7 +624,7 @@ def montar_estatica(conteudo: str, ativo: str = "") -> str:
     wa = m.group(0) if m else link_wa()
     trocas = {"<!-- TOPO -->": header(wa, ativo), "<!-- RODAPE -->": footer(wa), "<!-- ENDERECO -->": endereco_html(),
               "<!-- FORMULARIO -->": formulario(), "<!-- DADOS:EMPRESA -->": dados_empresa(),
-              "<!-- VISITA -->": visita_home(), "<!-- DUVIDAS -->": duvidas_home()}
+              "<!-- PEDIDO-WHATSAPP -->": pedido_whatsapp(), "<!-- VISITA -->": visita_home(), "<!-- DUVIDAS -->": duvidas_home()}
     for marca, novo in trocas.items():
         conteudo = conteudo.replace(marca, novo)
     if not WEB3FORMS_KEY:
@@ -979,7 +994,7 @@ def pagina_privacidade() -> str:
 <h2>Quais dados coletamos e para quê</h2>
 <ul>
 {form}
-<li><strong>WhatsApp, telefone e e-mail:</strong> o seu contato e o que você nos escreve ou conta. Servem para atender você e, se for o caso, preparar uma proposta. A conversa pelo WhatsApp também segue as regras de privacidade do próprio aplicativo.</li>
+<li><strong>WhatsApp, telefone e e-mail:</strong> o seu contato e o que você nos escreve ou conta. Servem para atender você e, se for o caso, preparar uma proposta. O formulário do topo da página inicial só monta a mensagem e abre o seu WhatsApp: o site não guarda o que você digitou. A conversa pelo WhatsApp também segue as regras de privacidade do próprio aplicativo.</li>
 {ga}
 <li><strong>Mapa do Google:</strong> a página inicial mostra a localização do escritório pelo Google Maps. O mapa só é carregado quando você chega até ele na página e, nesse momento, o Google recebe o seu endereço IP e pode usar cookies próprios, conforme a política dele.</li>
 <li><strong>Dados técnicos de acesso:</strong> o site fica hospedado no GitHub Pages. Esse serviço recebe o endereço IP de quem acessa, como acontece em qualquer página da internet, para entregar o conteúdo e manter a segurança.</li>
