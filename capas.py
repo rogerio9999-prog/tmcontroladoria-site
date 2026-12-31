@@ -733,8 +733,42 @@ def _feed_fixo(titulo, categoria, resumo, grafico, centro):
     return img
 
 
-def _story(arte: Image.Image) -> Image.Image:
-    """Story 1080x1920: a arte do post como cartão, sobre fundo verde da marca."""
+def _logo(img: Image.Image, cx: float, topo: float, s: float = 1.0) -> None:
+    """Logomarca TM Contabilidade (barras + nome + 'ASSESSORIA CONTÁBIL'), centrada em cx."""
+    d = ImageDraw.Draw(img)
+    f_nome = _sans(round(44 * s), "Bold")
+    f_sub = _sans(round(17 * s), "Medium")
+    nome, sub = "TM Contabilidade", "ASSESSORIA CONTÁBIL"
+    espaco = 7 * s
+    larg_nome = f_nome.getlength(nome)
+    larg_sub = sum(f_sub.getlength(c) for c in sub) + espaco * (len(sub) - 1)
+    larg_txt = max(larg_nome, larg_sub)
+    larg_barras, vao = 112 * s, 30 * s
+    x0 = cx - (larg_barras + vao + larg_txt) / 2
+    base = topo + 100 * s
+    # barras crescentes com degradê verde e o quadrado dourado
+    for i, alt in enumerate((40, 62, 86)):
+        bx = x0 + i * 32 * s
+        y_topo = base - alt * s
+        for yy in range(round(y_topo), round(base)):
+            t = (yy - y_topo) / max(1, base - y_topo)
+            cor = tuple(round(a + (b - a) * t) for a, b in zip((120, 214, 96), (28, 132, 52)))
+            d.line([(bx, yy), (bx + 24 * s, yy)], fill=cor)
+    q = 20 * s
+    d.rectangle([x0 + 92 * s, topo, x0 + 92 * s + q, topo + q], fill=(232, 196, 92))
+    # nome, linha dourada e subtítulo espaçado
+    tx = x0 + larg_barras + vao
+    d.text((tx, topo + 52 * s), nome, font=f_nome, fill=BRANCO, anchor="ls")
+    d.rectangle([tx, topo + 64 * s, tx + larg_txt, topo + 68 * s], fill=(232, 196, 92))
+    x = tx
+    for c in sub:
+        d.text((x, topo + 98 * s), c, font=f_sub, fill=BRANCO, anchor="ls")
+        x += f_sub.getlength(c) + espaco
+
+
+def _story(arte: Image.Image, logo: bool = True) -> Image.Image:
+    """Story 1080x1920: a arte do post como cartão, sobre fundo verde da marca, com a
+    logomarca no alto (dispensada quando a arte já é o layout fixo, que traz a logo)."""
     W, H = 1080, 1920
     fundo = Image.new("RGB", (W, H), VERDE_NOITE)
     _brilho(fundo, (44, 120, 78), W, 0, 700, 170)
@@ -742,6 +776,9 @@ def _story(arte: Image.Image) -> Image.Image:
     larg = 940
     cartao = arte.resize((larg, round(arte.height * larg / arte.width)), Image.Resampling.LANCZOS)
     x, y = (W - larg) // 2, (H - cartao.height) // 2 - 60
+    if logo:
+        y += 40
+        _logo(fundo, W / 2, y - 175)
     sombra = Image.new("L", (W, H), 0)
     ImageDraw.Draw(sombra).rounded_rectangle([x + 6, y + 24, x + larg - 6, y + cartao.height + 30],
                                              radius=36, fill=170)
@@ -761,9 +798,13 @@ def _story(arte: Image.Image) -> Image.Image:
 
 
 def gerar_instagram(titulo: str, categoria: str, resumo: str, pasta: Path, grafico=None,
-                    centro: str = "") -> None:
-    """feed.jpg (layout fixo, 1080x1350) e story.jpg (1080x1920, a partir do instagram.jpg)."""
-    _feed_fixo(titulo, categoria, resumo, grafico or [], centro).save(
-        pasta / "feed.jpg", quality=90, optimize=True)
-    arte = Image.open(pasta / "instagram.jpg").convert("RGB")
-    _story(arte).save(pasta / "story.jpg", quality=88, optimize=True)
+                    centro: str = "", story_fixo: bool = False) -> None:
+    """feed.jpg (layout fixo, 1080x1350) e story.jpg (1080x1920). O Story usa a arte do
+    instagram.jpg (5 modelos) ou, com story_fixo, o próprio layout fixo do feed."""
+    fixo = _feed_fixo(titulo, categoria, resumo, grafico or [], centro)
+    fixo.save(pasta / "feed.jpg", quality=90, optimize=True)
+    if story_fixo:
+        _story(fixo, logo=False).save(pasta / "story.jpg", quality=88, optimize=True)
+    else:
+        arte = Image.open(pasta / "instagram.jpg").convert("RGB")
+        _story(arte).save(pasta / "story.jpg", quality=88, optimize=True)
