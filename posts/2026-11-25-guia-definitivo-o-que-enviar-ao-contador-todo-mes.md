@@ -3,6 +3,7 @@ titulo: "Guia definitivo: o que enviar ao contador todo mês (e o que acontece q
 resumo: A contabilidade só é tão boa quanto o material que chega ao escritório. Veja a lista completa do que enviar, em que formato, em que dia, e como montar uma rotina simples que evita multa, erro e retrabalho.
 titulo_seo: "O que enviar ao contador todo mês"
 data: 2026-11-25
+atualizado: 2026-12-31
 categoria: Gestão e Controladoria
 tags: [contabilidade, rotina mensal, documentos, notas fiscais, fechamento, pequena empresa]
 fontes:
@@ -21,7 +22,7 @@ Este guia reúne o que enviar, quando e em que forma, em qualquer regime tribut�
 
 ## Por que o prazo de envio é importante
 
-A empresa do Simples Nacional apura o DAS com o faturamento do mês anterior. A guia vence no dia 20 do mês seguinte, com ajuste para o dia útil (veja [como calcular o DAS](/blog/como-calcular-das-aliquota-efetiva/) e [PGDAS-D passo a passo](/blog/pgdas-d-passo-a-passo-apuracao-mensal/)). Se o material chega no dia 15, sobram poucos dias para conferir, corrigir e pagar. E a folha, que tem datas próprias, depende das informações de ponto e de admissões e saídas.
+A empresa do Simples Nacional apura o DAS com o faturamento do mês anterior. A guia vence no dia 20 do mês seguinte, com ajuste para o dia útil (veja [como calcular o DAS](/blog/como-calcular-das-aliquota-efetiva/) e [PGDAS-D passo a passo](/blog/pgdas-d-passo-a-passo-apuracao-mensal/)). Se o material chega no dia 15, sobram poucos dias para conferir, corrigir e pagar. O INSS da folha também vence no dia 20, mas é pago no dia útil anterior quando não há expediente bancário. E a folha depende das informações de ponto e de admissões e saídas.
 
 Quando o contador trabalha no escuro, ele pode apurar com dados incompletos. Depois é preciso retificar. Veja [retificar o PGDAS-D](/blog/retificar-pgdas-d-corrigir-das/).
 
@@ -31,13 +32,14 @@ Quando o contador trabalha no escuro, ele pode apurar com dados incompletos. Dep
 
 - Todas as notas emitidas: NF-e, NFC-e, NFS-e. Para entender a diferença, veja [guia da nota fiscal](/blog/guia-nota-fiscal-nfe-nfce-nfse-quando-usar/).
 - Notas canceladas ou denegadas, com o motivo.
+- No Simples, a indicação de receitas com **tratamento especial** (monofásico, substituição tributária, exportação, ISS retido). Veja [segregar receitas no Simples](/blog/monofasico-substituicao-tributaria-simples-segregar-receitas/).
 - Vendas sem nota (venda ao consumidor sem emissão) devem ser tratadas com o contador, porque a regra depende da atividade.
 - Relatório do sistema de vendas e do cartão/Pix, para conferir com as notas.
 
 ### 2. Notas fiscais de entrada (compras)
 
-- XML das NF-e de compra, que é o arquivo que o contador precisa, mais do que o PDF.
-- Notas de serviços tomados, com retenções, se houver.
+- XML das NF-e de compra, que é o arquivo que o contador precisa, mais do que o PDF. Veja [o que é o XML e como enviar](/blog/contador-pediu-xml-das-notas-o-que-e-como-enviar/).
+- Notas de serviços tomados, com retenções, se houver, e o município onde o serviço foi feito.
 - Conhecimentos de transporte.
 - Notas de devolução de compra e de venda.
 
@@ -47,7 +49,7 @@ Na Reforma Tributária, o crédito depende das notas de compra corretas. Veja [c
 
 - Extratos de todas as contas da empresa, em arquivo (PDF ou OFX).
 - Extrato de cartão, maquininha e meios de pagamento.
-- Comprovantes de pagamento de despesas relevantes.
+- Comprovantes de pagamento de despesas relevantes, inclusive as que não têm nota: aluguel, tarifas, taxas.
 
 Se há movimentação pessoal misturada, explique ao contador, e veja [separar as finanças](/blog/separar-financas-pessoa-fisica-empresa/). Para conferir o extrato com o seu controle antes de enviar, veja [conciliação bancária](/blog/conciliacao-bancaria-passo-a-passo/).
 
@@ -65,7 +67,7 @@ Detalhes em [admitir o primeiro funcionário](/blog/guia-admissao-primeiro-funci
 
 - Contratos assinados com clientes e fornecedores (principalmente de longo prazo).
 - Contratos de empréstimo e financiamento. Veja [emprestei dinheiro para minha empresa](/blog/emprestei-dinheiro-para-minha-empresa/).
-- Alterações do contrato social ou do endereço, que o contador precisa registrar.
+- Alterações do contrato social, de sócio, de atividade ou do endereço, que o contador precisa registrar.
 
 ### 6. Estoque (para quem tem)
 
@@ -89,6 +91,18 @@ As datas acima são exemplo. O importante é existir uma data e ela ser respeita
 
 Uma empresa fatura R$ 80.000 em outubro, mas só envia 60% das notas no dia 12. O contador apura sobre R$ 48.000. A diferença de R$ 32.000 aparece depois, quando as demais notas chegam, e é preciso retificar a apuração e pagar a diferença com atraso. O DAS do exemplo foi calculado só sobre parte das vendas, e o caixa do dono ficou com um número que não era o real. Evitar isso custa, em geral, um lembrete no calendário.
 
+## A conferência que evita surpresa: notas contra banco
+
+Antes de enviar o pacote, compare o que foi faturado com o que entrou. Exemplo fictício de uma loja de Uberaba:
+
+| Item | Valor |
+|---|---|
+| Vendas lançadas nas notas | R$ 84.000 |
+| Entradas no banco, cartão e Pix | R$ 91.500 |
+| **Diferença** | **R$ 7.500** |
+
+A diferença pode ter explicação, como um empréstimo de sócio ou o recebimento de uma venda do mês anterior. Também pode ser venda sem nota. A Receita cruza as mesmas informações, então descubra a causa antes do fechamento. Veja [o que entra na receita bruta](/blog/receita-bruta-simples-o-que-entra/).
+
 ## Formato: o que facilita a vida do contador
 
 - **Arquivos digitais** em vez de papel e foto. Se for foto, que seja legível.
@@ -110,12 +124,20 @@ Uma empresa fatura R$ 80.000 em outubro, mas só envia 60% das notas no dia 12. 
 
 Em troca, a empresa deve receber, no mínimo: a guia de imposto com o valor e o vencimento, a folha e seus recibos, a confirmação das obrigações entregues e um relatório do resultado. Veja [DRE da pequena empresa](/blog/dre-pequena-empresa-como-ler/) e [contabilidade gerencial e fiscal](/blog/contabilidade-gerencial-vs-fiscal/). Se o contador entrega só a guia, vale pedir mais.
 
+Antes de pagar, faça três perguntas:
+
+1. O faturamento apurado bate com o banco?
+2. Todo funcionário que trabalhou está na folha?
+3. O valor está muito diferente do mês anterior? Se estiver, peça a explicação.
+
+Se a resposta for "não sei", a rotina precisa de ajuste.
+
 ## O que fazer agora
 
 1. Combine com o escritório uma data fixa de envio e o formato dos arquivos.
 2. Monte uma lista de verificação com os itens acima e use todo mês.
 3. Nomeie uma pessoa na empresa como responsável pelo envio.
-4. Marque no calendário o dia do fechamento e o vencimento da guia.
+4. Marque no calendário um lembrete dois dias antes do envio e o vencimento da guia.
 5. Em dezembro, envie também o que for do ano inteiro: estoque, contratos e a lista de ativos. Veja o [checklist de fechamento contábil](/blog/fechamento-contabil-fim-de-ano-checklist/).
 
 Cada empresa tem uma rotina própria, conforme a atividade e o regime. Ajuste a lista com o seu contador.

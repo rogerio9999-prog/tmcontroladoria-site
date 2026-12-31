@@ -43,7 +43,7 @@ Dar a procuração não transfere a responsabilidade. A nota é da **sua empresa
 1. **Envie as informações por escrito** (WhatsApp ou e-mail): cliente, valor, descrição, data. Isso guarda o histórico.
 2. **Confira as notas emitidas** ao menos uma vez por mês.
 3. **Defina o prazo da procuração** com cuidado. Prazo curto exige renovar, prazo longo mantém um acesso aberto por mais tempo do que você precisa.
-4. **Revogue** a procuração se trocar de contador. Veja [como fazer a transição ao trocar de contador](/blog/troquei-de-contador-como-fazer-transicao/).
+4. **Revogue** a procuração se trocar de contador. Veja [como fazer a transição ao trocar de contador](/blog/guia-definitivo-trocar-de-contador-sem-perder-prazo-nem-documento/).
 
 ## Um exemplo de rotina (números inventados)
 

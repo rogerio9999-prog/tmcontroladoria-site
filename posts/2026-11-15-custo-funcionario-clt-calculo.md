@@ -4,6 +4,7 @@ resumo: O salário é só o começo. Veja como calcular FGTS, férias, 13º e co
 titulo_seo: "Quanto custa um funcionário CLT: conta completa"
 descricao: "Como calcular FGTS, férias, 13º e contribuição patronal, com um exemplo de salário de R$ 2.500 no Simples Nacional e no Lucro Presumido."
 data: 2026-11-15
+atualizado: 2026-12-31
 categoria: Trabalhista e Folha
 tags: [custo do funcionário, encargos trabalhistas, folha de pagamento, FGTS, Simples Nacional]
 fontes:
@@ -86,11 +87,11 @@ Ao planejar uma contratação, inclua o custo de uma eventual demissão sem just
 - multa de **40% sobre o saldo do FGTS**;
 - férias e 13º proporcionais (que já deviam estar provisionados).
 
-Uma prática saudável é provisionar mensalmente a multa do FGTS. Ela equivale a 3,2% do salário por mês (40% de 8%). Os detalhes estão em [Rescisão de contrato: verbas rescisórias](/blog/rescisao-contrato-verbas-rescisorias/).
+Uma prática saudável é provisionar mensalmente a multa do FGTS. Ela equivale a 3,2% da remuneração por mês (40% de 8%). No exemplo do Simples, 3,2% sobre R$ 2.986,11 (salário e provisões) dá **R$ 95,56** por mês, e o custo total iria de R$ 3.225,00 para R$ 3.320,56. É uma previsão, não um pagamento certo. Os detalhes estão em [Rescisão de contrato: verbas rescisórias](/blog/rescisao-contrato-verbas-rescisorias/).
 
 ## Por que o custo pesa diferente no Simples
 
-No Simples, os encargos patronais estão "escondidos" no DAS. Isso não quer dizer que sejam zero: parte da alíquota do Simples é justamente a CPP. Para empresas de serviços, a folha alta pode até reduzir o imposto, por causa do **Fator R**: com folha de pelo menos 28% da receita, várias atividades saem do Anexo V para o Anexo III. Entenda em [Fator R no Simples Nacional](/blog/fator-r-simples-nacional/).
+No Simples, os encargos patronais estão "escondidos" no DAS. Isso não quer dizer que sejam zero: parte da alíquota do Simples é justamente a CPP. Para empresas de serviços, a folha alta pode até reduzir o imposto, por causa do **Fator R**: com folha de pelo menos 28% da receita, várias atividades saem do Anexo V para o Anexo III. Entenda em [Fator R no Simples Nacional](/blog/fator-r-simples-nacional/) e confira [em qual anexo você está](/blog/anexos-simples-nacional-como-saber-o-seu/).
 
 ## Comparando com outras formas de contratação
 
@@ -98,7 +99,15 @@ Antes de registrar, o empresário costuma perguntar sobre alternativas:
 
 - **Estágio**: tem regras próprias e finalidade educativa. Não é mão de obra barata.
 - **Jovem aprendiz**: FGTS de 2% e contrato especial.
+- **MEI prestador de serviço**: pode resolver uma demanda pontual, com atenção ao vínculo. Veja [contratei um MEI](/blog/contratei-mei-prestar-servico-inss-empresa/).
 - **Prestador PJ**: só é válido se não houver subordinação, horário e pessoalidade típicos de emprego. Veja os riscos em [PJ ou CLT](/blog/pj-ou-clt-riscos-pejotizacao/).
+
+## Como usar esse número
+
+1. **No preço:** coloque o custo real, não o salário, na [formação de preço](/blog/formacao-preco-markup/).
+2. **No caixa:** 13º e férias saem de uma vez. Separe as provisões todo mês, em uma conta ou reserva própria.
+3. **Na decisão de contratar:** compare o custo total com a receita que a vaga vai gerar ou liberar.
+4. **No registro:** a admissão vai para o eSocial antes do primeiro dia de trabalho. Veja o [guia de admissão](/blog/guia-admissao-primeiro-funcionario/).
 
 ## Três erros comuns no cálculo
 

@@ -3,6 +3,7 @@ titulo: "Orçamento empresarial 2027: como montar o seu em uma tarde, com três 
 resumo: Orçamento não é previsão perfeita, é um plano para comparar com a realidade. Veja um roteiro em seis passos para pequenas empresas, com exemplo ilustrativo de três cenários e os pontos de 2027 que pesam na conta.
 titulo_seo: "Orçamento empresarial 2027 com três cenários"
 data: 2026-11-15
+atualizado: 2026-12-31
 aviso: cbs-marco
 categoria: Gestão e Controladoria
 tags: [orçamento, planejamento, 2027, cenários, gestão financeira, metas]
@@ -24,7 +25,7 @@ Não precisa de software nem de semanas de trabalho. Uma planilha e uma tarde be
 
 Peça ao seu contador a DRE mensal de 2026 (de janeiro até o último mês fechado). Ela é a base. Sem ela, o orçamento vira chute. Anote:
 
-- faturamento de cada mês, para enxergar a sazonalidade;
+- faturamento de cada mês, para enxergar a sazonalidade (se os números estiverem bagunçados, a [conciliação bancária](/blog/conciliacao-bancaria-passo-a-passo/) vem antes);
 - margem de contribuição média (o que sobra da venda depois de custos variáveis e impostos sobre a venda);
 - custos fixos mensais;
 - retiradas dos sócios.
@@ -33,9 +34,12 @@ Peça ao seu contador a DRE mensal de 2026 (de janeiro até o último mês fecha
 
 Em vez de um número só, monte três: pessimista, base e otimista. Pense em fatores concretos: contratos novos, clientes que podem sair, aumento de preço já decidido, abertura ou fechamento de unidade.
 
+O cenário pessimista responde à pergunta mais importante: a empresa se sustenta sem crescer? Se não, o problema é de estrutura, e não de vendas.
+
 ## Passo 3: projete os custos
 
 - **Variáveis:** acompanham o faturamento, use o percentual histórico.
+- **Imposto sobre a venda:** peça ao contador a alíquota efetiva estimada para 2027. Ele sai do caixa junto com a venda e precisa estar na conta.
 - **Fixos:** parta de 2026 e aplique reajustes conhecidos ou prováveis: aluguel pelo índice do contrato, salários pelo dissídio da categoria, sistemas e serviços.
 - **Folha:** inclua 13º, férias e encargos. O salário mínimo de 2027 ainda depende de decreto; use uma estimativa e atualize quando sair.
 - **Despesas anuais:** IPTU, alvarás, certificado digital, seguros. Distribua no mês em que serão pagas.
@@ -59,6 +63,12 @@ Duas leituras importantes:
 
 Distribua o cenário base pelos 12 meses, respeitando a sazonalidade de 2026. Isso vira a sua régua mensal. E leve as entradas e saídas para o [fluxo de caixa](/blog/fluxo-de-caixa-pequena-empresa/), porque o orçamento mostra o resultado e o fluxo mostra se o dinheiro estará lá na data.
 
+Marque também os meses de maior saída: 13º, férias e impostos anuais.
+
+## Do resultado, separe retirada e reserva
+
+Do que sobra em cada cenário, defina o [pró-labore](/blog/pro-labore-guia-completo/), a distribuição de lucros, o que será reinvestido e uma reserva que cubra alguns meses de custos fixos. A reserva é regra de gestão, não de lei. Alimente-a todo mês, e não só quando sobra.
+
 ## Passo 5: inclua os pontos específicos de 2027
 
 - **Reforma Tributária.** A partir de 2027, a CBS substitui o PIS e a Cofins (Lei Complementar nº 214/2025). Empresas fora do Simples precisam rever a linha de impostos sobre a venda. Empresas do Simples que optaram por recolher IBS e CBS por fora também.
@@ -72,7 +82,8 @@ O orçamento só vale se for comparado com o realizado. Uma rotina simples:
 
 - até o dia 15 de cada mês, a contabilidade fecha a DRE do mês anterior;
 - você compara orçado e realizado linha por linha;
-- desvios acima de 10% ganham uma explicação e, se necessário, uma ação.
+- desvios acima de 10% ganham uma explicação e, se necessário, uma ação;
+- se o desvio passar de 10% por dois meses seguidos, o plano é refeito.
 
 Se no fim do primeiro trimestre a empresa estiver mais perto do pessimista, é hora de rever custos fixos e retiradas, não em dezembro.
 
@@ -81,7 +92,8 @@ Se no fim do primeiro trimestre a empresa estiver mais perto do pessimista, é h
 - Projetar faturamento otimista e custos de 2026, sem reajuste.
 - Esquecer 13º, férias e despesas anuais.
 - Fazer o orçamento e nunca mais abri-lo.
-- Não incluir as retiradas dos sócios.
+- Não incluir as retiradas dos sócios, ou misturar o salário do dono com o lucro da empresa.
+- Orçar o faturamento e ignorar o imposto.
 - Tratar o orçamento como meta de venda. Meta é para a equipe comercial; orçamento é para a gestão.
 
 ## O que fazer agora

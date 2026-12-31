@@ -141,3 +141,6 @@
   .video-pagina .prose th,.video-pagina .prose td{padding:9px 10px}
   .video-player{max-width:360px;margin:0 auto}
 }
+
+.blog-atalho{margin:0 0 26px}
+.blog-atalho a{color:var(--green-700);font-weight:700}

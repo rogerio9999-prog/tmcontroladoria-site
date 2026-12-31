@@ -63,6 +63,6 @@ Somando só 13º e férias, a diferença seria de R$ 1.400 por ano por funcioná
 1. Defina se o benefício será pago à escola ou por reembolso.
 2. Redija o termo com valor, duração e condições.
 3. Peça ao contador para confirmar os encargos antes de colocar o valor em folha.
-4. Lance o custo no orçamento de 2027 do [custo real de um funcionário](/blog/guia-definitivo-custo-real-de-um-funcionario/).
+4. Lance o custo no orçamento de 2027 do [custo real de um funcionário](/blog/custo-funcionario-clt-calculo/).
 
 Esse texto explica a regra geral. Para o seu caso, fale com um contador e, se houver cláusula de permanência, com um advogado.

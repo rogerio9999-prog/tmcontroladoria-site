@@ -51,7 +51,7 @@ Todo mês, até a data do DAS:
 ## Primeiro trimestre: onde as empresas novas mais erram
 
 - **Retirar dinheiro "quando precisa"**, sem separar pró-labore de lucro. Isso confunde o caixa e dificulta qualquer comprovação futura.
-- **Esquecer de provisionar o 13º e as férias** quando contratam o primeiro funcionário. Veja [o primeiro funcionário](/blog/guia-admissao-primeiro-funcionario/) e [o custo real de um funcionário](/blog/guia-definitivo-custo-real-de-um-funcionario/).
+- **Esquecer de provisionar o 13º e as férias** quando contratam o primeiro funcionário. Veja [o primeiro funcionário](/blog/guia-admissao-primeiro-funcionario/) e [o custo real de um funcionário](/blog/custo-funcionario-clt-calculo/).
 - **Não acompanhar o faturamento acumulado** em relação ao limite do regime.
 
 ## Meio do ano: revisão de enquadramento

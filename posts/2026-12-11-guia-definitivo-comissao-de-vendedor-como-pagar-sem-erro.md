@@ -34,7 +34,7 @@ A **Lei nº 3.207/1957** regula a atividade do **empregado vendedor, viajante ou
 
 ## Comissão faz parte do salário
 
-A CLT, no art. 457, inclui as comissões pagas pelo empregador na base do que o empregado recebe. Na prática, a comissão **habitual** aparece nas contas de 13º, férias e FGTS. O 13º, por exemplo, é calculado sobre a remuneração (Lei nº 4.090/1962). Por isso o custo do vendedor é maior que o salário fixo mais o percentual: veja [o custo real de um funcionário](/blog/guia-definitivo-custo-real-de-um-funcionario/).
+A CLT, no art. 457, inclui as comissões pagas pelo empregador na base do que o empregado recebe. Na prática, a comissão **habitual** aparece nas contas de 13º, férias e FGTS. O 13º, por exemplo, é calculado sobre a remuneração (Lei nº 4.090/1962). Por isso o custo do vendedor é maior que o salário fixo mais o percentual: veja [o custo real de um funcionário](/blog/custo-funcionario-clt-calculo/).
 
 Como o vendedor comissionado também tem direito a repouso semanal e feriados, peça ao contador que mostre como entram na conta.
 
@@ -54,7 +54,7 @@ Agora suponha que R$ 20.000 dessas vendas foram parceladas em 4 vezes iguais, e 
 3. **Data de pagamento**, dentro do que a lei permite.
 4. **Cancelamentos e devoluções**: como a comissão é ajustada.
 5. **Clientes e zonas**: quem atende quem, para evitar disputa.
-6. **Metas e bônus** separados da comissão. Veja também [bônus de fim de ano, PLR ou gratificação](/blog/bonus-fim-de-ano-plr-ou-gratificacao-encargos/).
+6. **Metas e bônus** separados da comissão. Veja também [bônus de fim de ano, PLR ou gratificação](/blog/plr-fim-de-ano-como-pagar-sem-risco/).
 
 ## Erros comuns
 

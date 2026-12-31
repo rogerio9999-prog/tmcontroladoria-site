@@ -95,7 +95,7 @@ A ordem importa: sem o eSocial enviado, o FGTS Digital e a DCTFWeb não têm bas
 - **Até o prazo do eSocial:** contador envia os eventos.
 - **Dia 20:** pagar FGTS e Darf do INSS.
 
-Em dezembro, o 13º e as férias coletivas mexem nesse calendário. Veja o [custo real de um funcionário](/blog/guia-definitivo-custo-real-de-um-funcionario/) para planejar o caixa.
+Em dezembro, o 13º e as férias coletivas mexem nesse calendário. Veja o [custo real de um funcionário](/blog/custo-funcionario-clt-calculo/) para planejar o caixa.
 
 ## O que fazer agora
 

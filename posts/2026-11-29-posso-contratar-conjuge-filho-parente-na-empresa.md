@@ -50,7 +50,7 @@ Nenhuma empresa deveria manter alguém sem registro, parente ou não. O caminho 
 
 ## O custo é o mesmo de qualquer empregado
 
-Um parente empregado gera os mesmos encargos e direitos: férias, 13º, FGTS, INSS, aviso prévio e demais verbas na saída. O parente pode, por exemplo, pedir demissão ou ser dispensado, e cada caso tem suas verbas. Para saber o custo total, use [o custo real de um funcionário](/blog/guia-definitivo-custo-real-de-um-funcionario/).
+Um parente empregado gera os mesmos encargos e direitos: férias, 13º, FGTS, INSS, aviso prévio e demais verbas na saída. O parente pode, por exemplo, pedir demissão ou ser dispensado, e cada caso tem suas verbas. Para saber o custo total, use [o custo real de um funcionário](/blog/custo-funcionario-clt-calculo/).
 
 ## Sinais que fazem a fiscalização desconfiar
 

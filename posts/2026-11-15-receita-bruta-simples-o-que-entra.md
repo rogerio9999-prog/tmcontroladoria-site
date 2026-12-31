@@ -3,6 +3,7 @@ titulo: "Receita bruta no Simples Nacional: o que entra e o que fica fora do DAS
 resumo: Rendimento de aplicação, venda de um carro da empresa, juros de cliente atrasado, gorjeta, brinde. Veja o que a Receita considera receita bruta no Simples, com exemplo de quanto custa errar.
 titulo_seo: "Receita bruta no Simples: o que entra e o que não"
 data: 2026-11-15
+atualizado: 2026-12-31
 categoria: Simples Nacional
 tags: [Simples Nacional, receita bruta, DAS, PGDAS-D, base de cálculo]
 fontes:
@@ -47,9 +48,19 @@ Segundo o Perguntas e Respostas oficial do Simples Nacional:
 - **Multa ou indenização por rescisão de contrato**, desde que não correspondam à parte já executada do serviço.
 - **Amostra grátis, bonificação, doação e brinde**, quando incondicionais e sem contraprestação.
 - **Vendas canceladas no mesmo mês**. Se o cancelamento ocorrer depois, o valor é abatido no mês da venda original. Já a **devolução** de mercadoria em mês posterior é abatida no mês da devolução.
+- **Aporte de capital dos sócios e empréstimo recebido.** É dinheiro que entra na conta, mas não é venda.
+- **Dinheiro de terceiros** que só passa pela conta da empresa.
 - **Descontos incondicionais**, aqueles que constam na nota fiscal e não dependem de nenhum evento futuro. Desconto por pagamento antecipado, concedido depois, não reduz a receita bruta.
 
 Atenção: "fora da receita bruta do Simples" não quer dizer "sem imposto nenhum". Rendimento de aplicação e ganho na venda de bem do ativo têm tributação própria, fora do DAS.
+
+## RBT12: a receita que define a alíquota
+
+O DAS não usa só a receita do mês. Ele usa a **RBT12**, a receita bruta dos 12 meses anteriores ao mês de apuração. Ela define a faixa da tabela e a alíquota efetiva:
+
+**Alíquota efetiva = (RBT12 × alíquota nominal - parcela a deduzir) ÷ RBT12**
+
+Por causa da parcela a deduzir, a empresa paga menos do que a alíquota nominal da faixa. Cada atividade usa uma tabela: veja [como saber o seu anexo](/blog/anexos-simples-nacional-como-saber-o-seu/).
 
 ## Exemplo: um mês com receitas misturadas
 
@@ -78,9 +89,27 @@ Se a empresa somasse também a aplicação, o veículo e os juros (R$ 42 mil a m
 
 ## A receita bruta também decide o limite
 
+- **R$ 4,8 milhões por ano:** teto do Simples Nacional.
+- **R$ 3,6 milhões por ano:** sublimite de ICMS e ISS. Acima dele, a empresa continua no Simples, mas recolhe esses dois impostos fora do DAS.
+
 O mesmo conceito vale para verificar se a empresa continua no Simples e se ultrapassou o sublimite estadual de ICMS e ISS. Somar valores indevidos pode levar a um desenquadramento que não existia. Somar a menos pode esconder um excesso que, descoberto depois, vem com exclusão do regime e cobrança das diferenças com multa. Veja [o que acontece ao passar do sublimite](/blog/sublimite-simples-nacional-icms-iss/).
 
 Para quem exporta, há outra separação importante: a receita de exportação tem limite próprio e paga menos tributos dentro do DAS. O detalhe está em [exportação no Simples Nacional](/blog/simples-nacional-exportacao-receita/).
+
+## Erros comuns que distorcem a receita
+
+1. **Deixar venda sem nota fora da conta.** Ela é receita do mesmo jeito.
+2. **Descontar a taxa da maquininha.** A receita é o valor da venda, não o que sobrou depois da taxa.
+3. **Esquecer a receita da filial.** O Simples olha a empresa inteira.
+4. **Confundir receita com entrada de caixa**, como empréstimo ou aporte.
+5. **Tratar o regime de caixa como permanente.** Para 2027 a regra muda: veja [o que a resolução do CGSN muda](/blog/cgsn-regime-de-caixa-valores-a-receber-apuracao-dezembro/).
+
+## Uma conferência por mês
+
+1. Some as notas emitidas, por tipo de receita.
+2. Subtraia vendas canceladas e descontos incondicionais.
+3. Compare o total com o que foi informado no PGDAS-D. Veja [os campos do PGDAS-D](/blog/pgdas-d-campos-isencao-imunidade-bloqueio-retificar/).
+4. Atualize a RBT12 em uma planilha e compare com R$ 3,6 milhões e R$ 4,8 milhões. Avise o contador quando passar de 80% de um deles.
 
 ## O que fazer agora
 

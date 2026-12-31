@@ -36,7 +36,7 @@ São os gastos que existem mesmo sem vender: aluguel ou coworking, internet, cel
 
 No exemplo deste guia: **R$ 4.000 por mês**.
 
-Se você tem funcionários, inclua a folha com os encargos. Para saber quanto um empregado custa de verdade, veja [o custo real de um funcionário](/blog/guia-definitivo-custo-real-de-um-funcionario/).
+Se você tem funcionários, inclua a folha com os encargos. Para saber quanto um empregado custa de verdade, veja [o custo real de um funcionário](/blog/custo-funcionario-clt-calculo/).
 
 ## Passo 2: defina a sua retirada
 
@@ -102,7 +102,7 @@ O que não vale é cobrar R$ 80 e torcer. O prejuízo aparece depois, no caixa. 
 - **Dividir pelas 176 horas** do mês e esquecer o tempo não vendável.
 - **Esquecer o próprio salário** na conta e tratar a sobra como lucro.
 - **Somar o imposto em vez de dividir** por (1 - percentuais).
-- **Não revisar o preço** quando os custos sobem. Faça isso pelo menos uma vez por ano, como ao montar o [orçamento de 2027](/blog/guia-definitivo-orcamento-anual-2027-pequena-empresa/).
+- **Não revisar o preço** quando os custos sobem. Faça isso pelo menos uma vez por ano, como ao montar o [orçamento de 2027](/blog/orcamento-empresarial-2027/).
 - **Ignorar a mudança de imposto** que a Reforma Tributária traz em 2027. A lógica é a mesma, e [preço por fora](/blog/precificacao-ibs-cbs-preco-por-fora/) pede uma revisão.
 
 ## Quando falar com o contador

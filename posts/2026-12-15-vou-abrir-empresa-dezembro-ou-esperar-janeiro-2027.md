@@ -67,7 +67,7 @@ Por isso, abrir em dezembro e esquecer a opção pode significar pagar pelo regi
 
 1. Defina a **data real do primeiro faturamento**. Se for em janeiro, a abertura em dezembro só adianta custo.
 2. Se abrir em dezembro, **anote o prazo da opção pelo Simples** no dia em que sair o CNPJ.
-3. Fale com o contador sobre o **regime** antes de dar entrada. Veja o passo a passo em [abrir empresa em Uberaba](/blog/guia-definitivo-abrir-empresa-passo-a-passo-uberaba/).
+3. Fale com o contador sobre o **regime** antes de dar entrada. Veja o passo a passo em [abrir empresa em Uberaba](/blog/abrir-empresa-passo-a-passo-uberaba/).
 4. Se for MEI, confira [quem pode ser MEI em 2026](/blog/quem-pode-ser-mei-limite-ocupacoes/).
 
 A melhor data depende do seu caso. Fale com o contador antes de dar entrada no CNPJ.

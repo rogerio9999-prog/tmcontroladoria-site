@@ -39,7 +39,7 @@ Peça ao contador a prévia da folha e confira três coisas: quem entrou e saiu,
 
 ## Sexta, 11/12: decisões pendentes
 
-Reserve uma hora para decidir o que ficou aberto: a opção de 2027, o bônus de fim de ano, o pagamento do 13º em data fechada. Veja [cancelar a opção até 20 de dezembro](/blog/simples-2027-cancelar-opcao-ate-20-dezembro/) e [PLR ou gratificação](/blog/bonus-fim-de-ano-plr-ou-gratificacao-encargos/).
+Reserve uma hora para decidir o que ficou aberto: a opção de 2027, o bônus de fim de ano, o pagamento do 13º em data fechada. Veja [cancelar a opção até 20 de dezembro](/blog/simples-2027-cancelar-opcao-ate-20-dezembro/) e [PLR ou gratificação](/blog/plr-fim-de-ano-como-pagar-sem-risco/).
 
 ## Sábado e domingo, 12 e 13/12
 

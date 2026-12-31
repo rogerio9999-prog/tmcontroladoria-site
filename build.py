@@ -33,6 +33,7 @@ except ImportError:
 
 ROOT = Path(__file__).resolve().parent
 POSTS_DIR = ROOT / "posts"
+PAGINAS_DIR = ROOT / "paginas"   # páginas fixas em Markdown, no formato dos posts (calendário de obrigações)
 VIDEOS_DIR = ROOT / "videos"   # cada vídeo: slug.md (texto), slug.mp4 e slug.jpg (capa), com o mesmo nome
 OUT = ROOT / "_site"
 STATIC_FILES = ["index.html", "parceiros.html", "styles.css", "blog.css", "site.js"]
@@ -74,7 +75,7 @@ LINKEDIN = "https://www.linkedin.com/company/tmcontabilidade/"
 # WEB3FORMS_KEY o formulário não aparece (o botão "Solicitar diagnóstico" leva a #contato).
 GA4_ID = "G-GR2FC4B93C"   # propriedade "Tm controladoria" no Google Analytics
 WEB3FORMS_KEY = ""      # chave pública do formulário, criada em web3forms.com
-PRIVACIDADE_EM = date(2026, 12, 26)   # data da última revisão da política de privacidade
+PRIVACIDADE_EM = date(2026, 12, 31)   # data da última revisão da política de privacidade
 
 MSG_PADRAO = "Olá! Vim pelo site da TM e gostaria de conversar."
 
@@ -125,6 +126,34 @@ CATEGORIES = {
     "Pessoa Física": "pessoa-fisica",
     "Trabalhista e Folha": "trabalhista",
     "Gestão e Controladoria": "gestao",
+}
+
+# --- Endereços que mudaram. O antigo vira uma página de redirecionamento e sai de listas, feeds e sitemap;
+# os links internos para ele passam a apontar para o novo. Nunca apague um artigo sem pôr o endereço aqui.
+CALENDARIO = "calendario-de-obrigacoes"
+REDIRECIONAMENTOS = {
+    "guia-definitivo-abrir-empresa-passo-a-passo-uberaba": "abrir-empresa-passo-a-passo-uberaba",
+    "guia-definitivo-custo-real-de-um-funcionario": "custo-funcionario-clt-calculo",
+    "guia-definitivo-receita-bruta-simples-nacional-o-que-conta": "receita-bruta-simples-o-que-entra",
+    "guia-definitivo-fluxo-de-caixa-como-montar-e-usar-semana-a-semana": "fluxo-de-caixa-pequena-empresa",
+    "guia-definitivo-markup-e-margem-como-formar-preco-de-venda": "formacao-preco-markup",
+    "guia-definitivo-o-que-enviar-ao-contador-todo-mes-rotina-fechamento": "guia-definitivo-o-que-enviar-ao-contador-todo-mes",
+    "guia-definitivo-orcamento-anual-2027-pequena-empresa": "orcamento-empresarial-2027",
+    "bonus-fim-de-ano-plr-ou-gratificacao-encargos": "plr-fim-de-ano-como-pagar-sem-risco",
+    "troquei-de-contador-como-fazer-transicao": "guia-definitivo-trocar-de-contador-sem-perder-prazo-nem-documento",
+}
+# Em 18/01/2027 os artigos de prazos de 2026 (período já passado) passam a levar ao calendário, menos estes.
+PRAZOS_VENCIDOS_EM = date(2027, 1, 18)
+PRAZOS_QUE_FICAM = {
+    "vencimento-fim-de-semana-feriado-antecipa-ou-prorroga",
+    "obrigacoes-anuais-inicio-2027-calendario",
+    "ferias-coletivas-fim-de-ano-aviso-ate-9-dezembro",
+    "guia-definitivo-como-confirmar-vencimento-certo-agenda-tributaria",
+    "prazos-encerrar-empresa-dezembro-defis-dasn-ecd-ecf-janeiro-marco",
+    "prazos-recesso-fim-de-ano-o-que-deixar-pago-e-conferido-antes-de-fechar",
+    "prazos-4-a-29-janeiro-2027-folha-das-opcao-simples",
+    "prazos-primeiro-trimestre-2027-feriados-e-fins-de-semana-no-das-e-na-folha",
+    "prazos-calendario-da-reforma-de-1-de-janeiro-a-16-de-abril-de-2027-com-dia-da-semana",
 }
 REQUIRED = ["titulo", "resumo", "data", "categoria", "fontes"]
 # Avisos de mudança de regra, mostrados no início do artigo (campo `aviso` do post).
@@ -187,7 +216,7 @@ class Post:
 
     @property
     def tem_capa(self) -> bool:
-        return self.data >= CAPAS_A_PARTIR
+        return self.data >= CAPAS_A_PARTIR and self.slug != CALENDARIO
 
     @property
     def leitura(self) -> int:
@@ -290,10 +319,10 @@ def render_markdown(body: str) -> str:
     return out
 
 
-def load_posts(incluir_rascunhos: bool) -> list[Post]:
+def load_posts(incluir_rascunhos: bool, pasta: Path = POSTS_DIR) -> list[Post]:
     hoje = datetime.now(BRT).date()
     posts, slugs, erros = [], set(), []
-    for path in sorted(POSTS_DIR.glob("*.md")):
+    for path in sorted(pasta.glob("*.md")):
         try:
             raw = path.read_text(encoding="utf-8")
             linhas = [str(i) for i, l in enumerate(raw.splitlines(), 1) if "—" in l or "–" in l]
@@ -314,6 +343,8 @@ def load_posts(incluir_rascunhos: bool) -> list[Post]:
             if slug in slugs:
                 raise ValueError(f"{path.name}: slug '{slug}' repetido")
             slugs.add(slug)
+            if slug in REDIRECIONAMENTOS or (slug == CALENDARIO and pasta == POSTS_DIR):
+                raise ValueError(f"{path.name}: o endereço '{slug}' já é usado por outra página")
             if len(meta.get("titulo_seo", "")) > MAX_TITULO - 5:
                 raise ValueError(f"{path.name}: 'titulo_seo' tem {len(meta['titulo_seo'])} caracteres "
                                  f"(máximo {MAX_TITULO - 5}; o build acrescenta ' | TM')")
@@ -436,6 +467,7 @@ def footer(wa: str) -> str:
       <div>
         <h4>Blog</h4>
         <ul>
+          <li><a href="/blog/{CALENDARIO}/">Calendário de obrigações</a></li>
 {cats}
         </ul>
       </div>
@@ -504,6 +536,51 @@ def dados_empresa() -> str:
                      for d in (empresa, site))
 
 
+# Dúvidas da página inicial: a lista gera o texto visível e os dados estruturados (FAQPage).
+DUVIDAS_HOME = [
+    ("Onde fica o escritório da TM em Uberaba?",
+     f"Na {RUA}, {COMPLEMENTO}, CEP {CEP}. O atendimento é de {HORARIO[0].lower() + HORARIO[1:]}. "
+     f'Para combinar uma conversa, ligue ou mande mensagem para <a href="{TELEFONE_LINK}">{TELEFONE}</a>.'),
+    ("Preciso ir até o escritório para ser cliente?",
+     "Não. Quem está em Uberaba pode vir conversar pessoalmente, e quem prefere resolve tudo pelo WhatsApp e por envio "
+     'de arquivos. As guias e os relatórios também chegam de forma digital. Veja como funciona a '
+     '<a href="/contabilidade-digital/">contabilidade digital</a>.'),
+    ("Quanto custa um contador em Uberaba?",
+     "Depende do regime tributário, do número de notas, da quantidade de funcionários, da atividade e dos serviços além da "
+     "rotina, como controladoria. Por isso a TM só passa valor depois de conhecer a empresa. Ao comparar propostas, "
+     "olhe o que está incluído em cada uma, não só a mensalidade."),
+    ("Já tenho contador. Dá para trocar sem perder prazo?",
+     "Dá, desde que a passagem tenha data e responsável. O ideal é começar no primeiro dia de um mês, pedir os documentos "
+     "por escrito e trocar a autorização de acesso na Receita. A ordem completa está em "
+     '<a href="/trocar-de-contador-em-uberaba/">trocar de contador em Uberaba</a>.'),
+    ("A TM atende pessoa física ou só empresas?",
+     "Atende os dois. Para pessoa física, o serviço vai da declaração anual ao carnê-leão de quem recebe aluguel ou "
+     'trabalha por conta própria. Veja <a href="/imposto-de-renda-pessoa-fisica/">Imposto de Renda para pessoa física</a>.'),
+]
+
+
+def duvidas_home() -> str:
+    itens = "\n".join(f'    <div class="faq-item">\n      <h3>{q}</h3>\n      <p>{r}</p>\n    </div>' for q, r in DUVIDAS_HOME)
+    ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+        {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": re.sub(r"<[^>]+>", "", r)}}
+        for q, r in DUVIDAS_HOME]}
+    return f'{itens}\n<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>'
+
+
+def visita_home() -> str:
+    """Endereço, horário e mapa. O mapa do Google só é carregado quando aparece na tela (site.js)."""
+    return f"""<div class="visita">
+      <div class="visita-dados">
+        <h3>Visite o escritório</h3>
+        <p><b>Endereço</b><br>{endereco_html()}</p>
+        <p><b>Horário</b><br>{HORARIO}</p>
+        <p><b>Telefone e WhatsApp</b><br><a href="{TELEFONE_LINK}">{TELEFONE}</a></p>
+        <a class="card-link" href="{MAPA}" target="_blank" rel="noopener">Ver rota no Google Maps</a>
+      </div>
+      <div class="visita-mapa" data-mapa="{MAPA}&amp;hl=pt-BR&amp;output=embed"><a href="{MAPA}" target="_blank" rel="noopener">Abrir o mapa do escritório</a></div>
+    </div>"""
+
+
 def formulario() -> str:
     if not WEB3FORMS_KEY:
         return ""
@@ -531,7 +608,8 @@ def montar_estatica(conteudo: str, ativo: str = "") -> str:
     m = re.search(re.escape(WHATSAPP) + r'\?text=[^"]+', conteudo)
     wa = m.group(0) if m else link_wa()
     trocas = {"<!-- TOPO -->": header(wa, ativo), "<!-- RODAPE -->": footer(wa), "<!-- ENDERECO -->": endereco_html(),
-              "<!-- FORMULARIO -->": formulario(), "<!-- DADOS:EMPRESA -->": dados_empresa()}
+              "<!-- FORMULARIO -->": formulario(), "<!-- DADOS:EMPRESA -->": dados_empresa(),
+              "<!-- VISITA -->": visita_home(), "<!-- DUVIDAS -->": duvidas_home()}
     for marca, novo in trocas.items():
         conteudo = conteudo.replace(marca, novo)
     if not WEB3FORMS_KEY:
@@ -650,6 +728,7 @@ def listing_pages(posts: list[Post], base: str, titulo: str, subtitulo: str,
 <section class="section section--blog">
   <div class="wrap">
     {chips(ativa, contagem)}
+    <p class="blog-atalho"><a href="/blog/{CALENDARIO}/">Calendário de obrigações de 2027, mês a mês</a></p>
     {destaque}
     <div class="post-grid">
 {cards}
@@ -902,6 +981,7 @@ def pagina_privacidade() -> str:
 {form}
 <li><strong>WhatsApp, telefone e e-mail:</strong> o seu contato e o que você nos escreve ou conta. Servem para atender você e, se for o caso, preparar uma proposta. A conversa pelo WhatsApp também segue as regras de privacidade do próprio aplicativo.</li>
 {ga}
+<li><strong>Mapa do Google:</strong> a página inicial mostra a localização do escritório pelo Google Maps. O mapa só é carregado quando você chega até ele na página e, nesse momento, o Google recebe o seu endereço IP e pode usar cookies próprios, conforme a política dele.</li>
 <li><strong>Dados técnicos de acesso:</strong> o site fica hospedado no GitHub Pages. Esse serviço recebe o endereço IP de quem acessa, como acontece em qualquer página da internet, para entregar o conteúdo e manter a segurança.</li>
 </ul>
 <p>Não vendemos dados pessoais.</p>
@@ -945,17 +1025,58 @@ def pagina_404() -> str:
                 path="/404.html", body=body, ativo="", indexar=False)
 
 
+# Redirecionamentos em vigor neste build: endereço antigo -> novo (slugs do blog).
+redirecionados: dict[str, str] = {}
+
+
+def aplicar_redirecionamentos(posts: list[Post]) -> list[Post]:
+    """Preenche `redirecionados` e devolve só os posts que continuam com página própria."""
+    redirecionados.clear()
+    redirecionados.update(REDIRECIONAMENTOS)
+    if datetime.now(BRT).date() >= PRAZOS_VENCIDOS_EM:
+        redirecionados.update({p.slug: CALENDARIO for p in posts if p.categoria == "Prazos e Agenda"
+                               and p.data < date(2027, 1, 1) and p.slug not in PRAZOS_QUE_FICAM})
+    return [p for p in posts if p.slug not in redirecionados]
+
+
+def trocar_links_antigos(conteudo: str) -> str:
+    """Links internos para um endereço antigo passam a apontar para o novo."""
+    return re.sub(r'href="/blog/([a-z0-9-]+)/?(#[^"]*)?"',
+                  lambda m: f'href="/blog/{redirecionados[m.group(1)]}/"' if m.group(1) in redirecionados else m.group(0),
+                  conteudo)
+
+
+def pagina_redirecionada(novo: str) -> str:
+    url = f"{SITE_URL}/blog/{novo}/"
+    return f"""<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <title>Página movida</title>
+  <link rel="canonical" href="{url}">
+  <meta http-equiv="refresh" content="0; url={url}">
+</head>
+<body>
+  <a href="{url}">Esta página mudou de endereço</a>
+</body>
+</html>
+"""
+
+
 def tirar_links_sem_destino(posts: list[Post]) -> None:
     """Link para artigo que não está no ar (rascunho, data futura ou inexistente) vira texto comum.
     Quando o artigo for publicado, o link volta sozinho no build seguinte."""
-    no_ar = {p.slug for p in posts}
+    no_ar = {p.slug for p in posts} | {"categoria"}
     for p in posts:
         def troca(m: re.Match) -> str:
+            if m.group(1) == p.slug:
+                return m.group(2)
             if m.group(1) in no_ar:
                 return m.group(0)
             print(f"Aviso: {p.slug} cita /blog/{m.group(1)}/, que não está no ar; o link saiu e o texto ficou.")
             return m.group(2)
-        p.html = re.sub(r'<a href="/blog/([a-z0-9-]+)/?(?:#[^"]*)?"[^>]*>(.*?)</a>', troca, p.html, flags=re.S)
+        p.html = re.sub(r'<a href="/blog/([a-z0-9-]+)/?(?:#[^"]*)?"[^>]*>(.*?)</a>', troca,
+                        trocar_links_antigos(p.html), flags=re.S)
 
 
 def home_section(posts: list[Post]) -> str:
@@ -1185,14 +1306,15 @@ def write(path: str, content: str) -> None:
         target = target / "index.html"
     target.parent.mkdir(parents=True, exist_ok=True)
     if target.suffix == ".html":
-        content = with_base(content)
+        content = with_base(trocar_links_antigos(content))
     target.write_text(content, encoding="utf-8")
 
 
 # --------------------------------------------------------------------------- #
 def build(incluir_rascunhos: bool = False) -> list[Post]:
-    posts = load_posts(incluir_rascunhos)
-    tirar_links_sem_destino(posts)
+    posts = aplicar_redirecionamentos(load_posts(incluir_rascunhos))
+    paginas = load_posts(incluir_rascunhos, PAGINAS_DIR)
+    tirar_links_sem_destino(posts + paginas)
     if OUT.exists():
         shutil.rmtree(OUT)
     OUT.mkdir()
@@ -1260,10 +1382,15 @@ def build(incluir_rascunhos: bool = False) -> list[Post]:
                                   grafico=p.grafico, centro=p.grafico_centro,
                                   story_fixo=_story_com_layout_fixo(p, posts))
 
+    for p in paginas:
+        write(p.url, post_page(p, [r for r in posts if r.categoria == p.categoria][:3]))
+    for antigo, novo in redirecionados.items():
+        write(f"/blog/{antigo}/", pagina_redirecionada(novo))
+
     write("/feed.xml", feed(posts))
     write("/instagram.xml", feed_social(posts, "instagram"))
     write("/facebook.xml", feed_social(posts, "facebook"))
-    write("/sitemap.xml", sitemap(posts, listados))
+    write("/sitemap.xml", sitemap(paginas + posts, listados))
     write("/robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}/sitemap.xml\n")
     (OUT / ".nojekyll").write_text("", encoding="utf-8")
 
