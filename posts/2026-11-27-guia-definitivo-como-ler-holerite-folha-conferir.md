@@ -47,7 +47,7 @@ Os demais descontos, como adiantamentos e danos causados, exigem previsão em le
 
 ## O que não aparece como desconto: FGTS e encargos
 
-O FGTS é depositado pela **empresa** e **não é descontado** do empregado. Ele aparece no holerite como informação (base e valor do depósito), porque é um custo a mais da empresa. O mesmo vale para outros encargos patronais, conforme o regime da empresa. Para ver o custo completo, veja [quanto custa de verdade um funcionário](/blog/guia-definitivo-custo-real-de-um-funcionario/) e [cálculo do custo de um CLT](/blog/custo-funcionario-clt-calculo/).
+O FGTS é depositado pela **empresa** e **não é descontado** do empregado. Ele aparece no holerite como informação (base e valor do depósito), porque é um custo a mais da empresa. O mesmo vale para outros encargos patronais, conforme o regime da empresa. Para ver o custo completo, veja [quanto custa de verdade um funcionário](/blog/custo-funcionario-clt-calculo/) e [cálculo do custo de um CLT](/blog/custo-funcionario-clt-calculo/).
 
 ## Exemplo: salário com horas extras
 

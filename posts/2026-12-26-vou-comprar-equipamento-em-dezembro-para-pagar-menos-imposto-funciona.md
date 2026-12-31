@@ -45,7 +45,7 @@ A alíquota efetiva de 8% é hipotética. O ponto é que o DAS é o mesmo nos do
 ## Quando faz sentido comprar agora
 
 - A máquina já era necessária e o preço de dezembro é bom.
-- O caixa aguenta o pagamento e ainda sobra para o salário de janeiro. Veja [como montar o fluxo de caixa](/blog/guia-definitivo-fluxo-de-caixa-como-montar-e-usar-semana-a-semana/).
+- O caixa aguenta o pagamento e ainda sobra para o salário de janeiro. Veja [como montar o fluxo de caixa](/blog/fluxo-de-caixa-pequena-empresa/).
 - Você sabe como a nota fiscal da compra será registrada. Em 2027, compras com CBS e IBS destacados podem gerar crédito para quem está no regime regular: [compra de máquina e crédito](/blog/reforma-compra-maquina-equipamento-veiculo-credito-ibs-cbs/).
 
 ## Quando não faz sentido

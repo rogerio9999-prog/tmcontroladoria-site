@@ -4,7 +4,7 @@ resumo: Passo a passo para mudar de escritório de contabilidade com segurança:
 titulo_seo: "Como trocar de contador sem perder prazo nem documento"
 descricao: "Como mudar de contador com segurança: o que pedir ao atual, o que entregar ao novo e como trocar a procuração na Receita sem perder prazo."
 data: 2026-12-19
-atualizado: 2026-12-26
+atualizado: 2026-12-31
 servico: trocar-de-contador-em-uberaba
 categoria: Gestão e Controladoria
 tags: [trocar de contador, contabilidade, procuração eletrônica, e-CAC, certificado digital, fechamento do ano, organização]
@@ -24,13 +24,19 @@ Você está insatisfeito com o contador: demora para responder, não explica os 
 
 Este guia mostra a ordem certa. A melhor época é logo depois de um fechamento, não no meio dele. Em dezembro, vale preparar a troca para **janeiro**, e não fazer tudo entre o Natal e o Ano-Novo.
 
+## O motivo e o momento certos
+
+Falta de resposta e de explicação é motivo válido para trocar. Mudar só porque o imposto "está alto" nem sempre resolve, porque a carga depende do regime e da atividade. Se a dúvida é essa, veja antes o [planejamento tributário](/blog/planejamento-tributario-escolha-regime-janeiro/).
+
+Qualquer mês serve, mas ajuda trocar no início do ano ou do trimestre, ou logo depois de uma entrega grande, como a DEFIS ou a DASN-SIMEI. Evite a semana em que uma guia está para vencer.
+
 ## 1. Antes de avisar o contador: escolha o novo
 
 Não rescinda o antigo antes de ter o novo combinado. Dois dias sem contador na virada do mês podem custar uma multa por atraso. Ao escolher o novo escritório:
 
 - Confirme o **registro no CRC** (Conselho Regional de Contabilidade). A lei exige registro para exercer a profissão contábil (Decreto-Lei nº 9.295/1946).
 - Peça a descrição por escrito do que está incluso: folha, impostos, obrigações acessórias, abertura de filial, atendimento.
-- Pergunte quem atende no dia a dia e em quanto tempo responde.
+- Pergunte quem atende no dia a dia e em quanto tempo responde. Dê peso a quem explica o que faz, não só ao preço.
 - Combine a **data de início**, que deve ser o 1º dia de um mês, para que o mês seja de um só responsável.
 
 ## 2. Leia o contrato do atual
@@ -43,15 +49,19 @@ Peça ao contador atual, por e-mail, estes itens. Eles pertencem à empresa:
 
 | Item | Por que pedir |
 |---|---|
-| Contrato social e alterações | Base do cadastro |
+| Contrato social, alterações, inscrições e alvarás | Base do cadastro |
 | Certificados digitais e senhas de portais | Acesso às obrigações |
 | Livros contábeis e balanços dos últimos anos | Histórico para o novo contador |
 | Declarações entregues, com recibos | Prova de que foram transmitidas |
-| Folha de pagamento e eSocial | Continuidade dos vínculos |
+| Folha, fichas de registro, recibos de férias e rescisões | Continuidade dos vínculos |
 | Guias pagas e parcelamentos ativos | Evita pagar duas vezes ou deixar parcelas |
-| Relação de pendências | Saber o que está atrasado |
+| Relação de pendências e notificações | Saber o que está atrasado |
 
 Se o escritório demora, registre o pedido com data. Para quanto tempo guardar cada documento, veja [quanto tempo guardar documentos da empresa](/blog/guia-quanto-tempo-guardar-documentos-empresa/).
+
+### Se o escritório antigo não entregar
+
+Insista por escrito, com prazo. Sem resposta, o Conselho Regional de Contabilidade de Minas Gerais orienta sobre a conduta do profissional. Enquanto isso, dá para recuperar parte do histórico: pelo e-CAC você consulta declarações transmitidas, situação fiscal e débitos, e o contrato social pode ser pedido ao órgão de registro.
 
 ## 4. Troque o acesso na Receita
 
@@ -61,7 +71,7 @@ Muitos contadores atuam por **procuração eletrônica**, que a Receita agora ch
 2. Cadastre a autorização para o novo escritório, com o prazo definido.
 3. Peça que o novo contador valide a autorização em até 30 dias. Sem isso, ela não vale e é cancelada pelo sistema.
 4. Cancele a do contador anterior, na aba "Concedidas", depois que a nova estiver validada.
-5. Confira a caixa postal do e-CAC, onde a Receita deixa os avisos.
+5. Confira a caixa postal do e-CAC, onde a Receita deixa os avisos. Quem é do Simples deve olhar também o [DTE-SN](/blog/dte-sn-caixa-postal-simples-nacional/).
 
 O guia [e-CAC: o que o dono deve conferir](/blog/guia-definitivo-e-cac-o-que-o-dono-da-empresa-deve-conferir/) detalha a tela. Para a nota de serviço, veja [procuração para o contador emitir NFS-e](/blog/posso-deixar-contador-emitir-nfse-procuracao-eletronica/).
 
@@ -74,6 +84,13 @@ Depois que o novo escritório assumir, altere as senhas de portais da prefeitura
 ## 6. Faça a passagem em duas reuniões
 
 **Reunião 1, antes da troca:** o novo contador recebe o contrato social, as declarações, a lista de pendências e o calendário do mês. **Reunião 2, trinta dias depois:** revisão do primeiro fechamento, com o novo contador mostrando o que encontrou. É comum aparecer erro antigo (imposto pago a mais, nota sem lançamento). Registre, corrija e siga em frente.
+
+Nos primeiros 30 dias, o novo escritório deve:
+
+- conferir regime, anexo do Simples, CNAE e Fator R, se for o caso;
+- revisar as últimas apurações e corrigir o que ainda dá tempo (veja [retificar o PGDAS-D](/blog/retificar-pgdas-d-corrigir-das/));
+- levantar débitos, parcelamentos e [certidões](/blog/certidao-negativa-debitos-cnd-como-tirar/);
+- montar o calendário de obrigações e combinar [o envio mensal de documentos](/blog/guia-definitivo-o-que-enviar-ao-contador-todo-mes/).
 
 ## Exemplo de calendário de troca (fictício)
 

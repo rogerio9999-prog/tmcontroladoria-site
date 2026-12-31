@@ -33,7 +33,7 @@ Pegue o extrato de 31/12 de cada conta (corrente, aplicação, cartão, maquinin
 
 ### 2. Contas a receber e a pagar
 
-Liste o que clientes devem a você e o que você deve, com a data de cada um. O contador precisa saber o que é de 2026 e o que é de 2027. Veja [fluxo de caixa semana a semana](/blog/guia-definitivo-fluxo-de-caixa-como-montar-e-usar-semana-a-semana/).
+Liste o que clientes devem a você e o que você deve, com a data de cada um. O contador precisa saber o que é de 2026 e o que é de 2027. Veja [fluxo de caixa semana a semana](/blog/fluxo-de-caixa-pequena-empresa/).
 
 ### 3. Estoque
 
@@ -61,7 +61,7 @@ Guarde extratos, contratos, notas e comprovantes. O tempo de guarda está em [qu
 
 ## Quando enviar ao contador
 
-Combine uma data. Muitos escritórios pedem os arquivos nos primeiros dias úteis do mês. O prazo é de rotina, não de lei, e quanto antes o pacote chega completo, antes as declarações saem. O modelo de pacote mensal está em [o que enviar ao contador todo mês](/blog/guia-definitivo-o-que-enviar-ao-contador-todo-mes-rotina-fechamento/).
+Combine uma data. Muitos escritórios pedem os arquivos nos primeiros dias úteis do mês. O prazo é de rotina, não de lei, e quanto antes o pacote chega completo, antes as declarações saem. O modelo de pacote mensal está em [o que enviar ao contador todo mês](/blog/guia-definitivo-o-que-enviar-ao-contador-todo-mes/).
 
 ## Erros comuns
 

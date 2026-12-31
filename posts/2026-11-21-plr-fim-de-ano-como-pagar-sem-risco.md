@@ -1,13 +1,15 @@
 ---
-titulo: "PLR no fim do ano: como pagar participação nos lucros sem virar salário"
+titulo: "PLR ou gratificação no fim do ano: como pagar o bônus sem virar passivo"
 resumo: Pagar um bônus de fim de ano sem regra pode transformar o valor em salário, com encargos e passivo trabalhista. Veja os pontos que a Lei da PLR exige e o que organizar antes de pagar.
-titulo_seo: "PLR no fim do ano: como pagar sem virar salário"
+titulo_seo: "PLR ou gratificação: como pagar bônus sem risco"
 data: 2026-11-21
+atualizado: 2026-12-31
 categoria: Trabalhista e Folha
 tags: [PLR, participação nos lucros, bônus, folha de pagamento, encargos, fim de ano]
 fontes:
   - Lei nº 10.101/2000 (participação nos lucros ou resultados), Planalto | https://www.planalto.gov.br/ccivil_03/leis/l10101.htm
   - Receita Federal, Imposto de Renda sobre Participação nos Lucros ou Resultados | https://www.gov.br/receitafederal/pt-br
+  - Constituição Federal, art. 7º, inciso XI, Planalto | https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm
   - Consolidação das Leis do Trabalho, Planalto | https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm
 checagem:
   - Confirmar na Lei nº 10.101/2000 a regra da periodicidade (no máximo duas vezes no ano civil, com intervalo mínimo de um trimestre civil entre os pagamentos)
@@ -29,6 +31,18 @@ Isso quer dizer que não dá para:
 - pagar todo mês um valor fixo igual para todos, sem meta;
 - decidir o critério depois que o resultado já saiu.
 
+## PLR ou gratificação: a diferença nos encargos
+
+| | PLR | Gratificação |
+|---|---|---|
+| Precisa de regra escrita antes? | Sim, negociada e com metas claras | Não |
+| Entra na folha como salário? | Em regra, não, se a lei for seguida | Sim, costuma integrar a remuneração |
+| Gera INSS e FGTS? | Em regra, não | Sim |
+| Reflexo em férias e 13º? | Em regra, não | Pode haver, se for habitual |
+| Flexibilidade | Menor: segue o combinado | Maior |
+
+Uma oficina fictícia com 4 funcionários paga R$ 1.000 a cada um, total de R$ 4.000. Se for gratificação, só de FGTS são R$ 320 (8% de R$ 4.000), fora os demais encargos do regime da empresa. Se for PLR dentro da lei, em regra, FGTS e INSS patronal não incidem.
+
 ## O que a lei pede para o plano valer
 
 Em linhas gerais:
@@ -48,6 +62,11 @@ Para um empregado que ganha R$ 2.500 e trabalhou 12 meses, o valor seria R$ 2.50
 
 Se não houvesse plano assinado antes e o dono simplesmente depositasse R$ 2.500 para cada um em dezembro, o risco seria o valor ser tratado como salário. A empresa poderia ter que recolher encargos sobre ele, e o empregado ver o valor entrar nas médias de férias e 13º.
 
+## Os dois erros mais comuns em dezembro
+
+- **Decidir o bônus em dezembro e chamar de PLR.** Sem acordo anterior e sem meta, o nome não protege o pagamento. O bônus repetido todo ano, sem critério, também tende a virar parte do salário.
+- **Fazer um Pix fora da folha.** Mesmo legítimo, o valor precisa aparecer no eSocial e na contabilidade.
+
 ## Imposto de Renda e o empregado
 
 A PLR é tributada pelo Imposto de Renda do empregado, com regras próprias de cálculo, separadas do salário. A empresa faz a retenção na fonte no momento do pagamento. Não use um percentual de cabeça: peça ao contador o cálculo do ano do pagamento.
@@ -60,7 +79,7 @@ Também vale lembrar que PLR é para empregados. Sócio recebe pró-labore e dis
 
 ## O que fazer agora
 
-- Se você quer pagar PLR neste fim de ano e **não tem plano assinado antes**, não improvise: converse com o contador sobre qual alternativa é segura (por exemplo, um bônus tratado como salário, com os encargos corretos).
-- Para o próximo ano, monte o plano nos primeiros meses, com metas simples e mensuráveis.
+- Se você quer pagar PLR neste fim de ano e **não tem plano assinado antes**, não improvise: converse com o contador sobre qual alternativa é segura (em geral, a **gratificação** lançada na folha, com os encargos corretos). Se a ideia é um presente, veja [o que acontece com o presente de Natal](/blog/presente-de-natal-funcionarios-clientes-vira-salario/).
+- Para o próximo ano, monte o plano nos primeiros meses, com metas simples e mensuráveis, como faturamento do semestre ou redução de retrabalho. Pague só se a meta for atingida.
 - Calcule o custo total antes de prometer: veja [custo de um funcionário CLT](/blog/custo-funcionario-clt-calculo/) e reserve o valor no [fluxo de caixa](/blog/fluxo-de-caixa-pequena-empresa/).
 - Guarde o plano, as atas e o cálculo de cada pagamento por todo o prazo de guarda dos documentos trabalhistas.

@@ -37,4 +37,4 @@ Os valores são de exemplo. Troque pelos seus: some os custos, divida pelo tempo
 
 ## Para ler com calma
 
-Veja [como formar o preço de venda](/blog/guia-definitivo-markup-e-margem-como-formar-preco-de-venda/) e [quanto fica a guia do MEI em 2027](/blog/sou-mei-quanto-fica-o-das-em-2027-com-o-novo-salario-minimo/).
+Veja [como formar o preço de venda](/blog/formacao-preco-markup/) e [quanto fica a guia do MEI em 2027](/blog/sou-mei-quanto-fica-o-das-em-2027-com-o-novo-salario-minimo/).

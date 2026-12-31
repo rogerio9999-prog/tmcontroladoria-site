@@ -4,6 +4,7 @@ resumo: A empresa vende bem e mesmo assim falta dinheiro no dia 20? Veja como mo
 titulo_seo: "Fluxo de caixa para pequena empresa: como fazer"
 descricao: "A empresa vende bem e mesmo assim falta dinheiro no dia 20? Veja como montar um fluxo de caixa semanal simples, com exemplo numérico."
 data: 2026-11-15
+atualizado: 2026-12-31
 categoria: Gestão e Controladoria
 tags: [fluxo de caixa, gestão financeira, capital de giro, pequena empresa, planejamento]
 fontes:
@@ -27,10 +28,10 @@ O resultado é uma linha simples: **saldo previsto ao fim de cada período**. Se
 
 ## Como montar em cinco passos
 
-1. **Escolha o período.** Para empresa pequena, a visão semanal para as próximas 4 a 8 semanas funciona melhor que a mensal. O aperto costuma estar dentro do mês, não no total.
-2. **Comece pelo saldo real.** Some o que está disponível hoje em todas as contas da empresa. Só da empresa: dinheiro pessoal do sócio não entra.
+1. **Escolha o período.** Para empresa pequena, a visão semanal para as próximas 4 a 8 semanas funciona melhor que a mensal. O aperto costuma estar dentro do mês, não no total. Quando pegar o ritmo, projete 13 semanas, um trimestre.
+2. **Comece pelo saldo real.** Some o que está disponível hoje em todas as contas da empresa, inclusive aplicação de resgate imediato. Só da empresa: dinheiro pessoal do sócio não entra.
 3. **Liste as entradas por data de recebimento.** Venda no cartão de crédito parcelado entra na data em que a maquininha libera, não na data da venda. Boleto entra no vencimento, e com uma margem para atrasos.
-4. **Liste as saídas por data de pagamento.** Folha, pró-labore, FGTS, DAS ou demais tributos, aluguel, energia, fornecedores, parcelas de empréstimo, retiradas dos sócios.
+4. **Liste as saídas por data de pagamento.** Folha, pró-labore, FGTS, DAS ou demais tributos, aluguel, energia, fornecedores, parcelas de empréstimo, equipamentos e reformas, retiradas dos sócios.
 5. **Calcule o saldo de cada semana:** saldo inicial + entradas menos saídas. O saldo final de uma semana é o inicial da seguinte.
 
 ## Exemplo numérico
@@ -53,12 +54,36 @@ Sem o fluxo, o dono descobre isso no dia e entra no cheque especial, que costuma
 - adiar uma compra que não é urgente;
 - segurar a retirada dos sócios por alguns dias.
 
+## Quanto de caixa mínimo manter
+
+Some o que a empresa **precisa pagar** mesmo se vender pouco. Outro exemplo fictício, por mês:
+
+| Item | Valor |
+|---|---|
+| Custos fixos | R$ 10.500 |
+| Folha | R$ 7.000 |
+| DAS | R$ 3.000 |
+| **Total** | **R$ 20.500** |
+
+Uma prática comum de gestão é guardar de **um a três meses** desse valor. Não é regra legal: o número certo depende do setor, da sazonalidade e do acesso a crédito. Se essa empresa tem R$ 5.500 em caixa, está coberta por cerca de um quarto do mês (5.500 ÷ 20.500 = 0,27). É sinal de alerta.
+
+## As saídas que se repetem todo mês
+
+Lance estas antes de qualquer outra:
+
+- **Salários**, até o 5º dia útil, e encargos da folha. O 13º e as férias não aparecem todo mês: veja o [custo de um funcionário](/blog/custo-funcionario-clt-calculo/).
+- **DAS e DAS-MEI**, no dia 20, com ajuste quando cai em fim de semana ou feriado. As datas estão no [calendário de obrigações](/blog/calendario-de-obrigacoes/).
+- **Aluguel, energia, sistemas e parcelas de dívida.**
+
+Quem tem meses fortes e fracos (Dia das Mães, Black Friday, fim de ano) deve projetar cada um separadamente.
+
 ## Os erros que mais distorcem o fluxo
 
 - **Lançar a venda, e não o recebimento.** Uma venda de R$ 6.000 em 6 vezes no cartão é R$ 1.000 por mês durante seis meses, menos a taxa. Lançar R$ 6.000 hoje infla o caixa.
 - **Esquecer as despesas que não são mensais.** 13º salário, férias, IPTU, licenças, seguro anual, renovação de certificado digital. Elas aparecem de surpresa só para quem não as colocou na planilha.
 - **Misturar contas pessoais.** Se a conta da empresa paga a escola dos filhos, o fluxo deixa de dizer a verdade. Veja [como separar as finanças da pessoa física e da empresa](/blog/separar-financas-pessoa-fisica-empresa/).
 - **Não atualizar.** Fluxo de caixa feito uma vez e esquecido não serve. O ideal é revisar toda semana, comparando o previsto com o realizado.
+- **Comprar estoque demais.** Mercadoria parada é dinheiro parado. Veja [quanto custa o estoque parado](/blog/estoque-parado-quanto-custa/).
 - **Contar com o dinheiro inteiro da venda.** Parte de cada venda já tem destino: imposto, comissão, taxa do cartão. Separar esse valor evita gastar o que é do DAS.
 
 ## Previsto contra realizado
@@ -72,6 +97,14 @@ Essa comparação é a parte mais útil do processo. Ela mostra onde a sua previ
 Uma empresa pode ter lucro e ficar sem caixa, e pode ter caixa e estar dando prejuízo. O lucro aparece na DRE (Demonstração do Resultado do Exercício), que segue o regime de competência. O caixa segue a data do dinheiro. As duas visões se completam.
 
 Se o seu fluxo mostra apertos todo mês, mesmo com lucro, o problema provavelmente é de prazo: você recebe dos clientes depois de pagar fornecedores e folha. Isso tem nome, **necessidade de capital de giro**, e tem cálculo próprio. Explicamos em [capital de giro: quanto a sua empresa precisa](/blog/capital-de-giro-quanto-precisa/).
+
+## Quando consultar o fluxo
+
+- **Antes de uma compra grande:** veja se o saldo das próximas oito semanas aguenta.
+- **Antes de uma retirada extra:** olhe o menor saldo previsto, não o de hoje.
+- **Antes de pedir crédito:** o fluxo mostra quanto e por quanto tempo você precisa. Veja [como preparar a empresa para pedir crédito](/blog/guia-definitivo-preparar-empresa-pedir-credito-banco/).
+
+Com a Reforma Tributária, a forma de recolher o imposto muda e pode mexer no caixa, principalmente de quem sai do DAS. O raciocínio está em [o caixa e o split payment](/blog/reforma-tributaria-fluxo-de-caixa-split-payment-exemplo/).
 
 ## O que fazer agora
 

@@ -28,4 +28,4 @@ O preço vem de R$ 60 ÷ (1 - 0,40) = R$ 100. Os 40% são os 26% de gastos mais 
 
 ## Para ler com calma
 
-No blog, o [guia de markup e margem](/blog/guia-definitivo-markup-e-margem-como-formar-preco-de-venda/) mostra o passo a passo.
+No blog, o [guia de markup e margem](/blog/formacao-preco-markup/) mostra o passo a passo.

@@ -34,4 +34,4 @@ Os valores são de exemplo. Um preço bom cobre tudo, e o dinheiro entra antes.
 
 ## Para ler com calma
 
-Veja [como formar o preço de venda](/blog/guia-definitivo-markup-e-margem-como-formar-preco-de-venda/) e [quando o recibo vale e quando é preciso nota](/blog/recibo-ou-nota-fiscal-quando-um-vale-e-quando-nao/).
+Veja [como formar o preço de venda](/blog/formacao-preco-markup/) e [quando o recibo vale e quando é preciso nota](/blog/recibo-ou-nota-fiscal-quando-um-vale-e-quando-nao/).

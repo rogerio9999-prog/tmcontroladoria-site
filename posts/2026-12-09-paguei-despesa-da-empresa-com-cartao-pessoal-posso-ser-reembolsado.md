@@ -57,7 +57,7 @@ Total: R$ 1.200 + R$ 350 + R$ 480 = **R$ 2.030**. A empresa reembolsa R$ 2.030, 
 
 - **Reembolsar sem nota.** Sem comprovante, a despesa não é da empresa, e o dinheiro devolvido pode ser visto como retirada.
 - **Misturar o cartão pessoal com despesas pessoais** na mesma fatura, sem separar. Marque o que é da empresa.
-- **Fazer isso todo mês.** Se a conta da empresa sempre fica sem saldo, o problema é de caixa, e não de cartão. Um caixa organizado resolve isso, como em [orçamento de 2027 em uma tarde](/blog/guia-definitivo-orcamento-anual-2027-pequena-empresa/).
+- **Fazer isso todo mês.** Se a conta da empresa sempre fica sem saldo, o problema é de caixa, e não de cartão. Um caixa organizado resolve isso, como em [orçamento de 2027 em uma tarde](/blog/orcamento-empresarial-2027/).
 - **Usar o reembolso para tirar lucro disfarçado.** Retirada de lucro tem regra própria, descrita em [distribuição de lucros sem contabilidade](/blog/distribuicao-lucros-sem-contabilidade-risco/).
 
 ## Se você é MEI

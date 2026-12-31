@@ -105,6 +105,20 @@
     document.querySelectorAll('[data-cookies]').forEach(function (b) { b.addEventListener('click', mostrarAviso); });
   }
 
+  /* --- Mapa da página inicial: só carrega quando aparece na tela --- */
+  var mapa = document.querySelector('[data-mapa]');
+  if (mapa && 'IntersectionObserver' in window) {
+    new IntersectionObserver(function (vistos, obs) {
+      if (!vistos.some(function (v) { return v.isIntersecting; })) return;
+      obs.disconnect();
+      var f = document.createElement('iframe');
+      f.src = mapa.getAttribute('data-mapa');
+      f.title = 'Mapa com a localização do escritório da TM em Uberaba';
+      f.referrerPolicy = 'no-referrer-when-downgrade';
+      mapa.replaceChildren(f);
+    }).observe(mapa);
+  }
+
   /* --- Formulário de diagnóstico (Web3Forms) --- */
   var form = document.querySelector('form[data-form]');
   if (form && window.fetch) {

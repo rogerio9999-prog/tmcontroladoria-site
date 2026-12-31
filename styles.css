@@ -459,3 +459,13 @@ p{margin:0 0 1rem}
 .prose-svc ul{color:var(--slate);font-size:1.02rem;margin:0 0 1.2rem;padding-left:1.2rem}
 .prose-svc li{margin-bottom:.55rem}
 .svc-fontes{font-size:.88rem;color:var(--slate);margin-top:28px}
+
+/* --- Página inicial: endereço e mapa ------------------------------------- */
+.visita{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);margin-top:28px;border:1px solid var(--line-dark);border-radius:var(--radius);background:#fff;box-shadow:var(--shadow);overflow:hidden}
+.visita-dados{padding:32px}
+.visita-dados h3{color:var(--green-900);margin-bottom:14px}
+.visita-dados p{color:var(--slate);margin:0 0 14px}
+.visita-dados p a{color:var(--green-700)}
+.visita-mapa{min-height:340px;background:var(--mint-50);display:grid;place-items:center}
+.visita-mapa iframe{width:100%;height:100%;border:0;display:block}
+@media (max-width:760px){.visita{grid-template-columns:1fr}.visita-dados{padding:24px 20px}.visita-mapa{min-height:280px}}

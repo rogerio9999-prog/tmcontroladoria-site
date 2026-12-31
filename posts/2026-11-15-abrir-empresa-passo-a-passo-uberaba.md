@@ -5,6 +5,7 @@ titulo_seo: "Como abrir uma empresa em Uberaba: passo a passo"
 descricao: "Do tipo de empresa ao CNPJ, alvará e primeiro DAS: a ordem certa das etapas para abrir empresa em Uberaba e os erros que travam a abertura."
 servico: abertura-de-empresa
 data: 2026-11-15
+atualizado: 2026-12-31
 categoria: Gestão e Controladoria
 tags: [abertura de empresa, CNPJ, Uberaba, Simples Nacional, alvará, Redesim]
 fontes:
@@ -31,8 +32,8 @@ Responda antes de ir a qualquer órgão:
 
 - **O que vai vender e para quem?** Pessoa física ou empresas? Isso pesa na escolha do regime, principalmente depois da Reforma Tributária (veja [Simples Nacional na Reforma](/blog/simples-nacional-ibs-cbs-regime-regular/)).
 - **Quanto espera faturar nos primeiros 12 meses?**
-- **Terá sócios e funcionários?**
-- **O local é próprio, alugado ou residencial?** Isso afeta a licença municipal.
+- **Terá sócios e funcionários?** Com sócio, comece pelo [acordo de sócios](/blog/guia-definitivo-acordo-de-socios-o-que-combinar/).
+- **O local é próprio, alugado ou residencial?** Isso afeta a licença municipal. Veja [endereço de casa como sede](/blog/posso-usar-endereco-da-minha-casa-como-sede-da-empresa/).
 
 ## 2. Escolha o tipo de empresa
 
@@ -43,7 +44,7 @@ Responda antes de ir a qualquer órgão:
 | **Sociedade Limitada Unipessoal (SLU)** | Um único titular que quer separar o patrimônio | Sem capital mínimo; o titular responde com o capital |
 | **Empresário Individual (EI)** | Autônomo que quer CNPJ, sem separar patrimônio | O patrimônio pessoal responde pelas dívidas |
 
-Uma sociedade limitada protege o patrimônio pessoal dos sócios, mas **não blinda** em casos de fraude, confusão patrimonial ou dívidas tributárias com responsabilidade pessoal. Não é um escudo absoluto.
+Uma sociedade limitada protege o patrimônio pessoal dos sócios, mas **não blinda** em casos de fraude, confusão patrimonial ou dívidas tributárias com responsabilidade pessoal. Não é um escudo absoluto. A comparação completa está em [tipos de empresa](/blog/guia-tipos-de-empresa-mei-ei-slu-ltda/).
 
 ## 3. Defina atividade (CNAE) e regime tributário
 
@@ -61,22 +62,23 @@ Em serviços, o [Fator R](/blog/fator-r-simples-nacional/) pode mudar bastante o
 
 Em geral, a abertura é feita pela **Redesim**, rede que integra Junta Comercial, Receita Federal, Estado e Município:
 
-1. **Consulta de viabilidade:** verifica se o endereço e a atividade são permitidos na prefeitura.
-2. **Contrato social (ou requerimento do empresário):** com sócios, capital, objeto e endereço.
+1. **Consulta de viabilidade:** verifica se o nome, o endereço e a atividade são permitidos. É o passo que mais derruba abertura, e por isso vem primeiro.
+2. **Contrato social (ou requerimento do empresário):** com sócios, capital, objeto, endereço, administração e regras de saída. Sobre o capital, veja [quanto colocar e como integralizar](/blog/guia-definitivo-capital-social-quanto-colocar-integralizar/).
 3. **Registro na Junta Comercial** (em Minas Gerais, a JUCEMG).
 4. **Inscrição no CNPJ** na Receita Federal.
 
-O MEI é feito direto pelo Portal do Empreendedor, em minutos.
+O MEI é feito direto pelo Portal do Empreendedor, em minutos, sem passar pela Junta. Confira antes [quem pode ser MEI](/blog/quem-pode-ser-mei-limite-ocupacoes/).
 
 ## 5. Licenças e inscrições
 
 Com o CNPJ em mãos:
 
-- **Inscrição municipal** e **alvará de funcionamento** (prefeitura).
+- **Inscrição municipal** (sem ela não sai nota de serviço) e **alvará de funcionamento** (prefeitura).
 - **Vigilância Sanitária**, se a atividade exigir (alimentos, saúde, estética).
 - **Corpo de Bombeiros**, conforme o tipo e o tamanho do imóvel.
 - **Inscrição estadual**, se vender mercadorias (ICMS).
-- **Certificado digital** (e-CNPJ) para emissão de notas e obrigações acessórias.
+- **Certificado digital** (e-CNPJ) para emissão de notas e obrigações acessórias. Veja [certificado A1 e A3](/blog/certificado-digital-a1-a3-empresa/).
+- **Conta bancária da empresa**, só depois do CNPJ ativo.
 
 A exigência varia por atividade e endereço. Confirme antes de assinar o contrato de aluguel.
 
@@ -98,6 +100,22 @@ Já nos primeiros meses, entram na rotina:
 - **Declarações anuais** (DEFIS, DASN-SIMEI para MEI, entre outras).
 - **Contabilidade mensal**, que é obrigatória para a maioria das empresas.
 
+O que vem em seguida está em [primeiro ano da empresa, mês a mês](/blog/guia-definitivo-primeiro-ano-da-empresa-mes-a-mes/) e em [o que enviar ao contador todo mês](/blog/guia-definitivo-o-que-enviar-ao-contador-todo-mes/).
+
+## Quanto separar para abrir: um exemplo
+
+O registro não é o maior gasto. O maior é **funcionar** até a receita ficar estável. Veja uma clínica de estética fictícia, que reservou R$ 15.000 para abrir:
+
+| Item (valores inventados) | Valor |
+|---|---|
+| Capital social | R$ 5.000 |
+| Reforma e equipamento | R$ 7.000 |
+| Taxas, certificado e registros | R$ 1.500 |
+| Reserva para 3 meses de aluguel e custos | R$ 6.000 |
+| **Total** | **R$ 19.500** |
+
+A conta passou em R$ 4.500 do que estava reservado. Liste todos os custos até a primeira receita estável antes de assinar qualquer contrato.
+
 ## Erros que mais custam caro
 
 1. **Misturar contas pessoais e da empresa.** Atrapalha a contabilidade e enfraquece a separação patrimonial.
@@ -108,4 +126,4 @@ Já nos primeiros meses, entram na rotina:
 
 ## O que fazer agora
 
-Junte seus documentos pessoais e defina o que vai vender, onde e com quem. Depois, converse com um contador **antes** de assinar contrato de aluguel ou contrato social: a simulação de regime e a consulta de viabilidade evitam retrabalho. Este guia mostra o caminho geral; as decisões do seu caso concreto devem ser tomadas com apoio profissional.
+Junte seus documentos pessoais e defina o que vai vender, onde e com quem. Depois, converse com um contador **antes** de assinar contrato de aluguel ou contrato social: a simulação de regime e a consulta de viabilidade evitam retrabalho. Só depois delas gaste com marca, placa ou reforma. Este guia mostra o caminho geral; as decisões do seu caso concreto devem ser tomadas com apoio profissional.

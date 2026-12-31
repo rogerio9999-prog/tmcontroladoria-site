@@ -23,7 +23,7 @@ Dono de loja, de restaurante ou de escritório: no fim do ano é comum chamar um
 
 ## Autônomo não é funcionário
 
-Autônomo presta serviço **sem vínculo de emprego**: define o próprio horário, usa os próprios meios, pode atender outros clientes e não recebe ordens de rotina como um empregado. Se a pessoa cumpre horário fixo, trabalha todo dia e só para você, o risco de vínculo aumenta. A diferença entre contratar autônomo ou empregado está em [custo real de um funcionário](/blog/guia-definitivo-custo-real-de-um-funcionario/).
+Autônomo presta serviço **sem vínculo de emprego**: define o próprio horário, usa os próprios meios, pode atender outros clientes e não recebe ordens de rotina como um empregado. Se a pessoa cumpre horário fixo, trabalha todo dia e só para você, o risco de vínculo aumenta. A diferença entre contratar autônomo ou empregado está em [custo real de um funcionário](/blog/custo-funcionario-clt-calculo/).
 
 ## O que a empresa faz ao pagar
 

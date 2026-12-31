@@ -15,4 +15,4 @@ Antes de vender mais, responda a uma pergunta: quanto entra e quanto sai nos pr√
 
 ## Para ler com calma
 
-No blog, aprenda a [montar o fluxo de caixa semana a semana](/blog/guia-definitivo-fluxo-de-caixa-como-montar-e-usar-semana-a-semana/).
+No blog, aprenda a [montar o fluxo de caixa semana a semana](/blog/fluxo-de-caixa-pequena-empresa/).
