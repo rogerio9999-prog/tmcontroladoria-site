@@ -50,6 +50,8 @@ PAGINAS_SERVICO = [
     "contabilidade-digital",
     "trocar-de-contador-em-uberaba",
 ]
+# Páginas sobre a empresa: mesmo formato das de serviço, mas fora do menu "Serviços".
+PAGINAS_EMPRESA = ["missao-visao-e-valores"]
 
 SITE_URL = "https://tmcontroladoria.com.br"
 SITE_NAME = "TM Controladoria e Soluções Contábeis"
@@ -486,7 +488,7 @@ def footer(wa: str) -> str:
     </div>
     <div class="footer-bottom">
       <span>© {datetime.now(BRT).year} {RAZAO_SOCIAL}. Todos os direitos reservados.</span>
-      <span><a href="/#sobre">A empresa</a><a href="/feed.xml">RSS do blog</a><a href="/politica-de-privacidade/">Política de privacidade</a>{cookies}</span>
+      <span><a href="/#sobre">A empresa</a><a href="/missao-visao-e-valores/">Missão, visão e valores</a><a href="/feed.xml">RSS do blog</a><a href="/politica-de-privacidade/">Política de privacidade</a>{cookies}</span>
     </div>
   </div>
 </footer>
@@ -1349,7 +1351,7 @@ def build(incluir_rascunhos: bool = False) -> list[Post]:
         shutil.copy2(src, OUT / src.name)
 
     # Páginas de serviço
-    paginas_servico = [s for s in PAGINAS_SERVICO if (ROOT / s / "index.html").exists()]
+    paginas_servico = [s for s in PAGINAS_SERVICO + PAGINAS_EMPRESA if (ROOT / s / "index.html").exists()]
     for slug in paginas_servico:
         write(f"/{slug}/", montar_estatica((ROOT / slug / "index.html").read_text(encoding="utf-8"), f"/{slug}/"))
 

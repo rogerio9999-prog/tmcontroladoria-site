@@ -6,6 +6,7 @@ Público: donos de pequenas e médias empresas (Simples Nacional, Presumido), ME
 ## Estrutura
 
 - `index.html`, `parceiros.html`, `styles.css` — páginas institucionais (HTML estático, editadas à mão).
+- `missao-visao-e-valores/`: página sobre a empresa (lista `PAGINAS_EMPRESA` no `build.py`). Texto institucional: não altere sem pedido do escritório.
 - `blog.css` — estilos do blog. `site.js` — menu, eventos de contato, formulário e aviso de cookies.
 - `assets/fontes/`: letras do site (DM Sans e Playfair Display). Não usar o Google Fonts: página nova copia as linhas `rel="preload"` das páginas existentes.
 - **Topo, rodapé e dados da empresa saem do `build.py`** (constantes no começo do arquivo e funções `header`/`footer`). Nas páginas estáticas, os marcadores `<!-- TOPO -->`, `<!-- RODAPE -->`, `<!-- ENDERECO -->`, `<!-- FORMULARIO -->` e `<!-- DADOS:EMPRESA -->` são trocados no build. Nunca escreva endereço, CNPJ ou telefone à mão em uma página. `CRC_EMPRESA`, `GA4_ID` e `WEB3FORMS_KEY` vazios ficam desligados e não aparecem no site.
