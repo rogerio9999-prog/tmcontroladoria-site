@@ -3,6 +3,7 @@ titulo: "Senado fixa a CBS de 2027 em 10,5%: o que esse número muda (e o que ai
 resumo: O Senado aprovou em 9 de dezembro a alíquota de referência da CBS para 2027, abaixo da calculada pelo TCU. Veja a quem o número se aplica, quem do Simples não sente de imediato e como usá-lo na simulação de preço.
 titulo_seo: "CBS de 10,5% em 2027: o que muda no seu preço"
 data: 2026-12-12
+atualizado: 2027-01-01
 aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [reforma tributária, CBS, alíquota de referência, Senado, 2027, preço de venda]
@@ -16,6 +17,8 @@ checagem:
   - Confirmar como a alíquota de referência se relaciona com a alíquota efetivamente cobrada de cada produto (reduções, alíquota zero e regimes específicos); o texto trata isso de forma geral
   - O exemplo numérico é ilustrativo e não define a base de cálculo da CBS
 ---
+
+> **Atualização de 1º/01/2027:** a cobrança de CBS, IBS e Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, Cofins e IPI seguem pelas regras atuais, e o destaque de CBS e IBS nas notas vale como teste. O novo prazo vem de acordo homologado no STF, que ainda será julgado pelo Plenário. Veja [o que mudou](/blog/cbs-e-ibs-so-comecam-a-ser-cobrados-em-1-de-marco-de-2027-comunicado-receita-cgibs/). Onde o texto cita o início de 2027, considere essa data.
 
 Nesta quarta-feira, 9 de dezembro, o Senado votou o número que muita empresa esperava para fechar a tabela de preços de janeiro: a **alíquota de referência da CBS em 2027**. Segundo a cobertura do Senado e da imprensa, o plenário aprovou **10,5%**, abaixo dos 11,3% que o TCU (Tribunal de Contas da União) tinha calculado. O texto segue para promulgação.
 

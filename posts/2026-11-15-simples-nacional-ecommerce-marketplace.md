@@ -3,6 +3,7 @@ titulo: "Vende em marketplace ou loja virtual? Como o Simples Nacional tributa o
 resumo: Quem vende pela internet no Simples paga DAS sobre o valor cheio da venda, não sobre o que sobra depois da comissão. Veja o cálculo, as notas exigidas, vendas para outros estados e o cruzamento de dados.
 titulo_seo: "Simples Nacional no e-commerce e no marketplace"
 data: 2026-11-15
+atualizado: 2027-01-01
 aviso: cbs-marco
 categoria: Simples Nacional
 tags: [Simples Nacional, e-commerce, marketplace, nota fiscal, vendas interestaduais]
@@ -17,6 +18,8 @@ checagem:
   - Confirmar as regras de responsabilidade das plataformas digitais pelo IBS e pela CBS na LC 214/2025, a partir de 2027
   - Conferir a 3ª faixa do Anexo I (9,5% e R$ 13.860)
 ---
+
+> **Atualização de 1º/01/2027:** a cobrança de CBS, IBS e Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, Cofins e IPI seguem pelas regras atuais, e o destaque de CBS e IBS nas notas vale como teste. O novo prazo vem de acordo homologado no STF, que ainda será julgado pelo Plenário. Veja [o que mudou](/blog/cbs-e-ibs-so-comecam-a-ser-cobrados-em-1-de-marco-de-2027-comunicado-receita-cgibs/). Onde o texto cita o início de 2027, considere essa data.
 
 Muita loja de Uberaba começou no balcão e hoje vende mais no Mercado Livre, na Shopee, na Amazon ou no próprio site do que na loja física. O imposto acompanhou essa mudança? Nem sempre. Os erros mais comuns no e-commerce do Simples Nacional não estão na alíquota, e sim na **base de cálculo**, nas **notas fiscais** e nas **vendas para fora de Minas**.
 

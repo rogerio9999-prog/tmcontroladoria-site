@@ -3,6 +3,7 @@ titulo: "Ano teste 2026: o que é o destaque de CBS e IBS na nota e se você pre
 resumo: Em 2026, a nota fiscal mostra CBS de 0,9% e IBS de 0,1%, mas quem cumpre as obrigações acessórias não recolhe esses valores. Veja quem está obrigado, o que acontece com o erro e como usar o resto do ano.
 titulo_seo: "CBS e IBS na nota em 2026: precisa pagar?"
 data: 2026-11-15
+atualizado: 2027-01-01
 aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [ano teste, 2026, CBS, IBS, nota fiscal, obrigações acessórias]
@@ -16,6 +17,8 @@ checagem:
   - Confirmar que a obrigatoriedade de preenchimento dos campos de CBS e IBS para não optantes do Simples começou em agosto de 2026 (data citada pelo Ministério da Fazenda)
   - Confirmar a afirmação de que, em 2026, os valores de teste não geram crédito ao adquirente nos moldes da regra geral (aproveitamento efetivo a partir de 2027)
 ---
+
+> **Atualização de 1º/01/2027:** a cobrança de CBS, IBS e Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, Cofins e IPI seguem pelas regras atuais, e o destaque de CBS e IBS nas notas vale como teste. O novo prazo vem de acordo homologado no STF, que ainda será julgado pelo Plenário. Veja [o que mudou](/blog/cbs-e-ibs-so-comecam-a-ser-cobrados-em-1-de-marco-de-2027-comunicado-receita-cgibs/). Onde o texto cita o início de 2027, considere essa data.
 
 Desde o começo de 2026, as notas fiscais têm campos novos: CBS (Contribuição sobre Bens e Serviços) e IBS (Imposto sobre Bens e Serviços). Muitos donos de empresa olharam os valores destacados e perguntaram ao contador: "vou ter que pagar isso além do PIS e da Cofins?". Na grande maioria dos casos, não. Mas isso depende de a nota estar certa.
 

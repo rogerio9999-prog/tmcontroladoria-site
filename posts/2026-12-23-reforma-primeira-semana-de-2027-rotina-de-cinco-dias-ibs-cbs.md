@@ -4,6 +4,7 @@ resumo: Uma rotina curta para a primeira semana de janeiro de 2027: nota, compra
 titulo_seo: "IBS e CBS: roteiro para a primeira semana de 2027"
 descricao: "Uma rotina curta para a primeira semana de janeiro de 2027: nota, compras, preço, contrato e conversa com o contador, com exemplo numérico."
 data: 2026-12-23
+atualizado: 2027-01-01
 aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [reforma tributária, IBS, CBS, 2027, rotina, nota fiscal, janeiro]
@@ -17,6 +18,8 @@ checagem:
   - Confirmar com o contador como a empresa do Simples apura e destaca IBS e CBS na nota em janeiro, conforme a opção feita
   - Datas de janeiro de 2027 (segunda, 4; quinta, 7; sexta, 8) foram conferidas no calendário
 ---
+
+> **Atualização de 1º/01/2027:** a cobrança de CBS, IBS e Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, Cofins e IPI seguem pelas regras atuais, e o destaque de CBS e IBS nas notas vale como teste. O novo prazo vem de acordo homologado no STF, que ainda será julgado pelo Plenário. Veja [o que mudou](/blog/cbs-e-ibs-so-comecam-a-ser-cobrados-em-1-de-marco-de-2027-comunicado-receita-cgibs/). Onde o texto cita o início de 2027, considere essa data.
 
 Janeiro de 2027 chega com a tributação sobre consumo entrando numa nova fase. Muita gente vai olhar a primeira nota do ano com receio e a segunda com pressa. Uma rotina curta evita erro: **uma conferência por dia, na primeira semana útil**, de segunda, 4/01, a sexta, 8/01. Para o raciocínio de cada passo, veja também [seis conferências antes de emitir a primeira nota](/blog/reforma-primeira-nota-de-2027-seis-conferencias-antes-de-emitir/).
 

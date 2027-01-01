@@ -3,6 +3,7 @@ titulo: "Saldo credor de PIS e Cofins vai poder abater a CBS: como funciona o pe
 resumo: A Receita regulamentou o uso de saldos de crédito de PIS e Cofins não cumulativos para pagar a CBS a partir de 2027. Veja quem pode pedir, como o pedido funciona e um exemplo de abatimento mês a mês.
 titulo_seo: "Saldo credor de PIS e Cofins: como abater da CBS"
 data: 2026-12-16
+atualizado: 2027-01-01
 aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [CBS, PIS, Cofins, saldo credor, PER/DCOMP, Lucro Real, IN RFB 2.355]
@@ -16,6 +17,8 @@ checagem:
   - O post afirma que, na prática, o assunto interessa sobretudo a empresas no regime não cumulativo (em geral Lucro Real); confirmar o enquadramento de cada empresa com o contador
   - Os números do exemplo são fictícios e a ordem de aplicação (período atual primeiro, depois períodos futuros) vem da notícia oficial
 ---
+
+> **Atualização de 1º/01/2027:** a cobrança de CBS, IBS e Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, Cofins e IPI seguem pelas regras atuais, e o destaque de CBS e IBS nas notas vale como teste. O novo prazo vem de acordo homologado no STF, que ainda será julgado pelo Plenário. Veja [o que mudou](/blog/cbs-e-ibs-so-comecam-a-ser-cobrados-em-1-de-marco-de-2027-comunicado-receita-cgibs/). Onde o texto cita o início de 2027, considere essa data.
 
 Sua empresa fechou 2026 com crédito de PIS e Cofins que não conseguiu usar? Até agora, esse saldo ficava esperando um pedido de ressarcimento ou uma compensação com outros tributos. Em 2027 entra a CBS, e a Receita acabou de dizer como esse saldo antigo poderá ser usado para pagá-la.
 
@@ -57,11 +60,11 @@ Uma distribuidora de materiais de construção de Uberaba, no regime não cumula
 
 | Mês | CBS devida | Saldo usado | Saldo restante | CBS a pagar |
 |---|---|---|---|---|
-| Janeiro | R$ 60.000 | R$ 60.000 | R$ 120.000 | R$ 0 |
-| Fevereiro | R$ 70.000 | R$ 70.000 | R$ 50.000 | R$ 0 |
-| Março | R$ 80.000 | R$ 50.000 | R$ 0 | R$ 30.000 |
+| Março | R$ 60.000 | R$ 60.000 | R$ 120.000 | R$ 0 |
+| Abril | R$ 70.000 | R$ 70.000 | R$ 50.000 | R$ 0 |
+| Maio | R$ 80.000 | R$ 50.000 | R$ 0 | R$ 30.000 |
 
-O saldo de R$ 180.000 cobre janeiro e fevereiro inteiros e parte de março: 60.000 + 70.000 + 50.000 = 180.000. A empresa volta a pagar CBS em dinheiro em março, com R$ 30.000, e o caixa precisa estar preparado para isso. Quem trata o saldo como "dinheiro que sempre vai existir" toma susto quando ele acaba.
+O saldo de R$ 180.000 cobre março e abril inteiros e parte de maio: 60.000 + 70.000 + 50.000 = 180.000. A empresa volta a pagar CBS em dinheiro em maio, com R$ 30.000, e o caixa precisa estar preparado para isso. Quem trata o saldo como "dinheiro que sempre vai existir" toma susto quando ele acaba.
 
 ## Por que isso importa para o fluxo de caixa
 

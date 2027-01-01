@@ -3,6 +3,7 @@ titulo: "Receita anuncia pacote de transição para CBS e IBS em 2027: o que já
 resumo: A Receita Federal e o Comitê Gestor do IBS sinalizaram, na semana passada, novas medidas para a largada da CBS e do IBS em 2027. Veja o que está em andamento, o que depende do Congresso e o que a sua empresa pode fazer sem esperar.
 titulo_seo: "Pacote de transição da CBS e do IBS: o que já vale"
 data: 2026-11-17
+atualizado: 2027-01-01
 aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [CBS, IBS, Receita Federal, Comitê Gestor, regulamento, transição 2027]
@@ -17,6 +18,8 @@ checagem:
   - Confirmar a existência do projeto de lei complementar mencionado, se já foi enviado ao Congresso, e se mexe no prazo de recolhimento inicial da CBS (o texto não cita datas nem percentuais)
   - Confirmar os links de fontes, em especial o endereço da página da Receita sobre a reforma
 ---
+
+> **Atualização de 1º/01/2027:** a cobrança de CBS, IBS e Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, Cofins e IPI seguem pelas regras atuais, e o destaque de CBS e IBS nas notas vale como teste. O novo prazo vem de acordo homologado no STF, que ainda será julgado pelo Plenário. Veja [o que mudou](/blog/cbs-e-ibs-so-comecam-a-ser-cobrados-em-1-de-marco-de-2027-comunicado-receita-cgibs/). Onde o texto cita o início de 2027, considere essa data.
 
 Você ajustou o sistema de notas para 2027, treinou o financeiro e, de repente, a notícia é que as regras de largada podem mudar. Foi mais ou menos isso que o noticiário tributário mostrou na semana passada: a Receita Federal e o Comitê Gestor do IBS (o órgão que vai administrar o imposto dos estados e municípios) sinalizaram um conjunto de medidas para suavizar o começo da CBS e do IBS, os novos tributos sobre consumo. **Parte é norma em andamento, parte ainda é proposta.** A diferença importa para decidir o que fazer agora.
 

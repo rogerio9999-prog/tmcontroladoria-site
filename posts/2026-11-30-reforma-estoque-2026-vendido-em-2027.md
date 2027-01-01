@@ -4,6 +4,7 @@ resumo: O estoque de fim de ano atravessa a virada para o IBS e a CBS. Veja por 
 titulo_seo: "Estoque de 2026 vendido em 2027: como fica na reforma"
 descricao: "Por que a nota de compra de 2026 e a venda de 2027 seguem regras diferentes com o IBS e a CBS, e como controlar isso no estoque."
 data: 2026-11-30
+atualizado: 2027-01-01
 aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [reforma tributária, estoque, IBS, CBS, transição, 2027, comércio]
@@ -17,6 +18,8 @@ checagem:
   - Confirmar que em 2027 a CBS passa a ser cobrada e o PIS e a Cofins são extintos, e que o ICMS e o ISS seguem até a transição do IBS (cronograma geral já tratado em posts anteriores do blog)
   - Os números do exemplo são ilustrativos
 ---
+
+> **Atualização de 1º/01/2027:** a cobrança de CBS, IBS e Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, Cofins e IPI seguem pelas regras atuais, e o destaque de CBS e IBS nas notas vale como teste. O novo prazo vem de acordo homologado no STF, que ainda será julgado pelo Plenário. Veja [o que mudou](/blog/cbs-e-ibs-so-comecam-a-ser-cobrados-em-1-de-marco-de-2027-comunicado-receita-cgibs/). Onde o texto cita o início de 2027, considere essa data.
 
 "Vou comprar bastante para vender em janeiro. Esse estoque já entra na regra nova?" A pergunta aparece em todo comércio perto da virada do ano, e a resposta curta é: **depende de quando a nota de compra e a nota de venda são emitidas**, e de qual regime a empresa está.
 

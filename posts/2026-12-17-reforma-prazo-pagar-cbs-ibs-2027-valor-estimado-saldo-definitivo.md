@@ -3,6 +3,7 @@ titulo: "Reforma tributária: novo prazo para pagar CBS e IBS em 2027, com valor
 resumo: O Ato Conjunto RFB/CGIBS nº 15 criou, só para janeiro a outubro de 2027, um pagamento em duas etapas da CBS e do IBS. Veja as datas, quem pode dispensar a estimativa e um exemplo com março e junho.
 titulo_seo: "Prazo para pagar CBS e IBS em 2027: como funciona"
 data: 2026-12-17
+atualizado: 2027-01-01
 aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [CBS, IBS, reforma tributária, prazo de pagamento, 2027, regime regular, valor estimado, Ato Conjunto RFB/CGIBS]
@@ -16,6 +17,8 @@ checagem:
   - Confirmar a data do dia útil considerando feriados locais e eventuais mudanças no calendário bancário de 2027
   - O regime vale só para os períodos de janeiro a outubro de 2027 e não alcança a importação de bens materiais: confirmar o que ocorre a partir de novembro de 2027
 ---
+
+> **Atualização de 1º/01/2027:** a cobrança de CBS, IBS e Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, Cofins e IPI seguem pelas regras atuais, e o destaque de CBS e IBS nas notas vale como teste. O novo prazo vem de acordo homologado no STF, que ainda será julgado pelo Plenário. Veja [o que mudou](/blog/cbs-e-ibs-so-comecam-a-ser-cobrados-em-1-de-marco-de-2027-comunicado-receita-cgibs/). Onde o texto cita o início de 2027, considere essa data.
 
 Quem vai pagar CBS e IBS em 2027 precisa de uma planilha com duas datas por mês de apuração. Na quarta-feira, 16 de dezembro, a Receita Federal e o Comitê Gestor do IBS (CGIBS) divulgaram um regime transitório de pagamento em duas etapas, previsto no **Ato Conjunto RFB/CGIBS nº 15, de 14 de dezembro de 2026**. Ele vale só para os períodos de apuração de **janeiro a outubro de 2027**.
 
@@ -34,7 +37,7 @@ Os prazos do saldo definitivo variam por período:
 | IBS | abril e maio de 2027 | último dia útil do mês seguinte | último dia útil do segundo mês seguinte |
 | CBS e IBS | junho a outubro de 2027 | último dia útil do mês seguinte | dia 15 do segundo mês seguinte |
 
-Para o IBS de janeiro a março de 2027, o saldo poderá ser pago até o último dia útil de abril de 2027. Quando a data não cair em dia útil, o pagamento deve ser feito no dia útil **anterior**.
+Para o IBS de janeiro a março de 2027, o saldo poderá ser pago até o último dia útil de abril de 2027. Com o adiamento da cobrança para 1º de março, o primeiro mês com CBS e IBS a pagar é março. Quando a data não cair em dia útil, o pagamento deve ser feito no dia útil **anterior**.
 
 ## Quem pode pular a estimativa
 

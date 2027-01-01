@@ -3,6 +3,7 @@ titulo: "Como fica a DRE com IBS e CBS: o imposto sai da receita e o crédito sa
 resumo: Com o IBS e a CBS cobrados por fora, a receita da DRE passa a mostrar o preço sem o tributo. Veja, com um exemplo numérico hipotético, o que muda na receita, no custo e no lucro de uma empresa do regime regular.
 titulo_seo: "DRE com IBS e CBS: como fica a receita líquida"
 data: 2026-11-29
+atualizado: 2027-01-01
 aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [DRE, IBS, CBS, receita líquida, crédito, margem, reforma tributária]
@@ -18,6 +19,8 @@ checagem:
   - Confirmar com a norma contábil aplicável (CPC 47, receita de contrato com cliente) o tratamento de tributos sobre vendas fora da receita, e se há orientação do CFC específica para IBS e CBS
   - O tratamento do crédito (redução do custo da compra) é a prática esperada para tributos recuperáveis; conferir se algum pronunciamento do CFC ou do CPC já orienta de outra forma
 ---
+
+> **Atualização de 1º/01/2027:** a cobrança de CBS, IBS e Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, Cofins e IPI seguem pelas regras atuais, e o destaque de CBS e IBS nas notas vale como teste. O novo prazo vem de acordo homologado no STF, que ainda será julgado pelo Plenário. Veja [o que mudou](/blog/cbs-e-ibs-so-comecam-a-ser-cobrados-em-1-de-marco-de-2027-comunicado-receita-cgibs/). Onde o texto cita o início de 2027, considere essa data.
 
 Hoje, quando o contador abre a DRE (Demonstração do Resultado do Exercício), a primeira linha costuma ser a **receita bruta**, com o ICMS, o ISS e o PIS/Cofins dentro dela. Logo abaixo vêm as "deduções": os impostos sobre a venda saem para chegar à receita líquida. Em 2027 isso começa a mudar para as empresas que apuram CBS e IBS no regime regular, e quem lê a DRE para decidir preço e margem precisa saber como.
 

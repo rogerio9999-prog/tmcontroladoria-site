@@ -3,6 +3,7 @@ titulo: "Vender em 31 de dezembro ou em 2 de janeiro? Em que ano a nota (e o imp
 resumo: A data da nota e a data do recebimento decidem em qual ano a venda conta para o limite do Simples e do MEI e para a declaração anual. Veja a regra geral, um exemplo com números e o que conferir antes da virada.
 titulo_seo: "Vender em 31/12 ou 2/1: em que ano cai o imposto?"
 data: 2026-11-24
+atualizado: 2027-01-01
 aviso: cbs-marco
 categoria: Simples Nacional
 tags: [virada de ano, nota fiscal, regime de caixa, regime de competência, Simples Nacional, MEI, limite de faturamento]
@@ -15,6 +16,8 @@ checagem:
   - Confirmar no Portal do Empreendedor como o MEI registra a receita (por recebimento ou por emissão) para fins do limite anual e da DASN-SIMEI; o texto não afirma qual critério vale
   - Os links de fontes não puderam ser abertos durante a redação (rede do ambiente restrita); conferir antes de aprovar
 ---
+
+> **Atualização de 1º/01/2027:** a cobrança de CBS, IBS e Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, Cofins e IPI seguem pelas regras atuais, e o destaque de CBS e IBS nas notas vale como teste. O novo prazo vem de acordo homologado no STF, que ainda será julgado pelo Plenário. Veja [o que mudou](/blog/cbs-e-ibs-so-comecam-a-ser-cobrados-em-1-de-marco-de-2027-comunicado-receita-cgibs/). Onde o texto cita o início de 2027, considere essa data.
 
 O cliente liga em 30 de dezembro: "Fecha o serviço hoje e manda a nota, mas eu só pago em janeiro". Ou o contrário: "Emite só dia 4, depois do feriado". Parece detalhe de calendário, mas a data muda em qual ano a venda entra no seu faturamento, no seu limite e na declaração anual.
 

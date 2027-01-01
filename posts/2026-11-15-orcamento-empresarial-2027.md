@@ -3,7 +3,7 @@ titulo: "Orçamento empresarial 2027: como montar o seu em uma tarde, com três 
 resumo: Orçamento não é previsão perfeita, é um plano para comparar com a realidade. Veja um roteiro em seis passos para pequenas empresas, com exemplo ilustrativo de três cenários e os pontos de 2027 que pesam na conta.
 titulo_seo: "Orçamento empresarial 2027 com três cenários"
 data: 2026-11-15
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 aviso: cbs-marco
 categoria: Gestão e Controladoria
 tags: [orçamento, planejamento, 2027, cenários, gestão financeira, metas]
@@ -16,6 +16,8 @@ checagem:
   - Os números do exemplo são ilustrativos e não representam uma empresa real; o reajuste de 6% nos custos fixos é hipotético
   - O valor do salário mínimo de 2027 não foi citado porque depende de decreto ainda não publicado
 ---
+
+> **Atualização de 1º/01/2027:** a cobrança de CBS, IBS e Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, Cofins e IPI seguem pelas regras atuais, e o destaque de CBS e IBS nas notas vale como teste. O novo prazo vem de acordo homologado no STF, que ainda será julgado pelo Plenário. Veja [o que mudou](/blog/cbs-e-ibs-so-comecam-a-ser-cobrados-em-1-de-marco-de-2027-comunicado-receita-cgibs/). Onde o texto cita o início de 2027, considere essa data.
 
 Dezembro chega, e com ele a pergunta: "como vai ser 2027?". A maioria dos donos de pequenas empresas responde de cabeça, e em março já não lembra o que tinha imaginado. O orçamento serve para isso: transformar a expectativa em números, para que você possa comparar mês a mês com o que de fato aconteceu e corrigir a rota cedo.
 

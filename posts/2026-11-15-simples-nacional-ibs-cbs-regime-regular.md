@@ -3,6 +3,7 @@ titulo: "Simples Nacional na Reforma: continuar no DAS ou recolher IBS e CBS por
 resumo: A partir de 2027, empresas do Simples poderão apurar IBS e CBS pelo regime regular para gerar crédito integral aos clientes. Para quem vende para outras empresas, essa pode ser a decisão mais importante dos próximos anos.
 titulo_seo: "Simples na reforma: DAS ou IBS e CBS por fora?"
 data: 2026-11-15
+atualizado: 2027-01-01
 aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [Reforma Tributária, CBS, IBS, Simples Nacional, crédito tributário, LC 214/2025]
@@ -14,6 +15,8 @@ checagem:
   - Confirmar as janelas de opção (abril e setembro) e a regra específica para o ano de 2027
   - Confirmar se o Comitê Gestor ou a Receita publicaram regulamentação da opção em 2026
 ---
+
+> **Atualização de 1º/01/2027:** a cobrança de CBS, IBS e Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, Cofins e IPI seguem pelas regras atuais, e o destaque de CBS e IBS nas notas vale como teste. O novo prazo vem de acordo homologado no STF, que ainda será julgado pelo Plenário. Veja [o que mudou](/blog/cbs-e-ibs-so-comecam-a-ser-cobrados-em-1-de-marco-de-2027-comunicado-receita-cgibs/). Onde o texto cita o início de 2027, considere essa data.
 
 A Reforma Tributária manteve o Simples Nacional. Mas, a partir de 2027, ele deixa de ser uma escolha de "pacote fechado": a empresa do Simples poderá continuar pagando tudo no DAS ou **tirar o IBS e a CBS de dentro do DAS** e apurá-los pelo regime regular, como uma empresa do Lucro Presumido ou do Real.
 

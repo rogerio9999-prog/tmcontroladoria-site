@@ -3,6 +3,7 @@ titulo: "Reforma Tributária: como conversar com o cliente sobre preço em janei
 resumo: Se o seu preço pode mudar em 2027, o cliente precisa ouvir isso de você antes de ver na nota. Um roteiro de conversa, com exemplo numérico hipotético e o que não prometer.
 titulo_seo: "Reforma e preço: como conversar com o cliente"
 data: 2026-12-06
+atualizado: 2027-01-01
 aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [reforma tributária, preço, cliente, CBS, IBS, 2027, comunicação]
@@ -16,6 +17,8 @@ checagem:
   - O texto não afirma qual será a alíquota da CBS ou do IBS nem como ela afeta cada setor; confirmar com o contador o efeito no regime e na atividade do leitor
   - A cláusula e o roteiro de conversa são prática de gestão, não exigência legal
 ---
+
+> **Atualização de 1º/01/2027:** a cobrança de CBS, IBS e Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, Cofins e IPI seguem pelas regras atuais, e o destaque de CBS e IBS nas notas vale como teste. O novo prazo vem de acordo homologado no STF, que ainda será julgado pelo Plenário. Veja [o que mudou](/blog/cbs-e-ibs-so-comecam-a-ser-cobrados-em-1-de-marco-de-2027-comunicado-receita-cgibs/). Onde o texto cita o início de 2027, considere essa data.
 
 O dono de uma oficina em Uberaba me perguntou: "Em janeiro eu aviso o cliente que o preço mudou, ou espero ele reclamar?". A resposta é a primeira. Preço que muda sem aviso vira desconfiança, e a explicação dada depois da reclamação soa como desculpa.
 

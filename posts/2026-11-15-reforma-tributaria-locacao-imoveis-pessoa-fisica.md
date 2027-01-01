@@ -3,6 +3,7 @@ titulo: "Reforma Tributária e aluguel: quando a pessoa física que aluga imóve
 resumo: Quem aluga imóveis como pessoa física só vira contribuinte de IBS e CBS se tiver mais de três imóveis alugados e receita acima de R$ 240 mil no ano. Veja as regras, o redutor social e um exemplo.
 titulo_seo: "Aluguel de pessoa física: quando paga IBS e CBS"
 data: 2026-11-15
+atualizado: 2027-01-01
 aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [aluguel, locação, pessoa física, IBS, CBS, imóveis, redutor social]
@@ -19,6 +20,8 @@ checagem:
   - Confirmar se a receita de aluguéis de 2026 já conta para o enquadramento da pessoa física como contribuinte em 2027
   - Confirmar o tratamento da locação por temporada (até 90 dias, regras próximas da hotelaria) na LC 214/2025
 ---
+
+> **Atualização de 1º/01/2027:** a cobrança de CBS, IBS e Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, Cofins e IPI seguem pelas regras atuais, e o destaque de CBS e IBS nas notas vale como teste. O novo prazo vem de acordo homologado no STF, que ainda será julgado pelo Plenário. Veja [o que mudou](/blog/cbs-e-ibs-so-comecam-a-ser-cobrados-em-1-de-marco-de-2027-comunicado-receita-cgibs/). Onde o texto cita o início de 2027, considere essa data.
 
 "Tenho alguns imóveis alugados no meu CPF. Vou ter que pagar esse IBS e CBS também?" É uma das perguntas que mais aparecem no escritório. Para a maioria dos pequenos investidores, a resposta é não. Mas há um limite, e quem passa dele vira contribuinte como se fosse uma empresa.
 

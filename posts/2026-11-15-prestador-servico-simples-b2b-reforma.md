@@ -3,6 +3,7 @@ titulo: "Prestador de serviço do Simples que atende empresas: o que muda com a 
 resumo: Se seus clientes são empresas do Lucro Presumido ou do Lucro Real, a partir de 2027 eles vão comparar quanto crédito de CBS e IBS sua nota gera. Veja o raciocínio, um exemplo e as opções do Simples.
 titulo_seo: "Prestador do Simples que atende empresas: a reforma"
 data: 2026-11-15
+atualizado: 2027-01-01
 aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [Simples Nacional, prestador de serviço, B2B, crédito, CBS, IBS]
@@ -15,6 +16,8 @@ checagem:
   - Confirmar que o adquirente do regime regular toma crédito, nas compras de optante do Simples que recolhe pelo DAS, no montante equivalente ao devido por esse regime (art. 47, § 9º, da LC 214/2025)
   - Confirmar as regras de periodicidade da opção pelo regime regular de IBS e CBS (semestral) e as datas para o segundo semestre de 2027
 ---
+
+> **Atualização de 1º/01/2027:** a cobrança de CBS, IBS e Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, Cofins e IPI seguem pelas regras atuais, e o destaque de CBS e IBS nas notas vale como teste. O novo prazo vem de acordo homologado no STF, que ainda será julgado pelo Plenário. Veja [o que mudou](/blog/cbs-e-ibs-so-comecam-a-ser-cobrados-em-1-de-marco-de-2027-comunicado-receita-cgibs/). Onde o texto cita o início de 2027, considere essa data.
 
 Pense numa empresa de manutenção industrial, numa agência de marketing ou num escritório de engenharia do Simples Nacional que atende indústrias e grandes comércios de Uberaba. Hoje, o cliente compara o valor da nota e a qualidade do serviço. A partir de 2027, ele vai comparar mais uma coisa: **quanto de crédito de CBS e IBS a nota gera**.
 

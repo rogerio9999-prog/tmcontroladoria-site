@@ -3,6 +3,7 @@ titulo: "CSOSN na nota fiscal do Simples: qual código usar em cada venda"
 resumo: O CSOSN diz ao fisco como o ICMS foi tratado em cada item da nota da empresa do Simples. Veja o que significa cada código, os casos mais comuns no comércio e os erros que custam caro.
 titulo_seo: "CSOSN: qual código usar na nota do Simples"
 data: 2026-11-15
+atualizado: 2027-01-01
 categoria: Simples Nacional
 tags: [Simples Nacional, CSOSN, NF-e, ICMS, nota fiscal]
 fontes:
@@ -15,6 +16,8 @@ checagem:
   - Confirmar a redação da Nota Técnica 2024.001 sobre o CRT 4 para MEI e a data em que passou a valer
   - Link do Portal da NF-e não abriu por ferramenta automática (redirecionamento); conferir no navegador
 ---
+
+> **Atualização de 1º/01/2027:** a cobrança de CBS, IBS e Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, Cofins e IPI seguem pelas regras atuais, e o destaque de CBS e IBS nas notas vale como teste. O novo prazo vem de acordo homologado no STF, que ainda será julgado pelo Plenário. Veja [o que mudou](/blog/cbs-e-ibs-so-comecam-a-ser-cobrados-em-1-de-marco-de-2027-comunicado-receita-cgibs/). Onde o texto cita o início de 2027, considere essa data.
 
 A nota foi rejeitada pela Sefaz, o cliente reclamou que não conseguiu tomar crédito ou, pior, o contador descobriu que a empresa pagou ICMS em dobro sobre produto com substituição tributária. Em boa parte desses casos, o problema está em três ou quatro números na linha do produto: o **CSOSN**.
 
