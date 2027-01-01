@@ -1,4 +1,5 @@
 # Em todo Pull Request (fila de revisão dos posts), confere se o site gera sem erros.
+# Nos da rotina (branches "posts/..."), confere também se o artigo novo não repete um que o blog já tem.
 name: Validar posts
 
 on:
@@ -14,3 +15,9 @@ jobs:
           python-version: "3.12"
       - run: pip install -r requirements.txt
       - run: python build.py --rascunhos
+      - name: Procurar artigo parecido
+        if: startsWith(github.head_ref, 'posts/')
+        run: |
+          git fetch --depth=1 origin "$GITHUB_BASE_REF"
+          git diff --name-only --diff-filter=A FETCH_HEAD HEAD -- posts/ > novos.txt
+          while read -r arquivo; do python parecidos.py "$arquivo"; done < novos.txt

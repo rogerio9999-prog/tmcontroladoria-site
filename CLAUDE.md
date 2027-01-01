@@ -10,13 +10,14 @@ Público: donos de pequenas e médias empresas (Simples Nacional, Presumido), ME
 - `blog.css` — estilos do blog. `site.js` — menu, eventos de contato, formulário e aviso de cookies.
 - `assets/fontes/`: letras do site (DM Sans e Playfair Display). Não usar o Google Fonts: página nova copia as linhas `rel="preload"` das páginas existentes.
 - **Topo, rodapé e dados da empresa saem do `build.py`** (constantes no começo do arquivo e funções `header`/`footer`). Nas páginas estáticas, os marcadores `<!-- TOPO -->`, `<!-- RODAPE -->`, `<!-- ENDERECO -->`, `<!-- FORMULARIO -->` e `<!-- DADOS:EMPRESA -->` são trocados no build. Nunca escreva endereço, CNPJ ou telefone à mão em uma página. `CRC_EMPRESA`, `GA4_ID` e `WEB3FORMS_KEY` vazios ficam desligados e não aparecem no site.
-- `posts/*.md` — um arquivo por artigo. **É aqui que o conteúdo diário entra.**
-- `paginas/*.md`: página fixa `/blog/calendario-de-obrigacoes/`, no formato de um post, fora das listas e dos feeds. **No primeiro dia útil de cada mês, a rotina atualiza essa página no mesmo PR do artigo:** confere a seção do mês na Agenda Tributária da Receita (uma página por dia), corrige o que mudou, põe o link da página do dia em cada data conferida, ajusta a frase que diz qual mês já foi conferido e muda o campo `atualizado`. Artigo novo sobre prazos linka para ela.
+- `posts/*.md` — um arquivo por artigo. **É aqui que o conteúdo novo entra.**
+- `paginas/*.md`: página fixa `/blog/calendario-de-obrigacoes/`, no formato de um post, fora das listas e dos feeds. **No primeiro artigo de cada mês, a rotina atualiza essa página no mesmo PR (a própria página diz qual mês já foi conferido):** confere a seção do mês na Agenda Tributária da Receita (uma página por dia), corrige o que mudou, põe o link da página do dia em cada data conferida, ajusta a frase que diz qual mês já foi conferido e muda o campo `atualizado`. Artigo novo sobre prazos linka para ela.
 - **Endereço de artigo nunca é apagado nem trocado sem redirecionamento.** Ao juntar dois artigos, leve o conteúdo para o que fica, apague o outro arquivo e ponha o endereço antigo em `REDIRECIONAMENTOS`, no `build.py`. Em 18/01/2027 os artigos de prazos de 2026 passam sozinhos a levar ao calendário (`PRAZOS_QUE_FICAM` lista as exceções).
 - `build.py` — gera o site completo em `_site/` (listagem, categorias, artigos, RSS, sitemap e os 3 últimos posts na home, no marcador `<!-- BLOG:ULTIMOS -->` do index.html).
-- `capas.py` — 12 estilos de capa que se alternam (posts do mesmo dia nunca repetem estilo). Gera as imagens de capa de cada post no build: `capa.jpg` (1200x630, prévia de link) e `instagram.jpg` (1080x1350, feed do Instagram e do Facebook, também no RSS). O `instagram.jpg` usa 5 modelos próprios (editorial escuro, claro minimalista, dados claro, textura com vidro e dados escuro), alternados entre os posts do dia sem repetir. Nas redes, o artigo de segunda, quarta e sexta vai para o feed: Instagram com o layout fixo da marca (`feed.jpg`, base em `assets/feed-base.jpg`), Facebook e LinkedIn com o `instagram.jpg`. O de terça e quinta vai para os Stories do Instagram e do Facebook (`story.jpg`, 1080x1920, sempre com a logomarca; o layout fixo do feed é o 6º modelo e reveza com os outros 5) e não sai no LinkedIn, que não tem Stories. Os dias ficam em `DIAS_FEED_REDES`, no build.py, e o Make decide pelo nome do arquivo. Fontes em `fonts/`. Não precisa fazer nada por post: a capa sai do título, da categoria e do resumo. Só posts com `data` a partir de 28/11/2026 (`CAPAS_A_PARTIR` no build.py) ganham capa; os anteriores usam a imagem padrão do site.
-- `videos/` — vídeos do menu "Vídeos". Cada um são 3 arquivos com o mesmo nome: `slug.md` (cabeçalho com `titulo`, `resumo`, `data`, `duracao` em segundos e `fontes` opcional; no corpo, o texto da narração), `slug.mp4` (720x1280, até uns 10 MB) e `slug.jpg` (capa, 720x1280). O build cria `/videos/`, a página de cada vídeo e os dados estruturados. A rotina diária não mexe nesta pasta.
-- `.github/workflows/deploy.yml` — publica no GitHub Pages a cada push na `main` e todo dia às 06:00.
+- `capas.py` — 12 estilos de capa que se alternam (posts do mesmo dia nunca repetem estilo). Gera as imagens de capa de cada post no build: `capa.jpg` (1200x630, prévia de link) e `instagram.jpg` (1080x1350, feed do Instagram e do Facebook, também no RSS). O `instagram.jpg` usa 5 modelos próprios (editorial escuro, claro minimalista, dados claro, textura com vidro e dados escuro), alternados entre os posts do dia sem repetir. Nas redes, o artigo vai para o feed no dia em que sai (segunda, quarta ou sexta): Instagram com o layout fixo da marca (`feed.jpg`, base em `assets/feed-base.jpg`), Facebook e LinkedIn com o `instagram.jpg`. Na terça e na quinta, o artigo da véspera vai para os Stories do Instagram e do Facebook (`story.jpg`, 1080x1920, sempre com a logomarca; o layout fixo do feed é o 6º modelo e reveza com os outros 5), mas não para o LinkedIn, que não tem Stories. Os dias ficam em `DIAS_FEED_REDES` e `DIAS_COM_STORY_NO_DIA_SEGUINTE`, no build.py, e o Make decide pelo nome do arquivo. Fontes em `fonts/`. Não precisa fazer nada por post: a capa sai do título, da categoria e do resumo. Só posts com `data` a partir de 28/11/2026 (`CAPAS_A_PARTIR` no build.py) ganham capa; os anteriores usam a imagem padrão do site.
+- `videos/` — vídeos do menu "Vídeos". Cada um são 3 arquivos com o mesmo nome: `slug.md` (cabeçalho com `titulo`, `resumo`, `data`, `duracao` em segundos e `fontes` opcional; no corpo, o texto da narração), `slug.mp4` (720x1280, até uns 10 MB) e `slug.jpg` (capa, 720x1280). O build cria `/videos/`, a página de cada vídeo e os dados estruturados. A rotina não mexe nesta pasta.
+- `.github/workflows/deploy.yml` — publica no GitHub Pages a cada push na `main` e todo dia de madrugada (três horários, porque o GitHub atrasa os agendamentos em várias horas).
+- `parecidos.py`: lista os artigos mais próximos de um tema ou de um texto e barra o que repete um artigo do blog (veja "Como escolher o tema"). A validação do PR também o usa.
 
 Comandos: `python build.py` (gera), `python build.py --serve` (gera e serve em localhost:8000), `python build.py --rascunhos` (inclui rascunhos e datas futuras).
 O build **falha** se um post tiver campo obrigatório faltando, categoria inválida ou slug repetido. Rode-o sempre antes de abrir o PR.
@@ -58,33 +59,39 @@ Texto em Markdown, começando direto pelo gancho (sem repetir o título).
   grafico_centro: R$ 120 mil
   ```
 - `checagem` **não aparece no site**: serve só para a revisão. Liste nele toda afirmação de que você não tem certeza absoluta (alíquotas, prazos, números de normas, links).
-- Post com `data` futura só aparece no site a partir daquele dia (o deploy roda diariamente às 06:00).
+- Post com `data` futura só aparece no site a partir daquele dia (o site se atualiza sozinho de madrugada, mas o GitHub costuma atrasar e o artigo pode entrar só no fim da manhã).
 - Na arte e na legenda do Instagram, o "Guia definitivo" do começo do título é retirado automaticamente (`titulo_instagram` no build.py). Não é preciso usar "Guia definitivo" no título.
 - As redes sociais (Instagram, Facebook e LinkedIn) recebem só os posts com `data` de segunda a sexta. Os de sábado e domingo saem normalmente no blog, mas ficam fora de `/instagram.xml` e `/facebook.xml`.
 
-## Rotina: 1 artigo por dia útil
+## Rotina: 3 artigos por semana
 
-De segunda a sexta, produzir **1 artigo**, em **um Pull Request** (`posts/AAAA-MM-DD`) para revisão. Sábado e domingo não há artigo. **Nunca fazer push direto na `main`.**
+Às segundas, quartas e sextas, produzir **1 artigo**, em **um Pull Request** (`posts/AAAA-MM-DD`) para revisão. Nos outros dias não há artigo novo. **Nunca fazer push direto na `main`.**
 
-Com poucos artigos, cada um precisa ser o mais relevante possível. O tema não segue linha fixa: é escolhido todo dia por comparação.
+Com poucos artigos, cada um precisa ser o mais relevante possível e tratar de um assunto que o blog ainda não tem. O tema não segue linha fixa: é escolhido por comparação.
 
 ### Como escolher o tema
 
-1. Leia títulos e resumos de **todos** os arquivos em `posts/`. Tema já coberto não se repete: se a regra mudou, prefira outro tema e registre no PR qual artigo antigo precisa de atualização.
-2. Levante **pelo menos 5 candidatos**, misturando novidades oficiais dos últimos 7 dias, dúvidas comuns de quem tem empresa e temas locais de Uberaba.
+1. Leia títulos e resumos de **todos** os arquivos em `posts/`.
+2. Levante **pelo menos 6 candidatos**, misturando novidades oficiais dos últimos 7 dias, dúvidas comuns de quem tem empresa e temas locais de Uberaba.
 3. Dê nota de 0 a 3 a cada um em:
    - **Alcance:** quantos donos de pequena empresa, MEIs ou pessoas físicas do público são afetados.
    - **Consequência:** quanto dinheiro, multa ou decisão depende disso.
    - **Procura:** é uma pergunta que alguém digitaria no Google ou faria ao contador.
    - **Uberaba:** ajuda quem procura contador na cidade ou trata de regra local (Prefeitura, SEF-MG, Triângulo Mineiro).
    - **Duração:** continua útil daqui a um ano.
-4. Escreva o de maior nota que você consiga confirmar em fonte oficial. Notícia só vence quando muda algo que o leitor precisa fazer ou decidir.
-5. Não repita a categoria do artigo do dia útil anterior, e publique ao menos **1 tema local de Uberaba por semana**.
-6. Segunda, quarta e sexta o artigo vai para o feed das redes: nesses dias, em empate, prefira o tema de maior alcance.
+4. **Antes de escrever, veja se já existe artigo parecido.** Comece pelo candidato de maior nota:
+   - rode `python parecidos.py "título provável" "a pergunta que o artigo responde"`, que lista os 5 artigos mais próximos do blog;
+   - leia os 5 por inteiro;
+   - se algum já responde à mesma pergunta, mesmo com outro título, outro exemplo ou outro recorte, **descarte o tema e procure outro, novo**. Não vale variação, continuação nem versão atualizada. Repita até achar um assunto que o blog não tem;
+   - se um artigo antigo estiver desatualizado, não escreva outro por cima: registre no PR qual é e o que mudou.
+5. Escreva o de maior nota que passar nessa checagem e que você consiga confirmar em fonte oficial. Notícia só vence quando muda algo que o leitor precisa fazer ou decidir.
+6. Com o artigo pronto, rode `python parecidos.py posts/AAAA-MM-DD-slug.md`. Se aparecer REPETIDO, troque o tema. A validação do PR faz a mesma conta e não deixa publicar.
+7. Não repita a categoria do artigo anterior, e publique ao menos **1 tema local de Uberaba por semana**.
+8. Os três artigos da semana vão para o feed das redes: em empate, prefira o tema de maior alcance.
 
 **Não escrever:** agenda de vencimentos ("prazos da semana", "o que vence de X a Y"), notícia sem efeito prático, detalhe técnico que só interessa a contador, variação de tema já publicado.
 
-Temas locais para começar, quando ainda não houver artigo sobre eles: quanto custa um contador em Uberaba e o que muda o preço; como alterar o contabilista na SEF-MG; ISS em Uberaba, alíquotas e nota de serviço; alvará de funcionamento em Uberaba, passo a passo; abrir clínica ou consultório em Uberaba; MEI em Uberaba, quando virar microempresa; produtor rural na região de Uberaba, CPF ou CNPJ em 2027; Imposto de Renda 2027, documentos para separar.
+Temas locais para começar, que em 01/01/2027 ainda não tinham artigo (faça a checagem assim mesmo): quanto custa um contador em Uberaba e o que muda o preço; como alterar o contabilista na SEF-MG; ISS em Uberaba, só o que é da lei municipal; licenças e registros para abrir clínica ou consultório em Uberaba; inscrição estadual em Minas, quem precisa e como pedir; AVCB e dispensa dos bombeiros em Minas; alvará sanitário em Uberaba; ITBI em Uberaba; comércio de rua e food truck em Uberaba; compra de mercadoria de outro estado pela empresa do Simples em Minas.
 
 ### Regras de conteúdo (obrigatórias)
 
@@ -122,7 +129,7 @@ O artigo da rotina nunca é marcado como rascunho: prefira um texto mais geral e
 
 ### Pull Request
 
-Título: `Posts de DD/MM/AAAA`. No corpo: título, resumo em uma frase, **a lista dos candidatos com as notas e por que este venceu**, os pontos que foram reescritos de forma geral por falta de confirmação, se houver, e a lista `checagem` copiada do arquivo, para o revisor ir direto aos pontos de risco.
+Título: `Posts de DD/MM/AAAA`. No corpo: título, resumo em uma frase, **a lista dos candidatos com as notas e por que este venceu**, **os 5 artigos mais próximos e por que o novo é diferente deles**, os temas descartados por já terem artigo, os pontos que foram reescritos de forma geral por falta de confirmação, se houver, e a lista `checagem` copiada do arquivo, para o revisor ir direto aos pontos de risco.
 
 ### Publicação automática
 
@@ -133,4 +140,5 @@ Título: `Posts de DD/MM/AAAA`. No corpo: título, resumo em uma frase, **a list
 - A cobrança de CBS, IBS e Imposto Seletivo começa em **1º de março de 2027**. Nunca escreva que começa em janeiro de 2027.
 - PIS, COFINS e IPI continuam pelas regras atuais até **28 de fevereiro de 2027**.
 - Base: acordo homologado no STF em 21/12/2026 (ADIs 8.053 e 8.071), Comunicado Conjunto RFB/CGIBS de 24/12/2026 e nota do Ministério da Fazenda de 29/12/2026. O julgamento do Plenário está pendente: antes de citar a data, confira se houve decisão nova.
+- As alíquotas de 2027 já estão definidas: **CBS de 10,4% e IBS de 0,1%**, somando **10,5%** (Resolução do Senado nº 61/2026, com os arts. 344 e 347 da LC 214/2025). Nunca escreva que a alíquota de 2027 ainda depende de definição. Até 28 de fevereiro, o destaque na nota é só teste. A referência de 2028 sai até 31/10/2027, e a alíquota cheia de 2033 ainda é estimativa (limite de 26,5%).
 - O texto da LC 214/2025 ainda traz 1º de janeiro de 2027 em vários artigos. Ao citá-los, explique o adiamento.

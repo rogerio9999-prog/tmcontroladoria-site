@@ -3,7 +3,7 @@ titulo: "Cesta básica na reforma tributária: o que continua com imposto zero e
 resumo: Arroz, feijão, leite, carnes e hortifrúti terão CBS e IBS zero. Óleo de soja, azeite e iogurte, hoje zerados de PIS e Cofins, passam a pagar. Veja a lista, a conta e como acertar o cadastro.
 titulo_seo: "Cesta básica na reforma: o que fica com imposto zero"
 descricao: "Arroz, feijão, leite, carnes e hortifrúti terão CBS e IBS zero. Óleo de soja, azeite e iogurte, hoje zerados, passam a pagar em março de 2027."
-data: 2027-01-02
+data: 2027-01-04
 categoria: Reforma Tributária
 tags: [cesta básica, alíquota zero, CBS, IBS, supermercado, hortifrúti, cClassTrib]
 fontes:
