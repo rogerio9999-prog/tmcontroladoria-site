@@ -11,9 +11,12 @@ fontes:
   - Decreto Estadual nº 43.981/2005 (regulamento do ITCD), SEF-MG | https://www.fazenda.mg.gov.br/empresas/legislacao_tributaria/decretos/d43981_2005.html
   - Valor da Ufemg em 2027 (Resolução nº 6.093/2026), SEF-MG | https://www.fazenda.mg.gov.br/empresas/legislacao_tributaria/resolucoes/ufemg.html
   - ITCD sobre doações, orientações para regularizar, SEF-MG | https://www.fazenda.mg.gov.br/empresas/impostos/itcd/doacoes.html
-  - Lei Complementar nº 227/2026, arts. 146 a 164 (normas nacionais do ITCMD), Planalto | https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp227.htm
+  - Parcelamento do ITCD em atraso, SEF-MG | https://www.fazenda.mg.gov.br/empresas/parcelamento/parcelamento_ITCD/
+  - Lei Complementar nº 227/2026, arts. 146 a 164 (normas nacionais do ITCMD), Planalto | https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm
   - Projeto de Lei nº 2.881/2024 (tramitação), Assembleia Legislativa de Minas Gerais | https://www.almg.gov.br/projetos-de-lei/PL/2881/2024
   - Mensagem nº 254/2026 (emenda com alíquotas progressivas), Assembleia Legislativa de Minas Gerais | https://www.almg.gov.br/projetos-de-lei/MSG/254/2026
+  - Lei nº 9.532/1997, art. 23 (imposto de renda de quem doa), Planalto | https://www.planalto.gov.br/ccivil_03/leis/l9532.htm
+  - Código Civil, art. 1.846 (parte reservada aos herdeiros necessários), Planalto | https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm
 checagem:
   - A situação do PL 2.881/2024 foi consultada na página da Assembleia em 01/01/2027; conferir de novo perto da publicação
   - A comparação entre a regra de hoje e a emenda foi calculada com a Ufemg de 2027 e não considera descontos
@@ -117,7 +120,7 @@ Em 1º de janeiro de 2027, o projeto aguardava relator na Comissão de Fiscaliza
 
 Essa comparação leva muita gente a pensar em adiantar a doação. A conta tem outros itens:
 
-- **Usufruto.** Em Minas, quem doa o imóvel e fica com o usufruto paga o ITCD sobre o valor total do bem. Hoje, quando o usufruto termina, não há novo ITCD.
+- **Usufruto.** Em Minas, a doação de um imóvel em que o doador fica com o usufruto paga ITCD sobre o valor total do bem. Hoje, quando o usufruto termina, não há novo ITCD.
 - **Imposto de renda do doador.** Se o bem passar por valor maior do que o da declaração, a diferença é tributada como ganho de capital.
 - **Parte dos herdeiros.** Metade do patrimônio é reservada por lei aos herdeiros necessários, como filhos e cônjuge.
 - **Controle.** O bem deixa de ser de quem doou, e desfazer a doação é difícil.

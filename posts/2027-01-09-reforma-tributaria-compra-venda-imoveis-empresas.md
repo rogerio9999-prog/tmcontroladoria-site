@@ -8,7 +8,7 @@ categoria: Reforma Tributária
 tags: [imóveis, CBS, IBS, redutor de ajuste, redutor social, loteamento, incorporação]
 fontes:
   - Lei Complementar nº 214/2025, arts. 4º, 251 a 262, 344, 347, 485 e 486, Planalto | https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214compilado.htm
-  - Decreto nº 12.955/2026 (regulamento da CBS), arts. 369 a 375, Planalto | https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/D12955.htm
+  - Decreto nº 12.955/2026 (regulamento da CBS), arts. 369 a 375, Planalto | https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm
   - Lei nº 9.718/1998, art. 3º, § 2º, IV (venda de bem do imobilizado fora do PIS e da Cofins), Planalto | https://www.planalto.gov.br/ccivil_03/leis/l9718compilada.htm
   - Resolução do Senado Federal nº 61/2026 (alíquota de referência da CBS em 2027), Senado Federal | https://legis.senado.leg.br/norma/44612226
 checagem:
@@ -33,7 +33,7 @@ A pessoa física só entra quando passa de certos limites. O assunto está em [R
 ## Metade da alíquota e dois abatimentos
 
 1. **Alíquota pela metade (art. 261).** Em 2027, a alíquota cheia soma 10,5%, com 10,4% de CBS e 0,1% de IBS. Na venda de imóvel, cai para 5,25%. No aluguel, a redução é de 70%, e a alíquota fica em 3,15%.
-2. **Redutor de ajuste (art. 257).** É um valor ligado a cada imóvel, que sai do preço antes do cálculo. Parte do custo do imóvel, corrigido pelo IPCA. Com ele, o tributo incide sobre o que o imóvel valorizou nas mãos da empresa.
+2. **Redutor de ajuste (art. 257).** É um valor ligado a cada imóvel, que sai do preço antes do cálculo. Parte do custo do imóvel, corrigido pelo IPCA. Com ele, o tributo incide só sobre o que o imóvel valorizou acima da inflação nas mãos da empresa.
 3. **Redutor social (art. 259).** É mais um abatimento, só para imóvel residencial novo (R$ 100 mil) e lote residencial (R$ 30 mil), uma vez por imóvel. Os valores são corrigidos pelo IPCA desde a publicação da lei, em janeiro de 2025.
 
 ## A data que importa: 31 de dezembro de 2026
@@ -50,10 +50,10 @@ Outras situações têm regra própria:
 | Situação do imóvel | Por onde começa o redutor |
 |---|---|
 | Em construção em 31/12/2026 | Terreno mais os custos da obra até essa data, com documento fiscal |
-| Comprado de quem não é contribuinte, a partir de 2027 | Valor da compra |
+| Comprado de quem não é contribuinte, a partir de 2027 | Valor da compra, com limite em alguns casos de revenda em menos de três anos |
 | Comprado de empresa do regime regular | Redutor que o imóvel já tinha com o vendedor |
 
-Ao valor inicial somam-se o ITBI, o laudêmio e as contrapartidas que o município exigiu para aprovar o empreendimento.
+Ao valor inicial somam-se o ITBI, o laudêmio e as contrapartidas urbanísticas e ambientais exigidas pelo poder público para o empreendimento.
 
 Um aviso sobre a escritura: se o valor destoar do mercado ou o documento não merecer fé, o Fisco pode abrir processo para definir o custo. Quem registrou a compra por menos do que pagou leva esse problema para a venda.
 
@@ -96,7 +96,7 @@ Só que a regra geral sobe a partir de 2029, com a entrada gradual do IBS, e o p
 
 ## O que continua igual
 
-O ITBI continua na compra, e o IRPJ e a CSLL continuam sobre a venda. CBS e IBS entram no lugar de PIS e Cofins.
+O ITBI continua na compra, e o IRPJ e a CSLL continuam sobre a venda. Para construtora e loteadora, que já recolhem PIS e Cofins quando vendem, a CBS entra no lugar dos dois. Para o imóvel do imobilizado, a cobrança é nova.
 
 ## O que fazer agora
 

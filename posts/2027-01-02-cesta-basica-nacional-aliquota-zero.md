@@ -87,7 +87,7 @@ As duas listas valem só para CBS e IBS. O ICMS continua existindo até o fim de
 
 ## E quem está no Simples Nacional?
 
-Para quem recolhe tudo pelo DAS (a guia única do Simples), a alíquota zero não reduz a guia. A Lei Complementar 123 (art. 24, § 1º) manda desconsiderar mudanças de alíquota feitas fora dela, e a venda de arroz entra no cálculo como qualquer outra.
+Para quem recolhe tudo pelo DAS (a guia única do Simples), a alíquota zero não reduz a guia. A Lei Complementar 123 (art. 24, § 1º) manda desconsiderar mudanças de alíquota feitas fora dela, e a venda de arroz entra no cálculo como qualquer outra. Só uma lei específica para o Simples poderia mudar isso.
 
 A situação muda para a empresa do Simples que escolhe recolher CBS e IBS por fora do DAS. Nesse caso valem as mesmas listas das demais empresas, com direito a crédito. Em um mercado que vende muita cesta básica, isso pode pesar na decisão. A comparação está em [Simples Nacional na Reforma: continuar no DAS ou recolher por fora](/blog/simples-nacional-ibs-cbs-regime-regular/).
 
@@ -102,7 +102,7 @@ Cada lista tem um código de classificação tributária, o cClassTrib, que vai 
 | Alimentos com redução de 60% (Anexo VII) | 200034 |
 | Higiene e limpeza com redução de 60% (Anexo VIII) | 200035 |
 
-O nome engana com frequência. A batata fresca está zerada, mas a batata pré-frita congelada tem outro NCM e não está na lista. Um queijo que não aparece na tabela paga, ainda que o vizinho de geladeira esteja zerado. O passo a passo da revisão está em [cClassTrib e CST no cadastro de produtos](/blog/cclasstrib-cst-nfe-cadastro-produtos/).
+O nome engana com frequência. A batata fresca está zerada. Só cozida em água ou vapor, sem sal, ela passa para a redução de 60%. Já a batata pré-frita congelada não está em nenhuma das listas e paga a alíquota cheia. Com os queijos é igual: gorgonzola e brie, que não aparecem na lista, pagam, e o queijo minas ao lado está zerado. O passo a passo da revisão está em [cClassTrib e CST no cadastro de produtos](/blog/cclasstrib-cst-nfe-cadastro-produtos/).
 
 ## O que fazer agora
 
