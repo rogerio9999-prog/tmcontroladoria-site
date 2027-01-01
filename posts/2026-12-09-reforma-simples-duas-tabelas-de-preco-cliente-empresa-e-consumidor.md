@@ -18,8 +18,6 @@ checagem:
   - O exemplo usa números fictícios: preço R$ 10.000, carga de 6% no DAS, parcela de IBS e CBS de 2% (conta refeita em Python)
 ---
 
-> **Atualização de 1º/01/2027:** a cobrança de CBS, IBS e Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, Cofins e IPI seguem pelas regras atuais, e o destaque de CBS e IBS nas notas vale como teste. O novo prazo vem de acordo homologado no STF, que ainda será julgado pelo Plenário. Veja [o que mudou](/blog/cbs-e-ibs-so-comecam-a-ser-cobrados-em-1-de-marco-de-2027-comunicado-receita-cgibs/). Onde o texto cita o início de 2027, considere essa data.
-
 Uma loja de materiais de construção em Uberaba vende para o mestre de obras (pessoa física) e para construtoras (empresas). Em 2027, os dois vão comprar o mesmo cimento pelo mesmo preço de tabela. Só que **só um deles consegue usar o imposto da nota como crédito**. Isso muda a conversa de preço, e muita gente no Simples ainda não parou para pensar.
 
 ## A diferença entre os dois clientes

@@ -18,8 +18,6 @@ checagem:
   - Os links de fontes não puderam ser abertos durante a redação (rede do ambiente restrita); conferir antes de aprovar
 ---
 
-> **Atualização de 1º/01/2027:** a cobrança de CBS, IBS e Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, Cofins e IPI seguem pelas regras atuais, e o destaque de CBS e IBS nas notas vale como teste. O novo prazo vem de acordo homologado no STF, que ainda será julgado pelo Plenário. Veja [o que mudou](/blog/cbs-e-ibs-so-comecam-a-ser-cobrados-em-1-de-marco-de-2027-comunicado-receita-cgibs/). Onde o texto cita o início de 2027, considere essa data.
-
 Você compra mercadoria de dois fornecedores. O primeiro cobra R$ 100.000 e é do Simples. O segundo também cobra R$ 100.000, mas está no regime regular. Em 2026, a escolha costuma ser sobre prazo, frete e relacionamento. Em 2027, com o IBS e a CBS (os novos tributos sobre consumo), existe um terceiro fator: **quanto de crédito cada nota devolve para você**.
 
 ## A lógica em uma frase

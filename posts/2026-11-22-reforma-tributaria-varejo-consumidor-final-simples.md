@@ -17,8 +17,6 @@ checagem:
   - Os links de fontes não puderam ser abertos durante a redação (rede do ambiente restrita); o texto não cita alíquotas nem datas além do ano de 2027
 ---
 
-> **Atualização de 1º/01/2027:** a cobrança de CBS, IBS e Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, Cofins e IPI seguem pelas regras atuais, e o destaque de CBS e IBS nas notas vale como teste. O novo prazo vem de acordo homologado no STF, que ainda será julgado pelo Plenário. Veja [o que mudou](/blog/cbs-e-ibs-so-comecam-a-ser-cobrados-em-1-de-marco-de-2027-comunicado-receita-cgibs/). Onde o texto cita o início de 2027, considere essa data.
-
 Você tem uma loja de roupas em Uberaba, vende para pessoa física e está no Simples Nacional. Em 2027, a CBS e o IBS entram em cena. A pergunta que o balcão faz é simples: **o meu preço vai mudar?**
 
 A resposta honesta é que, para a maioria dos varejistas do Simples que continuam no DAS, a mudança no dia a dia é menor do que a conversa sobre a reforma sugere. Mas há pontos que merecem atenção.

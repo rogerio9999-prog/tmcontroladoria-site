@@ -18,8 +18,6 @@ checagem:
   - A cláusula e o roteiro de conversa são prática de gestão, não exigência legal
 ---
 
-> **Atualização de 1º/01/2027:** a cobrança de CBS, IBS e Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, Cofins e IPI seguem pelas regras atuais, e o destaque de CBS e IBS nas notas vale como teste. O novo prazo vem de acordo homologado no STF, que ainda será julgado pelo Plenário. Veja [o que mudou](/blog/cbs-e-ibs-so-comecam-a-ser-cobrados-em-1-de-marco-de-2027-comunicado-receita-cgibs/). Onde o texto cita o início de 2027, considere essa data.
-
 O dono de uma oficina em Uberaba me perguntou: "Em janeiro eu aviso o cliente que o preço mudou, ou espero ele reclamar?". A resposta é a primeira. Preço que muda sem aviso vira desconfiança, e a explicação dada depois da reclamação soa como desculpa.
 
 Este texto não diz quanto o seu preço vai mudar, porque isso depende do regime, do setor e dos créditos que a empresa tem. Ele diz **como conversar** quando o seu contador já tiver o número.

@@ -18,8 +18,6 @@ checagem:
   - Os números do exemplo são fictícios e a ordem de aplicação (período atual primeiro, depois períodos futuros) vem da notícia oficial
 ---
 
-> **Atualização de 1º/01/2027:** a cobrança de CBS, IBS e Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, Cofins e IPI seguem pelas regras atuais, e o destaque de CBS e IBS nas notas vale como teste. O novo prazo vem de acordo homologado no STF, que ainda será julgado pelo Plenário. Veja [o que mudou](/blog/cbs-e-ibs-so-comecam-a-ser-cobrados-em-1-de-marco-de-2027-comunicado-receita-cgibs/). Onde o texto cita o início de 2027, considere essa data.
-
 Sua empresa fechou 2026 com crédito de PIS e Cofins que não conseguiu usar? Até agora, esse saldo ficava esperando um pedido de ressarcimento ou uma compensação com outros tributos. Em 2027 entra a CBS, e a Receita acabou de dizer como esse saldo antigo poderá ser usado para pagá-la.
 
 A regra está na **Instrução Normativa RFB nº 2.355, de 4 de dezembro de 2026**, divulgada pela Receita em 14/12. Ela cria o **Pedido de Utilização de Créditos (PUC)** e faz parte das medidas de transição do art. 378 da Lei Complementar 214/2025, a lei da reforma.

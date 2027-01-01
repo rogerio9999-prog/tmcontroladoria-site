@@ -5,6 +5,7 @@ titulo_seo: "Indústria no Simples Nacional: Anexo II e IPI"
 data: 2026-11-15
 atualizado: 2027-01-01
 categoria: Simples Nacional
+aviso: cbs-marco
 tags: [Simples Nacional, indústria, Anexo II, IPI, segregação de receitas]
 fontes:
   - Lei Complementar nº 123/2006, arts. 13, 18 e 23 e Anexos I e II | https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm
@@ -18,8 +19,6 @@ checagem:
   - Acompanhar como a redução a zero do IPI a partir de 2027 (EC 132/2023) será refletida na partilha do Anexo II; o texto não afirma nenhuma mudança de alíquota
   - Conferir o enquadramento da industrialização por encomenda com ISS (art. 18, § 4º, VI, da LC 123) antes de aplicar a casos concretos
 ---
-
-> **Atualização de 1º/01/2027:** a cobrança de CBS, IBS e Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, Cofins e IPI seguem pelas regras atuais, e o destaque de CBS e IBS nas notas vale como teste. O novo prazo vem de acordo homologado no STF, que ainda será julgado pelo Plenário. Veja [o que mudou](/blog/cbs-e-ibs-so-comecam-a-ser-cobrados-em-1-de-marco-de-2027-comunicado-receita-cgibs/). Onde o texto cita o início de 2027, considere essa data.
 
 Um cliente industrial grande pede orçamento e, na negociação, pergunta: "Vocês destacam IPI na nota?". Para quem fabrica no Simples Nacional, a resposta costuma surpreender o comprador e às vezes o próprio dono da fábrica. O IPI existe, é pago todo mês, mas vem embutido no DAS (Documento de Arrecadação do Simples Nacional) e não gera crédito para quem compra.
 

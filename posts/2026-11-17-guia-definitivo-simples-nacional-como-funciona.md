@@ -20,8 +20,6 @@ checagem:
   - Confirmar o prazo de entrega da DEFIS (o texto não cita data e orienta consultar o contador)
 ---
 
-> **Atualização de 1º/01/2027:** a cobrança de CBS, IBS e Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, Cofins e IPI seguem pelas regras atuais, e o destaque de CBS e IBS nas notas vale como teste. O novo prazo vem de acordo homologado no STF, que ainda será julgado pelo Plenário. Veja [o que mudou](/blog/cbs-e-ibs-so-comecam-a-ser-cobrados-em-1-de-marco-de-2027-comunicado-receita-cgibs/). Onde o texto cita o início de 2027, considere essa data.
-
 O Simples Nacional é o regime de tributação mais usado por pequenas empresas no Brasil. Mesmo assim, muita gente entra nele sem entender como o imposto é calculado e só descobre o custo real quando a conta chega. Este guia junta, em um lugar só, as regras que mais pesam no dia a dia, e aponta onde cada assunto tem texto próprio aqui no blog.
 
 ## O que é o Simples Nacional

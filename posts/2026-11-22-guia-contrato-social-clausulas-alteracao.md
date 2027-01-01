@@ -65,7 +65,7 @@ Dois sócios abrem uma empresa com capital de R$ 50.000: o sócio A com R$ 30.00
 - Participação de A: 30.000 ÷ 50.000 = 60%.
 - Participação de B: 20.000 ÷ 50.000 = 40%.
 
-Se o contrato prevê distribuição proporcional e a empresa apura R$ 100.000 de lucro distribuível, A recebe R$ 60.000 e B recebe R$ 40.000 (conferido: 60.000 + 40.000 = 100.000).
+Se o contrato prevê distribuição proporcional e a empresa apura R$ 100.000 de lucro distribuível, A recebe R$ 60.000 e B recebe R$ 40.000.
 
 Se o contrato prevê distribuição **desproporcional** (por exemplo, 50% para cada um porque B trabalha mais na operação), isso precisa estar escrito no contrato, e o contador precisa ser avisado. Sem o texto, a distribuição de 50% cada pode ser questionada.
 

@@ -18,8 +18,6 @@ checagem:
   - Confirmar o ritmo de substituição dos tributos da importação atuais (II e IPI continuam; PIS/Cofins-importação, ICMS) ao longo da transição
 ---
 
-> **Atualização de 1º/01/2027:** a cobrança de CBS, IBS e Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, Cofins e IPI seguem pelas regras atuais, e o destaque de CBS e IBS nas notas vale como teste. O novo prazo vem de acordo homologado no STF, que ainda será julgado pelo Plenário. Veja [o que mudou](/blog/cbs-e-ibs-so-comecam-a-ser-cobrados-em-1-de-marco-de-2027-comunicado-receita-cgibs/). Onde o texto cita o início de 2027, considere essa data.
-
 Você compra de um fornecedor da China, da Argentina ou dos Estados Unidos e já sabe que o preço final depende de dólar, frete e imposto de importação. A Reforma Tributária acrescenta uma pergunta: **o que muda no imposto que você paga na entrada da mercadoria?** A resposta curta é que o IBS e a CBS (os novos tributos sobre consumo) também alcançam a importação, e o que o importador paga pode voltar como crédito na revenda.
 
 ## O princípio: tributar onde se consome

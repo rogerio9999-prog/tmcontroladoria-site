@@ -19,8 +19,6 @@ checagem:
   - Confirmar a redação do art. 487 da LC 214/2025 sobre a opção de 3,65% para locações com contratos anteriores à lei
 ---
 
-> **Atualização de 1º/01/2027:** a cobrança de CBS, IBS e Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, Cofins e IPI seguem pelas regras atuais, e o destaque de CBS e IBS nas notas vale como teste. O novo prazo vem de acordo homologado no STF, que ainda será julgado pelo Plenário. Veja [o que mudou](/blog/cbs-e-ibs-so-comecam-a-ser-cobrados-em-1-de-marco-de-2027-comunicado-receita-cgibs/). Onde o texto cita o início de 2027, considere essa data.
-
 Imagine um contrato de manutenção assinado em 2025, com prazo de cinco anos, reajuste anual pelo IPCA e a frase "o preço inclui todos os tributos". Esse contrato vai passar pela extinção do PIS e da Cofins, pela entrada da CBS em 2027 e pela troca gradual de ISS por IBS até 2033. Quem assinou o contrato pensou em um sistema tributário que vai deixar de existir.
 
 ## O que a lei resolve e o que não resolve

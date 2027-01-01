@@ -163,9 +163,10 @@ PRAZOS_QUE_FICAM = {
 REQUIRED = ["titulo", "resumo", "data", "categoria", "fontes"]
 # Avisos de mudança de regra, mostrados no início do artigo (campo `aviso` do post).
 AVISOS = {
-    "cbs-marco": ('<strong>Atualização de 29/12/2026:</strong> a cobrança de CBS, IBS e Imposto Seletivo foi adiada de '
+    "cbs-marco": ('<strong>Atualização de 1º/01/2027:</strong> a cobrança de CBS, IBS e Imposto Seletivo foi adiada de '
                   'janeiro para <strong>1º de março de 2027</strong>. Até 28/02, PIS, Cofins e IPI seguem como hoje, e a '
-                  'CBS e o IBS aparecem na nota só como teste. Onde este texto falar em janeiro ou no início de 2027, '
+                  'CBS e o IBS aparecem na nota só como teste. O novo prazo vem de acordo homologado no STF, que ainda '
+                  'será julgado pelo Plenário. Onde este texto falar em janeiro ou no início de 2027, '
                   'considere a nova data. No destaque em nota, a alíquota da CBS é de 10,4% e a do IBS, de 0,1%, antes de reduções. '
                   '<a href="/blog/cbs-e-ibs-so-comecam-a-ser-cobrados-em-1-de-marco-de-2027-comunicado-receita-cgibs/">'
                   'Entenda o adiamento</a>.'),

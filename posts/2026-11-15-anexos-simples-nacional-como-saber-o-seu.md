@@ -5,6 +5,7 @@ titulo_seo: "Anexos do Simples Nacional: como saber qual é o seu"
 data: 2026-11-15
 atualizado: 2027-01-01
 categoria: Simples Nacional
+aviso: cbs-marco
 tags: [Simples Nacional, anexos, CNAE, alíquota, Fator R]
 fontes:
   - Lei Complementar nº 123/2006, art. 18 e Anexos I a V | https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm
@@ -14,8 +15,6 @@ checagem:
   - Conferir as alíquotas nominais e parcelas a deduzir da 2ª faixa dos Anexos I a V usadas na tabela comparativa (redação da LC 155/2016, sem alteração conhecida para 2026)
   - Confirmar se a LC 227/2026 altera a estrutura dos anexos a partir de 2027 (a mudança conhecida é na partilha, com CBS e IBS no lugar de PIS, Cofins, ICMS e ISS)
 ---
-
-> **Atualização de 1º/01/2027:** a cobrança de CBS, IBS e Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, Cofins e IPI seguem pelas regras atuais, e o destaque de CBS e IBS nas notas vale como teste. O novo prazo vem de acordo homologado no STF, que ainda será julgado pelo Plenário. Veja [o que mudou](/blog/cbs-e-ibs-so-comecam-a-ser-cobrados-em-1-de-marco-de-2027-comunicado-receita-cgibs/). Onde o texto cita o início de 2027, considere essa data.
 
 "Meu vizinho de sala também é do Simples e paga muito menos que eu." Essa frase aparece com frequência aqui no escritório, e quase sempre a explicação é a mesma: as duas empresas estão em **anexos diferentes** do Simples Nacional.
 

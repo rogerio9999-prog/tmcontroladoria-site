@@ -16,8 +16,6 @@ checagem:
   - A frase de que a despesa do cliente não gera crédito para quem apenas repassa é uma consequência lógica da regra e não uma citação do texto. Revisar se for usada em contrato
 ---
 
-> **Atualização de 1º/01/2027:** a cobrança de CBS, IBS e Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, Cofins e IPI seguem pelas regras atuais, e o destaque de CBS e IBS nas notas vale como teste. O novo prazo vem de acordo homologado no STF, que ainda será julgado pelo Plenário. Veja [o que mudou](/blog/cbs-e-ibs-so-comecam-a-ser-cobrados-em-1-de-marco-de-2027-comunicado-receita-cgibs/). Onde o texto cita o início de 2027, considere essa data.
-
 Uma empresa de eventos de Uberaba monta a festa de um cliente. No meio do caminho, paga o aluguel do salão e depois cobra esse valor de volta. Em 2027, com CBS e IBS, a pergunta é direta: esse reembolso entra no valor da nota e paga imposto, ou fica de fora?
 
 A resposta da lei é "depende de como a nota do salão foi emitida". Quem repassa despesas do cliente (frete, taxa, hospedagem, custas, ingresso) precisa acertar esse detalhe antes de janeiro.

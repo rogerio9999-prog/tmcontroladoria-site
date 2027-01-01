@@ -17,8 +17,6 @@ checagem:
   - Confirmar a afirmação de que, para quem está no Simples puro, os tributos continuam sendo pagos no DAS, e a de que o cliente empresa pode perguntar sobre crédito (o alcance do crédito para quem compra de empresa do Simples está no regulamento)
 ---
 
-> **Atualização de 1º/01/2027:** a cobrança de CBS, IBS e Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, Cofins e IPI seguem pelas regras atuais, e o destaque de CBS e IBS nas notas vale como teste. O novo prazo vem de acordo homologado no STF, que ainda será julgado pelo Plenário. Veja [o que mudou](/blog/cbs-e-ibs-so-comecam-a-ser-cobrados-em-1-de-marco-de-2027-comunicado-receita-cgibs/). Onde o texto cita o início de 2027, considere essa data.
-
 Janeiro chega, o cliente pega a nota e pergunta ao atendente: "por que veio escrito CBS aqui?". O atendente, com boa vontade, responde o que acha que sabe. E a empresa fica com uma promessa errada, dita no balcão, sem que o dono tenha percebido.
 
 Esse risco é pequeno, barato de evitar e quase ninguém o trata. O caminho é treinar a equipe por 20 minutos, com um roteiro simples.

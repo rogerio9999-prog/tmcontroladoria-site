@@ -18,8 +18,6 @@ checagem:
   - Os exemplos usam tributação cheia, sem reduções nem regimes específicos, e não substituem a apuração de cada empresa
 ---
 
-> **Atualização de 1º/01/2027:** a decisão já foi publicada no Diário Oficial, como Resolução do Senado nº 61. O texto passou a mostrar a alíquota que vai na nota (10,4% de CBS e 0,1% de IBS) e um exemplo com o crédito das compras.
-
 Em 9 de dezembro de 2026, o Senado votou o número que muita empresa esperava para fechar a tabela de preços: a **alíquota de referência da CBS em 2027**. O plenário aprovou **10,5%**, abaixo dos 11,3% calculados pelo TCU (Tribunal de Contas da União). A resolução saiu no Diário Oficial em 11 de dezembro.
 
 A pergunta do dono de empresa é direta: o que eu faço com isso?
