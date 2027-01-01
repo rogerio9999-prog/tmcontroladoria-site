@@ -1,65 +1,75 @@
 ---
 titulo: "Como conferir se a sua opção do Simples e do IBS/CBS para 2027 ficou como você queria"
-resumo: Antes de a janela de cancelamento fechar, vale confirmar no portal o que está registrado para 2027. Veja o passo a passo da conferência, os sinais de que algo ficou diferente do combinado e o que perguntar ao contador.
+resumo: O prazo para cancelar as opções terminou em 20/12/2026. Veja como confirmar se a empresa ficou no Simples Puro ou no Híbrido, os sinais de erro e o que perguntar ao contador.
 titulo_seo: "Opção do Simples e do IBS/CBS 2027: como conferir"
 data: 2026-11-29
+atualizado: 2027-01-01
+aviso: cbs-marco
 categoria: Simples Nacional
-tags: [Simples Nacional, 2027, IBS, CBS, regime regular, opção, conferência]
+tags: [Simples Nacional, 2027, IBS, CBS, regime regular, Simples Híbrido, opção, conferência]
 fontes:
+  - Receita Federal, prazo para cancelamento das opções termina em 20 de dezembro (15/12/2026) | https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/prazo-para-cancelamento-das-opcoes-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs-termina-em-20-de-dezembro
+  - Receita Federal, Simples Nacional 2027: novos prazos (29/09/2026) | https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/setembro/simples-nacional-2027-entenda-os-novos-prazos-e-faca-sua-escolha-com-consciencia-e-tranquilidade
   - Portal do Simples Nacional, Receita Federal | https://www8.receita.fazenda.gov.br/simplesnacional/
   - Lei Complementar nº 123/2006, Estatuto da Microempresa e do Simples Nacional, Planalto | https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm
   - Lei Complementar nº 214/2025, texto compilado, Planalto | https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214compilado.htm
 checagem:
-  - Os sites oficiais não puderam ser abertos durante a redação (rede do ambiente restrita); confirmar que os links de fontes abrem e tratam do assunto citado
-  - Confirmar na Resolução CGSN vigente a janela de cancelamento das opções de 2027 (o blog adota até 20/12/2026; parte do noticiário cita 30/11) e se ela vale para as duas escolhas
-  - Confirmar o nome exato do serviço de consulta de optantes no Portal do Simples Nacional (o texto descreve de forma geral, sem nomes de menus)
-  - Confirmar que o acesso para consultar e alterar a opção exige código de acesso ou conta gov.br com nível adequado ou certificado digital
+  - A notícia da Receita não diz se haverá nova janela de opção para o segundo semestre de 2027; o texto não afirma nada sobre isso
+  - Confirmar se o adiamento da cobrança para 1º/03/2027 alterou o período da opção pelo regime regular (janeiro a junho de 2027)
+  - Confirmar o nome do serviço de consulta no Portal do Simples Nacional
 ---
 
-Você (ou o seu contador) fez a escolha para 2027 em setembro ou outubro. Passou o prazo, ninguém reclamou, e a vida seguiu. O problema é que uma opção registrada errada só aparece quando a primeira guia de janeiro sai diferente do esperado. A boa notícia: ainda dá tempo de conferir, e a conferência leva uns dez minutos.
+Você (ou o seu contador) fez a escolha para 2027 em setembro ou outubro, o prazo para cancelar acabou em 20 de dezembro, e a vida seguiu. O problema é que uma opção registrada errada só aparece quando a primeira guia sai diferente do esperado. A conferência leva uns dez minutos.
 
-O blog já explicou [o prazo de cancelamento da opção do Simples para 2027](/blog/simples-2027-cancelar-opcao-ate-20-dezembro/). Este texto é o complemento prático: **como saber o que ficou registrado**.
+## São duas escolhas, e uma não depende da outra
 
-## São duas escolhas, e elas se confundem
+1. **Permanecer no Simples Nacional em 2027.** A opção foi de 1º/09 a 15/10/2026.
+2. **Apurar IBS e CBS fora do DAS, de janeiro a junho de 2027.** A opção foi de 1º/09 a 30/10/2026.
 
-Para 2027, uma empresa do Simples tem, na prática, duas perguntas separadas:
+Nas duas, o cancelamento podia ser feito de 3/11 a 20/12/2026: a primeira, no Portal do Simples Nacional; a segunda, no mesmo serviço em que a opção foi feita.
 
-1. **Continuo no Simples Nacional?** É a opção pelo regime em si.
-2. **Como recolho o IBS e a CBS?** Dentro do DAS, como sempre, ou por fora, no regime regular, apurando e recolhendo esses dois tributos à parte (o chamado modelo híbrido). Veja [Simples Nacional e IBS/CBS: quando o regime regular entra](/blog/simples-nacional-ibs-cbs-regime-regular/).
+Quem recolhe tudo no DAS está no que a Receita chama de **Simples Nacional Puro**. Quem optou por apurar IBS e CBS pelo regime regular está no **Simples Híbrido**. Cancelar a segunda escolha **não tira a empresa do Simples**: ela só volta a recolher os dois tributos dentro do DAS. Quem queria manter o que escolheu não precisava fazer nada.
 
-Os prazos dessas escolhas foram tratados em datas diferentes pelo Comitê Gestor do Simples Nacional (CGSN), e é comum confundir uma com a outra. Por isso a conferência precisa olhar as duas.
+Segundo a Receita, o cancelamento é irretratável: quem cancelou não consegue refazer a opção para o mesmo período. A orientação não trata de nova janela, então não conte com uma.
 
 ## Passo a passo da conferência
 
-1. **Reúna o CNPJ e o acesso.** O Portal do Simples Nacional pede código de acesso, conta gov.br ou certificado digital da empresa. Se o contador cuida disso, peça a ele que faça junto com você ou que envie o comprovante.
-2. **Consulte a situação de optante.** Na área de consultas do portal, veja se a empresa consta como optante pelo Simples e a partir de quando.
-3. **Abra o resumo da opção para 2027.** Confirme qual modelo de IBS e CBS está registrado: dentro do DAS ou no regime regular.
-4. **Guarde o comprovante.** Salve o arquivo ou tire uma captura da tela com data e hora. Em caso de divergência futura, é a sua prova.
-5. **Compare com o que foi combinado.** A decisão foi tomada com base em simulação? Então o registro precisa ser igual ao cenário que ganhou.
+1. **Reúna o CNPJ e o acesso.** O Portal do Simples Nacional pede código de acesso, conta gov.br ou certificado digital da empresa. Se o contador cuida disso, peça o comprovante.
+2. **Consulte a situação de optante.** Veja se a empresa consta como optante pelo Simples em 2027.
+3. **Confirme o modelo de IBS e CBS:** puro (tudo no DAS) ou híbrido (fora do DAS).
+4. **Compare com o que foi combinado.** A divergência mais comum é entre o que o contador registrou e o que o dono entendeu.
+5. **Guarde o comprovante**, com data e hora.
 
 ## Sinais de que algo ficou diferente
 
 - A empresa aparece como optante, mas o modelo de IBS e CBS é o oposto do que foi decidido.
 - A opção foi registrada sem que você lembre de ter autorizado.
-- O contador mudou no meio do ano e a escolha foi feita por quem não tinha o histórico da simulação.
-- Há pendência no cadastro que pode impedir a permanência no Simples (veja a caixa postal em [DTE-SN: a caixa postal do Simples Nacional](/blog/dte-sn-caixa-postal-simples-nacional/)).
+- O contador mudou no meio do ano, e a escolha foi feita por quem não tinha o histórico da simulação.
+- Há pendência que pode impedir a permanência no Simples (veja a [caixa postal do Simples Nacional](/blog/dte-sn-caixa-postal-simples-nacional/)).
 
-Se encontrar qualquer um desses pontos, **fale com o contador antes de mexer em qualquer coisa**. Cancelar ou refazer uma opção tem regras e prazos próprios, e a janela é limitada.
+Se encontrar qualquer um desses pontos, **fale com o contador antes de mexer em qualquer coisa**.
 
-## Por que a escolha do modelo importa na prática
+## O que cada escolha muda na rotina
 
-Quem fica no modelo tradicional continua com uma guia única. Quem vai para o regime regular de IBS e CBS passa a apurar esses tributos com notas, créditos e uma rotina mensal própria. Isso pode compensar para empresas que vendem para outras empresas e têm muitos créditos a aproveitar, e pesar para quem vende para consumidor final e tem poucos insumos. A comparação com números está em [como comparar o fornecedor do Simples com o do regime regular em 2027](/blog/comparar-fornecedor-simples-regime-regular-2027/).
+Três empresas fictícias, todas no Simples:
 
-Um exemplo de raciocínio, com números fictícios: uma oficina de Uberaba que vende peças e serviço para frotas de empresas tem compras relevantes de fornecedores com nota. Seus clientes são empresas que querem crédito. Para ela, o regime regular merece simulação. Já um salão que atende só pessoa física e compra pouco com nota provavelmente tem pouco crédito a gerar, e o modelo tradicional tende a ser mais simples. Nenhum dos dois casos substitui a simulação feita com os números reais.
+| Empresa | Escolha registrada | O que muda quando a cobrança começar |
+|---|---|---|
+| Oficina | Simples Puro | Continua com uma guia só, o DAS |
+| Distribuidora | Simples Híbrido | DAS mais apuração de IBS e CBS fora dele; precisa de sistema e rotina de crédito |
+| Clínica | Cancelou o regime regular em 20/12 | Passa para o Simples Puro; revisar a tabela de preços para clientes empresa |
+
+O híbrido pode compensar para quem vende para outras empresas e tem muitos créditos, e pesar para quem vende ao consumidor final e compra pouco com nota. A lógica está em [Simples Nacional e IBS/CBS: quando o regime regular entra](/blog/simples-nacional-ibs-cbs-regime-regular/), e as datas de pagamento, em [novo prazo para pagar CBS e IBS em 2027](/blog/reforma-prazo-pagar-cbs-ibs-2027-valor-estimado-saldo-definitivo/).
 
 ## Cuidado com mensagens falsas
 
-Nesta época circulam e-mails e mensagens dizendo que a opção da sua empresa "venceu" ou "foi cancelada" e pedindo clique em link. A conferência é feita só no portal oficial, digitado por você. Veja [golpe da mensagem falsa da Receita sobre dívida no Simples](/blog/golpe-mensagem-receita-federal-divida-simples/).
+Circulam e-mails e mensagens dizendo que a opção da sua empresa "venceu" ou "foi cancelada", com um link para clicar. A conferência é feita só no portal oficial, digitado por você. Veja [golpe da mensagem falsa da Receita sobre dívida no Simples](/blog/golpe-mensagem-receita-federal-divida-simples/).
 
 ## O que fazer agora
 
-- Peça ao contador, ou faça você mesmo, a consulta da opção registrada para 2027.
-- Confira as **duas** escolhas: permanência no Simples e modelo de IBS e CBS.
-- Salve o comprovante com data e hora.
-- Se algo estiver diferente do combinado, leve ao contador antes do fim da janela de cancelamento (confirme a data final com ele; o blog trabalha com 20/12/2026, um domingo).
-- Anote no calendário a data em que a decisão estará fechada.
+1. Peça ao contador o comprovante das **duas** escolhas: permanência no Simples e modelo de IBS e CBS.
+2. Confira se o sistema emissor está preparado para a modalidade registrada, como no post [primeira nota de 2027](/blog/reforma-primeira-nota-de-2027-seis-conferencias-antes-de-emitir/).
+3. Se você vende para empresas que tomam crédito, avise o que muda para elas.
+4. Guarde a conferência no arquivo da empresa.
+
+A escolha entre puro e híbrido é decisão de cada caso. O texto explica a regra; a análise do seu negócio é com o contador.

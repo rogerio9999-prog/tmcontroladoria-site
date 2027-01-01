@@ -1,11 +1,13 @@
 ---
 titulo: "Restituição do IR: como consultar o lote, por que ainda não caiu e como corrigir"
-resumo: Em 2026 foram quatro lotes regulares, de maio a agosto, e lotes residuais mensais depois disso. Veja como consultar, quem tem prioridade, como a restituição é corrigida e o que fazer se ela está retida.
+resumo: Em 2026 foram quatro lotes regulares e lotes residuais até 30 de dezembro. Veja como consultar, quem tem prioridade, como a restituição é corrigida e o que fazer se ela está retida.
 titulo_seo: "Restituição do IR: como consultar o lote"
 data: 2026-11-15
+atualizado: 2027-01-01
 categoria: Pessoa Física
 tags: [restituição, IRPF, lotes, malha fina, Receita Federal]
 fontes:
+  - Receita Federal, lote residual de dezembro de 2026 | https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-consulta-ao-lote-residual-de-restituicao-do-irpf-2026-nesta-terca-feira-22
   - Receita Federal, Lotes de restituição | https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/restituicao/lotes
   - Ministério da Fazenda, regras do IRPF 2026 e calendário de lotes | https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/marco/receita-federal-anuncia-regras-para-declaracao-do-imposto-de-renda-da-pessoa-fisica-2026
   - Receita Federal, lote residual de outubro de 2026 | https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/outubro/receita-federal-abre-consulta-ao-lote-residual-de-restituicao-do-irpf-2026-nesta-sexta-feira-23
@@ -14,7 +16,7 @@ checagem:
   - Confirmar a regra de correção da restituição (Selic acumulada a partir do mês seguinte ao fim do prazo de entrega, mais 1% no mês do crédito)
 ---
 
-A declaração foi entregue em março, a restituição prometia vir em maio e, em novembro, nada. Se é o seu caso, você não está sozinho. Todo mês a Receita paga um lote residual com centenas de milhares de restituições atrasadas. O importante é descobrir **por que** a sua ainda não saiu.
+A declaração foi entregue em março, a restituição prometia vir em maio e, no fim do ano, nada. Se é o seu caso, você não está sozinho. Todo mês a Receita paga um lote residual com centenas de milhares de restituições atrasadas. O importante é descobrir **por que** a sua ainda não saiu.
 
 ## O calendário de 2026
 
@@ -29,7 +31,9 @@ Em 2026, a Receita reduziu de cinco para **quatro lotes regulares**:
 
 Houve ainda um **lote especial**, em 15 de julho, da chamada restituição automática: a Receita gerou uma declaração simplificada para parte das pessoas que não eram obrigadas a declarar, mas tiveram imposto retido, com crédito de até R$ 1 mil via Pix.
 
-Depois de agosto, vêm os **lotes residuais**, normalmente um por mês. O de outubro, por exemplo, teve consulta liberada em 23/10 e crédito em 30/10, com 184.442 restituições.
+Depois de agosto, vêm os **lotes residuais**, normalmente um por mês. O de outubro, por exemplo, teve consulta liberada em 23/10 e crédito em 30/10, com 184.442 restituições. O de dezembro, o último do ano, abriu a consulta em 22/12, com crédito em 30/12: foram 141.594 restituições, que somaram R$ 498,5 milhões.
+
+Seu nome não apareceu em nenhum? Os motivos comuns são pendência na declaração, CPF irregular ou inclusão em outro lote. A consulta mostra qual é o seu caso.
 
 ## Quem recebe primeiro
 
@@ -40,7 +44,7 @@ A lei define prioridades. Em 2026, a ordem foi:
 3. contribuintes cuja maior fonte de renda é o **magistério**;
 4. quem usou a **declaração pré-preenchida** e escolheu receber por **Pix**.
 
-Depois, os demais, pela ordem de entrega. Entregar cedo, usar a pré-preenchida e indicar a chave Pix CPF aumentam a chance de cair nos primeiros lotes.
+Depois, os demais, pela ordem de entrega. Entregar cedo, usar a pré-preenchida e indicar a chave Pix CPF aumentam a chance de cair nos primeiros lotes. No lote de dezembro, 90.968 pessoas sem prioridade legal passaram na frente por terem usado a pré-preenchida, o Pix ou os dois. Só 11.402 estavam sem nenhuma prioridade.
 
 ## Como consultar
 
@@ -72,7 +76,7 @@ A correção não compensa ficar meses em malha, mas significa que você não pe
 ## Problemas com o banco
 
 - O crédito só é feito em conta do **titular da declaração**. Conta de outra pessoa, mesmo cônjuge, não serve.
-- Se a conta informada estiver errada ou encerrada, o valor fica disponível no Banco do Brasil. O reagendamento é feito pelo portal ou pela central do BB, com o número do recibo da declaração.
+- Se a conta informada estiver errada ou encerrada, o valor fica disponível no Banco do Brasil. O reagendamento é feito pelo portal ou pela central do BB, com o número do recibo da declaração. O passo a passo está em [restituição que voltou por conta errada](/blog/restituicao-voltou-conta-errada-como-receber-de-novo/).
 - Se o dinheiro não for resgatado em **um ano**, é preciso pedir pelo e-CAC.
 
 ## Restituição de anos anteriores

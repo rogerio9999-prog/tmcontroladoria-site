@@ -66,7 +66,7 @@ O saldo de R$ 180.000 cobre março e abril inteiros e parte de maio: 60.000 + 70
 
 ## Por que isso importa para o fluxo de caixa
 
-Saldo credor parado é caixa que a empresa já pagou de forma antecipada ao fornecedor, na compra. Poder abater a CBS com ele muda a conta de 2027. Para entender o efeito do crédito no preço e no caixa, vale ler [o que fazer com saldo credor de IBS e CBS](/blog/saldo-credor-ibs-cbs-o-que-fazer/) e [como o split payment mexe no fluxo de caixa](/blog/reforma-tributaria-fluxo-de-caixa-split-payment-exemplo/).
+Saldo credor parado é caixa que a empresa já pagou de forma antecipada ao fornecedor, na compra. Poder abater a CBS com ele muda a conta de 2027. Para entender o efeito do crédito no preço e no caixa, vale ler [o que fazer com saldo credor de IBS e CBS](/blog/saldo-credor-ibs-cbs-o-que-fazer/) e [como o split payment mexe no fluxo de caixa](/blog/split-payment-como-vai-funcionar/).
 
 ## O que fazer agora
 

@@ -42,7 +42,7 @@ Marta declarou em maio e informou uma conta que já havia sido encerrada. A rest
 - Prefira **Pix com CPF** como chave, quando o banco permitir, e confira se a chave está no seu nome.
 - Antes de entregar, confira agência, conta e dígito.
 - Feche a conta só depois de receber a restituição, ou atualize os dados na declaração.
-- Quando o seu nome estiver no lote, consulte a situação. O post sobre o [lote residual de dezembro](/blog/lote-residual-restituicao-irpf-2026-consulta-terca-22-pagamento-30-dezembro/) mostra como.
+- Quando o seu nome estiver no lote, consulte a situação. O post sobre o [lote residual de dezembro](/blog/restituicao-ir-lotes-como-consultar/) mostra como.
 
 ## O que fazer agora
 

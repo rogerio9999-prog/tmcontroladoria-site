@@ -73,7 +73,7 @@ Quem continua no modelo tradicional do Simples Nacional segue com o DAS tratado 
 - **Lançar o preço com tributo como receita.** A margem parece maior, e o caixa não bate.
 - **Lançar o tributo da compra como custo, apesar de ele gerar crédito.** O custo fica inflado e o preço calculado fica alto demais.
 - **Esquecer o crédito que não pode ser aproveitado.** Se a compra não gera crédito, o valor total é custo. Veja o que gera ou não crédito em [crédito amplo: o que gera crédito de IBS e CBS](/blog/credito-amplo-ibs-cbs-o-que-gera-credito/).
-- **Misturar o prazo de recebimento com o de recolhimento.** O tributo da venda a prazo pode precisar ser pago antes de o dinheiro entrar. O efeito no caixa está em [fluxo de caixa com split payment: exemplo](/blog/reforma-tributaria-fluxo-de-caixa-split-payment-exemplo/).
+- **Misturar o prazo de recebimento com o de recolhimento.** O tributo da venda a prazo pode precisar ser pago antes de o dinheiro entrar. O efeito no caixa está em [fluxo de caixa com split payment: exemplo](/blog/split-payment-como-vai-funcionar/).
 
 ## O que fazer agora
 

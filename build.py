@@ -136,6 +136,11 @@ CATEGORIES = {
 # os links internos para ele passam a apontar para o novo. Nunca apague um artigo sem pôr o endereço aqui.
 CALENDARIO = "calendario-de-obrigacoes"
 REDIRECIONAMENTOS = {
+    "guia-definitivo-fechamento-do-ano-da-empresa-o-que-conferir-em-janeiro-para-o-balanco-e-as-declaracoes": "fechamento-contabil-fim-de-ano-checklist",
+    "reforma-tributaria-fluxo-de-caixa-split-payment-exemplo": "split-payment-como-vai-funcionar",
+    "comite-gestor-ibs-ajustes-regulamento-dere": "regulamentos-ibs-cbs-ajustados-publicacao-dezembro-o-que-fazer",
+    "lote-residual-restituicao-irpf-2026-consulta-terca-22-pagamento-30-dezembro": "restituicao-ir-lotes-como-consultar",
+    "reforma-prazo-de-20-12-passou-como-conferir-sua-opcao-simples-puro-ou-hibrido": "conferir-opcao-simples-ibs-cbs-2027-antes-do-prazo",
     "guia-definitivo-abrir-empresa-passo-a-passo-uberaba": "abrir-empresa-passo-a-passo-uberaba",
     "guia-definitivo-custo-real-de-um-funcionario": "custo-funcionario-clt-calculo",
     "guia-definitivo-receita-bruta-simples-nacional-o-que-conta": "receita-bruta-simples-o-que-entra",

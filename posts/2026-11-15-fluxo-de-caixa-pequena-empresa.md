@@ -104,7 +104,7 @@ Se o seu fluxo mostra apertos todo mês, mesmo com lucro, o problema provavelmen
 - **Antes de uma retirada extra:** olhe o menor saldo previsto, não o de hoje.
 - **Antes de pedir crédito:** o fluxo mostra quanto e por quanto tempo você precisa. Veja [como preparar a empresa para pedir crédito](/blog/guia-definitivo-preparar-empresa-pedir-credito-banco/).
 
-Com a Reforma Tributária, a forma de recolher o imposto muda e pode mexer no caixa, principalmente de quem sai do DAS. O raciocínio está em [o caixa e o split payment](/blog/reforma-tributaria-fluxo-de-caixa-split-payment-exemplo/).
+Com a Reforma Tributária, a forma de recolher o imposto muda e pode mexer no caixa, principalmente de quem sai do DAS. O raciocínio está em [o caixa e o split payment](/blog/split-payment-como-vai-funcionar/).
 
 ## O que fazer agora
 

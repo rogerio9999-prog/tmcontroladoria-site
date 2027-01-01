@@ -42,7 +42,7 @@ Aproveite para pagar também o que você já tem em aberto: aluguel, fornecedor 
 
 ## Quarta, 30/12: restituição
 
-Quem estava no lote residual da restituição do IRPF 2026 recebe o crédito em 30/12, conforme a Receita. Veja o post sobre o [lote residual](/blog/lote-residual-restituicao-irpf-2026-consulta-terca-22-pagamento-30-dezembro/).
+Quem estava no lote residual da restituição do IRPF 2026 recebe o crédito em 30/12, conforme a Receita. Veja o post sobre o [lote residual](/blog/restituicao-ir-lotes-como-consultar/).
 
 ## Quinta, 7/01, ou sexta, 8/01: salário
 

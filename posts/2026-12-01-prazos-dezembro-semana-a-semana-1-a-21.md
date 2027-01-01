@@ -46,7 +46,7 @@ A regra do aviso das férias coletivas está em [férias coletivas de fim de ano
 | 15/12 | terça | Eventos periódicos do eSocial e EFD-Reinf, conforme o caso |
 | 18/12 | sexta | Pagar a segunda parcela do 13º e decidir sobre cancelar a opção de 2027 |
 
-O 15/12 também é o prazo do Senado para fixar a alíquota de referência da CBS de 2027. Esse prazo não é obrigação da sua empresa, mas afeta a planilha de preços. Veja [alíquota da CBS em 2027](/blog/senado-aliquota-cbs-2027-prazo-15-dezembro/).
+O 15/12 também é o prazo do Senado para fixar a alíquota de referência da CBS de 2027. Esse prazo não é obrigação da sua empresa, mas afeta a planilha de preços. Veja [alíquota da CBS em 2027](/blog/senado-fixa-cbs-10-5-por-cento-2027-o-que-muda-no-preco/).
 
 A segunda parcela do 13º tem o dia 20 como referência na lei. Como 20/12 é domingo, a orientação prudente é pagar na sexta, 18/12. Para o cálculo, veja [13º salário 2026](/blog/decimo-terceiro-2026-prazos/).
 

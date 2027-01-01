@@ -40,7 +40,7 @@ Em 2027 o seu contador, o seu fornecedor e o seu sistema de notas vão falar em 
 
 11. **Não cumulatividade.** A empresa desconta do imposto a pagar o que foi cobrado na compra. É a ideia central do novo sistema.
 12. **Crédito.** O valor de CBS e IBS pago na compra que a empresa pode abater na venda. Quem está no Simples puro não gera crédito do jeito do regime regular para o comprador, o que pesa na hora de negociar. [Mais em comparar fornecedor do Simples e do regime regular](/blog/comparar-fornecedor-simples-regime-regular-2027/).
-13. **Split payment.** Divisão do pagamento no momento da compra: a parte do tributo vai direto ao governo, e o restante ao vendedor. Afeta o fluxo de caixa. [Mais em split payment com exemplo](/blog/reforma-tributaria-fluxo-de-caixa-split-payment-exemplo/).
+13. **Split payment.** Divisão do pagamento no momento da compra: a parte do tributo vai direto ao governo, e o restante ao vendedor. Afeta o fluxo de caixa. [Mais em split payment com exemplo](/blog/split-payment-como-vai-funcionar/).
 14. **Alíquota de referência.** Percentual-base que o Senado fixa; a alíquota que a sua empresa paga pode ser menor, se houver redução para o produto ou o serviço.
 15. **Cashback.** Devolução de parte do tributo a famílias de baixa renda, em compras e serviços específicos. [Mais em cashback](/blog/cashback-ibs-cbs-baixa-renda/).
 
