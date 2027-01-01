@@ -52,6 +52,8 @@ PAGINAS_SERVICO = [
 ]
 # Páginas sobre a empresa: mesmo formato das de serviço, mas fora do menu "Serviços".
 PAGINAS_EMPRESA = ["missao-visao-e-valores"]
+# Item "A empresa" do menu: submenu no computador, links diretos no celular
+MENU_EMPRESA = [("Missão, visão e valores", "/missao-visao-e-valores/"), ("Parceiros", "/parceiros.html")]
 
 SITE_URL = "https://tmcontroladoria.com.br"
 SITE_NAME = "TM Controladoria e Soluções Contábeis"
@@ -416,6 +418,9 @@ def header(wa: str, ativo: str = "") -> str:
     def item(rotulo: str, href: str) -> str:
         cls = ' class="is-active"' if ativo == href else ""
         return f'      <li><a href="{href}"{cls}>{rotulo}</a></li>'
+    empresa = "\n".join("      " + item(nome, href) for nome, href in MENU_EMPRESA)
+    empresa_celular = "\n".join(item(nome, href).replace("<li>", '<li class="nav-only-mobile">') for nome, href in MENU_EMPRESA)
+    na_empresa = ' class="is-active"' if ativo in [href for _, href in MENU_EMPRESA] else ""
     return f"""<header class="site-header">
   <div class="wrap nav">
     <a class="brand" href="/" aria-label="{SITE_NAME}"><span class="brand-mark">TM<span>.</span></span><span class="brand-name">Controladoria e<br>Soluções Contábeis</span></a>
@@ -433,7 +438,15 @@ def header(wa: str, ativo: str = "") -> str:
 {item("Pessoa Física", "/imposto-de-renda-pessoa-fisica/")}
 {item("Blog", "/blog/")}
 {item("Vídeos", "/videos/") if any(VIDEOS_DIR.glob("*.md")) else ""}
-{item("Parceiros", "/parceiros.html")}
+      <li class="nav-only-desktop">
+        <details class="nav-sub">
+          <summary{na_empresa}>A empresa</summary>
+          <ul>
+{empresa}
+          </ul>
+        </details>
+      </li>
+{empresa_celular}
       <li class="nav-only-mobile"><a href="/#contato">Contato</a></li>
       <li class="nav-only-mobile nav-menu-cta"><a class="btn btn--gold" href="{wa}" target="_blank" rel="noopener">Falar no WhatsApp</a></li>
     </ul>

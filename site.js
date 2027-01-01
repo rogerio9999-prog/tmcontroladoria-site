@@ -18,13 +18,15 @@
       }
     });
   }
-  var sub = document.querySelector('.nav-sub');
-  if (sub) {
-    document.addEventListener('click', function (ev) { if (!sub.contains(ev.target)) sub.open = false; });
-    document.addEventListener('keydown', function (ev) {
-      if (ev.key === 'Escape' && sub.open) { sub.open = false; sub.querySelector('summary').focus(); }
-    });
-  }
+  /* Submenus: abrir um fecha o outro; clicar fora ou apertar Esc também fecha. */
+  var subs = [].slice.call(document.querySelectorAll('.nav-sub'));
+  document.addEventListener('click', function (ev) {
+    subs.forEach(function (s) { if (!s.contains(ev.target)) s.open = false; });
+  });
+  document.addEventListener('keydown', function (ev) {
+    if (ev.key !== 'Escape') return;
+    subs.forEach(function (s) { if (s.open) { s.open = false; s.querySelector('summary').focus(); } });
+  });
 
   /* --- Google Analytics: só carrega depois do aceite --- */
   var ligado = false;
