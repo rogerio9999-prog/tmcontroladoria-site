@@ -1,23 +1,33 @@
-# Publicação automática ao meio-dia (Brasília).
-# Faz o merge dos Pull Requests de posts (branches "posts/...") que:
+# Publicação automática dos posts às 11h45 (Brasília).
+#
+# 1. A rotina abre o PR de madrugada e "Validar posts" confere o arquivo.
+# 2. Com a validação aprovada, o job "espera" fica parado no ambiente "espera-publicacao",
+#    que tem um cronômetro de 380 minutos (Settings > Environments). Essa espera não ocupa servidor.
+# 3. O job "publicar" completa os minutos que faltam até as 11h45 e faz o merge.
+# O agendamento por horário (cron) é só a reserva: o GitHub costuma rodá-lo de 4 a 9 horas atrasado.
+#
+# Faz o merge dos Pull Requests de posts (branches "posts/..." deste repositório) que:
 #   - não estão marcados com a etiqueta "segurar";
 #   - passaram na validação ("Validar posts").
 # PRs abertos como "Draft" pela rotina são marcados como prontos antes do merge.
 # Depois dispara o deploy do site.
 # Para barrar um PR: coloque a etiqueta "segurar" nele, ou feche-o.
+# Para publicar antes da hora: Actions > Publicar posts ao meio-dia > Run workflow.
 # Posts com "rascunho: true" entram no repositório mas NÃO aparecem no site.
 name: Publicar posts ao meio-dia
 
 on:
+  workflow_run:
+    workflows: ["Validar posts"]
+    types: [completed]
   schedule:
-    # Minutos "quebrados": o GitHub atrasa ou pula agendamentos na virada da hora.
-    - cron: "47 14 * * *"  # 14:47 UTC = 11:47 em Brasília
-    - cron: "53 15 * * *"  # 15:53 UTC = 12:53 em Brasília (segunda tentativa, se a primeira não rodar)
-    # Tentativas extras: o agendamento do GitHub costuma atrasar 1 a 2 horas e às vezes não dispara.
-    # Se os posts já foram publicados, a tentativa não encontra PR e termina sem fazer nada.
-    - cron: "47 16 * * *"  # 16:47 UTC = 13:47 em Brasília
-    - cron: "47 17 * * *"  # 17:47 UTC = 14:47 em Brasília
-    - cron: "17 19 * * *"  # 19:17 UTC = 16:17 em Brasília
+    # Reserva. Começa cedo por causa do atraso; antes das 11h45 a tentativa termina sem publicar.
+    - cron: "47 7 * * *"   # 04:47 em Brasília
+    - cron: "47 8 * * *"   # 05:47 em Brasília
+    - cron: "47 10 * * *"  # 07:47 em Brasília
+    - cron: "47 12 * * *"  # 09:47 em Brasília
+    - cron: "47 14 * * *"  # 11:47 em Brasília
+    - cron: "47 16 * * *"  # 13:47 em Brasília
   workflow_dispatch:
 
 permissions:
@@ -26,18 +36,55 @@ permissions:
   actions: write
 
 jobs:
+  espera:
+    if: >-
+      github.event_name == 'workflow_run'
+      && github.event.workflow_run.conclusion == 'success'
+      && github.event.workflow_run.head_repository.full_name == github.repository
+      && startsWith(github.event.workflow_run.head_branch, 'posts/')
+    runs-on: ubuntu-latest
+    environment: espera-publicacao
+    steps:
+      - run: echo "Cronômetro encerrado às $(TZ=America/Sao_Paulo date +%H:%M) de Brasília."
+
   publicar:
+    needs: espera
+    # No agendamento e no botão "Run workflow" não há espera: aquele job é pulado e este roda na hora.
+    if: ${{ !cancelled() && (github.event_name != 'workflow_run' || needs.espera.result == 'success') }}
     runs-on: ubuntu-latest
     env:
       GH_TOKEN: ${{ github.token }}
       GH_REPO: ${{ github.repository }}
     steps:
+      - name: Acertar o relógio
+        id: relogio
+        if: github.event_name != 'workflow_dispatch'
+        env:
+          EVENTO: ${{ github.event_name }}
+        run: |
+          falta=$(( $(TZ=America/Sao_Paulo date -d 11:45 +%s) - $(date +%s) ))
+          echo "Agora são $(TZ=America/Sao_Paulo date +%H:%M) em Brasília."
+          if [ "$falta" -le 0 ]; then
+            echo "Já passou das 11h45: pode publicar."
+          elif [ "$EVENTO" = "schedule" ]; then
+            echo "Antes das 11h45 a tentativa de reserva não publica."
+            echo "publicar=nao" >> "$GITHUB_OUTPUT"
+          elif [ "$falta" -gt 18000 ]; then
+            echo "::error::Faltam $(( falta / 60 )) minutos para as 11h45. Confira se o ambiente espera-publicacao ainda tem o cronômetro de 380 minutos (Settings > Environments)."
+            exit 1
+          else
+            echo "Faltam $(( falta / 60 )) minutos para as 11h45."
+            sleep "$falta"
+          fi
+
       - name: Fazer merge dos PRs de posts
+        if: steps.relogio.outputs.publicar != 'nao'
         run: |
           set -uo pipefail
           publicou=0
-          prs=$(gh pr list --state open --limit 50 --json number,headRefName,labels \
+          prs=$(gh pr list --state open --limit 50 --json number,headRefName,labels,isCrossRepository \
             --jq '.[] | select(.headRefName | startswith("posts/"))
+                  | select(.isCrossRepository | not)
                   | select([.labels[].name] | index("segurar") | not) | .number')
           if [ -z "$prs" ]; then
             echo "Nenhum PR de posts para publicar."
