@@ -3,7 +3,7 @@ titulo: "Herança e doação em Minas Gerais em 2027: quanto é o ITCD, como ter
 resumo: Minas cobra 5% de ITCD (o ITCMD mineiro) sobre herança e doação, com desconto de 15% para herança paga em 90 dias e de 50% para doações menores. Veja isenções, prazos e o projeto que muda as alíquotas.
 titulo_seo: "ITCD (ITCMD) em MG: herança e doação em 2027"
 descricao: "Em Minas, herança e doação pagam 5% de ITCD. Veja as isenções em reais de 2027, os descontos de 15% e de 50%, os prazos e o que pode mudar."
-data: 2027-01-03
+data: 2027-01-06
 categoria: Pessoa Física
 tags: [ITCD, ITCMD, herança, doação, inventário, Minas Gerais, Uberaba]
 fontes:

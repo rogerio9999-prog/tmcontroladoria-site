@@ -1,9 +1,10 @@
 ---
 titulo: "Simulação de margem para 2027: como testar três cenários de alíquota antes de mexer na tabela de preços"
-resumo: Ninguém sabe ainda a alíquota final. Em vez de esperar, monte três cenários numa planilha e veja o que acontece com o preço ao cliente, o imposto a recolher e o crédito das compras. Exemplo com números fictícios.
+resumo: A alíquota de 2027 já saiu, mas as dos anos seguintes ainda não. Monte três cenários numa planilha e veja o que acontece com o preço ao cliente, o imposto a recolher e o crédito das compras.
 titulo_seo: "Simulação de margem para 2027 em três cenários"
 descricao: "Monte três cenários numa planilha e veja o que acontece com o preço ao cliente, o imposto a recolher e o crédito das compras."
 data: 2026-11-28
+atualizado: 2027-01-01
 aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [reforma tributária, simulação, margem, precificação, crédito, IBS, CBS]
@@ -17,7 +18,7 @@ checagem:
   - Os links de fontes não puderam ser abertos durante a redação (rede do ambiente restrita); conferir antes de aprovar
 ---
 
-"Qual será a alíquota?" é a pergunta que trava muita tabela de preços em 2026. A resposta honesta é que o número final ainda depende de decisões que não saíram. Esperar, porém, não ajuda quem vende em janeiro. A saída é **simular**: montar cenários, ver o que muda em cada um e saber de antemão onde o seu negócio é sensível.
+"Qual será a alíquota?" é a pergunta que trava muita tabela de preços. Para 2027, a resposta já existe: [10,5% na tributação cheia](/blog/senado-fixa-cbs-10-5-por-cento-2027-o-que-muda-no-preco/), somando CBS e IBS. Para os anos seguintes, ainda não: o Senado fixa cada alíquota no ano anterior, e o sistema completo só chega em 2033. A saída é **simular**: montar cenários, ver o que muda em cada um e saber de antemão onde o seu negócio é sensível.
 
 Os números abaixo são **fictícios**. Servem para mostrar o método, não para prever alíquota.
 
@@ -40,6 +41,8 @@ Uma loja de Uberaba compra um produto por **R$ 600,00** (valor sem imposto) e qu
 | A | 20% | R$ 200,00 | R$ 120,00 | R$ 80,00 | R$ 1.200,00 |
 | B | 26% | R$ 260,00 | R$ 156,00 | R$ 104,00 | R$ 1.260,00 |
 | C | 30% | R$ 300,00 | R$ 180,00 | R$ 120,00 | R$ 1.300,00 |
+
+Com a alíquota de 2027 (10,5%), a mesma conta dá R$ 105,00 de imposto na venda, R$ 63,00 de crédito, R$ 42,00 a recolher e preço de R$ 1.105,00 para o cliente.
 
 Duas leituras importantes:
 

@@ -18,8 +18,6 @@ checagem:
   - Confirmar a afirmação de que, em 2026, os valores de teste não geram crédito ao adquirente nos moldes da regra geral (aproveitamento efetivo a partir de 2027)
 ---
 
-> **Atualização de 1º/01/2027:** a cobrança de CBS, IBS e Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, Cofins e IPI seguem pelas regras atuais, e o destaque de CBS e IBS nas notas vale como teste. O novo prazo vem de acordo homologado no STF, que ainda será julgado pelo Plenário. Veja [o que mudou](/blog/cbs-e-ibs-so-comecam-a-ser-cobrados-em-1-de-marco-de-2027-comunicado-receita-cgibs/). Onde o texto cita o início de 2027, considere essa data.
-
 Desde o começo de 2026, as notas fiscais têm campos novos: CBS (Contribuição sobre Bens e Serviços) e IBS (Imposto sobre Bens e Serviços). Muitos donos de empresa olharam os valores destacados e perguntaram ao contador: "vou ter que pagar isso além do PIS e da Cofins?". Na grande maioria dos casos, não. Mas isso depende de a nota estar certa.
 
 ## O que é o ano teste
@@ -71,7 +69,7 @@ O ano teste é a oportunidade de errar barato. Até dezembro, vale usar as notas
 - se os relatórios do sistema mostram CBS e IBS separados, para facilitar a apuração de 2027;
 - se o financeiro sabe ler os novos campos.
 
-Em 2027, a CBS deixa de ser simbólica. A alíquota de referência ainda depende de resolução do Senado, e o cálculo do TCU apontou 11,3%. Um erro de cadastro que hoje custa centavos passa a custar caro. O calendário completo está em [Cronograma da Reforma Tributária](/blog/cronograma-reforma-tributaria-2026-2033/).
+Em 2027, a CBS deixa de ser simbólica: a partir de 1º de março, a nota com tributação cheia leva 10,4% de CBS e 0,1% de IBS, num total de 10,5% (veja [como o Senado fixou esse número](/blog/senado-fixa-cbs-10-5-por-cento-2027-o-que-muda-no-preco/)). Um erro de cadastro que hoje custa centavos passa a custar caro. O calendário completo está em [Cronograma da Reforma Tributária](/blog/cronograma-reforma-tributaria-2026-2033/).
 
 ## Dúvidas que mais aparecem
 

@@ -33,7 +33,7 @@ Quem recebe aluguel de pessoa física, presta serviço a pessoa física sem rete
 | 30/12 | quarta | Carnê-leão e ganho de capital de novembro; DCTFWeb de novembro; quotas de IRPJ e CSLL do 3º trimestre |
 | 31/12 | quinta | DOI, declaração sobre operações imobiliárias (referência novembro) |
 
-Os dias da semana foram conferidos com Python: 21/12 é segunda, 23/12 quarta, 24/12 quinta, 30/12 quarta e 31/12 quinta.
+Pelo calendário, 21/12 é segunda, 23/12 quarta, 24/12 quinta, 30/12 quarta e 31/12 quinta.
 
 ## O que muda para o seu perfil
 

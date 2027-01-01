@@ -14,14 +14,12 @@ fontes:
   - Receita Federal e CGIBS, Ato Conjunto RFB/CGIBS nº 12/2026 (documentos fiscais eletrônicos), notícia de 14/12/2026 | https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos
   - Lei Complementar nº 214/2025, Planalto | https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm
 checagem:
-  - As alíquotas de CBS e IBS usadas no exemplo (8% e 2%) são inventadas só para ilustrar a conta, não são as alíquotas oficiais
+  - O exemplo usa as alíquotas cheias de 2027 (10,4% de CBS e 0,1% de IBS), que as notas devem trazer desde 1º/01/2027, segundo o comunicado conjunto de 24/12/2026
   - Os prazos de pagamento (valor estimado no último dia útil do mês seguinte e saldo definitivo conforme a tabela) vêm da notícia da Receita sobre o Ato Conjunto RFB/CGIBS nº 15/2026. A própria notícia diz haver ponto que merece conferência no ato original (IBS de janeiro a março). O post usa só o exemplo da CBS e remete ao post específico
   - Confirmar com o contador a quem se aplica o valor estimado: o post diz que vale para quem apura CBS e IBS fora do DAS, sem detalhar o caso do Simples híbrido
   - As datas do exemplo (26/02/2027 sexta e 31/03/2027 quarta) foram conferidas com Python. Feriados municipais de Uberaba não foram considerados
   - Detalhe menor: a ordem das conferências é sugestão de rotina, não exigência de norma
 ---
-
-> **Atualização de 1º/01/2027:** a cobrança de CBS, IBS e Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, Cofins e IPI seguem pelas regras atuais, e o destaque de CBS e IBS nas notas vale como teste. O novo prazo vem de acordo homologado no STF, que ainda será julgado pelo Plenário. Veja [o que mudou](/blog/cbs-e-ibs-so-comecam-a-ser-cobrados-em-1-de-marco-de-2027-comunicado-receita-cgibs/). Onde o texto cita o início de 2027, considere essa data.
 
 O fim de ano passa, a reforma começa, e a primeira nota de janeiro vai sair com campos novos, sistema atualizado e cliente atento. Se algo estiver errado, o cliente vai reclamar na hora, porque a nota dele também depende dessa informação. Faça um teste antes. Estas são seis conferências para a **primeira nota de 2027**, que servem tanto para quem emite produto quanto para quem emite serviço.
 
@@ -39,14 +37,16 @@ A empresa do Simples Nacional pode ficar na modalidade em que IBS e CBS vão no 
 
 ## 4. Os valores destacados batem com a conta?
 
-Faça a conta à mão uma vez. Exemplo com alíquotas **hipotéticas**, só para treinar:
+Faça a conta à mão uma vez. Exemplo com as [alíquotas cheias de 2027](/blog/senado-fixa-cbs-10-5-por-cento-2027-o-que-muda-no-preco/), sem redução:
 
 | Item | Valor |
 |---|---|
 | Venda de mercadoria | R$ 1.000,00 |
-| CBS a 8% (hipótese) | R$ 80,00 |
-| IBS a 2% (hipótese) | R$ 20,00 |
-| Total de CBS e IBS | R$ 100,00 |
+| CBS a 10,4% | R$ 104,00 |
+| IBS a 0,1% | R$ 1,00 |
+| Total de CBS e IBS | R$ 105,00 |
+
+Até 28 de fevereiro, esses valores aparecem na nota só como teste, sem pagamento.
 
 Se o sistema mostrar valor diferente e você não souber explicar o motivo (redução, regime, benefício), pare e pergunte antes de emitir a segunda nota.
 

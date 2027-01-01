@@ -1,5 +1,5 @@
 ---
-titulo: "Contratos de longo prazo e a Reforma Tributária: o que revisar antes de 2027"
+titulo: "Contratos de longo prazo e a Reforma Tributária: o que revisar antes de março de 2027"
 resumo: Contratos de prestação de serviço, fornecimento e locação vão atravessar a troca de PIS e Cofins pela CBS. Veja por que a cláusula "preço inclui todos os tributos" pode virar prejuízo e como ajustar.
 titulo_seo: "Contratos de longo prazo na reforma: o que revisar"
 data: 2026-11-15
@@ -8,17 +8,16 @@ aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [contratos, Reforma Tributária, reequilíbrio, CBS, cláusula tributária]
 fontes:
+  - Resolução do Senado Federal nº 61/2026 (alíquota de referência da CBS para 2027) | https://legis.senado.leg.br/norma/44612226
   - Lei Complementar nº 214/2025, arts. 373 a 377 (reequilíbrio de contratos administrativos), texto compilado | https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214compilado.htm
   - Código Civil (Lei nº 10.406/2002), arts. 317 e 478 a 480 | https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm
   - Emenda Constitucional nº 132/2023 | https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc132.htm
 checagem:
   - Confirmar que o art. 373 da LC 214/2025 limita o capítulo de reequilíbrio aos contratos com a administração pública e afasta os contratos privados (§ 2º), e que a LC 227/2026 não mudou esse ponto
-  - A alíquota de CBS de 9% do exemplo é HIPOTÉTICA; confirmar que o texto deixa isso claro
+  - A CBS de 10,4% do exemplo vem da Resolução do Senado nº 61/2026 (10,5%), com a redução de 0,1 ponto do art. 347 da LC 214/2025; a conta deixa o ISS de fora
   - Confirmar que o PIS e a Cofins cumulativos somam 3,65% (0,65% + 3%) para empresas do Lucro Presumido
   - Confirmar a redação do art. 487 da LC 214/2025 sobre a opção de 3,65% para locações com contratos anteriores à lei
 ---
-
-> **Atualização de 1º/01/2027:** a cobrança de CBS, IBS e Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, Cofins e IPI seguem pelas regras atuais, e o destaque de CBS e IBS nas notas vale como teste. O novo prazo vem de acordo homologado no STF, que ainda será julgado pelo Plenário. Veja [o que mudou](/blog/cbs-e-ibs-so-comecam-a-ser-cobrados-em-1-de-marco-de-2027-comunicado-receita-cgibs/). Onde o texto cita o início de 2027, considere essa data.
 
 Imagine um contrato de manutenção assinado em 2025, com prazo de cinco anos, reajuste anual pelo IPCA e a frase "o preço inclui todos os tributos". Esse contrato vai passar pela extinção do PIS e da Cofins, pela entrada da CBS em 2027 e pela troca gradual de ISS por IBS até 2033. Quem assinou o contrato pensou em um sistema tributário que vai deixar de existir.
 
@@ -34,17 +33,17 @@ Hoje, PIS, Cofins e ISS estão embutidos no preço. A CBS e o IBS são calculado
 
 ## Exemplo numérico
 
-Uma empresa de Uberaba no Lucro Presumido presta serviço mensal de R$ 20.000 a uma indústria, com contrato até 2029 e preço "com todos os tributos incluídos". Vamos olhar só PIS, Cofins e CBS e usar uma **alíquota de CBS hipotética de 9%** (a alíquota de 2027 ainda está sendo fixada pelo Senado):
+Uma empresa de Uberaba no Lucro Presumido presta serviço mensal de R$ 20.000 a uma indústria, com contrato até 2029 e preço "com todos os tributos incluídos". Vamos olhar só PIS, Cofins e CBS, com a **CBS de 2027 em 10,4%** (os [10,5% fixados pelo Senado](/blog/senado-fixa-cbs-10-5-por-cento-2027-o-que-muda-no-preco/), menos 0,1 ponto que a lei desconta em 2027 e 2028):
 
 | Item | 2026 | 2027, mantendo R$ 20.000 total |
 |---|---|---|
 | Valor total recebido | R$ 20.000,00 | R$ 20.000,00 |
 | PIS e Cofins cumulativos (3,65%) | R$ 730,00 | extintos |
-| Base da CBS (20.000 ÷ 1,09) | | R$ 18.348,62 |
-| CBS por fora (9%) | | R$ 1.651,38 |
-| **Sobra para a empresa** (antes de ISS e IR) | **R$ 19.270,00** | **R$ 18.348,62** |
+| Base da CBS (20.000 ÷ 1,104) | | R$ 18.115,94 |
+| CBS por fora (10,4%) | | R$ 1.884,06 |
+| **Sobra para a empresa** (antes de ISS e IR) | **R$ 19.270,00** | **R$ 18.115,94** |
 
-Neste cenário hipotético, a prestadora perde **R$ 921,38 por mês** sem mudar nada no serviço. Em contrapartida, a indústria contratante, se estiver no regime regular, toma crédito de R$ 1.651,38 de CBS, algo que não tinha com o PIS e a Cofins cumulativos da prestadora.
+Neste exemplo, a prestadora perde **R$ 1.154,06 por mês** sem mudar nada no serviço. Em contrapartida, a indústria contratante, se estiver no regime regular, toma crédito de R$ 1.884,06 de CBS, algo que não tinha com o PIS e a Cofins cumulativos da prestadora.
 
 Ou seja: a mesma mudança tira de um lado e dá do outro. É exatamente o tipo de situação que deveria ser negociada, e não descoberta na primeira nota de 2027.
 
@@ -62,12 +61,12 @@ Aluguel também entra. A LC 214/2025 criou regras próprias para locação de im
 
 ## Por onde começar
 
-1. Liste os contratos que vencem depois de 31 de dezembro de 2026.
+1. Liste os contratos que continuam valendo depois de 1º de março de 2027.
 2. Separe os de maior valor e os de preço fechado.
 3. Leia a cláusula de preço e de tributos de cada um.
 4. Simule o efeito de 2027 com seu contador.
-5. Leve a proposta de aditivo ao cliente ou fornecedor antes da virada do ano.
+5. Leve a proposta de aditivo ao cliente ou fornecedor antes de março.
 
 ## O que fazer agora
 
-Revise ainda em 2026 os cinco contratos mais relevantes da sua empresa, como cliente e como fornecedor. Para cada um, responda: o preço é com ou sem tributos? Existe cláusula de revisão? Quem ganha e quem perde com a CBS? Com essas respostas, a negociação fica objetiva. A redação do aditivo deve passar por advogado, e a conta, pelo contador. Para refazer o preço, use o passo a passo de [Precificação com IBS e CBS](/blog/precificacao-ibs-cbs-preco-por-fora/).
+Revise até o fim de fevereiro os cinco contratos mais relevantes da sua empresa, como cliente e como fornecedor. Para cada um, responda: o preço é com ou sem tributos? Existe cláusula de revisão? Quem ganha e quem perde com a CBS? Com essas respostas, a negociação fica objetiva. A redação do aditivo deve passar por advogado, e a conta, pelo contador. Para refazer o preço, use o passo a passo de [Precificação com IBS e CBS](/blog/precificacao-ibs-cbs-preco-por-fora/).

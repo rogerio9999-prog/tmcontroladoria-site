@@ -3,6 +3,7 @@ titulo: "Redução de 60% de IBS e CBS: quais setores têm direito e como confer
 resumo: Educação, saúde, medicamentos, alimentos, insumos agropecuários e outros setores pagam IBS e CBS com alíquota reduzida em 60%. Veja a lista da lei, as condições e um exemplo do efeito no preço.
 titulo_seo: "Redução de 60% do IBS e da CBS: quem tem direito"
 data: 2026-11-15
+atualizado: 2027-01-01
 aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [redução de alíquota, 60%, saúde, educação, alimentos, agro, IBS, CBS]
@@ -51,7 +52,7 @@ Também é preciso olhar o outro lado: alguns itens dessas mesmas áreas têm **
 
 ## Exemplo numérico
 
-Uma clínica de fisioterapia em Uberaba, no regime regular de IBS e CBS, fatura R$ 30.000 por mês em serviços de saúde enquadrados na redução. Usando uma **alíquota cheia hipotética de 26%** (o número real ainda está em definição):
+Uma clínica de fisioterapia em Uberaba, no regime regular de IBS e CBS, fatura R$ 30.000 por mês em serviços de saúde enquadrados na redução. Usando uma **alíquota cheia hipotética de 26%**, próxima dos 26,5% que a lei usa como limite de referência para o sistema completo, em 2033:
 
 | Item | Sem redução | Com redução de 60% |
 |---|---|---|
@@ -59,7 +60,9 @@ Uma clínica de fisioterapia em Uberaba, no regime regular de IBS e CBS, fatura 
 | IBS e CBS sobre R$ 30.000 | R$ 7.800 | R$ 3.120 |
 | Diferença no mês | | R$ 4.680 |
 
-A redução reduz o débito. O crédito das compras continua existindo normalmente, então o imposto a recolher será ainda menor se a clínica tiver insumos e serviços tributados.
+Em 2027, com a [alíquota cheia de 10,5%](/blog/senado-fixa-cbs-10-5-por-cento-2027-o-que-muda-no-preco/), a redução leva a 4,2%: R$ 1.260 no mês, em vez de R$ 3.150.
+
+A redução diminui o débito. O crédito das compras continua existindo normalmente, então o imposto a recolher será ainda menor se a clínica tiver insumos e serviços tributados.
 
 ## E quem é do Simples Nacional?
 

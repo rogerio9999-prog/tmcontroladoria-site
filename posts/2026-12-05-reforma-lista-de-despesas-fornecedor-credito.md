@@ -3,6 +3,7 @@ titulo: "Reforma tributária: separe suas despesas por tipo de fornecedor para s
 resumo: Com CBS e IBS, o crédito depende de quem vende para você e do regime da sua empresa. Um exercício de duas horas com a lista de despesas já mostra onde está o risco de custo em 2027.
 titulo_seo: "Quais despesas podem gerar crédito de IBS e CBS"
 data: 2026-12-05
+atualizado: 2027-01-01
 aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [reforma tributária, CBS, IBS, crédito, despesas, fornecedores, 2027]
@@ -52,7 +53,7 @@ Uma loja de Uberaba tem R$ 9.000 de despesas mensais com fornecedores:
 
 O dado útil não é o total, e sim o grupo C: um terço das despesas está fora de qualquer crédito. Se a loja optar pelo regime regular em 2027, esse terço será justamente o custo que ela não recupera. Pode ser aluguel de pessoa física, que não tem como mudar, ou um prestador informal que dá para trocar.
 
-Os números são fictícios. A conta de quanto isso pesa depende de alíquotas que ainda dependem de regulamentação e de definições finais, por isso o exemplo não as cita.
+Os valores são fictícios. Para ter uma ideia do peso: com a [alíquota cheia de 2027, de 10,5%](/blog/senado-fixa-cbs-10-5-por-cento-2027-o-que-muda-no-preco/), os R$ 3.000 do grupo C dariam cerca de R$ 285 de crédito por mês se fossem comprados de empresas do regime regular, com o imposto já incluído no valor.
 
 ## O que dá para fazer com a lista
 
@@ -65,4 +66,4 @@ Os números são fictícios. A conta de quanto isso pesa depende de alíquotas q
 
 - Reserve duas horas esta semana e classifique as despesas nos três grupos.
 - Leve a lista ao contador e pergunte: a nossa empresa vai ficar no Simples ou no regime regular de IBS e CBS em 2027? A resposta muda o valor de cada grupo.
-- Guarde a lista. Ela será útil de novo quando as alíquotas forem definidas e você for refazer os preços.
+- Guarde a lista. Ela será útil de novo quando você for refazer os preços.

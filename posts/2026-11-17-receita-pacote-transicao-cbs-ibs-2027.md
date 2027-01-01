@@ -19,8 +19,6 @@ checagem:
   - Confirmar os links de fontes, em especial o endereço da página da Receita sobre a reforma
 ---
 
-> **Atualização de 1º/01/2027:** a cobrança de CBS, IBS e Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, Cofins e IPI seguem pelas regras atuais, e o destaque de CBS e IBS nas notas vale como teste. O novo prazo vem de acordo homologado no STF, que ainda será julgado pelo Plenário. Veja [o que mudou](/blog/cbs-e-ibs-so-comecam-a-ser-cobrados-em-1-de-marco-de-2027-comunicado-receita-cgibs/). Onde o texto cita o início de 2027, considere essa data.
-
 Você ajustou o sistema de notas para 2027, treinou o financeiro e, de repente, a notícia é que as regras de largada podem mudar. Foi mais ou menos isso que o noticiário tributário mostrou na semana passada: a Receita Federal e o Comitê Gestor do IBS (o órgão que vai administrar o imposto dos estados e municípios) sinalizaram um conjunto de medidas para suavizar o começo da CBS e do IBS, os novos tributos sobre consumo. **Parte é norma em andamento, parte ainda é proposta.** A diferença importa para decidir o que fazer agora.
 
 ## O que foi noticiado

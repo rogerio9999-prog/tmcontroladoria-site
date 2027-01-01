@@ -4,16 +4,17 @@ resumo: A troca de PIS, Cofins, IPI, ICMS e ISS por CBS, IBS e Imposto Seletivo 
 titulo_seo: "Cronograma da reforma tributária: 2026 a 2033"
 data: 2026-11-15
 aviso: cbs-marco
-atualizado: 2026-12-29
+atualizado: 2027-01-01
 categoria: Reforma Tributária
 tags: [Reforma Tributária, cronograma, CBS, IBS, transição, 2027]
 fontes:
   - Emenda Constitucional nº 132/2023 (arts. 125 a 129 do ADCT) | https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc132.htm
   - Lei Complementar nº 214/2025, texto compilado | https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214compilado.htm
   - Receita Federal, Entenda a Reforma Tributária do Consumo | https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/programas-e-atividades/reforma-tributaria-do-consumo/entenda
+  - Resolução do Senado Federal nº 61/2026 (alíquota de referência da CBS para 2027) | https://legis.senado.leg.br/norma/44612226
   - TCU calcula alíquota de referência de 11,3% para a CBS | https://portal.tcu.gov.br/imprensa/noticias/tcu-calcula-aliquota-de-referencia-de-113-para-novo-tributo-sobre-consumo
 checagem:
-  - Conferir se o Senado já fixou, por resolução, a alíquota de referência da CBS para 2027 (prazo citado pelo TCU e pelo Senado: 15/12/2026) e atualizar o texto se o número mudar
+  - A alíquota de 10,5% foi conferida na Resolução do Senado nº 61/2026; trocar o número quando sair a resolução de 2028 (prazo da lei: 31/10/2027)
   - A alíquota de ICMS de 18% e a de ISS de 5% da tabela são exemplos; não afirmar que são as alíquotas aplicáveis a todos os casos em MG ou Uberaba
   - Confirmar que a redução de 0,1 ponto percentual da CBS em 2027 e 2028 incide sobre a alíquota de referência fixada pelo Senado
   - Confirmar a forma como CBS e IBS entram no DAS a partir de 2027 (CBS no lugar de PIS e Cofins; IBS substituindo ICMS e ISS gradualmente)
@@ -50,7 +51,7 @@ O objetivo é testar sistemas e notas fiscais. Para empresas fora do Simples Nac
 - **O Imposto Seletivo começa**, sobre itens como veículos, cigarros, bebidas alcoólicas e açucaradas. Veja [Imposto Seletivo: o que é e quem paga](/blog/imposto-seletivo-o-que-e-quem-paga/).
 - **O IBS segue simbólico**: 0,05% estadual e 0,05% municipal, em 2027 e 2028.
 
-A alíquota de referência da CBS para 2027 ainda depende de resolução do Senado. Em 28 de outubro de 2026, o Tribunal de Contas da União (TCU) calculou o número em 11,3%, e o Senado tem até 15 de dezembro para fixar o valor. Acompanhe, porque esse percentual vai direto para a sua planilha de preços.
+A alíquota de referência da CBS para 2027 é de **10,5%**, fixada pela Resolução do Senado nº 61, de 10 de dezembro de 2026. O Tribunal de Contas da União (TCU) tinha calculado 11,3%. Com o desconto de 0,1 ponto, a nota leva 10,4% de CBS e 0,1% de IBS. Esse percentual vai direto para a sua planilha de preços: veja [o que ele muda na prática](/blog/senado-fixa-cbs-10-5-por-cento-2027-o-que-muda-no-preco/). O de 2028 deve ser fixado até 31 de outubro de 2027.
 
 ## 2029 a 2032: ICMS e ISS encolhem, IBS cresce
 

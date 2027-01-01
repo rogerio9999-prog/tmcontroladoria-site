@@ -145,6 +145,7 @@ REDIRECIONAMENTOS = {
     "guia-definitivo-orcamento-anual-2027-pequena-empresa": "orcamento-empresarial-2027",
     "bonus-fim-de-ano-plr-ou-gratificacao-encargos": "plr-fim-de-ano-como-pagar-sem-risco",
     "troquei-de-contador-como-fazer-transicao": "guia-definitivo-trocar-de-contador-sem-perder-prazo-nem-documento",
+    "senado-aliquota-cbs-2027-prazo-15-dezembro": "senado-fixa-cbs-10-5-por-cento-2027-o-que-muda-no-preco",
 }
 # Em 18/01/2027 os artigos de prazos de 2026 (período já passado) passam a levar ao calendário, menos estes.
 PRAZOS_VENCIDOS_EM = date(2027, 1, 18)
@@ -162,9 +163,10 @@ PRAZOS_QUE_FICAM = {
 REQUIRED = ["titulo", "resumo", "data", "categoria", "fontes"]
 # Avisos de mudança de regra, mostrados no início do artigo (campo `aviso` do post).
 AVISOS = {
-    "cbs-marco": ('<strong>Atualização de 29/12/2026:</strong> a cobrança de CBS, IBS e Imposto Seletivo foi adiada de '
+    "cbs-marco": ('<strong>Atualização de 1º/01/2027:</strong> a cobrança de CBS, IBS e Imposto Seletivo foi adiada de '
                   'janeiro para <strong>1º de março de 2027</strong>. Até 28/02, PIS, Cofins e IPI seguem como hoje, e a '
-                  'CBS e o IBS aparecem na nota só como teste. Onde este texto falar em janeiro ou no início de 2027, '
+                  'CBS e o IBS aparecem na nota só como teste. O novo prazo vem de acordo homologado no STF, que ainda '
+                  'será julgado pelo Plenário. Onde este texto falar em janeiro ou no início de 2027, '
                   'considere a nova data. No destaque em nota, a alíquota da CBS é de 10,4% e a do IBS, de 0,1%, antes de reduções. '
                   '<a href="/blog/cbs-e-ibs-so-comecam-a-ser-cobrados-em-1-de-marco-de-2027-comunicado-receita-cgibs/">'
                   'Entenda o adiamento</a>.'),
@@ -1161,9 +1163,13 @@ def _modelo_instagram(p: Post, posts: list[Post]) -> int:
 
 
 # Dias em que o artigo vai para o feed das redes (0 = segunda): segunda, quarta e sexta.
-# Na terça e na quinta ele vira Stories no Instagram e no Facebook. Vale a partir da data abaixo.
+# Na terça e na quinta saem os Stories do Instagram e do Facebook. Vale a partir da data abaixo.
 DIAS_FEED_REDES = (0, 2, 4)
 DIAS_FEED_A_PARTIR = date(2026, 12, 28)
+# Desde 04/01/2027 só há artigo novo nos dias de feed. O de segunda e o de quarta voltam no dia
+# seguinte como Stories, e as redes continuam com a mesma agenda.
+DIAS_COM_STORY_NO_DIA_SEGUINTE = (0, 2)
+STORY_NO_DIA_SEGUINTE_A_PARTIR = date(2027, 1, 4)
 
 
 def _no_feed_das_redes(p: Post, posts: list[Post]) -> bool:
@@ -1178,9 +1184,21 @@ def _no_feed_das_redes(p: Post, posts: list[Post]) -> bool:
     return escolhido is p
 
 
+def _dia_do_story(p: Post, posts: list[Post]) -> date | None:
+    """Dia em que o artigo do feed volta como Story, se esse dia não tiver artigo próprio."""
+    seguinte = p.data + timedelta(days=1)
+    if (p.data < STORY_NO_DIA_SEGUINTE_A_PARTIR or p.data.weekday() not in DIAS_COM_STORY_NO_DIA_SEGUINTE
+            or not _no_feed_das_redes(p, posts) or any(r.data == seguinte and r.tem_capa for r in posts)):
+        return None
+    return seguinte
+
+
 def _story_com_layout_fixo(p: Post, posts: list[Post]) -> bool:
     """O layout fixo do feed é o 6º modelo dos Stories e reveza com os 5 do instagram.jpg:
     em dia de um Story só, aparece 1 vez a cada 6; com vários no dia, um deles o usa."""
+    dia = _dia_do_story(p, posts)
+    if dia:
+        return dia.toordinal() % (len(capas.MODELOS_INSTAGRAM) + 1) == 0
     stories = sorted((r for r in posts if r.data == p.data and r.tem_capa
                       and not _no_feed_das_redes(r, posts)), key=lambda r: r.slug)
     if len(stories) == 1:
@@ -1266,33 +1284,40 @@ def feed_social(posts: list[Post], rede: str = "instagram") -> str:
     """Feed para a automação das redes (Make, Buffer etc.): um item por post com capa,
     legenda pronta em <description> e a imagem 1080x1350 em <enclosure>.
     rede: "instagram" (link na bio) ou "facebook" (link clicável na legenda).
-    Só entram posts de segunda a sexta: os de sábado e domingo saem apenas no blog."""
+    Só entram posts de segunda a sexta: os de sábado e domingo saem apenas no blog.
+    O artigo de segunda e o de quarta ganham um segundo item, o Story do dia seguinte."""
     legenda = legenda_facebook if rede == "facebook" else legenda_instagram
     nome = "Facebook" if rede == "facebook" else "Instagram"
-    def rfc822(p: Post) -> str:
+    def horario(p: Post) -> datetime:
         # Horário diferente para cada post do mesmo dia (12:00, 12:01...): a automação usa a data
         # para saber o que já publicou e pularia posts com horário repetido.
         do_dia = sorted(r.slug for r in posts if r.data == p.data)
         d = p.data
-        return (datetime(d.year, d.month, d.day, 12, 0, tzinfo=BRT) + timedelta(minutes=do_dia.index(p.slug))
-                ).strftime("%a, %d %b %Y %H:%M:%S -0300")
-    itens = []
+        return datetime(d.year, d.month, d.day, 12, 0, tzinfo=BRT) + timedelta(minutes=do_dia.index(p.slug))
+    hoje = datetime.now(BRT).date()
+    saidas = []  # (horário, artigo, identificação, vai para o feed?)
     for p in [p for p in posts if p.tem_capa][:20]:
         if p.data.weekday() >= 5:  # sábado ou domingo
             continue
-        # O Make decide pelo nome do arquivo: story.jpg (1080x1920) vai para os Stories; feed.jpg
-        # (Instagram) e instagram.jpg (Facebook e LinkedIn) vão para o feed.
         no_feed = _no_feed_das_redes(p, posts)
         if rede == "facebook":
             no_feed = no_feed or p.data < DIAS_FEED_A_PARTIR
+        saidas.append((horario(p), p, f"{rede}-{p.slug}", no_feed))
+        # O Story só entra no feed quando o dia dele chega: o Make publica tudo o que encontra.
+        if _dia_do_story(p, posts) and p.data != hoje:
+            saidas.append((horario(p) + timedelta(days=1), p, f"{rede}-story-{p.slug}", False))
+    itens = []
+    for quando, p, identificacao, no_feed in sorted(saidas, key=lambda s: s[0], reverse=True):
+        # O Make decide pelo nome do arquivo: story.jpg (1080x1920) vai para os Stories; feed.jpg
+        # (Instagram) e instagram.jpg (Facebook e LinkedIn) vão para o feed.
         arquivo, alt = ("story.jpg", 1920) if not no_feed else (
             "instagram.jpg" if rede == "facebook" else "feed.jpg", 1350)
         img = f"{SITE_URL}{p.url}{arquivo}"
         itens.append(f"""  <item>
     <title>{e(p.titulo)}</title>
     <link>{SITE_URL}{p.url}</link>
-    <guid isPermaLink="false">{rede}-{p.slug}</guid>
-    <pubDate>{rfc822(p)}</pubDate>
+    <guid isPermaLink="false">{identificacao}</guid>
+    <pubDate>{quando.strftime("%a, %d %b %Y %H:%M:%S -0300")}</pubDate>
     <category>{e(p.categoria)}</category>
     <description>{e(legenda(p))}</description>
     <enclosure url="{img}" length="{_tamanho(p, arquivo)}" type="image/jpeg"/>

@@ -19,8 +19,6 @@ checagem:
   - Link do Portal da NF-e não abriu por ferramenta automática (redirecionamento); conferir no navegador
 ---
 
-> **Atualização de 1º/01/2027:** a cobrança de CBS, IBS e Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, Cofins e IPI seguem pelas regras atuais, e o destaque de CBS e IBS nas notas vale como teste. O novo prazo vem de acordo homologado no STF, que ainda será julgado pelo Plenário. Veja [o que mudou](/blog/cbs-e-ibs-so-comecam-a-ser-cobrados-em-1-de-marco-de-2027-comunicado-receita-cgibs/). Onde o texto cita o início de 2027, considere essa data.
-
 A cena é comum para quem vende para outras empresas aqui em Uberaba: o comprador de um supermercado ou de uma indústria pede o orçamento e pergunta "a nota de vocês dá crédito de ICMS?". Se a resposta for "não sei", o fornecedor do Simples sai em desvantagem. A resposta certa é: **dá, dentro de um limite, e desde que a nota seja preenchida do jeito certo**.
 
 ## O que a lei permite

@@ -17,8 +17,6 @@ checagem:
   - Confirmar as regras de periodicidade da opção pelo regime regular de IBS e CBS (semestral) e as datas para o segundo semestre de 2027
 ---
 
-> **Atualização de 1º/01/2027:** a cobrança de CBS, IBS e Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, Cofins e IPI seguem pelas regras atuais, e o destaque de CBS e IBS nas notas vale como teste. O novo prazo vem de acordo homologado no STF, que ainda será julgado pelo Plenário. Veja [o que mudou](/blog/cbs-e-ibs-so-comecam-a-ser-cobrados-em-1-de-marco-de-2027-comunicado-receita-cgibs/). Onde o texto cita o início de 2027, considere essa data.
-
 Pense numa empresa de manutenção industrial, numa agência de marketing ou num escritório de engenharia do Simples Nacional que atende indústrias e grandes comércios de Uberaba. Hoje, o cliente compara o valor da nota e a qualidade do serviço. A partir de 2027, ele vai comparar mais uma coisa: **quanto de crédito de CBS e IBS a nota gera**.
 
 ## Por que o crédito muda a conversa

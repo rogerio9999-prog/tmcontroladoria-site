@@ -3,6 +3,7 @@ titulo: "Vender para outro estado na Reforma Tributária: o imposto passa a ir p
 resumo: Com o IBS, o imposto sobre consumo pertence ao estado e ao município do comprador, não ao do vendedor. Veja o que muda para quem vende para fora de Minas, com um exemplo e o que ajustar nos preços e no sistema.
 titulo_seo: "Venda para outro estado: imposto no destino"
 data: 2026-11-21
+atualizado: 2027-01-01
 aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [IBS, CBS, princípio do destino, venda interestadual, ICMS, precificação]
@@ -57,7 +58,7 @@ Quem fica no Simples recolhe o imposto dentro do DAS, e a forma de repartir entr
 1. **Liste suas vendas por estado e município** dos últimos 12 meses. Essa distribuição mostra quanto do faturamento será afetado.
 2. **Revise o cadastro de clientes.** Endereço completo e CNPJ ou CPF corretos, com município, evitam erro de nota.
 3. **Converse com o fornecedor do seu sistema** sobre como ele vai tratar o destino na nota, nos testes de 2026 e na largada de 2027.
-4. **Não reprecifique ainda por estado.** Espere as alíquotas definidas para decidir; antes disso, qualquer número é chute.
+4. **Não reprecifique ainda por estado.** Em 2027 e 2028, o IBS é de 0,1% em todo o país. As alíquotas de cada estado e município só pesam a partir de 2029.
 5. Para o raciocínio de preço, veja [precificação com IBS e CBS por fora](/blog/precificacao-ibs-cbs-preco-por-fora/).
 
 Cada operação tem regras próprias de local de tributação (bens, serviços e outros). Para o seu caso, fale com o seu contador.

@@ -16,8 +16,6 @@ checagem:
   - Confirmar na LC 214/2025 as regras para os saldos credores de ICMS existentes em 2032 (homologação e forma de aproveitamento) antes de detalhar prazos
 ---
 
-> **Atualização de 1º/01/2027:** a cobrança de CBS, IBS e Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, Cofins e IPI seguem pelas regras atuais, e o destaque de CBS e IBS nas notas vale como teste. O novo prazo vem de acordo homologado no STF, que ainda será julgado pelo Plenário. Veja [o que mudou](/blog/cbs-e-ibs-so-comecam-a-ser-cobrados-em-1-de-marco-de-2027-comunicado-receita-cgibs/). Onde o texto cita o início de 2027, considere essa data.
-
 Para quem vende mercadoria, o ICMS é o principal tributo há décadas. Para quem presta serviço, é o ISS. Os dois têm data para acabar: **1º de janeiro de 2033**. Mas eles não desaparecem de uma vez. Entre 2029 e 2032, sua empresa vai apurar ICMS ou ISS pelas regras antigas e IBS pelas regras novas, ao mesmo tempo.
 
 ## O que diz a Constituição

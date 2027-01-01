@@ -5,7 +5,7 @@ titulo_seo: "Como abrir uma empresa em Uberaba: passo a passo"
 descricao: "Do tipo de empresa ao CNPJ, alvará e primeiro DAS: a ordem certa das etapas para abrir empresa em Uberaba e os erros que travam a abertura."
 servico: abertura-de-empresa
 data: 2026-11-15
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 categoria: Gestão e Controladoria
 tags: [abertura de empresa, CNPJ, Uberaba, Simples Nacional, alvará, Redesim]
 fontes:
@@ -84,7 +84,7 @@ A exigência varia por atividade e endereço. Confirme antes de assinar o contra
 
 ## 6. Opte pelo Simples Nacional no prazo
 
-Empresa nova tem **prazo curto para optar pelo Simples** depois da inscrição no CNPJ, em geral 30 dias. Perdeu o prazo? Só na próxima janela de opção, que normalmente é em janeiro, mas para 2027 foi antecipada para o segundo semestre de 2026 por causa da Reforma Tributária. Em um caso assim, a empresa pode ficar um ano inteiro no regime mais caro.
+Empresa nova tem **prazo curto para optar pelo Simples** depois da inscrição no CNPJ, em geral 30 dias. Perdeu o prazo? Só na próxima opção anual, que deixou de ser em janeiro: com a Reforma Tributária, passou para **setembro**, valendo a partir de 1º de janeiro do ano seguinte. Em um caso assim, a empresa pode ficar um ano inteiro no regime mais caro.
 
 ## 7. Prepare-se para emitir nota
 

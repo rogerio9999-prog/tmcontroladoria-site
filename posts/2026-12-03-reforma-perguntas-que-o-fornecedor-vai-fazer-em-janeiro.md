@@ -17,8 +17,6 @@ checagem:
   - Confirmar que o cliente empresa só aproveita crédito integral quando o fornecedor do Simples optou pelo regime regular, e crédito limitado quando recolhe dentro do DAS (descrito de forma geral)
 ---
 
-> **Atualização de 1º/01/2027:** a cobrança de CBS, IBS e Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, Cofins e IPI seguem pelas regras atuais, e o destaque de CBS e IBS nas notas vale como teste. O novo prazo vem de acordo homologado no STF, que ainda será julgado pelo Plenário. Veja [o que mudou](/blog/cbs-e-ibs-so-comecam-a-ser-cobrados-em-1-de-marco-de-2027-comunicado-receita-cgibs/). Onde o texto cita o início de 2027, considere essa data.
-
 Em janeiro, a primeira pergunta nova que chega ao seu WhatsApp pode ser esta: "Vocês estão no regime regular de IBS e CBS ou dentro do Simples?". Quem compra de você é empresa e precisa saber o que vai creditar. Se você não souber responder, o comprador pode pedir desconto, trocar de fornecedor ou, no mínimo, perder tempo cobrando um esclarecimento.
 
 Esta é uma lista de perguntas prováveis e de respostas que você pode preparar **agora**, com calma, em uma hora.
@@ -60,7 +58,7 @@ Monte uma página com seis linhas e guarde ao lado do cadastro de clientes:
 
 ## Exemplo: o que muda na conversa
 
-Uma distribuidora de materiais de limpeza em Uberaba vende para condomínios e para empresas. Um comprador, uma empresa de serviços, tem uma compra mensal de R$ 10.000. Se o comprador souber que a distribuidora destaca IBS e CBS por fora, ele calcula o crédito sobre o valor destacado. Se não souber, trata o valor todo como custo. A diferença no custo mensal dele é justamente o crédito. Com uma alíquota hipotética de 10% sobre R$ 10.000, seriam R$ 1.000 de imposto em jogo na conta. É um número só para ilustrar, não a alíquota real, que ainda depende de definição.
+Uma distribuidora de materiais de limpeza em Uberaba vende para condomínios e para empresas. Um comprador, uma empresa de serviços, tem uma compra mensal de R$ 10.000. Se o comprador souber que a distribuidora destaca IBS e CBS por fora, ele calcula o crédito sobre o valor destacado. Se não souber, trata o valor todo como custo. A diferença no custo mensal dele é justamente o crédito. Com a [alíquota cheia de 2027, de 10,5%](/blog/senado-fixa-cbs-10-5-por-cento-2027-o-que-muda-no-preco/), sobre R$ 10.000, são R$ 1.050 de imposto em jogo na conta.
 
 ## O que fazer agora
 

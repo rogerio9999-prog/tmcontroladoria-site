@@ -3,6 +3,7 @@ titulo: "cClassTrib e CST do IBS e da CBS: como revisar o cadastro de produtos p
 resumo: A nota fiscal ganhou campos novos para CBS e IBS, e o sistema só calcula certo se cada produto estiver bem classificado. Veja o que é o cClassTrib, como ele se liga ao CST e como fazer a revisão do cadastro.
 titulo_seo: "cClassTrib e CST: como revisar o cadastro da NF-e"
 data: 2026-11-15
+atualizado: 2027-01-01
 aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [cClassTrib, CST, NF-e, cadastro de produtos, IBS, CBS]
@@ -41,7 +42,7 @@ Se o cClassTrib estiver errado, o sistema aplica a alíquota errada, e o erro pa
 
 ## Exemplo do custo de um erro
 
-Um atacadista de Uberaba vende R$ 1.000 de um produto que tem direito à redução de 60%, mas está cadastrado como tributação integral. Com uma **alíquota cheia hipotética de 26%** (o número real ainda está sendo fixado):
+Um atacadista de Uberaba vende R$ 1.000 de um produto que tem direito à redução de 60%, mas está cadastrado como tributação integral. Com uma **alíquota cheia hipotética de 26%**, próxima dos 26,5% que a lei usa como limite de referência para o sistema completo, em 2033:
 
 | Cenário | Cálculo | Tributo destacado |
 |---|---|---|
@@ -49,7 +50,9 @@ Um atacadista de Uberaba vende R$ 1.000 de um produto que tem direito à reduç�
 | Cadastro errado (integral) | R$ 1.000 × 26% | R$ 260 |
 | **Diferença por venda** | | **R$ 156** |
 
-Se o cliente é consumidor final, você cobrou R$ 156 a mais e ficou menos competitivo. Se o erro for o inverso (produto integral cadastrado com redução), você recolhe a menos e fica exposto a autuação. Multiplique pelo volume do ano e o problema aparece.
+Em 2027, com a [alíquota cheia de 10,5%](/blog/senado-fixa-cbs-10-5-por-cento-2027-o-que-muda-no-preco/), o mesmo erro custa R$ 63 por venda: R$ 105 destacados, em vez de R$ 42.
+
+Se o cliente é consumidor final, você cobrou essa diferença a mais e ficou menos competitivo. Se o erro for o inverso (produto integral cadastrado com redução), você recolhe a menos e fica exposto a autuação. Multiplique pelo volume do ano e o problema aparece.
 
 ## Passo a passo da revisão
 

@@ -4,7 +4,7 @@ resumo: Com o split payment, o banco ou a maquininha separa o imposto no momento
 titulo_seo: "Split payment: como vai funcionar o recolhimento"
 data: 2026-11-15
 aviso: cbs-marco
-atualizado: 2026-12-29
+atualizado: 2027-01-01
 categoria: Reforma Tributária
 tags: [split payment, IBS, CBS, capital de giro, Pix, cartão]
 fontes:
@@ -53,7 +53,7 @@ Em junho de 2026, a Receita e o Comitê Gestor publicaram a documentação técn
 
 ## O efeito no caixa: exemplo numérico
 
-Uma loja de materiais de construção em Uberaba fatura R$ 100.000 por mês, sem tributos. Usando uma **alíquota hipotética de 26%** de CBS e IBS (a real ainda está sendo fixada), e supondo créditos de compras de R$ 15.600 no mês:
+Uma loja de materiais de construção em Uberaba fatura R$ 100.000 por mês, sem tributos. O exemplo usa uma **alíquota hipotética de 26%** de CBS e IBS, próxima dos 26,5% que a lei usa como limite de referência para o sistema completo, em 2033 (em 2027, a soma é de [10,5%](/blog/senado-fixa-cbs-10-5-por-cento-2027-o-que-muda-no-preco/)). Os créditos de compras são de R$ 15.600 no mês:
 
 | Item | Sem split | Com split |
 |---|---|---|

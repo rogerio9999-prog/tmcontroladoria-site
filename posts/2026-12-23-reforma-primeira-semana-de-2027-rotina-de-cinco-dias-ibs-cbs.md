@@ -1,6 +1,6 @@
 ---
 titulo: "Reforma tributária: a primeira semana útil de 2027 em cinco dias, uma conferência por dia"
-resumo: Uma rotina curta para a primeira semana de janeiro de 2027: nota, compras, preço, contrato e conversa com o contador, sempre com um exemplo numérico e sem depender de alíquota que ainda pode mudar.
+resumo: Uma rotina curta para a primeira semana de janeiro de 2027: nota, compras, preço, contrato e conversa com o contador, com um exemplo numérico.
 titulo_seo: "IBS e CBS: roteiro para a primeira semana de 2027"
 descricao: "Uma rotina curta para a primeira semana de janeiro de 2027: nota, compras, preço, contrato e conversa com o contador, com exemplo numérico."
 data: 2026-12-23
@@ -18,8 +18,6 @@ checagem:
   - Confirmar com o contador como a empresa do Simples apura e destaca IBS e CBS na nota em janeiro, conforme a opção feita
   - Datas de janeiro de 2027 (segunda, 4; quinta, 7; sexta, 8) foram conferidas no calendário
 ---
-
-> **Atualização de 1º/01/2027:** a cobrança de CBS, IBS e Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, Cofins e IPI seguem pelas regras atuais, e o destaque de CBS e IBS nas notas vale como teste. O novo prazo vem de acordo homologado no STF, que ainda será julgado pelo Plenário. Veja [o que mudou](/blog/cbs-e-ibs-so-comecam-a-ser-cobrados-em-1-de-marco-de-2027-comunicado-receita-cgibs/). Onde o texto cita o início de 2027, considere essa data.
 
 Janeiro de 2027 chega com a tributação sobre consumo entrando numa nova fase. Muita gente vai olhar a primeira nota do ano com receio e a segunda com pressa. Uma rotina curta evita erro: **uma conferência por dia, na primeira semana útil**, de segunda, 4/01, a sexta, 8/01. Para o raciocínio de cada passo, veja também [seis conferências antes de emitir a primeira nota](/blog/reforma-primeira-nota-de-2027-seis-conferencias-antes-de-emitir/).
 
@@ -39,14 +37,14 @@ Pegue as cinco maiores compras recebidas e veja se o fornecedor destacou IBS e C
 
 ## Quarta, 6/01: o preço
 
-Volte à planilha de preços. O que você cobra mudou? Vamos a um exemplo com alíquota **fictícia** de 10%, só para mostrar a conta:
+Volte à planilha de preços. O que você cobra mudou? Vamos a um exemplo com a [alíquota cheia de 2027, de 10,5%](/blog/senado-fixa-cbs-10-5-por-cento-2027-o-que-muda-no-preco/):
 
-| Situação | Preço sem imposto | Imposto (10%) | Total ao cliente |
+| Situação | Preço sem imposto | Imposto (10,5%) | Total ao cliente |
 |---|---|---|---|
-| Preço de tabela | R$ 1.000,00 | R$ 100,00 | R$ 1.100,00 |
-| Mesmo preço, imposto por fora | R$ 1.000,00 | R$ 100,00 | R$ 1.100,00 |
+| Imposto somado ao preço | R$ 1.000,00 | R$ 105,00 | R$ 1.105,00 |
+| Total mantido em R$ 1.000 | R$ 904,98 | R$ 95,02 | R$ 1.000,00 |
 
-A conta é 1.000 × 0,10 = 100. O ponto da tabela: o preço que **fica com você** precisa ser definido antes de o imposto entrar. Se o cliente enxerga R$ 1.100 e você planejava R$ 1.000 no total, sua margem encolheu sem ninguém ver. Detalhes em [precificação com IBS e CBS por fora](/blog/precificacao-ibs-cbs-preco-por-fora/).
+Na primeira linha, a conta é 1.000 × 0,105 = 105. Na segunda, 1.000 ÷ 1,105 = 904,98. O ponto da tabela: o preço que **fica com você** precisa ser definido antes de o imposto entrar, em 1º de março. Se o total ao cliente continuar em R$ 1.000, ficam R$ 904,98 para a empresa, sem contar o PIS e a Cofins que saem. Detalhes em [precificação com IBS e CBS por fora](/blog/precificacao-ibs-cbs-preco-por-fora/).
 
 ## Quinta, 7/01: contratos e salário
 

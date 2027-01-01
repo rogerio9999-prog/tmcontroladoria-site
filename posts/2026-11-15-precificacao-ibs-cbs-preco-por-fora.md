@@ -17,8 +17,6 @@ checagem:
   - O exemplo simplifica a transição (em 2027 e 2028 ainda há ICMS e ISS); confirmar que o texto avisa sobre isso
 ---
 
-> **Atualização de 1º/01/2027:** a cobrança de CBS, IBS e Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, Cofins e IPI seguem pelas regras atuais, e o destaque de CBS e IBS nas notas vale como teste. O novo prazo vem de acordo homologado no STF, que ainda será julgado pelo Plenário. Veja [o que mudou](/blog/cbs-e-ibs-so-comecam-a-ser-cobrados-em-1-de-marco-de-2027-comunicado-receita-cgibs/). Onde o texto cita o início de 2027, considere essa data.
-
 Pergunte a um dono de empresa quanto de imposto existe no preço do produto dele e a resposta costuma ser "uns 15%, 20%, mais ou menos". Esse "mais ou menos" funcionou até hoje porque PIS, Cofins, ICMS e ISS ficam embutidos no preço. Com a CBS e o IBS, o imposto passa a ser calculado **por fora** e aparece separado na nota. Quem continuar formando preço do jeito antigo corre o risco de cobrar imposto duas vezes do cliente ou de pagar do próprio bolso.
 
 ## Por dentro e por fora: a diferença
@@ -86,6 +84,6 @@ No varejo, o preço exibido na vitrine continua sendo o total. A lei exige trans
 
 1. **Separe seus produtos por tratamento tributário**: integral, redução de 60%, alíquota zero.
 2. **Recalcule o custo líquido** de cada item, sem os tributos que vão virar crédito.
-3. **Monte a planilha com duas colunas** de preço e simule 2027 com a alíquota de CBS que o Senado fixar.
+3. **Monte a planilha com duas colunas** de preço e simule 2027 com a [alíquota cheia de 10,5%](/blog/senado-fixa-cbs-10-5-por-cento-2027-o-que-muda-no-preco/).
 4. **Revise contratos** com cláusula de preço fechado. Veja [Contratos de longo prazo e a Reforma Tributária](/blog/contratos-longo-prazo-reforma-tributaria/).
 5. **Faça a simulação com seu contador** usando seus números reais de compra e venda.

@@ -53,7 +53,7 @@ As férias **não podem começar nos dois dias que antecedem feriado ou dia de r
 
 Se a empresa deixa passar os 12 meses do período concessivo sem conceder as férias, ela paga a **remuneração em dobro** (art. 137). O empregado também pode pedir à Justiça que fixe a data. Como a base do pagamento em dobro entra na conta (inclusive o terço) deve ser confirmada com o contador.
 
-Exemplo numérico, só para ilustrar: um empregado ganha R$ 3.000,00 e as férias de 30 dias vencidas custariam R$ 4.000,00 (salário mais um terço). Se forem pagas em dobro, a conta chega a **R$ 8.000,00**, ou R$ 4.000,00 a mais, e isso sem contar encargos. Conferido por cálculo simples: 3.000 + 1.000 = 4.000, e 4.000 x 2 = 8.000. Os valores são fictícios.
+Exemplo numérico, só para ilustrar: um empregado ganha R$ 3.000,00 e as férias de 30 dias vencidas custariam R$ 4.000,00 (salário mais um terço). Se forem pagas em dobro, a conta chega a **R$ 8.000,00**, ou R$ 4.000,00 a mais, e isso sem contar encargos. Os valores são fictícios.
 
 ## 7. Trabalhar nas férias é proibido
 

@@ -1,12 +1,16 @@
 # Gera o site com build.py e publica no GitHub Pages.
-# Roda a cada push na main e todo dia às 06:00 (Brasília), para liberar posts agendados com data futura.
+# Roda a cada push na main e todo dia de madrugada, para liberar os posts com data marcada e os Stories do dia.
 name: Publicar site
 
 on:
   push:
     branches: [main]
   schedule:
-    - cron: "7 9 * * *"   # 06:07 em Brasília (minuto quebrado: o GitHub atrasa agendamentos na virada da hora)
+    # O GitHub atrasa estes horários (na segunda quinzena de dezembro de 2026, de 6 a 11 horas).
+    # Por isso são três, e o primeiro é logo depois da meia-noite.
+    - cron: "7 3 * * *"   # 00:07 em Brasília
+    - cron: "7 6 * * *"   # 03:07 em Brasília
+    - cron: "7 9 * * *"   # 06:07 em Brasília
   workflow_dispatch:
 
 permissions:

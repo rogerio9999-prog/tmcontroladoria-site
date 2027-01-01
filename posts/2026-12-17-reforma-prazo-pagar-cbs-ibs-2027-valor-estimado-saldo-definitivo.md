@@ -18,8 +18,6 @@ checagem:
   - O regime vale só para os períodos de janeiro a outubro de 2027 e não alcança a importação de bens materiais: confirmar o que ocorre a partir de novembro de 2027
 ---
 
-> **Atualização de 1º/01/2027:** a cobrança de CBS, IBS e Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, Cofins e IPI seguem pelas regras atuais, e o destaque de CBS e IBS nas notas vale como teste. O novo prazo vem de acordo homologado no STF, que ainda será julgado pelo Plenário. Veja [o que mudou](/blog/cbs-e-ibs-so-comecam-a-ser-cobrados-em-1-de-marco-de-2027-comunicado-receita-cgibs/). Onde o texto cita o início de 2027, considere essa data.
-
 Quem vai pagar CBS e IBS em 2027 precisa de uma planilha com duas datas por mês de apuração. Na quarta-feira, 16 de dezembro, a Receita Federal e o Comitê Gestor do IBS (CGIBS) divulgaram um regime transitório de pagamento em duas etapas, previsto no **Ato Conjunto RFB/CGIBS nº 15, de 14 de dezembro de 2026**. Ele vale só para os períodos de apuração de **janeiro a outubro de 2027**.
 
 Esta regra não muda alíquota, incidência nem cálculo dos tributos. Muda **quando** o dinheiro sai do caixa.
