@@ -131,7 +131,7 @@ p{margin:0 0 1rem}
 .brand--footer{margin-bottom:16px}
 .brand--footer .brand-mark{font-size:1.7rem}
 .brand--footer .brand-name{color:rgba(255,255,255,.55)}
-.nav-links{display:flex;align-items:center;gap:28px;list-style:none;margin:0;padding:0}
+.nav-links{display:flex;align-items:center;gap:24px;list-style:none;margin:0;padding:0}
 .nav-links a{color:rgba(255,255,255,.82);text-decoration:none;font-size:.94rem;font-weight:500;transition:color .18s}
 .nav-links a:hover,.nav-links a.is-active{color:var(--gold-400)}
 .nav-cta{display:flex;gap:10px;align-items:center}
@@ -284,7 +284,7 @@ p{margin:0 0 1rem}
 /* --- Responsivo --------------------------------------------------------- */
 
 /* --- Navegação colapsada (tablet e celular) ----------------------------- */
-@media (max-width:900px){
+@media (max-width:980px){
   .nav{height:66px}
   .nav-links,.nav-cta{display:none}
   .nav-toggle{display:block;padding:11px 14px;font-size:1.15rem}
@@ -295,7 +295,7 @@ p{margin:0 0 1rem}
     box-shadow:0 20px 40px rgba(0,0,0,.28);max-height:calc(100vh - 66px);overflow-y:auto;
   }
   .nav-links.is-open li{width:100%;border-bottom:1px solid var(--line)}
-  .nav-links.is-open li a{display:block;padding:15px 0;font-size:1rem}
+  .nav-links.is-open li a{display:block;padding:12px 0;font-size:1rem}
   .nav-links.is-open .nav-only-mobile{display:block}
   .nav-links.is-open .nav-menu-cta{border-bottom:0;padding-top:16px}
   .nav-links.is-open .nav-menu-cta a{display:flex;width:100%;padding:15px 20px;justify-content:center;text-align:center}
@@ -399,18 +399,19 @@ p{margin:0 0 1rem}
   .hero--svc .svc-illo{max-width:520px;margin:0 auto}
 }
 
-/* --- Submenu de serviços (details: funciona sem JavaScript) --------------- */
+/* --- Submenus do topo (details: funcionam sem JavaScript) ----------------- */
 .nav-sub{position:relative}
 .nav-sub summary{list-style:none;cursor:pointer;color:rgba(255,255,255,.82);font-size:.94rem;font-weight:500;transition:color .18s}
 .nav-sub summary::-webkit-details-marker{display:none}
 .nav-sub summary::after{content:"";display:inline-block;width:6px;height:6px;margin-left:8px;border-right:2px solid;border-bottom:2px solid;transform:translateY(-3px) rotate(45deg)}
 .nav-sub[open] summary::after{transform:translateY(0) rotate(225deg)}
-.nav-sub summary:hover,.nav-sub[open] summary{color:var(--gold-400)}
+.nav-sub summary:hover,.nav-sub[open] summary,.nav-sub summary.is-active{color:var(--gold-400)}
 .nav-sub ul{list-style:none;margin:0;padding:8px;position:absolute;top:calc(100% + 16px);left:-16px;min-width:250px;background:var(--green-900);border:1px solid var(--line);border-radius:12px;box-shadow:0 20px 40px rgba(0,0,0,.28)}
 .nav-sub ul a{display:block;padding:10px 14px;border-radius:8px}
 .nav-sub ul a:hover{background:rgba(255,255,255,.07)}
-@media (max-width:900px){
-  .nav-sub summary{padding:15px 0;font-size:1rem}
+@media (max-width:980px){
+  .nav-links .nav-only-desktop{display:none}
+  .nav-sub summary{padding:12px 0;font-size:1rem}
   .nav-sub ul{position:static;min-width:0;padding:0 0 10px 14px;border:0;box-shadow:none;background:none}
   .nav-links.is-open .nav-sub ul li{border-bottom:0}
   .nav-links.is-open .nav-sub ul a{padding:10px 0;font-size:.95rem}
@@ -452,7 +453,7 @@ p{margin:0 0 1rem}
 
 /* --- Ajustes de largura --------------------------------------------------- */
 .nav-links a,.nav-sub summary,.nav-cta .btn{white-space:nowrap}
-@media (min-width:901px) and (max-width:1100px){.nav-links{gap:20px}.nav .brand-name{display:none}}
+@media (min-width:980.1px) and (max-width:1180px){.nav-links{gap:20px}.nav .brand-name{display:none}}
 .contact-item a{overflow-wrap:anywhere}
 
 .prose-svc h2{margin-bottom:16px}
