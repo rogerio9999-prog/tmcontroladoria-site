@@ -3,6 +3,7 @@ titulo: "Como conferir o crédito de IBS e CBS nas notas de compra: a rotina men
 resumo: Em 2027 o crédito dependerá do que o fornecedor destacar na nota e recolher. Veja uma rotina simples para conferir cada compra, com um exemplo numérico fictício, e o que cobrar de quem vende para você.
 titulo_seo: "Crédito de IBS e CBS: como conferir nas compras"
 data: 2026-11-24
+atualizado: 2027-01-01
 aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [IBS, CBS, crédito, notas de compra, contas a pagar, fornecedor, reforma tributária, financeiro]
@@ -16,6 +17,8 @@ checagem:
   - Confirmar a data em que o crédito passa a ser exigido na prática e se haverá tolerância de erros na transição; o texto não afirma datas
   - Os links de fontes não puderam ser abertos durante a redação (rede do ambiente restrita); conferir antes de aprovar
 ---
+
+> **Atualização de 1º/01/2027:** a cobrança de CBS, IBS e Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, Cofins e IPI seguem pelas regras atuais, e o destaque de CBS e IBS nas notas vale como teste. O novo prazo vem de acordo homologado no STF, que ainda será julgado pelo Plenário. Veja [o que mudou](/blog/cbs-e-ibs-so-comecam-a-ser-cobrados-em-1-de-marco-de-2027-comunicado-receita-cgibs/). Onde o texto cita o início de 2027, considere essa data.
 
 Hoje, quando uma nota de compra chega ao financeiro, a pergunta é "bate com o pedido e o valor?". Em 2027 entra uma segunda pergunta: "a nota permite que eu use crédito de IBS e CBS?". Se ninguém na empresa faz essa pergunta, o crédito pode se perder sem que o dono perceba, porque o preço pago parece o mesmo.
 

@@ -4,6 +4,7 @@ resumo: A primeira nota emitida em janeiro de 2027 é o teste de verdade. Veja s
 titulo_seo: "Primeira nota fiscal de 2027: seis conferências"
 descricao: "Seis conferências para a primeira nota de janeiro de 2027: sistema, cadastro, regime, destaque, pagamento e arquivo, com um exemplo numérico."
 data: 2026-12-20
+atualizado: 2027-01-01
 aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [reforma tributária, CBS, IBS, nota fiscal, janeiro 2027, Simples Nacional, checklist]
@@ -19,6 +20,8 @@ checagem:
   - As datas do exemplo (26/02/2027 sexta e 31/03/2027 quarta) foram conferidas com Python. Feriados municipais de Uberaba não foram considerados
   - Detalhe menor: a ordem das conferências é sugestão de rotina, não exigência de norma
 ---
+
+> **Atualização de 1º/01/2027:** a cobrança de CBS, IBS e Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, Cofins e IPI seguem pelas regras atuais, e o destaque de CBS e IBS nas notas vale como teste. O novo prazo vem de acordo homologado no STF, que ainda será julgado pelo Plenário. Veja [o que mudou](/blog/cbs-e-ibs-so-comecam-a-ser-cobrados-em-1-de-marco-de-2027-comunicado-receita-cgibs/). Onde o texto cita o início de 2027, considere essa data.
 
 O fim de ano passa, a reforma começa, e a primeira nota de janeiro vai sair com campos novos, sistema atualizado e cliente atento. Se algo estiver errado, o cliente vai reclamar na hora, porque a nota dele também depende dessa informação. Faça um teste antes. Estas são seis conferências para a **primeira nota de 2027**, que servem tanto para quem emite produto quanto para quem emite serviço.
 
@@ -49,7 +52,7 @@ Se o sistema mostrar valor diferente e você não souber explicar o motivo (redu
 
 ## 5. Você sabe quando e como vai pagar?
 
-Para empresa que apura CBS e IBS fora do DAS, a Receita informou o seguinte para os períodos de janeiro a outubro de 2027: o **valor estimado** é pago até o último dia útil do mês seguinte, e o **saldo definitivo** tem prazo próprio. No caso da CBS de janeiro, o valor estimado vence na **sexta, 26/02/2027** (28/02 é domingo) e o saldo definitivo no último dia útil de março, **quarta, 31/03/2027**. Quem quitar o saldo integralmente no mês seguinte não precisa calcular o valor estimado daquele tributo e mês. O detalhe de cada tributo e período está no post sobre [prazo para pagar CBS e IBS em 2027](/blog/reforma-prazo-pagar-cbs-ibs-2027-valor-estimado-saldo-definitivo/).
+Para empresa que apura CBS e IBS fora do DAS, a Receita informou o seguinte para os períodos de janeiro a outubro de 2027: o **valor estimado** é pago até o último dia útil do mês seguinte, e o **saldo definitivo** tem prazo próprio. Como a cobrança só começa em março, não há CBS a pagar sobre janeiro e fevereiro. No caso da CBS de março, o valor estimado vence na **sexta, 30/04/2027**, e o saldo definitivo no último dia útil de maio, **segunda, 31/05/2027**. Quem quitar o saldo integralmente no mês seguinte não precisa calcular o valor estimado daquele tributo e mês. O detalhe de cada tributo e período está no post sobre [prazo para pagar CBS e IBS em 2027](/blog/reforma-prazo-pagar-cbs-ibs-2027-valor-estimado-saldo-definitivo/).
 
 Quem está no Simples na modalidade em que tudo vai no DAS segue o calendário do DAS. Confirme com o contador qual é o seu caso.
 

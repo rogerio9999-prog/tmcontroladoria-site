@@ -3,6 +3,7 @@ titulo: "Orçamento que vale até janeiro: como escrever a cláusula de preço c
 resumo: Orçamento feito em dezembro e entregue em 2027 atravessa a mudança tributária. Veja como definir validade, preço com ou sem tributos e revisão, com um exemplo numérico hipotético.
 titulo_seo: "Cláusula de preço no orçamento com a reforma"
 data: 2026-12-02
+atualizado: 2027-01-01
 aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [reforma tributária, orçamento, contrato, preço, CBS, IBS, 2027]
@@ -17,6 +18,8 @@ checagem:
   - O texto afirma de forma geral que a carga tributária de uma mesma venda pode mudar entre 2026 e 2027; confirmar com o contador como isso se aplica ao regime e ao setor do leitor
   - A recomendação de cláusula de revisão é prática de gestão, não exigência legal; um advogado deve validar o texto final do contrato
 ---
+
+> **Atualização de 1º/01/2027:** a cobrança de CBS, IBS e Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, Cofins e IPI seguem pelas regras atuais, e o destaque de CBS e IBS nas notas vale como teste. O novo prazo vem de acordo homologado no STF, que ainda será julgado pelo Plenário. Veja [o que mudou](/blog/cbs-e-ibs-so-comecam-a-ser-cobrados-em-1-de-marco-de-2027-comunicado-receita-cgibs/). Onde o texto cita o início de 2027, considere essa data.
 
 Você cotou um serviço em 10 de dezembro, o cliente pediu uns dias para pensar e aprovou em 20 de janeiro. O preço do orçamento ainda vale? E se a execução acontece só em fevereiro, quem paga a diferença caso a carga tributária daquela venda seja outra? Quase ninguém escreve isso no orçamento, e é nesse vazio que a margem some.
 

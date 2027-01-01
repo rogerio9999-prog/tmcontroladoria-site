@@ -3,6 +3,7 @@ titulo: "Fornecedor do Simples ou do regime regular em 2027: como comparar o cus
 resumo: Com IBS e CBS, o preço na nota não é o custo da compra: o crédito muda o resultado. Veja, com um exemplo ilustrativo, como comparar dois fornecedores e quais perguntas fazer antes de fechar contrato.
 titulo_seo: "Fornecedor do Simples ou regime regular: comparação"
 data: 2026-11-20
+atualizado: 2027-01-01
 aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [IBS, CBS, crédito, fornecedores, Simples Nacional, compras, 2027]
@@ -16,6 +17,8 @@ checagem:
   - Confirmar que o crédito do comprador depende de a compra gerar direito a crédito (uso e consumo pessoal e outras hipóteses excluídas)
   - Os links de fontes não puderam ser abertos durante a redação (rede do ambiente restrita); conferir antes de aprovar
 ---
+
+> **Atualização de 1º/01/2027:** a cobrança de CBS, IBS e Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, Cofins e IPI seguem pelas regras atuais, e o destaque de CBS e IBS nas notas vale como teste. O novo prazo vem de acordo homologado no STF, que ainda será julgado pelo Plenário. Veja [o que mudou](/blog/cbs-e-ibs-so-comecam-a-ser-cobrados-em-1-de-marco-de-2027-comunicado-receita-cgibs/). Onde o texto cita o início de 2027, considere essa data.
 
 Você compra mercadoria de dois fornecedores. O primeiro cobra R$ 100.000 e é do Simples. O segundo também cobra R$ 100.000, mas está no regime regular. Em 2026, a escolha costuma ser sobre prazo, frete e relacionamento. Em 2027, com o IBS e a CBS (os novos tributos sobre consumo), existe um terceiro fator: **quanto de crédito cada nota devolve para você**.
 

@@ -4,6 +4,7 @@ resumo: Tudo o que o dono de pequena empresa precisa saber sobre o Simples Nacio
 titulo_seo: "Simples Nacional: como funciona e quem pode entrar"
 descricao: "Limites, anexos, cálculo do DAS com exemplo, obrigações, quando sair e o que a Reforma Tributária muda no Simples Nacional em 2027."
 data: 2026-11-17
+atualizado: 2027-01-01
 aviso: cbs-marco
 categoria: Simples Nacional
 tags: [Simples Nacional, DAS, anexos, limite de faturamento, ME, EPP, guia completo]
@@ -18,6 +19,8 @@ checagem:
   - Confirmar que a opção para 2027 segue calendário próprio por causa da Reforma Tributária (Resoluções CGSN 186/2026 e 194/2026) e que já se encerrou para quem não optou
   - Confirmar o prazo de entrega da DEFIS (o texto não cita data e orienta consultar o contador)
 ---
+
+> **Atualização de 1º/01/2027:** a cobrança de CBS, IBS e Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, Cofins e IPI seguem pelas regras atuais, e o destaque de CBS e IBS nas notas vale como teste. O novo prazo vem de acordo homologado no STF, que ainda será julgado pelo Plenário. Veja [o que mudou](/blog/cbs-e-ibs-so-comecam-a-ser-cobrados-em-1-de-marco-de-2027-comunicado-receita-cgibs/). Onde o texto cita o início de 2027, considere essa data.
 
 O Simples Nacional é o regime de tributação mais usado por pequenas empresas no Brasil. Mesmo assim, muita gente entra nele sem entender como o imposto é calculado e só descobre o custo real quando a conta chega. Este guia junta, em um lugar só, as regras que mais pesam no dia a dia, e aponta onde cada assunto tem texto próprio aqui no blog.
 

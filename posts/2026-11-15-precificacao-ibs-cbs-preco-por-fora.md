@@ -3,6 +3,7 @@ titulo: 'Precificação com IBS e CBS: como calcular o preço "por fora" sem per
 resumo: Com a Reforma Tributária, o imposto deixa de ficar escondido no preço e passa a ser somado por fora. Veja, com um exemplo passo a passo, como refazer a tabela de preços e onde entra o crédito das compras.
 titulo_seo: "Preço com IBS e CBS por fora: como calcular"
 data: 2026-11-15
+atualizado: 2027-01-01
 aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [precificação, IBS, CBS, preço por fora, margem, crédito]
@@ -15,6 +16,8 @@ checagem:
   - Confirmar que, pela LC 214/2025, o IBS e a CBS não integram a própria base de cálculo (cálculo por fora)
   - O exemplo simplifica a transição (em 2027 e 2028 ainda há ICMS e ISS); confirmar que o texto avisa sobre isso
 ---
+
+> **Atualização de 1º/01/2027:** a cobrança de CBS, IBS e Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, Cofins e IPI seguem pelas regras atuais, e o destaque de CBS e IBS nas notas vale como teste. O novo prazo vem de acordo homologado no STF, que ainda será julgado pelo Plenário. Veja [o que mudou](/blog/cbs-e-ibs-so-comecam-a-ser-cobrados-em-1-de-marco-de-2027-comunicado-receita-cgibs/). Onde o texto cita o início de 2027, considere essa data.
 
 Pergunte a um dono de empresa quanto de imposto existe no preço do produto dele e a resposta costuma ser "uns 15%, 20%, mais ou menos". Esse "mais ou menos" funcionou até hoje porque PIS, Cofins, ICMS e ISS ficam embutidos no preço. Com a CBS e o IBS, o imposto passa a ser calculado **por fora** e aparece separado na nota. Quem continuar formando preço do jeito antigo corre o risco de cobrar imposto duas vezes do cliente ou de pagar do próprio bolso.
 

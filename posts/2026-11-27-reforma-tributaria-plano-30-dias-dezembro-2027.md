@@ -3,6 +3,7 @@ titulo: "Reforma Tributária: um plano de cinco semanas, de 1º a 31 de dezembro
 resumo: Dezembro é o último mês para ajustar cadastro, sistema, preço e a escolha do regime antes da CBS e do IBS. Um roteiro semana a semana, com datas conferidas e uma conta de tempo para o cadastro de produtos.
 titulo_seo: "Reforma tributária: plano de cinco semanas para 2027"
 data: 2026-11-27
+atualizado: 2027-01-01
 aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [reforma tributária, CBS, IBS, 2027, planejamento, cadastro de produtos, sistema emissor]
@@ -15,6 +16,8 @@ checagem:
   - Confirmar que a janela de cancelamento das opções de 2027 vai até 20/12/2026 (domingo) e que sexta, 18/12, é a data prudente (conforme post já publicado no blog)
   - O tempo de 10 minutos por item de cadastro é estimativa do escritório para o exemplo, não regra
 ---
+
+> **Atualização de 1º/01/2027:** a cobrança de CBS, IBS e Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, Cofins e IPI seguem pelas regras atuais, e o destaque de CBS e IBS nas notas vale como teste. O novo prazo vem de acordo homologado no STF, que ainda será julgado pelo Plenário. Veja [o que mudou](/blog/cbs-e-ibs-so-comecam-a-ser-cobrados-em-1-de-marco-de-2027-comunicado-receita-cgibs/). Onde o texto cita o início de 2027, considere essa data.
 
 Em janeiro, a nota fiscal da sua empresa passa a conviver com a CBS e o IBS (contribuição e imposto sobre bens e serviços, os tributos da Reforma). Quem deixou tudo para a última semana do ano vai descobrir problemas no meio da primeira semana de vendas. Dezembro tem cinco semanas úteis, e dá para dividir o trabalho.
 

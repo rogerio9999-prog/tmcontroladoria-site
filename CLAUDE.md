@@ -127,3 +127,10 @@ Título: `Posts de DD/MM/AAAA`. No corpo: título, resumo em uma frase, **a list
 ### Publicação automática
 
 `.github/workflows/auto-publicar.yml` faz o merge dos PRs `posts/...` às 11:45 de Brasília. A contagem começa quando a validação do PR passa: o job `espera` fica parado no ambiente `espera-publicacao` (cronômetro de 380 minutos em Settings > Environments) e o job `publicar` completa os minutos até as 11:45. O agendamento (cron) é só reserva, porque o GitHub o roda de 4 a 9 horas atrasado. Ficam de fora os marcados com a etiqueta `segurar`, os fechados e os que falharam na validação. Posts com `rascunho: true` não aparecem no site; para liberar um, edite o arquivo e mude para `rascunho: false`.
+
+## Datas da Reforma (atualizado em 1º/01/2027)
+
+- A cobrança de CBS, IBS e Imposto Seletivo começa em **1º de março de 2027**. Nunca escreva que começa em janeiro de 2027.
+- PIS, COFINS e IPI continuam pelas regras atuais até **28 de fevereiro de 2027**.
+- Base: acordo homologado no STF em 21/12/2026 (ADIs 8.053 e 8.071), Comunicado Conjunto RFB/CGIBS de 24/12/2026 e nota do Ministério da Fazenda de 29/12/2026. O julgamento do Plenário está pendente: antes de citar a data, confira se houve decisão nova.
+- O texto da LC 214/2025 ainda traz 1º de janeiro de 2027 em vários artigos. Ao citá-los, explique o adiamento.

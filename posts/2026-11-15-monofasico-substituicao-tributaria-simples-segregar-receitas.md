@@ -3,6 +3,7 @@ titulo: "Monofásico e substituição tributária no Simples: como segregar as r
 resumo: Farmácias, autopeças, perfumarias e distribuidoras de bebidas costumam pagar DAS a mais por não separar receitas monofásicas e com ICMS-ST. Veja como funciona a segregação, com exemplo de cálculo.
 titulo_seo: "Monofásico e ST no Simples: como segregar receitas"
 data: 2026-11-15
+atualizado: 2027-01-01
 aviso: cbs-marco
 categoria: Simples Nacional
 tags: [Simples Nacional, monofásico, substituição tributária, PIS e Cofins, ICMS-ST, PGDAS-D]
@@ -17,6 +18,8 @@ checagem:
   - A partir de 2027, a CBS substitui PIS e Cofins dentro do DAS: confirmar como ficará a segregação de produtos hoje monofásicos
   - Confirmar o prazo de 5 anos para pedir restituição de valores pagos a mais no Simples
 ---
+
+> **Atualização de 1º/01/2027:** a cobrança de CBS, IBS e Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, Cofins e IPI seguem pelas regras atuais, e o destaque de CBS e IBS nas notas vale como teste. O novo prazo vem de acordo homologado no STF, que ainda será julgado pelo Plenário. Veja [o que mudou](/blog/cbs-e-ibs-so-comecam-a-ser-cobrados-em-1-de-marco-de-2027-comunicado-receita-cgibs/). Onde o texto cita o início de 2027, considere essa data.
 
 Se a sua empresa revende medicamentos, cosméticos, autopeças, pneus, bebidas frias ou combustíveis, existe uma chance real de estar pagando imposto **duas vezes** sobre parte das vendas. Isso acontece quando a receita desses produtos entra no PGDAS-D (o sistema de cálculo do DAS) como receita comum. É um dos erros mais frequentes que encontramos ao revisar empresas do Simples Nacional, e um dos que mais geram valor a recuperar.
 

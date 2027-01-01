@@ -3,6 +3,7 @@ titulo: "Regime de caixa ou de competência: a diferença e o que muda no Simple
 resumo: A Receita anunciou que, a partir de 2027, todas as apurações do Simples serão feitas por competência. Veja a diferença entre os dois regimes, um exemplo ilustrativo e como se preparar para o caixa apertar.
 titulo_seo: "Regime de caixa ou competência: qual a diferença"
 data: 2026-11-15
+atualizado: 2027-01-01
 aviso: cbs-marco
 categoria: Gestão e Controladoria
 tags: [regime de caixa, regime de competência, Simples Nacional, PGDAS-D, Reforma Tributária, 2027]
@@ -17,6 +18,8 @@ checagem:
   - Confirmar se a redação do art. 18, § 3º, da LC 123 foi alterada pela legislação da Reforma Tributária e a partir de quando
   - Confirmar as condições atuais do regime de caixa no Lucro Presumido (IN RFB nº 1.700/2017) e como ele se aplica à CBS a partir de 2027
 ---
+
+> **Atualização de 1º/01/2027:** a cobrança de CBS, IBS e Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, Cofins e IPI seguem pelas regras atuais, e o destaque de CBS e IBS nas notas vale como teste. O novo prazo vem de acordo homologado no STF, que ainda será julgado pelo Plenário. Veja [o que mudou](/blog/cbs-e-ibs-so-comecam-a-ser-cobrados-em-1-de-marco-de-2027-comunicado-receita-cgibs/). Onde o texto cita o início de 2027, considere essa data.
 
 Você vendeu R$ 100 mil em novembro, mas recebeu só R$ 40 mil, porque o resto foi faturado com boleto para dezembro e janeiro. No regime de competência, o imposto de novembro é calculado sobre os R$ 100 mil. No regime de caixa, sobre os R$ 40 mil. Até 2026, muitas empresas do Simples Nacional usaram essa escolha para não pagar imposto antes de receber. **Para 2027, ela deixa de existir no Simples.**
 

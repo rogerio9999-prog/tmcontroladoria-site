@@ -3,6 +3,7 @@ titulo: "CBS e IBS: o que são e o que mudam para o dono de empresa"
 resumo: Os dois novos tributos sobre consumo substituem PIS, Cofins, ICMS e ISS. Entenda quem cobra cada um, como funciona o crédito e o que muda no seu preço e na sua nota fiscal.
 titulo_seo: "CBS e IBS: o que são e o que mudam na empresa"
 data: 2026-11-15
+atualizado: 2027-01-01
 aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [CBS, IBS, Reforma Tributária, não cumulatividade, crédito]
@@ -15,6 +16,8 @@ checagem:
   - A alíquota de 26% do exemplo é HIPOTÉTICA; confirmar que o texto deixa isso claro
   - Confirmar a regra de que o crédito depende da extinção do débito do fornecedor (art. 47 da LC 214/2025) e a dispensa do art. 48 enquanto o split payment não estiver implantado
 ---
+
+> **Atualização de 1º/01/2027:** a cobrança de CBS, IBS e Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, Cofins e IPI seguem pelas regras atuais, e o destaque de CBS e IBS nas notas vale como teste. O novo prazo vem de acordo homologado no STF, que ainda será julgado pelo Plenário. Veja [o que mudou](/blog/cbs-e-ibs-so-comecam-a-ser-cobrados-em-1-de-marco-de-2027-comunicado-receita-cgibs/). Onde o texto cita o início de 2027, considere essa data.
 
 Você provavelmente já recebeu nota fiscal com campos novos chamados CBS e IBS, ou ouviu do seu fornecedor que "a partir de 2027 o preço vai mudar". Antes de pensar em alíquota, vale entender o básico: o que são esses dois tributos, quem fica com o dinheiro e por que a lógica do crédito muda a forma de formar preço.
 
@@ -69,7 +72,7 @@ Como CBS e IBS são cobrados "por fora", a nota passa a mostrar o valor do produ
 ## Quando isso começa a pesar no caixa
 
 - **2026:** ano de teste, com CBS de 0,9% e IBS de 0,1% destacados na nota, e dispensa de recolhimento para quem cumpre as obrigações acessórias.
-- **2027:** a CBS passa a ser cobrada de verdade e o PIS e a Cofins acabam.
+- **1º de março de 2027:** a CBS passa a ser cobrada de verdade e o PIS e a Cofins acabam.
 - **2029 a 2032:** o IBS cresce enquanto ICMS e ISS diminuem.
 - **2033:** sistema completo.
 

@@ -3,6 +3,7 @@ titulo: "Reforma Tributária na compra e venda de imóveis por empresas: reduç�
 resumo: Incorporadoras, loteadoras e empresas que vendem imóveis vão pagar IBS e CBS com alíquota reduzida em 50% e com redutores na base de cálculo. Entenda a lógica e por que documentar o valor dos imóveis agora.
 titulo_seo: "Compra e venda de imóveis na reforma: redutores"
 data: 2026-11-15
+atualizado: 2027-01-01
 aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [imóveis, incorporação, loteamento, IBS, CBS, redutor de ajuste, redutor social]
@@ -18,6 +19,8 @@ checagem:
   - Confirmar as regras de transição para incorporações com patrimônio de afetação (RET) e loteamentos, citadas de forma genérica
 rascunho: true
 ---
+
+> **Atualização de 1º/01/2027:** a cobrança de CBS, IBS e Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, Cofins e IPI seguem pelas regras atuais, e o destaque de CBS e IBS nas notas vale como teste. O novo prazo vem de acordo homologado no STF, que ainda será julgado pelo Plenário. Veja [o que mudou](/blog/cbs-e-ibs-so-comecam-a-ser-cobrados-em-1-de-marco-de-2027-comunicado-receita-cgibs/). Onde o texto cita o início de 2027, considere essa data.
 
 Se a sua empresa compra terrenos, constrói e vende, ou tem imóveis no ativo que pretende vender nos próximos anos, a Reforma Tributária muda a conta. Hoje, a venda de imóvel por empresa paga PIS, Cofins e, conforme o caso, o regime especial da incorporação. A partir de 2027, entram a CBS e, gradualmente, o IBS, com regras próprias para o setor imobiliário.
 

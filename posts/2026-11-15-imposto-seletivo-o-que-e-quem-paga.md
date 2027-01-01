@@ -3,6 +3,7 @@ titulo: "Imposto Seletivo: o que é, quem paga e o que a MP 1.399/2026 definiu p
 resumo: O chamado "imposto do pecado" começa em 2027 sobre veículos, cigarros, bebidas alcoólicas e açucaradas, entre outros. Veja o que a medida provisória de novembro de 2026 fixou e quem precisa se preparar.
 titulo_seo: "Imposto Seletivo: o que é e quem paga em 2027"
 data: 2026-11-15
+atualizado: 2027-01-01
 aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [Imposto Seletivo, MP 1.399/2026, bebidas, veículos, 2027]
@@ -16,6 +17,8 @@ checagem:
   - Acompanhar a tramitação da MP no Congresso (pode ser alterada ou perder a validade) e a PEC citada por especialistas sobre a transição do IS
   - Confirmar que o IS incide uma única vez (em regra, na primeira comercialização pelo fabricante ou na importação), conforme a LC 214/2025
 ---
+
+> **Atualização de 1º/01/2027:** a cobrança de CBS, IBS e Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, Cofins e IPI seguem pelas regras atuais, e o destaque de CBS e IBS nas notas vale como teste. O novo prazo vem de acordo homologado no STF, que ainda será julgado pelo Plenário. Veja [o que mudou](/blog/cbs-e-ibs-so-comecam-a-ser-cobrados-em-1-de-marco-de-2027-comunicado-receita-cgibs/). Onde o texto cita o início de 2027, considere essa data.
 
 Quem fabrica, importa ou distribui bebidas, veículos ou produtos de tabaco vai conviver, a partir de 2027, com um tributo novo: o Imposto Seletivo, apelidado de "imposto do pecado". Em 4 de novembro de 2026, o governo publicou a Medida Provisória nº 1.399, que define as alíquotas para o primeiro ano. Veja o que ela diz e quem precisa se mexer.
 

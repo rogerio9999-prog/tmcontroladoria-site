@@ -3,6 +3,7 @@ titulo: "Fim do ICMS e do ISS: como funciona a transição de 2029 a 2032"
 resumo: Entre 2029 e 2032, ICMS e ISS serão cobrados com alíquotas reduzidas a 90%, 80%, 70% e 60%, enquanto o IBS cresce. Veja o que isso significa na apuração, nos benefícios fiscais e no planejamento da empresa.
 titulo_seo: "Fim do ICMS e do ISS: a transição de 2029 a 2032"
 data: 2026-11-15
+atualizado: 2027-01-01
 aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [ICMS, ISS, IBS, transição, 2029, 2033]
@@ -14,6 +15,8 @@ checagem:
   - A alíquota de ICMS de 18% e a de ISS de 3% do exemplo são ilustrativas; não afirmar que são as aplicáveis ao caso do leitor em MG ou em Uberaba
   - Confirmar na LC 214/2025 as regras para os saldos credores de ICMS existentes em 2032 (homologação e forma de aproveitamento) antes de detalhar prazos
 ---
+
+> **Atualização de 1º/01/2027:** a cobrança de CBS, IBS e Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, Cofins e IPI seguem pelas regras atuais, e o destaque de CBS e IBS nas notas vale como teste. O novo prazo vem de acordo homologado no STF, que ainda será julgado pelo Plenário. Veja [o que mudou](/blog/cbs-e-ibs-so-comecam-a-ser-cobrados-em-1-de-marco-de-2027-comunicado-receita-cgibs/). Onde o texto cita o início de 2027, considere essa data.
 
 Para quem vende mercadoria, o ICMS é o principal tributo há décadas. Para quem presta serviço, é o ISS. Os dois têm data para acabar: **1º de janeiro de 2033**. Mas eles não desaparecem de uma vez. Entre 2029 e 2032, sua empresa vai apurar ICMS ou ISS pelas regras antigas e IBS pelas regras novas, ao mesmo tempo.
 

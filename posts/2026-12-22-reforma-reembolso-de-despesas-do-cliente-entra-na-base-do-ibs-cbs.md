@@ -3,6 +3,7 @@ titulo: "Reforma tributária: o reembolso de despesas que você cobra do cliente
 resumo: A Lei Complementar 214 deixa de fora da base o reembolso de valores pagos por conta e ordem de terceiros, desde que a nota esteja no nome dele. Veja como isso muda o preço e a nota de quem repassa despesas.
 titulo_seo: "Reembolso de despesas entra na base do IBS e da CBS?"
 data: 2026-12-22
+atualizado: 2027-01-01
 aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [reforma tributária, IBS, CBS, reembolso, base de cálculo, nota fiscal, prestador de serviço]
@@ -14,6 +15,8 @@ checagem:
   - Detalhe menor: a alíquota de 10% usada no exemplo é hipotética e serve só para mostrar a conta. Não é a alíquota da CBS ou do IBS
   - A frase de que a despesa do cliente não gera crédito para quem apenas repassa é uma consequência lógica da regra e não uma citação do texto. Revisar se for usada em contrato
 ---
+
+> **Atualização de 1º/01/2027:** a cobrança de CBS, IBS e Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, Cofins e IPI seguem pelas regras atuais, e o destaque de CBS e IBS nas notas vale como teste. O novo prazo vem de acordo homologado no STF, que ainda será julgado pelo Plenário. Veja [o que mudou](/blog/cbs-e-ibs-so-comecam-a-ser-cobrados-em-1-de-marco-de-2027-comunicado-receita-cgibs/). Onde o texto cita o início de 2027, considere essa data.
 
 Uma empresa de eventos de Uberaba monta a festa de um cliente. No meio do caminho, paga o aluguel do salão e depois cobra esse valor de volta. Em 2027, com CBS e IBS, a pergunta é direta: esse reembolso entra no valor da nota e paga imposto, ou fica de fora?
 

@@ -3,6 +3,7 @@ titulo: "Cesta Básica Nacional: quais alimentos terão IBS e CBS zerados"
 resumo: A Reforma Tributária zerou IBS e CBS para uma lista fechada de alimentos, como arroz, feijão, leite, carnes e pão francês. Veja o que está na lista, o que ficou de fora e o cuidado que mercados e atacadistas precisam ter.
 titulo_seo: "Cesta Básica Nacional: alimentos com IBS e CBS zero"
 data: 2026-11-15
+atualizado: 2027-01-01
 aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [cesta básica, alíquota zero, alimentos, supermercado, IBS, CBS]
@@ -19,6 +20,8 @@ checagem:
   - O link do Portal Nacional da NF-e entrou em loop de redirecionamento na verificação automática; confirmar no navegador que abre (detalhe menor)
 rascunho: true
 ---
+
+> **Atualização de 1º/01/2027:** a cobrança de CBS, IBS e Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, Cofins e IPI seguem pelas regras atuais, e o destaque de CBS e IBS nas notas vale como teste. O novo prazo vem de acordo homologado no STF, que ainda será julgado pelo Plenário. Veja [o que mudou](/blog/cbs-e-ibs-so-comecam-a-ser-cobrados-em-1-de-marco-de-2027-comunicado-receita-cgibs/). Onde o texto cita o início de 2027, considere essa data.
 
 Dono de mercado, de açougue ou de padaria tem feito a mesma pergunta: "o que eu vendo vai ficar sem imposto?". Uma parte, sim. A Reforma Tributária criou a **Cesta Básica Nacional de Alimentos**, uma lista fechada de produtos com alíquota zero de IBS e CBS. O detalhe é que a lista é definida por código NCM, item por item, e não pelo nome popular do produto.
 

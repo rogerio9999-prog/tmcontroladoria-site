@@ -3,6 +3,7 @@ titulo: "Alíquota da CBS em 2027: o Senado decide até 15 de dezembro, e o seu 
 resumo: O TCU calculou 11,3% para a CBS de 2027 e o Senado tem até 15/12 para fixar o valor. Veja o que já se sabe, o que ainda pode mudar e como deixar a planilha de preços pronta para qualquer resultado.
 titulo_seo: "Alíquota da CBS em 2027: a decisão do Senado"
 data: 2026-11-26
+atualizado: 2027-01-01
 aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [CBS, alíquota de referência, Senado, TCU, precificação, 2027]
@@ -16,6 +17,8 @@ checagem:
   - Conferir se o Senado já votou a resolução entre ontem e a publicação e atualizar o texto se tiver votado
   - O texto não afirma qual será a alíquota final nem a redução de 0,1 ponto percentual em 2027, e só usa 10% como número redondo de exemplo
 ---
+
+> **Atualização de 1º/01/2027:** a cobrança de CBS, IBS e Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, Cofins e IPI seguem pelas regras atuais, e o destaque de CBS e IBS nas notas vale como teste. O novo prazo vem de acordo homologado no STF, que ainda será julgado pelo Plenário. Veja [o que mudou](/blog/cbs-e-ibs-so-comecam-a-ser-cobrados-em-1-de-marco-de-2027-comunicado-receita-cgibs/). Onde o texto cita o início de 2027, considere essa data.
 
 Se você vende a empresas do Lucro Presumido ou Real, ou calcula preço para 2027, existe um número que ainda não está fechado: a alíquota da CBS (Contribuição sobre Bens e Serviços, o tributo federal que substitui PIS e Cofins). Em dezembro ele deve ser definido, e muita planilha de preço vai depender dele.
 
