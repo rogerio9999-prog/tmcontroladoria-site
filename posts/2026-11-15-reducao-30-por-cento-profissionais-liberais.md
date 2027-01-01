@@ -3,6 +3,7 @@ titulo: "Redução de 30% de IBS e CBS para profissionais liberais: quem tem dir
 resumo: Advogados, engenheiros, arquitetos, contadores e outras 14 profissões regulamentadas têm redução de 30% no IBS e na CBS. Mas a sociedade precisa cumprir requisitos. Veja a lista e um exemplo.
 titulo_seo: "Redução de 30% do IBS e da CBS: profissões liberais"
 data: 2026-11-15
+atualizado: 2027-01-01
 aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [profissionais liberais, redução 30%, sociedade de profissionais, IBS, CBS, prestadores de serviço]
@@ -56,7 +57,7 @@ A lei também deixa claro que a natureza jurídica da sociedade, a união de pro
 
 ## Exemplo numérico
 
-Um escritório de engenharia de Uberaba, no regime regular, cobra R$ 10.000 por um projeto. Usando uma **alíquota cheia hipotética de 26%** de IBS e CBS (o número real ainda está em definição):
+Um escritório de engenharia de Uberaba, no regime regular, cobra R$ 10.000 por um projeto. Usando uma **alíquota cheia hipotética de 26%** de IBS e CBS, próxima dos 26,5% que a lei usa como limite de referência para o sistema completo, em 2033:
 
 | Cenário | Alíquota | IBS e CBS sobre R$ 10.000 |
 |---|---|---|
@@ -64,7 +65,9 @@ Um escritório de engenharia de Uberaba, no regime regular, cobra R$ 10.000 por 
 | Com redução de 30% | 26% × 70% = 18,2% | R$ 1.820 |
 | Diferença por projeto | | R$ 780 |
 
-Em um faturamento anual de R$ 600.000, a diferença hipotética chegaria a R$ 46.800. É dinheiro suficiente para justificar uma revisão do contrato social.
+Em 2027, com a [alíquota cheia de 10,5%](/blog/senado-fixa-cbs-10-5-por-cento-2027-o-que-muda-no-preco/), a redução leva a 7,35%: R$ 735 por projeto, em vez de R$ 1.050.
+
+De volta aos 26%: em um faturamento anual de R$ 600.000, a diferença hipotética chegaria a R$ 46.800. É dinheiro suficiente para justificar uma revisão do contrato social.
 
 ## E o Simples Nacional?
 

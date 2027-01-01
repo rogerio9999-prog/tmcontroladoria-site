@@ -86,6 +86,6 @@ No varejo, o preço exibido na vitrine continua sendo o total. A lei exige trans
 
 1. **Separe seus produtos por tratamento tributário**: integral, redução de 60%, alíquota zero.
 2. **Recalcule o custo líquido** de cada item, sem os tributos que vão virar crédito.
-3. **Monte a planilha com duas colunas** de preço e simule 2027 com a alíquota de CBS que o Senado fixar.
+3. **Monte a planilha com duas colunas** de preço e simule 2027 com a [alíquota cheia de 10,5%](/blog/senado-fixa-cbs-10-5-por-cento-2027-o-que-muda-no-preco/).
 4. **Revise contratos** com cláusula de preço fechado. Veja [Contratos de longo prazo e a Reforma Tributária](/blog/contratos-longo-prazo-reforma-tributaria/).
 5. **Faça a simulação com seu contador** usando seus números reais de compra e venda.

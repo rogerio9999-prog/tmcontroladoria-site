@@ -3,6 +3,7 @@ titulo: "Regulamentos do IBS e da CBS foram ajustados no início de dezembro: o 
 resumo: Segundo o noticiário especializado, os ajustes aprovados em novembro viraram norma publicada em 2 de dezembro. Veja o que isso muda na prática para quem emite nota fiscal e como separar o que é urgente do que é ruído.
 titulo_seo: "Ajustes nos regulamentos do IBS e da CBS: o que fazer"
 data: 2026-12-07
+atualizado: 2027-01-01
 aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [IBS, CBS, regulamento, Comitê Gestor do IBS, reforma tributária, 2027, nota fiscal]
@@ -48,7 +49,7 @@ Com essas três respostas, a pergunta ao contador fica objetiva: "o calendário 
 ## O que pode esperar
 
 - **Ler o regulamento inteiro.** Ele é longo e técnico. Quem precisa lê-lo é o contador, e ele resume o que toca o seu negócio.
-- **Mudar preço por causa de um ajuste de regulamento.** O preço depende da alíquota, e a alíquota não está nesses atos. Veja o que ainda está em aberto em [alíquota da CBS em 2027: o Senado decide até 15 de dezembro](/blog/senado-aliquota-cbs-2027-prazo-15-dezembro/).
+- **Mudar preço por causa de um ajuste de regulamento.** O preço depende da alíquota, e a alíquota não está nesses atos. Quem a fixou foi o Senado: 10,5% para 2027. Veja [o que esse número muda](/blog/senado-fixa-cbs-10-5-por-cento-2027-o-que-muda-no-preco/).
 - **Trocar de sistema por ansiedade.** Antes de trocar, pergunte ao atual fornecedor a data de entrega da atualização.
 
 ## Um exemplo de como isso aparece na vida real

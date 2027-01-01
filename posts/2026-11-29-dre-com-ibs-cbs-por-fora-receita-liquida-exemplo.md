@@ -37,7 +37,7 @@ Para a DRE, isso muda dois pontos:
 
 ## Exemplo numérico (hipotético)
 
-Para a conta ficar simples, vamos usar uma **alíquota combinada de 20%, escolhida só para o exemplo**. Não é a alíquota real: ela ainda depende da definição do Senado, como mostra [o post sobre a alíquota da CBS em 2027](/blog/senado-aliquota-cbs-2027-prazo-15-dezembro/).
+Para a conta ficar simples, vamos usar uma **alíquota combinada de 20%, escolhida só para o exemplo**. Não é a alíquota real: em 2027, a alíquota cheia soma 10,5%, como mostra [o post sobre a alíquota da CBS em 2027](/blog/senado-fixa-cbs-10-5-por-cento-2027-o-que-muda-no-preco/).
 
 Uma loja de Uberaba, no regime regular, compra uma mercadoria e a revende:
 

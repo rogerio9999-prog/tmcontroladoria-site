@@ -9,8 +9,10 @@ categoria: Simples Nacional
 tags: [abrir empresa, dezembro, janeiro 2027, Simples Nacional, MEI, opção pelo Simples, limite proporcional]
 fontes:
   - Lei Complementar nº 123/2006, art. 3º, § 2º, e art. 16, §§ 2º e 3º, Planalto | https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm
+  - Lei Complementar nº 214/2025 (opção anual pelo Simples em setembro), texto compilado, Planalto | https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214compilado.htm
   - Portal do Simples Nacional | https://www8.receita.fazenda.gov.br/simplesnacional/
 checagem:
+  - A opção anual pelo Simples passou para setembro (LC 123/2006, art. 16, § 2º, na redação da LC 214/2025, e art. 87-B para 2027); texto corrigido em 01/01/2027, antes dizia janeiro
   - Confirmar no Portal do Simples e na Resolução CGSN nº 140/2018 (com as alterações vigentes) o prazo da opção pelo Simples para empresa recém-aberta, que o texto não informa em dias de propósito
   - Confirmar o valor de R$ 400.000 por mês de atividade para o limite proporcional da ME e EPP e o valor de R$ 6.750 por mês para o MEI (81.000 dividido por 12)
   - Confirmar que a empresa aberta em dezembro entrega a DEFIS do ano de abertura em 2027 e a DASN-SIMEI do MEI, e os prazos dessas declarações
@@ -49,9 +51,9 @@ Se você abrir em 10 de dezembro, o ano de 2026 conta como **um mês** de ativid
 
 ## O prazo da opção pelo Simples
 
-Esse é o ponto que mais pega gente. A opção pelo Simples Nacional é irretratável para o ano-calendário, e a lei remete as regras da empresa em início de atividade ao Comitê Gestor (art. 16, § 3º). Na prática, a empresa recém-aberta tem um **prazo curto depois da inscrição** para optar. Quem perde esse prazo fica fora do Simples naquele ano e só consegue optar **em janeiro, até o último dia útil do mês**, com efeito desde 1º de janeiro (art. 16, § 2º). Para 2027, o último dia útil de janeiro é a sexta, 29/01.
+Esse é o ponto que mais pega gente. A opção pelo Simples Nacional é irretratável para o ano-calendário, e a lei remete as regras da empresa em início de atividade ao Comitê Gestor (art. 16, § 3º). Na prática, a empresa recém-aberta tem um **prazo curto depois da inscrição** para optar. Quem perde esse prazo fica fora do Simples naquele ano e precisa esperar a opção anual, que mudou de mês: pela Lei Complementar nº 214/2025, ela passou de janeiro para **setembro**, com efeito a partir de 1º de janeiro do ano seguinte. A opção para 2027 foi feita em 2026 e **não reabre em janeiro**. Só o MEI continua optando em janeiro: a opção pelo SIMEI para 2027 vai até sexta, 29/01.
 
-Por isso, abrir em dezembro e esquecer a opção pode significar pagar pelo regime errado até o fim do ano. Confirme o prazo exato da sua empresa no Portal do Simples ou com o contador.
+Por isso, abrir a empresa e esquecer a opção pode significar passar o ano inteiro, ou até mais, no regime errado. Confirme o prazo exato da sua empresa no Portal do Simples ou com o contador antes de dar entrada.
 
 ## Quando faz sentido abrir em dezembro
 

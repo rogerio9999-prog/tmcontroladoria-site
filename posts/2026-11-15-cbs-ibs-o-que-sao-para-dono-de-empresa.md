@@ -43,7 +43,7 @@ Os dois seguem as mesmas regras de base, de fato gerador e de crédito, definida
 
 A grande mudança está aqui. Cada empresa da cadeia paga o tributo apenas sobre o valor que acrescentou. O imposto destacado nas compras vira crédito, que é abatido do imposto das vendas.
 
-Vamos usar uma **alíquota hipotética de 26%** somando CBS e IBS. Não é a alíquota real, que ainda está sendo fixada: o número serve só para mostrar a mecânica.
+Vamos usar uma **alíquota hipotética de 26%** somando CBS e IBS. O número serve só para mostrar a mecânica e fica próximo dos 26,5% que a lei usa como limite de referência para o sistema completo, em 2033. Em 2027, a soma é bem menor, [10,5%](/blog/senado-fixa-cbs-10-5-por-cento-2027-o-que-muda-no-preco/), porque o ICMS e o ISS continuam existindo.
 
 Uma distribuidora de Uberaba compra mercadorias por R$ 4.000 e revende por R$ 7.000 (valores sem tributo):
 

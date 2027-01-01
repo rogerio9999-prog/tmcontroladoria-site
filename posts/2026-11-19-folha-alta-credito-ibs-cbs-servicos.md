@@ -3,6 +3,7 @@ titulo: "Folha alta, pouco crédito: por que empresa de serviços sente a reform
 resumo: Em empresa de serviços, a maior despesa é gente, e salário não gera crédito de IBS e CBS. Veja com um exemplo numérico por que o efeito da reforma depende do que sua empresa compra.
 titulo_seo: "Folha alta e pouco crédito: serviços na reforma"
 data: 2026-11-19
+atualizado: 2027-01-01
 aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [reforma tributária, IBS, CBS, crédito, folha de pagamento, serviços, simples nacional]
@@ -27,7 +28,7 @@ O ponto que quase ninguém percebe: **salário não tem nota fiscal com IBS e CB
 
 ## Exemplo numérico (alíquota hipotética)
 
-Para comparar, vamos usar uma alíquota **hipotética** de 28% somando IBS e CBS. Ela serve só para a conta: não é a alíquota oficial, que ainda será definida.
+Para comparar, vamos usar uma alíquota **hipotética** de 28% somando IBS e CBS. Ela serve só para a conta: em 2027, a alíquota cheia soma [10,5%](/blog/senado-fixa-cbs-10-5-por-cento-2027-o-que-muda-no-preco/).
 
 Duas empresas faturam R$ 100.000 por mês, sem crédito de outras fontes além do descrito.
 
@@ -46,6 +47,8 @@ Crédito sobre as compras, a 28%:
 Imposto a pagar:
 - Escritório: R$ 28.000 menos R$ 2.800 = **R$ 25.200**
 - Revenda: R$ 28.000 menos R$ 16.800 = **R$ 11.200**
+
+Com os 10,5% de 2027, a distância continua: R$ 9.450 para o escritório e R$ 4.200 para a revenda.
 
 (Na prática, o valor da venda para fins de cálculo muda quando o imposto passa a ser "por fora", e há reduções para vários setores. O exemplo isola só o efeito do crédito.)
 

@@ -145,6 +145,7 @@ REDIRECIONAMENTOS = {
     "guia-definitivo-orcamento-anual-2027-pequena-empresa": "orcamento-empresarial-2027",
     "bonus-fim-de-ano-plr-ou-gratificacao-encargos": "plr-fim-de-ano-como-pagar-sem-risco",
     "troquei-de-contador-como-fazer-transicao": "guia-definitivo-trocar-de-contador-sem-perder-prazo-nem-documento",
+    "senado-aliquota-cbs-2027-prazo-15-dezembro": "senado-fixa-cbs-10-5-por-cento-2027-o-que-muda-no-preco",
 }
 # Em 18/01/2027 os artigos de prazos de 2026 (período já passado) passam a levar ao calendário, menos estes.
 PRAZOS_VENCIDOS_EM = date(2027, 1, 18)

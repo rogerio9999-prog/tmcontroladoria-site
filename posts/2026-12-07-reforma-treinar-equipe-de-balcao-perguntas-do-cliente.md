@@ -65,7 +65,7 @@ No fim, ninguém virou especialista. Todos sabem o que dizer e quando chamar o r
 
 ## O que não fazer
 
-- Não repita no balcão o que saiu numa matéria de jornal. A alíquota ainda depende de definições que não são da empresa.
+- Não repita no balcão o que saiu numa matéria de jornal. A [alíquota cheia de 2027 é de 10,5%](/blog/senado-fixa-cbs-10-5-por-cento-2027-o-que-muda-no-preco/), mas o imposto de cada item depende da classificação dele e do regime da empresa.
 - Não explique crédito de imposto a cliente. Cada caso depende do regime dele e do seu.
 - Não mude o preço de tabela sem o cálculo do contador. Veja [como simular a margem em três cenários](/blog/reforma-simulacao-margem-2027-tres-cenarios/).
 

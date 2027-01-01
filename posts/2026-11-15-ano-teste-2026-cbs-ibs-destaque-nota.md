@@ -71,7 +71,7 @@ O ano teste é a oportunidade de errar barato. Até dezembro, vale usar as notas
 - se os relatórios do sistema mostram CBS e IBS separados, para facilitar a apuração de 2027;
 - se o financeiro sabe ler os novos campos.
 
-Em 2027, a CBS deixa de ser simbólica. A alíquota de referência ainda depende de resolução do Senado, e o cálculo do TCU apontou 11,3%. Um erro de cadastro que hoje custa centavos passa a custar caro. O calendário completo está em [Cronograma da Reforma Tributária](/blog/cronograma-reforma-tributaria-2026-2033/).
+Em 2027, a CBS deixa de ser simbólica: a partir de 1º de março, a nota com tributação cheia leva 10,4% de CBS e 0,1% de IBS, num total de 10,5% (veja [como o Senado fixou esse número](/blog/senado-fixa-cbs-10-5-por-cento-2027-o-que-muda-no-preco/)). Um erro de cadastro que hoje custa centavos passa a custar caro. O calendário completo está em [Cronograma da Reforma Tributária](/blog/cronograma-reforma-tributaria-2026-2033/).
 
 ## Dúvidas que mais aparecem
 

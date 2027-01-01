@@ -30,7 +30,7 @@ O fornecedor do **regime regular** destaca IBS e CBS cheios na nota. O fornecedo
 
 ## Exemplo numérico (valores ilustrativos)
 
-Atenção: os percentuais abaixo são **hipóteses para explicar o raciocínio**. A alíquota real ainda depende de definição oficial e a parcela embutida no DAS varia conforme a empresa.
+Atenção: os percentuais abaixo são **hipóteses para explicar o raciocínio** e se aproximam do sistema completo, em 2033. Em 2027, a alíquota cheia é de [10,5%](/blog/senado-fixa-cbs-10-5-por-cento-2027-o-que-muda-no-preco/), e a diferença entre os dois fornecedores é menor. A parcela embutida no DAS varia conforme a empresa.
 
 Suponha que a alíquota combinada de IBS e CBS seja de 25% e que, no DAS do fornecedor do Simples, 4% do preço seja tributo de consumo.
 

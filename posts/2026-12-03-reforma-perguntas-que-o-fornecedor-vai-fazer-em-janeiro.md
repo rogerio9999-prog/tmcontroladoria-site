@@ -60,7 +60,7 @@ Monte uma página com seis linhas e guarde ao lado do cadastro de clientes:
 
 ## Exemplo: o que muda na conversa
 
-Uma distribuidora de materiais de limpeza em Uberaba vende para condomínios e para empresas. Um comprador, uma empresa de serviços, tem uma compra mensal de R$ 10.000. Se o comprador souber que a distribuidora destaca IBS e CBS por fora, ele calcula o crédito sobre o valor destacado. Se não souber, trata o valor todo como custo. A diferença no custo mensal dele é justamente o crédito. Com uma alíquota hipotética de 10% sobre R$ 10.000, seriam R$ 1.000 de imposto em jogo na conta. É um número só para ilustrar, não a alíquota real, que ainda depende de definição.
+Uma distribuidora de materiais de limpeza em Uberaba vende para condomínios e para empresas. Um comprador, uma empresa de serviços, tem uma compra mensal de R$ 10.000. Se o comprador souber que a distribuidora destaca IBS e CBS por fora, ele calcula o crédito sobre o valor destacado. Se não souber, trata o valor todo como custo. A diferença no custo mensal dele é justamente o crédito. Com a [alíquota cheia de 2027, de 10,5%](/blog/senado-fixa-cbs-10-5-por-cento-2027-o-que-muda-no-preco/), sobre R$ 10.000, são R$ 1.050 de imposto em jogo na conta.
 
 ## O que fazer agora
 
