@@ -41,7 +41,7 @@ A Agenda da Receita diz que a contribuição previdenciária da DCTFWeb, paga po
 
 ## Terça, 22/12, e quarta, 30/12: restituição
 
-A Receita abre a consulta ao último lote de restituição do IRPF 2026 na terça, e paga na quarta, 30/12. Detalhes no post sobre o [lote residual](/blog/lote-residual-restituicao-irpf-2026-consulta-terca-22-pagamento-30-dezembro/).
+A Receita abre a consulta ao último lote de restituição do IRPF 2026 na terça, e paga na quarta, 30/12. Detalhes no post sobre o [lote residual](/blog/restituicao-ir-lotes-como-consultar/).
 
 ## Quinta, 31/12: carnê-leão
 

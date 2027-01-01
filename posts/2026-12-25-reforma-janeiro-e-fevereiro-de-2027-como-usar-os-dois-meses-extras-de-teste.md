@@ -46,7 +46,7 @@ Empresas que já tinham calculado o impacto em preço e margem podem aproveitar 
 
 ## O que o Simples puro pode fazer
 
-Quem está no Simples sem ter optado pelo regime regular de CBS e IBS não tem obrigação de destacar esses tributos nas notas até 28/02/2027. O que vale para essa empresa é conferir **se a opção feita em dezembro ficou como pretendida**, o que está em [conferir sua opção: Simples puro ou híbrido](/blog/reforma-prazo-de-20-12-passou-como-conferir-sua-opcao-simples-puro-ou-hibrido/), e se os clientes empresariais já perguntaram sobre crédito.
+Quem está no Simples sem ter optado pelo regime regular de CBS e IBS não tem obrigação de destacar esses tributos nas notas até 28/02/2027. O que vale para essa empresa é conferir **se a opção feita em dezembro ficou como pretendida**, o que está em [conferir sua opção: Simples puro ou híbrido](/blog/conferir-opcao-simples-ibs-cbs-2027-antes-do-prazo/), e se os clientes empresariais já perguntaram sobre crédito.
 
 ## Armadilha comum: tratar o teste como "ainda não vale"
 

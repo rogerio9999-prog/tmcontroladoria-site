@@ -65,15 +65,29 @@ Uma loja de materiais de construção em Uberaba fatura R$ 100.000 por mês, sem
 
 No modelo atual, a loja usa os R$ 26.000 como capital de giro até o vencimento e só desembolsa os R$ 10.400 líquidos. Com o split, no cenário mais conservador, o dinheiro do imposto nem chega a passar pelo caixa, e o efeito dos créditos aparece depois, na apuração, com devolução do que foi retido a mais nos prazos do regulamento. Como os créditos são compensados na prática depende das regras finais de implantação.
 
+## Quanto de capital de giro isso pede
+
+Hoje o imposto da venda fica alguns dias no caixa até o vencimento da guia, como um empréstimo curto e sem juros. Se a loja do exemplo usa esses R$ 26.000 por 25 dias para pagar fornecedores, vai precisar do mesmo valor em capital de giro, ou de prazo maior com eles, para fazer o mesmo giro. O lucro não muda: muda o dinheiro que a empresa precisa ter para chegar ao fim do mês.
+
+Sente mais quem tem:
+
+- **margem baixa**, como a revenda, porque o imposto é grande perto do lucro;
+- **venda a prazo e compra à vista**, que já têm descompasso de caixa;
+- **créditos mal controlados**, porque nota de compra errada atrasa o abatimento. Veja [como conferir o crédito nas notas de compra](/blog/conferir-credito-ibs-cbs-notas-de-compra-rotina-mensal/) e [o que fazer com o crédito que sobra](/blog/saldo-credor-ibs-cbs-o-que-fazer/).
+
+Para quem está no Simples, o efeito depende de como o regime será tratado no mecanismo e de a empresa recolher IBS e CBS dentro ou fora do DAS. Veja [Simples na Reforma](/blog/simples-nacional-ibs-cbs-regime-regular/).
+
 ## O que muda para o pequeno negócio
 
-- **Capital de giro:** o dinheiro "emprestado" do imposto some. Quem depende dele para pagar fornecedores precisa replanejar o fluxo de caixa.
+- **Capital de giro:** o dinheiro "emprestado" do imposto some. Quem depende dele para pagar fornecedores precisa replanejar o [fluxo de caixa](/blog/fluxo-de-caixa-pequena-empresa/).
 - **Conciliação:** o extrato vai mostrar o valor líquido. O financeiro precisa casar cada recebimento com a nota e a retenção.
 - **Nota fiscal correta:** a retenção parte do que está destacado na nota. Erro de classificação vira retenção errada. Veja [cClassTrib, CST e NF-e](/blog/cclasstrib-cst-nfe-cadastro-produtos/).
 
 ## O que fazer agora
 
-1. **Projete seu caixa de 2027 e 2028** imaginando que o imposto sai no momento do recebimento.
-2. **Pergunte à sua credenciadora e ao seu banco** como eles estão se preparando e quando terão o serviço.
-3. **Revise o cadastro de produtos** e a emissão de notas, que são a base da retenção.
-4. **Acompanhe com seu contador** a publicação do ato conjunto que vai fixar o calendário.
+1. **Meça o seu intervalo.** Quantos dias, em média, passam entre o recebimento da venda e o pagamento do imposto? Esse é o dinheiro que pode deixar de estar disponível.
+2. **Projete seu caixa de 2027 e 2028** imaginando que o imposto sai no momento do recebimento.
+3. **Revise a reserva** e a necessidade de [capital de giro](/blog/capital-de-giro-quanto-precisa/).
+4. **Pergunte à sua credenciadora e ao seu banco** como eles estão se preparando e quando terão o serviço.
+5. **Revise o cadastro de produtos** e a emissão de notas, que são a base da retenção.
+6. **Acompanhe com seu contador** a publicação do ato conjunto que vai fixar o calendário.
