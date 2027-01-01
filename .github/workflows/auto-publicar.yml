@@ -52,6 +52,10 @@ jobs:
     # No agendamento e no botão "Run workflow" não há espera: aquele job é pulado e este roda na hora.
     if: ${{ !cancelled() && (github.event_name != 'workflow_run' || needs.espera.result == 'success') }}
     runs-on: ubuntu-latest
+    # Duas contagens no mesmo dia (PR atualizado) entram em fila; a segunda não acha mais nada para publicar.
+    concurrency:
+      group: publicar-posts
+      cancel-in-progress: false
     env:
       GH_TOKEN: ${{ github.token }}
       GH_REPO: ${{ github.repository }}
