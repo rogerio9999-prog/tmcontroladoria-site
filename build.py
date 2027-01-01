@@ -136,6 +136,8 @@ CATEGORIES = {
 # os links internos para ele passam a apontar para o novo. Nunca apague um artigo sem pôr o endereço aqui.
 CALENDARIO = "calendario-de-obrigacoes"
 REDIRECIONAMENTOS = {
+    "mei-desenquadrado-por-excesso-em-2026-reenquadramento-automatico-ou-pedido-de-4-a-29-de-janeiro": "mei-excesso-faturamento-2026",
+    "cgsn-regime-de-caixa-valores-a-receber-apuracao-dezembro": "regime-caixa-competencia-diferenca",
     "guia-definitivo-fechamento-do-ano-da-empresa-o-que-conferir-em-janeiro-para-o-balanco-e-as-declaracoes": "fechamento-contabil-fim-de-ano-checklist",
     "reforma-tributaria-fluxo-de-caixa-split-payment-exemplo": "split-payment-como-vai-funcionar",
     "comite-gestor-ibs-ajustes-regulamento-dere": "regulamentos-ibs-cbs-ajustados-publicacao-dezembro-o-que-fazer",
@@ -177,7 +179,7 @@ AVISOS = {
                   'Entenda o adiamento</a>.'),
     "mei-2027": ('<strong>Atualização de 29/12/2026:</strong> o limite do MEI sobe para <strong>R$ 110 mil em 2027</strong> '
                  'e R$ 140 mil a partir de 2028 (Lei Complementar nº 238/2026). Para o faturamento de 2026, vale o limite '
-                 'de R$ 81 mil. <a href="/blog/mei-desenquadrado-por-excesso-em-2026-reenquadramento-automatico-ou-pedido-de-4-a-29-de-janeiro/">'
+                 'de R$ 81 mil. <a href="/blog/mei-excesso-faturamento-2026/">'
                  'Veja quem passou do limite e pode continuar MEI</a>.'),
 }
 MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho",

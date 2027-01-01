@@ -102,7 +102,7 @@ Para quem exporta, há outra separação importante: a receita de exportação t
 2. **Descontar a taxa da maquininha.** A receita é o valor da venda, não o que sobrou depois da taxa.
 3. **Esquecer a receita da filial.** O Simples olha a empresa inteira.
 4. **Confundir receita com entrada de caixa**, como empréstimo ou aporte.
-5. **Tratar o regime de caixa como permanente.** Para 2027 a regra muda: veja [o que a resolução do CGSN muda](/blog/cgsn-regime-de-caixa-valores-a-receber-apuracao-dezembro/).
+5. **Tratar o regime de caixa como permanente.** Ele acabou no Simples em 1º/01/2027: veja [o que mudou e o que entra na conta de dezembro](/blog/regime-caixa-competencia-diferenca/).
 
 ## Uma conferência por mês
 

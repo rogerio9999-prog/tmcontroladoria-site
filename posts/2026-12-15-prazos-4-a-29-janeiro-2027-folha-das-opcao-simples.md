@@ -55,7 +55,7 @@ Reúna as três saídas no mesmo dia no calendário de caixa. Quem paga DAS em a
 
 Durante anos, janeiro foi o mês de optar pelo Simples Nacional. **Para 2027, não é mais.** A opção das empresas já em funcionamento foi feita em 2026 (Resolução CGSN nº 186/2026) e não reabre em janeiro. Quem perdeu a janela precisa ver com o contador qual regime usar em 2027.
 
-O que vai até a **sexta, 29/01** é a opção pelo **SIMEI**, o regime do MEI. É também o prazo para pedir a volta ao MEI de quem passou do limite em 2026, em certos casos: veja [quem volta sozinho e quem precisa pedir](/blog/mei-desenquadrado-por-excesso-em-2026-reenquadramento-automatico-ou-pedido-de-4-a-29-de-janeiro/).
+O que vai até a **sexta, 29/01** é a opção pelo **SIMEI**, o regime do MEI. É também o prazo para pedir a volta ao MEI de quem passou do limite em 2026, em certos casos: veja [quem volta sozinho e quem precisa pedir](/blog/mei-excesso-faturamento-2026/).
 
 Empresa aberta agora tem prazo próprio, contado da inscrição no CNPJ. As demais datas de escolha de regime estão em [planejamento tributário para 2027](/blog/planejamento-tributario-escolha-regime-janeiro/).
 
