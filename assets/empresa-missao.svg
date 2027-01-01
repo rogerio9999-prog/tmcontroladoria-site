@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" role="img" aria-label="Bússola apontando o rumo, ao lado das barras e do quadrado dourado da logomarca">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#256E47"/><stop offset="1" stop-color="#379B65"/></linearGradient>
+    <linearGradient id="o" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6E2B4"/><stop offset="1" stop-color="#DCBE78"/></linearGradient>
+    <linearGradient id="v" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#78D660"/><stop offset="1" stop-color="#1C8434"/></linearGradient>
+  </defs>
+  <rect width="640" height="440" rx="24" fill="url(#g)"/>
+  <circle cx="548" cy="70" r="150" fill="#fff" opacity=".05"/><circle cx="90" cy="400" r="120" fill="#fff" opacity=".05"/>
+  <g transform="translate(236 220)">
+    <circle r="142" fill="#FBFDFC"/><circle r="142" fill="none" stroke="url(#o)" stroke-width="12"/><circle r="118" fill="none" stroke="#C6F2D5" stroke-width="2"/>
+    <g stroke="#256E47" stroke-width="5" stroke-linecap="round"><path d="M0-116V-98M0 116V98M-116 0H-98M116 0H98"/></g>
+    <g stroke="#9ADDB4" stroke-width="4" stroke-linecap="round"><path d="M82-82 72-72M-82-82-72-72M82 82 72 72M-82 82-72 72"/></g>
+    <g transform="rotate(42)"><path d="M0-92 22 0H-22Z" fill="url(#o)"/><path d="M0-92 0 0H-22Z" fill="#C9A24B"/><path d="M0 92 22 0H-22Z" fill="#256E47"/><path d="M0 92 0 0H-22Z" fill="#1D5C3A"/><circle r="11" fill="#FBFDFC" stroke="#1D5C3A" stroke-width="5"/></g>
+  </g>
+  <g>
+    <rect x="420" y="268" width="36" height="62" rx="3" fill="url(#v)"/><rect x="468" y="234" width="36" height="96" rx="3" fill="url(#v)"/><rect x="516" y="196" width="36" height="134" rx="3" fill="url(#v)"/>
+    <rect x="558" y="146" width="32" height="32" rx="2" fill="#E8C45C"/><path d="M412 344H598" stroke="#F6E2B4" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+  </g>
+</svg>
