@@ -15,6 +15,7 @@ checagem:
   - Os valores do exemplo são ilustrativos; os índices foram recalculados em Python
   - Confirmar os links de fontes
   - Os links de fontes oficiais não puderam ser abertos durante a redação (rede do ambiente restrita); regras escritas de forma geral, conferir antes de aprovar
+atualizado: 2027-01-01
 ---
 
 O contador entrega o balanço no fim do ano, o dono dá uma olhada no lucro lá embaixo e guarda o PDF. Um erro comum, e caro: o balanço tem muito mais informação do que o lucro. Ele mostra se a empresa consegue pagar as contas dos próximos meses, quanto depende de dívida e quanto realmente pertence aos sócios.
@@ -96,6 +97,6 @@ A obrigação depende do porte e do regime. Empresas do Simples Nacional têm re
 ## O que fazer agora
 
 - Peça ao contador o balanço (ou o balancete mais recente) e calcule a liquidez e o endividamento com as fórmulas acima.
-- Anote os números e compare com o fechamento do ano que vem.
+- Anote os números e compare com o fechamento do ano seguinte.
 - Reserve uma conversa de 30 minutos com o contador para tirar dúvidas, antes de decidir sobre retirada de lucros, investimento ou empréstimo.
 - Para organizar o fechamento do ano, veja o [checklist de fechamento contábil](/blog/fechamento-contabil-fim-de-ano-checklist/).

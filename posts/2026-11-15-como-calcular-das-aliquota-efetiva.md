@@ -53,7 +53,7 @@ Suponha que, um ano depois, o RBT12 da mesma loja tenha chegado a **R$ 760 mil**
 - 81.320 - 22.500 = 58.820
 - 58.820 ÷ 760.000 = **7,74%**
 
-Os mesmos R$ 50 mil de venda no mês geram DAS de **R$ 3.869,74**, cerca de R$ 403 a mais. A alíquota efetiva sobe aos poucos, conforme o faturamento acumulado. Por isso, quem projeta o caixa do ano que vem precisa projetar também a alíquota.
+Os mesmos R$ 50 mil de venda no mês geram DAS de **R$ 3.869,74**, cerca de R$ 403 a mais. A alíquota efetiva sobe aos poucos, conforme o faturamento acumulado. Por isso, quem projeta o caixa do ano seguinte precisa projetar também a alíquota.
 
 | | RBT12 de R$ 540 mil | RBT12 de R$ 760 mil |
 |---|---|---|

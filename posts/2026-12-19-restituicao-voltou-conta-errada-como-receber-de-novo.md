@@ -12,6 +12,7 @@ checagem:
   - O reagendamento no Banco do Brasil por até um ano, a exigência do valor e do número do recibo e a solicitação no e-CAC depois de um ano vêm da notícia da Receita de 18/12/2026. Confirmar se o procedimento continua o mesmo quando o leitor for atrás
   - Os telefones do banco foram deixados de fora de propósito. Conferir no site da Receita ou do banco
   - O texto não diz o que acontece se o contribuinte falecer ou mudar de CPF. Não tratado
+atualizado: 2027-01-01
 ---
 
 Pergunta que chega todo fim de ano: "A Receita disse que paguei a restituição, mas não vi o dinheiro. Digitei a conta errada na declaração. Perdi tudo?" A resposta é **não**. Mas o caminho para receber depende de quanto tempo passou.
@@ -37,7 +38,7 @@ Depois de um ano sem resgate, o pedido muda de lugar. Segundo a Receita, é prec
 
 Marta declarou em maio e informou uma conta que já havia sido encerrada. A restituição de R$ 1.800 foi "paga" em um lote e voltou. Em dezembro ela descobre. Como ainda não passou um ano da primeira tentativa, ela pede o reagendamento ao banco, informando R$ 1.800 e o número do recibo, e indica a conta atual. Se tivesse deixado passar mais de um ano, o caminho seria o pedido no e-CAC. O valor é fictício e serve só para ilustrar.
 
-## Como evitar o problema no ano que vem
+## Como evitar o problema na próxima restituição
 
 - Prefira **Pix com CPF** como chave, quando o banco permitir, e confira se a chave está no seu nome.
 - Antes de entregar, confira agência, conta e dígito.

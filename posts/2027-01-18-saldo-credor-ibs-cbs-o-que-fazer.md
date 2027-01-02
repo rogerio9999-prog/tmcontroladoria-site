@@ -3,7 +3,7 @@ titulo: "Crédito de CBS e IBS maior que o imposto do mês: como usar o saldo ou
 resumo: Quando o crédito das compras passa do imposto das vendas, a empresa pode abater o saldo depois ou pedir a devolução em dinheiro, com análise em até 30, 60 ou 180 dias. Veja as regras e as datas.
 titulo_seo: "Saldo credor de CBS e IBS: como pedir de volta"
 descricao: "Comprou mais do que vendeu? O saldo de CBS e IBS pode ser abatido depois ou devolvido, com análise em 30, 60 ou 180 dias. Veja as regras e as datas."
-data: 2027-01-13
+data: 2027-01-18
 categoria: Reforma Tributária
 tags: [saldo credor, ressarcimento, CBS, IBS, crédito, fluxo de caixa, exportação]
 fontes:

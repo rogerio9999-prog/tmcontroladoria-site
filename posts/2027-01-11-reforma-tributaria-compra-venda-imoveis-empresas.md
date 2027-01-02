@@ -3,7 +3,7 @@ titulo: "Venda de imóvel da empresa a partir de março de 2027: como calcular C
 resumo: Galpão, sala, lote ou apartamento vendido por empresa passa a ter CBS e IBS, com metade da alíquota e abatimento do custo do imóvel. Veja a conta, a data que importa e a opção para loteamentos.
 titulo_seo: "Venda de imóvel da empresa na reforma tributária"
 descricao: "A venda de imóvel por empresa passa a ter CBS e IBS, com metade da alíquota e abatimento do custo. Veja a conta e o que documentar agora."
-data: 2027-01-08
+data: 2027-01-11
 atualizado: 2027-01-01
 categoria: Reforma Tributária
 tags: [imóveis, CBS, IBS, redutor de ajuste, redutor social, loteamento, incorporação]

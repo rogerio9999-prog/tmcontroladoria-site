@@ -14,6 +14,7 @@ checagem:
   - O prazo (último dia útil do mês seguinte) foi conferido nas perguntas da Receita sobre outras alienações. Confirmar no programa GCAP que vale igual para a venda de veículo. O último dia útil de janeiro de 2027 é sexta, 29/01
   - O exemplo de venda feita em dezembro de 2026 usa valores fictícios. O custo de aquisição considerado é o valor pelo qual o veículo consta na declaração de bens
   - Conferir no programa da declaração como baixar o veículo vendido na ficha de Bens e Direitos, pois o texto não detalha o preenchimento
+atualizado: 2027-01-01
 ---
 
 Você trocou de carro, vendeu o antigo para um conhecido e agora ficou com a dúvida: precisa pagar Imposto de Renda sobre esse dinheiro? A resposta curta é: **na maioria dos casos, não**, porque o carro usado quase sempre sai por menos do que custou, e a lei isenta a venda de bens de pequeno valor. Mas há situações em que o imposto existe, e ele não vem na declaração anual: vence antes.
@@ -50,7 +51,7 @@ O imposto sobre ganho de capital é pago em separado, por Darf (código 4600), a
 
 O programa da Receita para calcular esse imposto é o GCAP. Veja o passo a passo parecido, aplicado a imóvel, em [ganho de capital na venda de imóvel](/blog/ganho-capital-venda-imovel-calculo/).
 
-## E na declaração do ano que vem
+## E na declaração do ano seguinte
 
 A venda precisa aparecer na declaração de ajuste anual de 2027 (ano-base 2026) de quem é **obrigado a declarar**: o veículo sai da ficha de Bens e Direitos e o dinheiro recebido entra nos seus bens, se ainda estiver com você em 31/12. Para saber se você é obrigado, veja [quem precisa declarar o IRPF](/blog/quem-e-obrigado-declarar-irpf/). Mesmo na venda isenta, o programa da declaração orienta onde informar.
 
