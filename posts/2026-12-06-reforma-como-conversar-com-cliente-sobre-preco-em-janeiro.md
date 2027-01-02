@@ -1,5 +1,5 @@
 ---
-titulo: "Reforma Tributária: como conversar com o cliente sobre preço em janeiro, com roteiro pronto"
+titulo: "Reforma Tributária: como conversar com o cliente sobre preço, com roteiro pronto"
 resumo: Se o seu preço pode mudar em 2027, o cliente precisa ouvir isso de você antes de ver na nota. Um roteiro de conversa, com exemplo numérico hipotético e o que não prometer.
 titulo_seo: "Reforma e preço: como conversar com o cliente"
 data: 2026-12-06
@@ -18,7 +18,7 @@ checagem:
   - A cláusula e o roteiro de conversa são prática de gestão, não exigência legal
 ---
 
-O dono de uma oficina em Uberaba me perguntou: "Em janeiro eu aviso o cliente que o preço mudou, ou espero ele reclamar?". A resposta é a primeira. Preço que muda sem aviso vira desconfiança, e a explicação dada depois da reclamação soa como desculpa.
+O dono de uma oficina em Uberaba me perguntou: "Eu aviso o cliente que o preço mudou, ou espero ele reclamar?". A resposta é a primeira. Preço que muda sem aviso vira desconfiança, e a explicação dada depois da reclamação soa como desculpa.
 
 Este texto não diz quanto o seu preço vai mudar, porque isso depende do regime, do setor e dos créditos que a empresa tem. Ele diz **como conversar** quando o seu contador já tiver o número.
 
@@ -26,7 +26,7 @@ Este texto não diz quanto o seu preço vai mudar, porque isso depende do regime
 
 1. **O preço muda?** Sim, não, ou ainda não sei. "Ainda não sei" é uma resposta honesta, desde que venha com data para saber.
 2. **Por quê?** Em uma frase: mudou a forma de cobrar o tributo na nota. Sem aula de reforma.
-3. **A partir de quando?** Da nota emitida em janeiro, ou só dos pedidos novos. Defina antes.
+3. **A partir de quando?** A cobrança da CBS e do IBS começa em 1º de março de 2027. Defina se a mudança vale para toda nota a partir dessa data ou só para os pedidos novos.
 
 Se alguma das três está em branco, o lugar certo para começar é a [simulação de margem em três cenários](/blog/reforma-simulacao-margem-2027-tres-cenarios/) e a conversa com o contador.
 
@@ -53,7 +53,7 @@ Evite prometer que "o preço não vai mudar" ou que "o imposto vai cair". Nenhum
 
 ## Para clientes empresa, a conversa é outra
 
-Quem compra para revender ou usar na atividade vai querer saber se a nota dá direito a crédito. Isso depende de como a sua empresa está enquadrada em 2027. Se você ainda não decidiu, veja [cancelar a opção até 20 de dezembro](/blog/simples-2027-cancelar-opcao-ate-20-dezembro/) e [as perguntas que fornecedores vão fazer em janeiro](/blog/reforma-perguntas-que-o-fornecedor-vai-fazer-em-janeiro/).
+Quem compra para revender ou usar na atividade vai querer saber se a nota dá direito a crédito. Isso depende de como a sua empresa está enquadrada em 2027. Veja [como conferir a opção registrada](/blog/conferir-opcao-simples-ibs-cbs-2027-antes-do-prazo/) e [as perguntas que clientes e fornecedores vão fazer](/blog/reforma-perguntas-que-o-fornecedor-vai-fazer-em-janeiro/).
 
 ## Orçamentos e contratos já assinados
 
@@ -61,7 +61,7 @@ Orçamento aberto atravessa a virada do ano. Reveja a validade e a cláusula de 
 
 ## O que fazer agora
 
-1. Peça ao contador, até a semana do Natal, a resposta às três perguntas: muda, por quê, quando.
+1. Peça ao contador, antes de março, a resposta às três perguntas: muda, por quê, quando.
 2. Escreva as quatro frases do roteiro com os seus dados e tenha pronto um e-mail curto.
 3. Liste os 10 clientes que mais faturam e avise esses primeiro, por telefone.
 4. Registre a data de cada aviso. Isso protege você se houver discussão depois.

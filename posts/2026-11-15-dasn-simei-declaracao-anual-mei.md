@@ -1,9 +1,10 @@
 ---
-titulo: "DASN-SIMEI: como fazer a declaração anual do MEI sem erro (e por que começar a organizar em dezembro)"
+titulo: "DASN-SIMEI: como fazer a declaração anual do MEI sem erro (e por que não deixar para maio)"
 resumo: Todo MEI entrega a DASN-SIMEI até 31 de maio, mesmo sem faturamento. Veja o que ela pede, como separar comércio e serviço, o que acontece se você passou do limite e o prazo de 2027.
 titulo_seo: "DASN-SIMEI: como fazer a declaração anual do MEI"
 descricao: "Todo MEI entrega a DASN-SIMEI até 31 de maio, mesmo sem faturamento. Veja o que ela pede e o que acontece se você passou do limite."
 data: 2026-11-15
+atualizado: 2027-01-01
 aviso: mei-2027
 categoria: MEI
 tags: [MEI, DASN-SIMEI, declaração anual, faturamento, prazo]
@@ -19,7 +20,7 @@ checagem:
   - Confirmar a regra de cancelamento da inscrição do MEI após 12 meses consecutivos sem recolhimento ou declarações (art. 18-A, § 15-B)
 ---
 
-Todo ano, milhões de MEIs deixam a declaração anual para a última semana de maio. E todo ano muitos descobrem, na hora de preencher, que não sabem quanto faturaram. A **DASN-SIMEI** (Declaração Anual do Simples Nacional para o Microempreendedor Individual) é simples de entregar, mas só para quem anotou as vendas ao longo do ano. Por isso, o melhor momento para pensar nela é agora, em dezembro.
+Todo ano, milhões de MEIs deixam a declaração anual para a última semana de maio. E todo ano muitos descobrem, na hora de preencher, que não sabem quanto faturaram. A **DASN-SIMEI** (Declaração Anual do Simples Nacional para o Microempreendedor Individual) é simples de entregar, mas só para quem anotou as vendas ao longo do ano. Por isso, o melhor momento para pensar nela é a virada do ano, quando as vendas ainda estão frescas.
 
 ## O que é e quem entrega
 
@@ -79,11 +80,11 @@ São duas declarações diferentes. A DASN-SIMEI é da empresa. O Imposto de Ren
 - **Abra uma planilha ou caderno de vendas** e registre tudo, com nota ou sem nota, por tipo (venda ou serviço).
 - **Guarde as notas emitidas** e as recebidas de fornecedores.
 - **Separe a conta da empresa** da conta pessoal. Fica muito mais fácil somar o faturamento.
-- **Some o ano em dezembro.** Se estiver perto do limite, ainda dá tempo de planejar a transição para microempresa.
+- **Some o ano antes de dezembro acabar.** Se estiver perto do limite, dá tempo de planejar a transição para microempresa.
 
 ## O que fazer agora
 
 1. Some o que você faturou de janeiro a outubro de 2026, separando comércio e serviço.
-2. Projete novembro e dezembro e compare com R$ 81 mil (ou com o seu limite proporcional, se abriu o MEI este ano).
+2. Compare o total de 2026 com R$ 81 mil (ou com o seu limite proporcional, se abriu o MEI em 2026).
 3. Confira se todos os DAS de 2026 foram pagos. Se não, veja [DAS do MEI atrasado](/blog/mei-das-atrasado-consequencias-parcelamento/).
 4. Anote o prazo de 31/05/2027. Entregar em janeiro ou fevereiro é melhor do que deixar para a última semana.

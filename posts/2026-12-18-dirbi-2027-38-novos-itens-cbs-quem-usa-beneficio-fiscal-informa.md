@@ -3,6 +3,7 @@ titulo: "Dirbi em 2027: a lista de benefícios fiscais ganha 38 itens e passa a 
 resumo: A IN RFB nº 2.353/2026 ampliou a lista da Dirbi de 173 para 211 itens. Os novos valem a partir de janeiro de 2027. Veja quem deve olhar a lista, o prazo mensal e o que perguntar ao contador.
 titulo_seo: "Dirbi 2027: 38 novos benefícios e a entrada da CBS"
 data: 2026-12-18
+atualizado: 2027-01-01
 aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [Dirbi, benefícios fiscais, CBS, Receita Federal, 2027, obrigação acessória, IN RFB 2.353]
@@ -30,7 +31,7 @@ A Receita explica que a atualização faz parte do preparo para a Reforma Tribut
 
 ## A partir de quando
 
-Os 38 itens novos precisam ser informados a partir do **período de apuração de janeiro de 2027**. Ou seja, ainda não há nada novo a entregar em dezembro de 2026.
+Os 38 itens novos precisam ser informados a partir do **período de apuração de janeiro de 2027**. Para os períodos de 2026, vale a lista antiga.
 
 A Dirbi é mensal. A notícia diz que ela deve ser apresentada **até o dia 20 do segundo mês seguinte** ao do período de apuração. Veja como fica nos primeiros meses:
 

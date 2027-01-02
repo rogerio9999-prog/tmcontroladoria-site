@@ -1,9 +1,10 @@
 ---
-titulo: "Lucro Presumido: a última quota do 3º trimestre vence em 30/12 e a primeira do 4º trimestre, em janeiro"
-resumo: Quem está no Lucro Presumido paga IRPJ e CSLL por trimestre, em até três quotas. Veja a data de 30/12 da Agenda da Receita, como calcular o 4º trimestre com um exemplo e a quota mínima de R$ 1.000.
-titulo_seo: "Lucro Presumido: quotas de IRPJ e CSLL em 30/12"
+titulo: "Lucro Presumido: quando pagar as três quotas do 4º trimestre de 2026 e como calcular"
+resumo: Quem está no Lucro Presumido paga IRPJ e CSLL por trimestre, em até três quotas. Veja as datas de janeiro, fevereiro e março de 2027, o cálculo do 4º trimestre com um exemplo e a quota mínima de R$ 1.000.
+titulo_seo: "Lucro Presumido: quotas de IRPJ e CSLL do 4º trimestre"
 descricao: "No Lucro Presumido, IRPJ e CSLL são pagos por trimestre, em até três quotas. Veja a data de 30/12 e o cálculo do 4º trimestre com exemplo."
 data: 2026-12-26
+atualizado: 2027-01-01
 categoria: Prazos e Agenda
 tags: [prazos, Lucro Presumido, IRPJ, CSLL, quotas, trimestre, dezembro 2026, janeiro 2027]
 fontes:
@@ -19,18 +20,19 @@ checagem:
   - Confirmar se o adicional de 10% do IRPJ usa os R$ 60.000 do trimestre (R$ 20.000 x 3 meses), conforme art. 3º da Lei 9.249
 ---
 
-Em Lucro Presumido, o imposto de renda e a CSLL não saem mensalmente: são apurados por **trimestre**. E, por isso, a data de 30/12 é fácil de esquecer. É o dia da **terceira e última quota do 3º trimestre**, e logo depois já corre o prazo do 4º.
+No Lucro Presumido, o imposto de renda e a CSLL não saem mensalmente: são apurados por **trimestre**. Por isso, a data é fácil de esquecer. O 4º trimestre de 2026 começa a ser pago em **janeiro de 2027**, logo depois do 13º e das férias.
 
-## Os dois prazos
+## As três datas
 
 | Data | Dia | O que vence |
 |---|---|---|
-| 30/12/2026 | quarta | 3ª quota do IRPJ e da CSLL do 3º trimestre (Agenda da Receita) |
-| 29/01/2027 | sexta | 1ª quota (ou quota única) do 4º trimestre, se a regra da lei valer |
+| 29/01/2027 | sexta | Quota única ou 1ª quota do 4º trimestre |
+| 26/02/2027 | sexta | 2ª quota |
+| 31/03/2027 | quarta | 3ª quota |
 
-A Agenda Tributária lista em 30/12 os códigos **2089** (IRPJ, Lucro Presumido) e **2372** (CSLL, Lucro Presumido), referentes ao trimestre anterior. Pela lei (Lei 9.430/1996, art. 5º), o imposto é pago em quota única até o último dia útil do mês seguinte ao trimestre, ou, por opção, em **até três quotas mensais** vencíveis no último dia útil dos três meses seguintes. Nenhuma quota pode ser menor que **R$ 1.000,00**, e imposto abaixo de R$ 2.000,00 vai em quota única.
+A Agenda Tributária lista em 29/01 os códigos **2089** (IRPJ, Lucro Presumido) e **2372** (CSLL, Lucro Presumido), referentes ao trimestre anterior. Pela lei (Lei 9.430/1996, art. 5º), o imposto é pago em quota única até o último dia útil do mês seguinte ao trimestre, ou, por opção, em **até três quotas mensais** vencíveis no último dia útil dos três meses seguintes. Nenhuma quota pode ser menor que **R$ 1.000,00**, e imposto abaixo de R$ 2.000,00 vai em quota única.
 
-Janeiro de 2027 termina num domingo (31/01), então o último dia útil do mês é **sexta, 29/01**. Como a Agenda já mudou o dia em dezembro, confirme na Agenda de janeiro. A outra data de janeiro, o PIS e a Cofins, está no [calendário da reforma](/blog/prazos-calendario-da-reforma-de-1-de-janeiro-a-16-de-abril-de-2027-com-dia-da-semana/).
+Janeiro de 2027 termina num domingo, e por isso a primeira data é a sexta, 29/01. O PIS e a Cofins de dezembro vencem antes, na segunda, 25/01. Todas as datas do regime estão no [calendário de obrigações](/blog/calendario-de-obrigacoes/).
 
 ## Como calcular o 4º trimestre
 
@@ -61,7 +63,7 @@ Empresa do Simples Nacional paga tudo no DAS. Empresa no Lucro Real tem apuraç�
 
 ## O que fazer agora
 
-1. Se a empresa está no Presumido, confirme com o contador se a 3ª quota de 30/12 está paga ou agendada. Pague até **terça, 29/12**, para não depender de expediente.
+1. Confirme com o contador se a 3ª quota do trimestre anterior, que venceu em 30/12/2026, foi paga.
 2. Peça a estimativa do 4º trimestre assim que o faturamento de dezembro fechar.
 3. Decida com o contador entre quota única e três quotas, pela folga de caixa e pelos juros.
 4. Reserve em janeiro o valor da primeira quota, que é o dinheiro mais difícil de achar depois do 13º e das férias.

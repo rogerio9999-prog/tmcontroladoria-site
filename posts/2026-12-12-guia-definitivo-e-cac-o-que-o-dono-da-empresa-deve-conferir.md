@@ -3,6 +3,7 @@ titulo: "Guia definitivo: e-CAC, o que o dono da empresa deve conferir sozinho (
 resumo: O e-CAC é o portal da Receita onde chegam comunicações e onde se acompanha a situação da empresa. Veja o que olhar, com que frequência, como dar acesso ao contador sem passar a senha e quais sinais pedem ajuda.
 titulo_seo: "e-CAC: o que o dono da empresa deve conferir"
 data: 2026-12-12
+atualizado: 2027-01-01
 categoria: Gestão e Controladoria
 tags: [e-CAC, caixa postal, procuração eletrônica, situação fiscal, Receita Federal, gov.br, controle fiscal]
 fontes:
@@ -64,7 +65,7 @@ Mensagem por WhatsApp, SMS ou e-mail com link e ameaça de cobrança merece desc
 
 ## O que fazer agora
 
-1. Confirme se você ou um sócio consegue entrar no e-CAC hoje. Se não, resolva antes do fim do ano.
+1. Confirme se você ou um sócio consegue entrar no e-CAC. Se não, resolva antes de precisar.
 2. Peça ao contador a procuração eletrônica ativa, com o escopo certo.
 3. Marque uma rotina semanal de 15 minutos na agenda.
 4. Se aparecer algo que você não entende, mande a mensagem ao contador sem tentar resolver sozinho.

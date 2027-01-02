@@ -4,6 +4,7 @@ resumo: Galpão, sala, lote ou apartamento vendido por empresa passa a ter CBS e
 titulo_seo: "Venda de imóvel da empresa na reforma tributária"
 descricao: "A venda de imóvel por empresa passa a ter CBS e IBS, com metade da alíquota e abatimento do custo. Veja a conta e o que documentar agora."
 data: 2027-01-08
+atualizado: 2027-01-01
 categoria: Reforma Tributária
 tags: [imóveis, CBS, IBS, redutor de ajuste, redutor social, loteamento, incorporação]
 fontes:
@@ -104,6 +105,6 @@ O ITBI continua na compra, e o IRPJ e a CSLL continuam sobre a venda. Para const
 2. Junte os documentos que já existiam em 31/12/2026: escritura, contrato, comprovantes de pagamento e notas da obra.
 3. Compare o custo corrigido pelo IPCA com uma avaliação de mercado. Um imóvel que valorizou acima da inflação pode ficar melhor com o valor de referência.
 4. Se a própria empresa construiu no terreno, pergunte ao contador como a construção entra na conta. A lei fala em valor de aquisição, e esse caso pede análise.
-5. Com obra em andamento, feche a planilha de custos até 31/12/2026, item por item, com a nota de cada um.
+5. Com obra em andamento, separe os custos que já existiam em 31/12/2026, item por item, com a nota de cada um.
 6. Em loteamento ou incorporação, simule a regra geral e o percentual fixo antes de lançar novas vendas.
 7. Se há uma venda em negociação, calcule o efeito de fechar antes ou depois de 1º de março. Para contratos com parcelas, veja [contratos de longo prazo na reforma](/blog/contratos-longo-prazo-reforma-tributaria/).

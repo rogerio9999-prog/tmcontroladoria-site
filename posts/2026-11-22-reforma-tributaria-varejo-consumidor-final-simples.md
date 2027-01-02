@@ -46,7 +46,7 @@ O ponto é que **o custo de compra, e não o preço de venda, é o que merece re
 
 ## E a nota fiscal na venda ao consumidor?
 
-A nota fiscal ao consumidor continua sendo emitida. Com a reforma, o documento ganha campos novos para CBS e IBS, e o sistema emissor precisa estar pronto. Veja [preparar o sistema emissor para 2027](/blog/preparar-sistema-emissor-nota-2027-reforma/). A conversa com o software de nota deve acontecer agora, não em dezembro.
+A nota fiscal ao consumidor continua sendo emitida. Com a reforma, o documento ganha campos novos para CBS e IBS, e o sistema emissor precisa estar pronto. Veja [preparar o sistema emissor para 2027](/blog/preparar-sistema-emissor-nota-2027-reforma/). A conversa com o fornecedor do software de nota deve acontecer antes de 1º de março, quando a cobrança começa.
 
 ## Preço por fora ou por dentro
 

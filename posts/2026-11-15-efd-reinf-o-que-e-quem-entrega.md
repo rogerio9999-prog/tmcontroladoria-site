@@ -4,6 +4,7 @@ resumo: A EFD-Reinf reúne as retenções e informações fiscais que não estã
 titulo_seo: "EFD-Reinf: o que é, quem entrega e qual o prazo"
 descricao: "A EFD-Reinf reúne INSS retido em serviços, IR retido de terceiros e, desde 2026, lucros e dividendos. Veja quem entrega e quando."
 data: 2026-11-15
+atualizado: 2027-01-01
 categoria: Trabalhista e Folha
 tags: [EFD-Reinf, retenções, DCTFWeb, IRRF, obrigações acessórias]
 fontes:
@@ -65,11 +66,11 @@ Com a **Lei nº 15.270/2025**, a distribuição de lucros acima de R$ 50 mil por
 
 A EFD-Reinf mensal deve ser transmitida **até o dia 15 do mês seguinte** ao dos fatos. Desde a alteração de 2023, se o dia 15 não for dia útil, o prazo passa para o **primeiro dia útil seguinte**.
 
-> **Exemplo com as datas de agora:** competência outubro de 2026.
-> O dia 15/11/2026 é domingo (e feriado da Proclamação da República).
-> Prazo de entrega: **segunda, 16/11/2026**.
+> **Exemplo:** competência abril de 2027.
+> O dia 15/05/2027 é sábado.
+> Prazo de entrega: **segunda, 17/05/2027**.
 
-Depois de fechar a Reinf (e o eSocial), a DCTFWeb é transmitida e o DARF gerado. O DARF de outubro vence em **19/11/2026**, por causa do feriado do dia 20.
+Depois de fechar a Reinf (e o eSocial), a DCTFWeb é transmitida e o DARF gerado. O DARF vence no dia 20 e é antecipado quando não há expediente bancário. As datas de cada mês estão no [calendário de obrigações](/blog/calendario-de-obrigacoes/).
 
 ## Exemplo de retenção
 
@@ -93,4 +94,4 @@ Quando a empresa não tem nenhum fato a informar na Reinf, em regra não há env
 
 ## O que fazer agora
 
-Separe as notas de serviços tomados e os pagamentos a pessoas físicas de cada mês (aluguéis, autônomos, comissões) e envie ao contador até o dia 5. Se a sua empresa distribui lucros altos aos sócios, confira como a Reinf está sendo preenchida desde 2026. E anote: Reinf de outubro até **16/11**, DARF até **19/11**.
+Separe as notas de serviços tomados e os pagamentos a pessoas físicas de cada mês (aluguéis, autônomos, comissões) e envie ao contador até o dia 5. Se a sua empresa distribui lucros altos aos sócios, confira como a Reinf está sendo preenchida desde 2026. E anote as duas datas do mês: a da Reinf, no dia 15, e a do DARF, no dia 20.

@@ -37,9 +37,9 @@ O IBS é um tributo só, mas com uma parte estadual e uma parte municipal, admin
 
 ## 2026: o ano de teste
 
-Neste ano, a CBS aparece com alíquota de 0,9% e o IBS com 0,1%, destacados no documento fiscal. Na prática, quase ninguém desembolsa esse valor: a lei dispensa o recolhimento para quem cumpre as obrigações acessórias, e o que for recolhido pode ser compensado com PIS e Cofins.
+Em 2026, a CBS apareceu com alíquota de 0,9% e o IBS com 0,1%, destacados no documento fiscal. Na prática, quase ninguém desembolsou esse valor: a lei dispensou o recolhimento para quem cumpriu as obrigações acessórias, e o que fosse recolhido podia ser compensado com PIS e Cofins.
 
-O objetivo é testar sistemas e notas fiscais. Para empresas fora do Simples Nacional, o preenchimento dos campos de CBS e IBS nos documentos fiscais passou a ser obrigatório em agosto de 2026, segundo o Ministério da Fazenda. Detalhes em [Ano teste 2026: o que é o destaque de CBS e IBS na nota](/blog/ano-teste-2026-cbs-ibs-destaque-nota/).
+O objetivo era testar sistemas e notas fiscais. Para empresas fora do Simples Nacional, o preenchimento dos campos de CBS e IBS nos documentos fiscais passou a ser obrigatório em agosto de 2026, segundo o Ministério da Fazenda. Detalhes em [Ano teste: o que é o destaque de CBS e IBS na nota](/blog/ano-teste-2026-cbs-ibs-destaque-nota/).
 
 ## 2027: a virada federal, a partir de 1º de março
 
@@ -80,17 +80,17 @@ O Simples continua. A partir de 2027, a CBS e o IBS passam a fazer parte do cál
 
 ## Um exemplo do ano de teste
 
-Uma empresa do Lucro Presumido em Uberaba emite em 2026 uma nota de R$ 10.000:
+Uma empresa do Lucro Presumido em Uberaba emitiu em 2026 uma nota de R$ 10.000:
 
 - CBS destacada: R$ 10.000 × 0,9% = **R$ 90**
 - IBS destacado: R$ 10.000 × 0,1% = **R$ 10**
 - Total destacado: **R$ 100**
 
-Esses R$ 100 aparecem na nota, mas, cumprindo as obrigações acessórias, a empresa fica dispensada de recolhê-los. PIS e Cofins continuam sendo pagos normalmente em 2026.
+Esses R$ 100 apareceram na nota, mas, cumprindo as obrigações acessórias, a empresa ficou dispensada de recolhê-los. PIS e Cofins foram pagos normalmente em 2026.
 
 ## O que fazer agora
 
-1. **Até dezembro de 2026:** confira se o seu emissor de notas já preenche corretamente os campos de CBS e IBS e se os produtos têm a classificação tributária correta.
+1. **Até 28 de fevereiro de 2027:** confira se o seu emissor de notas já preenche corretamente os campos de CBS e IBS e se os produtos têm a classificação tributária correta.
 2. **Antes de 1º de março de 2027:** refaça a tabela de preços considerando o fim do PIS e da Cofins e a entrada da CBS.
 3. **Revise contratos de longo prazo**, que vão atravessar todas essas fases.
 4. **Empresa do Simples:** avalie com seu contador se o DAS continua sendo a melhor opção para 2027.

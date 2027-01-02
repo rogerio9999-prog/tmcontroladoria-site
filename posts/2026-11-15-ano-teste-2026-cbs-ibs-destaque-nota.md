@@ -1,7 +1,7 @@
 ---
-titulo: "Ano teste 2026: o que é o destaque de CBS e IBS na nota e se você precisa pagar"
-resumo: Em 2026, a nota fiscal mostra CBS de 0,9% e IBS de 0,1%, mas quem cumpre as obrigações acessórias não recolhe esses valores. Veja quem está obrigado, o que acontece com o erro e como usar o resto do ano.
-titulo_seo: "CBS e IBS na nota em 2026: precisa pagar?"
+titulo: "Ano teste da CBS e do IBS: o que é o destaque na nota e se você precisa pagar"
+resumo: Em 2026, a nota mostrou CBS de 0,9% e IBS de 0,1%, sem recolhimento para quem cumpriu as obrigações. Até 28/02/2027, o destaque continua só como teste. Veja quem precisa destacar e o que acontece com o erro.
+titulo_seo: "CBS e IBS destacados na nota: precisa pagar?"
 data: 2026-11-15
 atualizado: 2027-01-01
 aviso: cbs-marco
@@ -35,7 +35,7 @@ A Lei Complementar nº 214/2025, no art. 348, completou a regra:
 
 Pelo regulamento divulgado pelo Ministério da Fazenda, o preenchimento das informações da CBS nos documentos fiscais passou a ser obrigatório em **agosto de 2026** para empresas que não são do Simples Nacional, como as do Lucro Presumido e do Lucro Real.
 
-Optantes do Simples e MEI ficaram dispensados desses campos durante 2026. A obrigação para eles começa em 2027.
+Optantes do Simples e MEI ficaram dispensados desses campos durante 2026. Para quem recolhe tudo no DAS, a dispensa vai até 28/02/2027.
 
 ## Exemplo numérico
 
@@ -62,7 +62,7 @@ Isso não significa que o erro seja irrelevante. Quem não cumpre as obrigaçõe
 
 ## O verdadeiro valor do ano teste
 
-O ano teste é a oportunidade de errar barato. Até dezembro, vale usar as notas de 2026 para conferir:
+O período de teste é a oportunidade de errar barato. Ele foi estendido até **28/02/2027**, agora com as alíquotas reais no destaque (10,4% de CBS e 0,1% de IBS), ainda sem recolhimento. Use as notas dessa fase para conferir:
 
 - se cada produto e serviço tem **NCM, CST e cClassTrib** corretos (veja [cClassTrib e CST na NF-e](/blog/cclasstrib-cst-nfe-cadastro-produtos/));
 - se o sistema trata bem devoluções, bonificações e remessas;
@@ -81,7 +81,7 @@ Em 2027, a CBS deixa de ser simbólica: a partir de 1º de março, a nota com tr
 
 ## O que fazer agora
 
-1. **Pegue cinco notas emitidas neste mês** e confira com seu contador se os campos de CBS e IBS estão corretos.
-2. **Corrija o cadastro** dos itens com erro antes de dezembro.
-3. **Não repasse a CBS e o IBS de teste ao preço** em 2026.
-4. **Se for do Simples**, use o fim do ano para preparar o emissor para 2027. Veja [Como preparar o sistema emissor de notas para 2027](/blog/preparar-sistema-emissor-nota-2027-reforma/).
+1. **Pegue cinco notas recentes** e confira com seu contador se os campos de CBS e IBS estão corretos.
+2. **Corrija o cadastro** dos itens com erro antes de 1º de março, quando a cobrança começa.
+3. **Não repasse a CBS e o IBS de teste ao preço.**
+4. **Se for do Simples**, use janeiro e fevereiro para preparar o emissor. Veja [Como preparar o sistema emissor de notas para 2027](/blog/preparar-sistema-emissor-nota-2027-reforma/).

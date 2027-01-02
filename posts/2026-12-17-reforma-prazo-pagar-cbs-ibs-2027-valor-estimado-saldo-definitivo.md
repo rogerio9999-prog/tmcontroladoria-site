@@ -18,7 +18,7 @@ checagem:
   - O regime vale só para os períodos de janeiro a outubro de 2027 e não alcança a importação de bens materiais: confirmar o que ocorre a partir de novembro de 2027
 ---
 
-Quem vai pagar CBS e IBS em 2027 precisa de uma planilha com duas datas por mês de apuração. Na quarta-feira, 16 de dezembro, a Receita Federal e o Comitê Gestor do IBS (CGIBS) divulgaram um regime transitório de pagamento em duas etapas, previsto no **Ato Conjunto RFB/CGIBS nº 15, de 14 de dezembro de 2026**. Ele vale só para os períodos de apuração de **janeiro a outubro de 2027**.
+Quem vai pagar CBS e IBS em 2027 precisa de uma planilha com duas datas por mês de apuração. Em 16 de dezembro de 2026, a Receita Federal e o Comitê Gestor do IBS (CGIBS) divulgaram um regime transitório de pagamento em duas etapas, previsto no **Ato Conjunto RFB/CGIBS nº 15, de 14 de dezembro de 2026**. Ele vale só para os períodos de apuração de **janeiro a outubro de 2027**.
 
 Esta regra não muda alíquota, incidência nem cálculo dos tributos. Muda **quando** o dinheiro sai do caixa.
 

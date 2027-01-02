@@ -3,6 +3,7 @@ titulo: "Perdi o prazo do carnê-leão: como pago em atraso e quanto custa a mul
 resumo: Carnê-leão pago depois do vencimento leva multa de 0,33% por dia, limitada a 20%, mais juros. Veja como a conta funciona com um exemplo de R$ 450 e o que fazer para regularizar sem esperar a declaração anual.
 titulo_seo: "Carnê-leão em atraso: como pagar, multa e juros"
 data: 2026-12-21
+atualizado: 2027-01-01
 categoria: Pessoa Física
 tags: [carnê-leão, atraso, multa de mora, juros Selic, Darf, imposto de renda, aluguel]
 fontes:
@@ -16,11 +17,11 @@ checagem:
   - Vencimento do carnê-leão de novembro em 30/12/2026 conforme a Agenda da Receita. Textos anteriores do blog traziam 31/12
 ---
 
-Você recebeu aluguel de uma pessoa física em novembro, o prazo do carnê-leão passou e agora bate a dúvida: pago de qualquer jeito ou espero a declaração anual? Pague. Quanto antes, menor a multa, e a conta é simples de fazer.
+Você recebeu aluguel de uma pessoa física, o prazo do carnê-leão passou e agora bate a dúvida: pago de qualquer jeito ou espero a declaração anual? Pague. Quanto antes, menor a multa, e a conta é simples de fazer.
 
 ## Quando o carnê-leão vence
 
-A Receita diz que o imposto deve ser pago "até o último dia útil do mês subsequente ao do recebimento do rendimento". Para o que foi recebido em novembro de 2026, a Agenda Tributária marca **quarta, 30/12/2026**. O Darf usa o código **0190**. Veja a regra completa em [quem deve pagar carnê-leão](/blog/carne-leao-quem-deve-pagar/) e em [imposto de renda sobre aluguel recebido](/blog/imposto-renda-aluguel-recebido/).
+A Receita diz que o imposto deve ser pago "até o último dia útil do mês subsequente ao do recebimento do rendimento". Para o que foi recebido em novembro de 2026, a Agenda Tributária marcou **quarta, 30/12/2026**. Para dezembro, marca **sexta, 29/01/2027**. O Darf usa o código **0190**. Veja a regra completa em [quem deve pagar carnê-leão](/blog/carne-leao-quem-deve-pagar/) e em [imposto de renda sobre aluguel recebido](/blog/imposto-renda-aluguel-recebido/).
 
 ## Como a multa e os juros são calculados
 
@@ -58,8 +59,8 @@ A diferença entre pagar em 8/1 e em 29/1 é de R$ 31,18 numa conta de R$ 450. Q
 
 ## O que fazer agora
 
-- Se o prazo de novembro ainda não passou (até 30/12), pague até **terça, 29/12**, com folga.
-- Se já passou, pague hoje o valor calculado pelo sistema da Receita.
+- Se o prazo ainda não passou, pague um dia útil antes do vencimento. As datas de cada mês estão no [calendário de obrigações](/blog/calendario-de-obrigacoes/).
+- Se já passou, calcule no sistema da Receita com a data do dia em que vai pagar e pague nesse dia.
 - Crie um lembrete mensal para o último dia útil, e lembre-se de conferir a Agenda do mês, que pode antecipar o dia.
 - Se você recebe de vários inquilinos ou presta serviço a pessoas físicas, peça ao contador um controle mensal simples.
 

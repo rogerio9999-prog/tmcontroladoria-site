@@ -4,7 +4,7 @@ resumo: Opção do MEI até 29/01, informes de rendimentos em fevereiro, DEFIS e
 titulo_seo: "Obrigações anuais de 2027: calendário até julho"
 data: 2026-11-15
 aviso: cbs-marco
-atualizado: 2026-12-29
+atualizado: 2027-01-01
 categoria: Prazos e Agenda
 tags: [agenda 2027, obrigações anuais, DEFIS, DASN-SIMEI, IRPF, ECD, ECF, SIMEI]
 fontes:
@@ -44,7 +44,7 @@ O ano fiscal de uma empresa não termina em dezembro. Boa parte das declaraçõe
 
 Até 2026, janeiro era o mês de optar pelo Simples Nacional. **Para 2027, não é mais.** Segundo o Portal do Simples Nacional, a opção das empresas para 2027 foi feita em setembro de 2026 (Resolução CGSN nº 186/2026). Em janeiro de 2027 continua aberta apenas a **opção pelo SIMEI**, do microempreendedor individual, até o último dia útil do mês: como 31/01 é domingo, o prazo é **sexta, 29/01**.
 
-Em janeiro, o Simples passa a ser apurado só por competência. Já a troca de PIS e Cofins pela CBS, que seria em janeiro, foi [adiada para 1º de março](/blog/cbs-e-ibs-so-comecam-a-ser-cobrados-em-1-de-marco-de-2027-comunicado-receita-cgibs/). Veja [regime de caixa ou de competência](/blog/regime-caixa-competencia-diferenca/).
+Desde janeiro, o Simples é apurado só por competência. Já a troca de PIS e Cofins pela CBS, que seria em janeiro, foi [adiada para 1º de março](/blog/cbs-e-ibs-so-comecam-a-ser-cobrados-em-1-de-marco-de-2027-comunicado-receita-cgibs/). Veja [regime de caixa ou de competência](/blog/regime-caixa-competencia-diferenca/).
 
 ## Fevereiro: informes de rendimentos
 
@@ -54,7 +54,7 @@ No mesmo dia vencem, para quem é obrigado, a DIMOB (operações imobiliárias) 
 
 ## Março: DEFIS
 
-Empresas do Simples Nacional entregam a DEFIS (Declaração de Informações Socioeconômicas e Fiscais) sobre 2026 até **31 de março**, uma quarta-feira em 2027. Ela informa, entre outras coisas, os lucros distribuídos aos sócios. Como neste ano há a nova retenção sobre dividendos, vale conferir esses valores com cuidado. Explicamos a declaração em [DEFIS: o que é e como entregar](/blog/defis-o-que-e-como-entregar/).
+Empresas do Simples Nacional entregam a DEFIS (Declaração de Informações Socioeconômicas e Fiscais) sobre 2026 até **31 de março**, uma quarta-feira em 2027. Ela informa, entre outras coisas, os lucros distribuídos aos sócios. Como 2026 foi o primeiro ano da nova retenção sobre dividendos, vale conferir esses valores com cuidado. Explicamos a declaração em [DEFIS: o que é e como entregar](/blog/defis-o-que-e-como-entregar/).
 
 ## Abril: Lucro Presumido
 
@@ -72,7 +72,7 @@ Para quem está fora do Simples, a opção pelo Lucro Presumido acontece com o p
 
 ## Datas estaduais e municipais
 
-IPVA em Minas Gerais e IPTU em Uberaba seguem calendários próprios, publicados pela Secretaria de Estado de Fazenda e pela Prefeitura no início do ano. Confira os sites oficiais em janeiro.
+IPVA em Minas Gerais e IPTU em Uberaba seguem calendários próprios, publicados pela Secretaria de Estado de Fazenda e pela Prefeitura no início do ano. Confira as datas nos sites oficiais.
 
 ## O que fazer agora
 

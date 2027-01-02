@@ -4,6 +4,7 @@ resumo: Um roteiro simples para a empresa do Simples cruzar o que declarou, o qu
 titulo_seo: "Como conferir PGDAS-D e DAS pagos no ano"
 descricao: "Um roteiro para a empresa do Simples cruzar o que declarou, pagou e faturou em 2026, enquanto ainda dá tempo de corrigir."
 data: 2026-12-06
+atualizado: 2027-01-01
 categoria: Simples Nacional
 tags: [PGDAS-D, DAS, Simples Nacional, conferência, fim de ano, extrato]
 fontes:
@@ -57,7 +58,7 @@ Faça uma lista curta: mês, valor, o que parece errado. Mande por e-mail ou Wha
 
 ## Por que fazer em dezembro
 
-Em dezembro você ainda lembra de cada venda e de cada devolução, e o escritório tem tempo para refazer cálculo. Em março, com o imposto de renda e o balanço, a fila é outra. Para o calendário geral do mês, veja [o que ainda falta fazer em dezembro](/blog/prazos-a-partir-de-hoje-5-a-21-dezembro-o-que-falta/), e para o fechamento completo, o [checklist de fim de ano](/blog/fechamento-contabil-fim-de-ano-checklist/).
+Em dezembro você ainda lembra de cada venda e de cada devolução, e o escritório tem tempo para refazer cálculo. Em março, com o imposto de renda e o balanço, a fila é outra. Para as datas do mês, veja o [calendário de obrigações](/blog/calendario-de-obrigacoes/#dezembro-de-2027), e para o fechamento completo, o [checklist de fim de ano](/blog/fechamento-contabil-fim-de-ano-checklist/).
 
 ## O que fazer agora
 

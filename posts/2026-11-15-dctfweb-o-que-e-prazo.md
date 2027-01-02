@@ -3,6 +3,7 @@ titulo: "DCTFWeb: o que é, quem entrega, qual o prazo e como ela vira o DARF do
 resumo: A DCTFWeb é a declaração que confessa o INSS da folha e, desde 2025, também outros tributos federais. Entrega até o último dia útil do mês seguinte, pagamento até o dia 20. Veja como funciona.
 titulo_seo: "DCTFWeb: o que é, quem entrega e qual o prazo"
 data: 2026-11-15
+atualizado: 2027-01-01
 categoria: Trabalhista e Folha
 tags: [DCTFWeb, INSS, eSocial, EFD-Reinf, MIT]
 fontes:
@@ -48,9 +49,9 @@ MEI, pessoas físicas e empresas do Simples com até um empregado podem assinar 
 
 Repare que **o pagamento vence antes da entrega**. É comum transmitir a declaração antes do dia 20 justamente para gerar o DARF.
 
-> **Exemplo com as datas de agora.** Folha de outubro de 2026:
-> O DARF das contribuições vence no dia 20/11. Mas 20 de novembro é feriado nacional (Lei nº 14.759/2023) e cai numa sexta-feira. O pagamento fica para **quinta, 19/11/2026**.
-> A DCTFWeb de outubro pode ser entregue até o último dia útil de novembro: **segunda, 30/11/2026**.
+> **Exemplo.** Folha de janeiro de 2027:
+> O DARF das contribuições vence no dia 20/02, que é sábado. O pagamento é antecipado para **sexta, 19/02/2027**.
+> A DCTFWeb de janeiro pode ser entregue até o último dia útil de fevereiro: **sexta, 26/02/2027**.
 
 O prazo de entrega mudou duas vezes nos últimos anos (era dia 15, passou para o dia 25 e depois para o último dia útil). Se você ainda usa um calendário antigo, atualize.
 
@@ -69,7 +70,7 @@ No Simples Nacional (Anexos I a III e V), a parte patronal está no DAS. A DCTFW
 
 ## E o 13º salário?
 
-O 13º tem uma **DCTFWeb anual** própria, alimentada pela folha do 13º no eSocial. O INSS do 13º é recolhido em DARF separado, com prazo em dezembro. Os detalhes do pagamento estão em [13º salário 2026](/blog/decimo-terceiro-2026-prazos/).
+O 13º tem uma **DCTFWeb anual** própria, alimentada pela folha do 13º no eSocial. O INSS do 13º é recolhido em DARF separado, com prazo em dezembro. Os detalhes do pagamento estão em [13º salário](/blog/decimo-terceiro-2026-prazos/).
 
 ## Multa por atraso na entrega
 
@@ -88,4 +89,4 @@ A falta de entrega ou a entrega fora do prazo gera a **MAED** (Multa por Atraso 
 
 ## O que fazer agora
 
-Confira no e-CAC se as DCTFWeb de 2026 estão todas transmitidas e se os DARFs foram pagos. Anote o DARF da folha de outubro para **19/11** e a entrega para **30/11**. Se sua empresa tem retenções sobre serviços, confirme que a EFD-Reinf está sendo fechada todo mês, porque sem ela a DCTFWeb fica incompleta.
+Confira no e-CAC se as DCTFWeb de 2026 estão todas transmitidas e se os DARFs foram pagos. Anote as duas datas de cada mês, a do DARF e a da entrega: elas estão no [calendário de obrigações](/blog/calendario-de-obrigacoes/). Se sua empresa tem retenções sobre serviços, confirme que a EFD-Reinf está sendo fechada todo mês, porque sem ela a DCTFWeb fica incompleta.

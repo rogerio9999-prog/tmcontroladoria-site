@@ -4,6 +4,7 @@ resumo: Um roteiro para o dono de pequena empresa entender o que acontece entre 
 titulo_seo: "Fechamento da folha de pagamento passo a passo"
 descricao: "Do último dia do mês ao pagamento: os dados que o contador precisa, as conferências, o eSocial, as guias e o prazo do 5º dia útil."
 data: 2026-12-22
+atualizado: 2027-01-01
 categoria: Trabalhista e Folha
 tags: [folha de pagamento, fechamento, eSocial, FGTS Digital, DCTFWeb, holerite, 5º dia útil, guia definitivo]
 fontes:
@@ -33,7 +34,7 @@ Todo mês a mesma cena: o dono olha o calendário, vê que o salário vence e pe
 | Eventos do eSocial | No prazo do eSocial | Contador |
 | Guias (FGTS e INSS) | Dia 20 | Empresa, com guia do contador |
 
-O pagamento do salário mensal deve ser feito, no máximo, **até o quinto dia útil do mês seguinte** (CLT, art. 459, § 1º). Como contar esse dia muda conforme o entendimento (sábado como dia útil ou não), o caminho seguro é pagar na data mais cedo. Veja a regra em [salário até o 5º dia útil](/blog/salario-novembro-quinto-dia-util-pagar-ate-4-dezembro/).
+O pagamento do salário mensal deve ser feito, no máximo, **até o quinto dia útil do mês seguinte** (CLT, art. 459, § 1º). Na contagem da fiscalização do trabalho, o **sábado vale como dia útil**, e domingos e feriados ficam de fora (Instrução Normativa MTP nº 2/2021, art. 14). Veja o exemplo em [como contar o 5º dia útil](/blog/calendario-de-obrigacoes/#salario-como-contar-o-5o-dia-util).
 
 ## 2. O que mandar ao contador (as variáveis)
 

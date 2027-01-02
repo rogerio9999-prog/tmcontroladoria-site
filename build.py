@@ -156,6 +156,7 @@ REDIRECIONAMENTOS = {
     "comite-gestor-ibs-ajustes-regulamento-dere": "regulamentos-ibs-cbs-ajustados-publicacao-dezembro-o-que-fazer",
     "lote-residual-restituicao-irpf-2026-consulta-terca-22-pagamento-30-dezembro": "restituicao-ir-lotes-como-consultar",
     "reforma-prazo-de-20-12-passou-como-conferir-sua-opcao-simples-puro-ou-hibrido": "conferir-opcao-simples-ibs-cbs-2027-antes-do-prazo",
+    "simples-2027-cancelar-opcao-ate-20-dezembro": "conferir-opcao-simples-ibs-cbs-2027-antes-do-prazo",
     "guia-definitivo-abrir-empresa-passo-a-passo-uberaba": "abrir-empresa-passo-a-passo-uberaba",
     "guia-definitivo-custo-real-de-um-funcionario": "custo-funcionario-clt-calculo",
     "guia-definitivo-receita-bruta-simples-nacional-o-que-conta": "receita-bruta-simples-o-que-entra",
@@ -167,19 +168,56 @@ REDIRECIONAMENTOS = {
     "troquei-de-contador-como-fazer-transicao": "guia-definitivo-trocar-de-contador-sem-perder-prazo-nem-documento",
     "senado-aliquota-cbs-2027-prazo-15-dezembro": "senado-fixa-cbs-10-5-por-cento-2027-o-que-muda-no-preco",
 }
-# Em 18/01/2027 os artigos de prazos de 2026 (período já passado) passam a levar ao calendário, menos estes.
-PRAZOS_VENCIDOS_EM = date(2027, 1, 18)
-PRAZOS_QUE_FICAM = {
-    "vencimento-fim-de-semana-feriado-antecipa-ou-prorroga",
-    "obrigacoes-anuais-inicio-2027-calendario",
-    "ferias-coletivas-fim-de-ano-aviso-ate-9-dezembro",
-    "guia-definitivo-como-confirmar-vencimento-certo-agenda-tributaria",
-    "prazos-encerrar-empresa-dezembro-defis-dasn-ecd-ecf-janeiro-marco",
+# Artigos de prazos que já venceram e foram reunidos no calendário.
+REDIRECIONAMENTOS.update(dict.fromkeys([
+    "agenda-obrigacoes-dezembro-2026",
+    "prazos-fiscais-segunda-quinzena-novembro-2026",
+    "prazos-23-a-30-novembro-2026-por-perfil",
+    "prazos-1-a-15-dezembro-2026",
+    "calendario-23-novembro-7-dezembro-caixa",
+    "fim-de-semana-antes-do-das-23-novembro",
+    "salario-novembro-quinto-dia-util-pagar-ate-4-dezembro",
+    "calendario-dezembro-2026-13o-das-feriados",
+    "prazos-26-novembro-10-dezembro-2026-checklist",
+    "segunda-30-novembro-carne-leao-ganho-capital-outubro",
+    "prazos-dezembro-mei-autonomo-aluguel-21-e-31",
+    "prazos-7-a-21-dezembro-2026-dia-da-semana",
+    "prazos-30-novembro-a-15-dezembro-ordem-de-urgencia",
+    "prazos-dezembro-2026-quem-tem-funcionario",
+    "prazos-dezembro-semana-a-semana-1-a-21",
+    "caixa-de-dezembro-3-pagamentos-grandes-exemplo-semana-a-semana",
+    "prazos-semana-do-natal-a-virada-21-dezembro-4-janeiro",
+    "terca-15-dezembro-esocial-efd-reinf-quem-entrega-o-que",
+    "prazos-a-partir-de-hoje-5-a-21-dezembro-o-que-falta",
+    "prazos-semana-7-a-13-de-dezembro-dia-a-dia",
+    "prazos-14-a-22-dezembro-quem-faz-o-que-na-empresa",
+    "prazos-contagem-regressiva-dias-uteis-ate-23-dezembro",
+    "prazos-9-a-23-dezembro-calendario-unico-por-responsavel",
+    "prazos-10-a-24-dezembro-2026-consulta-cooperativas-simples-13o",
+    "domingo-20-dezembro-o-que-antecipa-sexta-18-e-o-que-passa-segunda-21",
+    "prazos-14-a-21-dezembro-qual-guia-pagar-das-darf-dae",
+    "prazos-semana-14-a-18-dezembro-roteiro-dia-a-dia",
+    "efd-contribuicoes-vence-hoje-presumido-real-proximas-datas-ate-15-janeiro",
+    "prazos-18-dezembro-a-15-janeiro-pagamentos-simples-esocial-jornada",
+    "prazos-21-dezembro-a-15-janeiro-por-perfil-mei-simples-folha-presumido",
+    "prazos-21-a-31-dezembro-semana-do-natal-dia-a-dia",
+    "prazos-agenda-receita-carne-leao-dctfweb-vencem-30-12-nao-31",
+    "dia-30-12-quem-investe-ou-vendeu-bem-paga-imposto-de-novembro-darf-agenda",
+    "prazos-24-dezembro-a-8-janeiro-checklist-de-caixa-natal-e-virada",
     "prazos-recesso-fim-de-ano-o-que-deixar-pago-e-conferido-antes-de-fechar",
-    "prazos-4-a-29-janeiro-2027-folha-das-opcao-simples",
-    "prazos-primeiro-trimestre-2027-feriados-e-fins-de-semana-no-das-e-na-folha",
-    "prazos-calendario-da-reforma-de-1-de-janeiro-a-16-de-abril-de-2027-com-dia-da-semana",
+], CALENDARIO))
+# Artigos de prazos ainda válidos: no dia seguinte a cada data, o endereço passa sozinho a levar ao calendário.
+# Vencimento novo entra na página do calendário, nunca em artigo: o build recusa post novo de "Prazos e Agenda".
+PRAZOS_ATE = {
+    "prazos-4-a-29-janeiro-2027-folha-das-opcao-simples": date(2027, 1, 29),
+    "prazos-agenda-de-janeiro-de-2027-ja-saiu-15-20-e-29-o-que-a-receita-marcou-para-sua-empresa": date(2027, 1, 29),
+    "prazos-lucro-presumido-ultima-quota-do-3o-trimestre-em-30-12-e-primeira-do-4o-em-janeiro": date(2027, 3, 31),
+    "prazos-encerrar-empresa-dezembro-defis-dasn-ecd-ecf-janeiro-marco": date(2027, 3, 31),
+    "prazos-primeiro-trimestre-2027-feriados-e-fins-de-semana-no-das-e-na-folha": date(2027, 3, 31),
+    "prazos-calendario-da-reforma-de-1-de-janeiro-a-16-de-abril-de-2027-com-dia-da-semana": date(2027, 4, 16),
+    "obrigacoes-anuais-inicio-2027-calendario": date(2027, 7, 30),
 }
+SEM_PRAZOS_NOVOS_DESDE = date(2027, 1, 1)
 REQUIRED = ["titulo", "resumo", "data", "categoria", "fontes"]
 # Avisos de mudança de regra, mostrados no início do artigo (campo `aviso` do post).
 AVISOS = {
@@ -362,6 +400,10 @@ def load_posts(incluir_rascunhos: bool, pasta: Path = POSTS_DIR) -> list[Post]:
             if meta["categoria"] not in CATEGORIES:
                 raise ValueError(f"{path.name}: categoria '{meta['categoria']}' não existe. "
                                  f"Use uma de: {', '.join(CATEGORIES)}")
+            if (meta["categoria"] == "Prazos e Agenda" and pasta == POSTS_DIR
+                    and parse_date(meta["data"], path, "data") >= SEM_PRAZOS_NOVOS_DESDE):
+                raise ValueError(f"{path.name}: vencimento não vira mais artigo. Atualize a página "
+                                 f"paginas/*-{CALENDARIO}.md (campo 'atualizado') e escolha outro tema")
             if not isinstance(meta["fontes"], list):
                 meta["fontes"] = [meta["fontes"]]
             slug = meta.get("slug") or re.sub(r"^\d{4}-\d{2}-\d{2}-", "", path.stem)
@@ -1085,9 +1127,8 @@ def aplicar_redirecionamentos(posts: list[Post]) -> list[Post]:
     """Preenche `redirecionados` e devolve só os posts que continuam com página própria."""
     redirecionados.clear()
     redirecionados.update(REDIRECIONAMENTOS)
-    if datetime.now(BRT).date() >= PRAZOS_VENCIDOS_EM:
-        redirecionados.update({p.slug: CALENDARIO for p in posts if p.categoria == "Prazos e Agenda"
-                               and p.data < date(2027, 1, 1) and p.slug not in PRAZOS_QUE_FICAM})
+    hoje = datetime.now(BRT).date()
+    redirecionados.update({slug: CALENDARIO for slug, ate in PRAZOS_ATE.items() if hoje > ate})
     return [p for p in posts if p.slug not in redirecionados]
 
 

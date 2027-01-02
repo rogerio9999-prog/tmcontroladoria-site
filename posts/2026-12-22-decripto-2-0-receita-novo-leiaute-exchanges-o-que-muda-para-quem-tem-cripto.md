@@ -3,6 +3,7 @@ titulo: "DeCripto 2.0: a Receita mudou o leiaute das corretoras de cripto. O que
 resumo: A Receita publicou a versão 2.0 do leiaute da DeCripto, declaração das empresas que prestam serviços com criptoativos. A mudança é das plataformas, mas ajuda a entender por que seus registros precisam bater.
 titulo_seo: "DeCripto 2.0: o que muda para quem investe em cripto"
 data: 2026-12-22
+atualizado: 2027-01-01
 categoria: Pessoa Física
 tags: [DeCripto, criptoativos, Receita Federal, exchanges, imposto de renda, CARF]
 fontes:
@@ -30,7 +31,7 @@ A nota oficial não fala em investidor pessoa física. Portanto, nada indica que
 
 ## Por que isso importa para você, mesmo sem obrigação nova
 
-A DeCripto é uma declaração **da plataforma**, não sua. Ela reporta à Receita as operações que os clientes fizeram. A Agenda Tributária da Receita lista a DeCripto de novembro de 2026 entre as obrigações do dia 30/12, ao lado de outras entregas mensais.
+A DeCripto é uma declaração **da plataforma**, não sua. Ela reporta à Receita as operações que os clientes fizeram. A Agenda Tributária da Receita listou a DeCripto de novembro de 2026 entre as obrigações de 30/12/2026, ao lado de outras entregas mensais.
 
 Na prática, isso significa que a Receita pode cruzar o que a corretora informou com o que você declarar no Imposto de Renda. Quando os dois lados batem, a vida é tranquila. Quando não batem, a divergência cai em malha, e o contribuinte precisa explicar de onde veio cada valor.
 
@@ -51,7 +52,7 @@ Os pontos que mais geram diferença:
 
 1. **Baixe o extrato anual de cada plataforma** que você usa, com compras, vendas, transferências e taxas.
 2. **Guarde o custo de aquisição** de cada compra (data, quantidade e valor em reais). Sem isso, não há como calcular o ganho.
-3. **Confira se houve venda em 2026** e se algum mês exigiu pagamento de imposto. A Agenda da Receita mostra, para 30/12, o Darf de ganho de capital sobre criptoativos relativo a novembro, se for o caso. Veja o [roteiro do dia 30/12](/blog/prazos-agenda-receita-carne-leao-dctfweb-vencem-30-12-nao-31/) e o resumo das regras em [criptoativos e imposto de renda](/blog/criptoativos-imposto-de-renda/).
+3. **Confira se houve venda em 2026** e se algum mês exigiu pagamento de imposto. O Darf de ganho de capital sobre criptoativos vence no último dia útil do mês seguinte ao da venda. Veja as datas no [calendário de obrigações](/blog/calendario-de-obrigacoes/) e o resumo das regras em [criptoativos e imposto de renda](/blog/criptoativos-imposto-de-renda/).
 4. **Leve tudo ao seu contador antes de março**, quando começa a preparação da declaração do ano. Quem chega com os extratos organizados resolve em uma conversa.
 
 As regras de apuração do seu imposto não mudaram com essa notícia. O que muda é o formato do arquivo que a plataforma envia. Para saber se o seu caso exige pagamento ou declaração específica, fale com um contador.

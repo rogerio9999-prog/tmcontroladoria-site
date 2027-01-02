@@ -4,7 +4,7 @@ resumo: A Receita publicou o comunicado do Cashback Desconto da CBS: com o adiam
 titulo_seo: "Cashback da CBS na fatura: o que o prestador prepara"
 data: 2026-12-18
 aviso: cbs-marco
-atualizado: 2026-12-29
+atualizado: 2027-01-01
 categoria: Reforma Tributária
 tags: [cashback, CBS, nota fiscal, energia, água, gás, telecomunicações, 2027, reforma tributária]
 fontes:
@@ -77,7 +77,7 @@ Três motivos práticos:
 
 ## O que fazer agora
 
-1. Se a sua empresa presta algum dos serviços da lista, envie o comunicado ao fornecedor do sistema de faturamento e peça um **cronograma de teste** antes de janeiro.
+1. Se a sua empresa presta algum dos serviços da lista, envie o comunicado ao fornecedor do sistema de faturamento e peça um **cronograma de teste** antes de março.
 2. Pergunte como o sistema vai registrar o desconto no documento fiscal e nas informações complementares.
 3. Defina quem atende o cliente que reclamar de desconto que não apareceu. O comunicado trata o caso de benefício não concedido.
 4. Se você não presta esses serviços, nada muda na sua nota. Mantenha o cadastro de clientes com CPF correto e leia o resumo da [prática da reforma na nota fiscal](/blog/cclasstrib-cst-nfe-cadastro-produtos/).

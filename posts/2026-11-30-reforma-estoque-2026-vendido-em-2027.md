@@ -1,5 +1,5 @@
 ---
-titulo: "Reforma tributária: a mercadoria que você compra em 2026 e vende em 2027 muda de imposto?"
+titulo: "Reforma tributária: a mercadoria comprada em 2026 e vendida em 2027 muda de imposto?"
 resumo: O estoque de fim de ano atravessa a virada para o IBS e a CBS. Veja por que a nota de compra de 2026 e a venda de 2027 seguem regras diferentes e como controlar isso na prática, sem prometer nada sobre crédito.
 titulo_seo: "Estoque de 2026 vendido em 2027: como fica na reforma"
 descricao: "Por que a nota de compra de 2026 e a venda de 2027 seguem regras diferentes com o IBS e a CBS, e como controlar isso no estoque."
@@ -19,13 +19,13 @@ checagem:
   - Os números do exemplo são ilustrativos
 ---
 
-"Vou comprar bastante para vender em janeiro. Esse estoque já entra na regra nova?" A pergunta aparece em todo comércio perto da virada do ano, e a resposta curta é: **depende de quando a nota de compra e a nota de venda são emitidas**, e de qual regime a empresa está.
+"Comprei bastante em dezembro para vender em 2027. Esse estoque já entra na regra nova?" A pergunta aparece em todo comércio na virada, e a resposta curta é: **depende de quando a nota de compra e a nota de venda são emitidas**, e de qual regime a empresa está.
 
 ## Duas fotografias diferentes
 
 Pense em dois momentos separados:
 
-- **A compra**, com nota emitida em 2026: nasce sob as regras atuais (PIS, Cofins, ICMS e, para quem é do regime regular, os créditos que essas regras permitem).
+- **A compra**, com nota emitida em 2026: nasceu sob as regras antigas (PIS, Cofins, ICMS e, para quem é do regime regular, os créditos que essas regras permitem).
 - **A venda**, com nota emitida em 2027: nasce sob as regras do novo sistema (CBS, e o IBS na proporção da transição).
 
 A mercadoria é a mesma. Os impostos de cada ponta, não. O erro mais comum é imaginar que o estoque "muda de regime" automaticamente com a virada do calendário. O que muda é a regra aplicada à **operação de venda**.
@@ -42,7 +42,7 @@ No Simples, o imposto vem no DAS, calculado sobre a receita, e a empresa não ap
 
 Aqui o cuidado é maior. A empresa tem créditos e débitos de tributos que mudam de natureza em 2027. Alguns pontos que o contador precisa acompanhar:
 
-- **Notas de compra de 2026** que geraram crédito pelas regras atuais.
+- **Notas de compra de 2026** que geraram crédito pelas regras antigas.
 - **Saldos de crédito** que existam em dezembro e como eles se comportam na virada.
 - **Preço de reposição:** a mercadoria que você repõe em janeiro já vem com a nota no formato novo, com destaque de CBS e IBS.
 
@@ -63,16 +63,16 @@ Se a distribuidora precificou a venda pensando nos tributos "de 2026" e a nota d
 
 ## Como controlar o estoque na virada
 
-1. **Faça o inventário em 31/12** (veja [inventário de estoque, como contar](/blog/inventario-estoque-31-dezembro-como-contar/)), com quantidade e valor por item.
+1. **Use o inventário de 31/12** (veja [inventário de estoque, como contar](/blog/inventario-estoque-31-dezembro-como-contar/)), com quantidade e valor por item. Se ele não foi feito, conte nos primeiros dias úteis do ano e ajuste pelo que entrou e saiu.
 2. **Separe as notas de compra de 2026** que ainda têm itens em estoque.
-3. **Revise a tabela de preços** de janeiro. Quem vende por tabela fixa precisa saber se vai repassar a diferença.
+3. **Revise a tabela de preços** antes de 1º de março. Quem vende por tabela fixa precisa saber se vai repassar a diferença.
 4. **Teste o emissor de notas** com os campos novos antes de emitir a primeira nota de 2027 (veja [preparar o emissor de nota para 2027](/blog/preparar-sistema-emissor-nota-2027-reforma/)).
 
 ## O que fazer agora
 
 - Peça ao contador um relatório do estoque a custo em 31/12 e a regra aplicável ao seu regime.
 - Evite decisões de compra de grande volume baseadas só no calendário de impostos. Preço do fornecedor, giro e caixa pesam mais.
-- Atualize a precificação de janeiro com a margem líquida, já considerando CBS e IBS destacados.
+- Atualize a precificação com a margem líquida, já considerando a CBS e o IBS que serão cobrados a partir de março.
 - Guarde as notas de compra de 2026 organizadas por fornecedor e data.
 
 A decisão de cada caso depende do regime e dos créditos da empresa. Fale com seu contador antes de fechar o planejamento de estoque.

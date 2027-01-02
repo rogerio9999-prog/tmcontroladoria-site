@@ -3,6 +3,7 @@ titulo: "Receita amplia a transação tributária: crédito judicial para quitar
 resumo: A Portaria RFB nº 767/2026 muda as regras da transação no contencioso administrativo. Veja o que a Receita divulgou, quem pode ser afetado e o que fazer se sua empresa discute débito grande.
 titulo_seo: "Transação tributária: o que muda na Portaria RFB 767"
 data: 2026-12-14
+atualizado: 2027-01-01
 categoria: Gestão e Controladoria
 tags: [transação tributária, dívida com a Receita, contencioso administrativo, crédito judicial, regularização fiscal]
 fontes:
@@ -17,7 +18,7 @@ checagem:
   - O exemplo numérico é fictício e não reproduz o cálculo oficial de abatimento
 ---
 
-Sua empresa recebeu um auto de infração, apresentou defesa e o processo está parado no contencioso administrativo da Receita. Enquanto isso, a dívida cresce e a certidão fica comprometida. Na semana passada a Receita publicou uma mudança que interessa a quem está nessa situação, principalmente se o valor é alto.
+Sua empresa recebeu um auto de infração, apresentou defesa e o processo está parado no contencioso administrativo da Receita. Enquanto isso, a dívida cresce e a certidão fica comprometida. Em dezembro de 2026, a Receita publicou uma mudança que interessa a quem está nessa situação, principalmente se o valor é alto.
 
 ## O que foi publicado
 
@@ -49,7 +50,7 @@ Se a Receita aceitar usar o crédito na transação, o valor a negociar cairia, 
 
 ## Por que olhar isso antes de fechar o ano
 
-Dezembro é o momento em que o contador revisa pendências para o balanço. Dívida em discussão, provisão para perda e crédito judicial a receber entram nessa conversa. Se há processo grande parado, vale perguntar se a nova regra abre uma alternativa mais barata ou mais rápida do que esperar o julgamento. A certidão também pesa: veja [como tirar a certidão negativa de débitos](/blog/certidao-negativa-debitos-cnd-como-tirar/).
+O fechamento do ano é o momento em que o contador revisa pendências para o balanço. Dívida em discussão, provisão para perda e crédito judicial a receber entram nessa conversa. Se há processo grande parado, vale perguntar se a nova regra abre uma alternativa mais barata ou mais rápida do que esperar o julgamento. A certidão também pesa: veja [como tirar a certidão negativa de débitos](/blog/certidao-negativa-debitos-cnd-como-tirar/).
 
 ## O que fazer agora
 

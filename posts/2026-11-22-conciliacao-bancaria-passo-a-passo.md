@@ -4,6 +4,7 @@ resumo: O saldo do banco não bate com o do seu controle? Veja como fazer a conc
 titulo_seo: "Conciliação bancária em 30 minutos por mês"
 descricao: "O saldo do banco não bate com o seu controle? Veja como fazer a conciliação mensal, quais diferenças são normais e o que investigar."
 data: 2026-11-22
+atualizado: 2027-01-01
 categoria: Gestão e Controladoria
 tags: [conciliação bancária, fluxo de caixa, controle financeiro, extrato, pequena empresa]
 fontes:
@@ -73,7 +74,7 @@ Empresas do comércio local costumam ter várias contas: banco principal, conta 
 
 ## O que fazer agora
 
-- Baixe o extrato de novembro assim que o mês fechar, em 30/11.
-- Reserve meia hora no começo de dezembro para marcar o que tem par e o que não tem.
+- Baixe o extrato assim que o mês fechar.
+- Reserve meia hora no começo do mês seguinte para marcar o que tem par e o que não tem.
 - Peça ao seu contador para receber o extrato e o seu controle juntos, e para apontar o que não fecha.
 - Combine uma rotina fixa: o mesmo dia de cada mês, sem exceção.

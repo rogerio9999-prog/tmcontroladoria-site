@@ -1,8 +1,9 @@
 ---
-titulo: 13º salário 2026: prazos, cálculo e os encargos que pegam a empresa de surpresa
-resumo: Primeira parcela até 30 de novembro, segunda até 18 de dezembro (o dia 20 cai num domingo). Veja como calcular, o que incide em cada parcela e onde as empresas mais erram.
-titulo_seo: "13º salário 2026: prazos, cálculo e encargos"
+titulo: "13º salário: prazos, cálculo e os encargos que pegam a empresa de surpresa"
+resumo: Primeira parcela até 30 de novembro, segunda até 20 de dezembro, com antecipação quando o dia cai em fim de semana. Veja como calcular, o que incide em cada parcela e onde as empresas mais erram.
+titulo_seo: "13º salário: prazos, cálculo e encargos da empresa"
 data: 2026-11-15
+atualizado: 2027-01-01
 categoria: Trabalhista e Folha
 tags: [13º salário, folha de pagamento, eSocial, FGTS]
 fontes:
@@ -14,16 +15,16 @@ checagem:
   - Confirmar vencimento do FGTS (dia 20 pelo FGTS Digital) e da DCTFWeb anual do 13º
 ---
 
-Novembro é o mês em que a folha de pagamento dobra de tamanho no caixa das empresas. O 13º salário não é surpresa para ninguém, mas o calendário de 2026 tem um detalhe que merece atenção: **o dia 20 de dezembro cai num domingo**. Quem deixar para a última hora vai descobrir que o prazo, na prática, acabou na sexta-feira.
+Em novembro e dezembro, a folha de pagamento dobra de tamanho no caixa das empresas. O 13º salário não é surpresa para ninguém, mas o calendário tem um detalhe que merece atenção: **quando o dia 20 de dezembro cai em fim de semana, o prazo, na prática, acaba na sexta-feira**. Foi o que aconteceu em 2026.
 
 ## Os dois prazos que importam
 
-| Parcela | Prazo legal | Prazo em 2026 | O que incide |
+| Parcela | Prazo legal | Prazo em 2027 | O que incide |
 |---|---|---|---|
-| 1ª parcela (adiantamento) | até 30 de novembro | **segunda, 30/11/2026** | FGTS |
-| 2ª parcela | até 20 de dezembro | **sexta, 18/12/2026** | FGTS, INSS e IRRF |
+| 1ª parcela (adiantamento) | até 30 de novembro | **terça, 30/11/2027** | FGTS |
+| 2ª parcela | até 20 de dezembro | **segunda, 20/12/2027** | FGTS, INSS e IRRF |
 
-Como a lei fixa uma data-limite e não um "prazo útil", o entendimento predominante é de que, caindo em fim de semana, o pagamento deve ser **antecipado** para o último dia útil anterior, e não adiado para segunda-feira. Pagar no dia 21 é pagar com atraso, sujeito a multa administrativa por empregado.
+Como a lei fixa uma data-limite e não um "prazo útil", o entendimento predominante é de que, caindo em fim de semana, o pagamento deve ser **antecipado** para o último dia útil anterior, e não adiado para segunda-feira. Em 2026, o dia 20 foi domingo: quem pagou na segunda, 21/12, pagou com atraso, sujeito a multa administrativa por empregado. As datas de cada mês estão no [calendário de obrigações](/blog/calendario-de-obrigacoes/#dezembro-de-2027).
 
 Também é permitido pagar o 13º em **parcela única**, desde que até 30 de novembro. Depois dessa data, a divisão em duas parcelas passa a ser obrigatória na prática.
 
@@ -36,7 +37,7 @@ O 13º equivale a **1/12 da remuneração de dezembro por mês trabalhado** no a
 
 Médias de horas extras, adicional noturno, comissões e insalubridade entram no cálculo. É aqui que mora boa parte dos erros: a empresa paga a 1ª parcela só com o salário-base e esquece de ajustar as médias na 2ª.
 
-> **Exemplo:** empregado admitido em 10 de março de 2026, com salário de R$ 3.000. Março conta como mês cheio (trabalhou mais de 15 dias). São 10 avos: R$ 3.000 × 10/12 = R$ 2.500 de 13º. A 1ª parcela, paga em novembro, será de R$ 1.250, sem descontos.
+> **Exemplo:** empregado admitido em 10 de março, com salário de R$ 3.000. Março conta como mês cheio (trabalhou mais de 15 dias). São 10 avos: R$ 3.000 × 10/12 = R$ 2.500 de 13º. A 1ª parcela, paga em novembro, será de R$ 1.250, sem descontos.
 
 ## Os encargos que a empresa esquece
 
@@ -54,6 +55,6 @@ No eSocial, o 13º é informado na folha de dezembro, em um período de apuraç�
 - **Esquecer quem saiu e quem entrou.** Empregados desligados durante o ano já receberam o 13º proporcional na rescisão; admitidos recebem por avos.
 - **Ignorar afastamentos.** Períodos de afastamento por doença acima de 15 dias (pagos pelo INSS) e licença-maternidade têm regras específicas para os avos.
 
-## O que fazer esta semana
+## O que fazer agora
 
-Feche a lista de empregados com avos e médias, confirme o saldo de caixa para duas folhas e meia entre novembro e dezembro, e programe o pagamento da 2ª parcela para **18 de dezembro**. Se a sua folha é feita por nós, isso já está no calendário, mas vale conferir o seu fluxo de caixa com antecedência.
+Reserve todo mês 1/12 da folha para o 13º, mais os encargos. Em outubro, feche a lista de empregados com avos e médias e confirme se o caixa aguenta três folhas entre novembro e dezembro: os dois salários mensais e o 13º. Se a sua folha é feita por nós, as datas já estão no calendário, mas vale conferir o seu fluxo de caixa com antecedência. Se o dinheiro não fechar, veja [o que fazer antes do prazo](/blog/nao-consegui-pagar-13o-ate-20-de-dezembro-e-agora/).

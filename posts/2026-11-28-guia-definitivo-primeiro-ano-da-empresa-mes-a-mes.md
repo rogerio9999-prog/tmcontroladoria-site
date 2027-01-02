@@ -5,6 +5,7 @@ titulo_seo: "O primeiro ano da empresa: obrigações mês a mês"
 descricao: "Abrir o CNPJ é só o começo. Veja o que fazer no primeiro mês, no primeiro trimestre e na virada, com as declarações do Simples e do MEI."
 servico: abertura-de-empresa
 data: 2026-11-28
+atualizado: 2027-01-01
 categoria: Gestão e Controladoria
 tags: [abertura de empresa, primeiro ano, Simples Nacional, MEI, obrigações, DEFIS, DASN-SIMEI, guia]
 fontes:
@@ -67,7 +68,7 @@ Depois de uns seis meses você já tem dados. Faça uma revisão com o contador:
 Outubro a dezembro são meses de decisão:
 
 - **Fechamento contábil** e conferência de notas de compra e venda do ano. Veja [fechamento contábil de fim de ano](/blog/fechamento-contabil-fim-de-ano-checklist/).
-- **Opção de regime para o ano seguinte.** O Simples tem janelas de opção e de cancelamento; confirme-as com o contador. Para este ano, veja [Simples 2027: cancelar a opção até 20 de dezembro](/blog/simples-2027-cancelar-opcao-ate-20-dezembro/).
+- **Opção de regime para o ano seguinte.** O Simples tem janelas de opção e de cancelamento; confirme-as com o contador. Para 2027, veja [como conferir a opção registrada](/blog/conferir-opcao-simples-ibs-cbs-2027-antes-do-prazo/).
 - **Estoque**, se houver, contado em 31/12.
 - **Lucros distribuídos** só com contabilidade que sustente a distribuição.
 

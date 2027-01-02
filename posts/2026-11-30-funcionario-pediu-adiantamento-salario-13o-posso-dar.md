@@ -3,6 +3,7 @@ titulo: "Meu funcionário pediu adiantamento do salário ou do 13º em dezembro:
 resumo: Pode, com cuidado. O adiantamento precisa ser combinado, registrado e descontado corretamente na folha. Veja como não transformar um favor de fim de ano em problema trabalhista.
 titulo_seo: "Adiantamento de salário ou 13º: a empresa pode dar?"
 data: 2026-11-30
+atualizado: 2027-01-01
 categoria: Trabalhista e Folha
 tags: [adiantamento, 13º salário, salário, folha de pagamento, desconto, CLT]
 fontes:
@@ -32,9 +33,9 @@ Adiantar não é emprestar. Se a empresa quer fazer um empréstimo em dinheiro, 
 
 Aqui vale entender a regra do próprio 13º. A lei prevê a **primeira parcela** entre fevereiro e novembro de cada ano, sem descontos, e a **segunda parcela** até 20 de dezembro, com as retenções de INSS e imposto de renda. Pela lei, o prazo da primeira parcela termina em novembro.
 
-Se o pedido de dezembro é por dinheiro antes do Natal, o caminho mais seguro é tratar como **adiantamento da segunda parcela** ou do salário, com recibo e desconto em folha. Como a lei não detalha esse tipo de antecipação, o contador precisa conferir como lançar para não errar INSS e imposto de renda. Para os prazos de 2026, veja [13º salário 2026](/blog/decimo-terceiro-2026-prazos/).
+Se o pedido de dezembro é por dinheiro antes do Natal, o caminho mais seguro é tratar como **adiantamento da segunda parcela** ou do salário, com recibo e desconto em folha. Como a lei não detalha esse tipo de antecipação, o contador precisa conferir como lançar para não errar INSS e imposto de renda. Para os prazos e o cálculo, veja [13º salário](/blog/decimo-terceiro-2026-prazos/).
 
-Em 2026, o dia 20 de dezembro é domingo. Quem paga a segunda parcela até sexta, 18/12, evita discussão sobre atraso, conforme comentado em [calendário de dezembro](/blog/calendario-dezembro-2026-13o-das-feriados/).
+Quando o dia 20 de dezembro cai em fim de semana, pague a segunda parcela no dia útil anterior e evite discussão sobre atraso. Em 2027, o dia 20 é uma segunda-feira, como mostra o [calendário de dezembro](/blog/calendario-de-obrigacoes/#dezembro-de-2027).
 
 ## Como fazer certo
 
@@ -68,9 +69,9 @@ Os números são ilustrativos e não consideram INSS, IR nem outras verbas.
 
 ## O que fazer agora
 
-- Se for atender o pedido, faça um recibo hoje com o valor e a data do desconto.
+- Se for atender o pedido, faça um recibo no mesmo dia, com o valor e a data do desconto.
 - Mande o recibo ao contador antes do fechamento da folha de dezembro.
-- Confira o caixa: a empresa precisa ter dinheiro para a folha, o 13º e o DAS. Veja os [prazos de dezembro para quem tem funcionário](/blog/prazos-dezembro-2026-quem-tem-funcionario/).
+- Confira o caixa: a empresa precisa ter dinheiro para a folha, o 13º e o DAS. Veja [o que pesa no caixa de dezembro](/blog/calendario-de-obrigacoes/#dezembro-o-mes-que-mais-pesa-no-caixa).
 - Nos próximos meses, defina uma regra única, por escrito, para esse tipo de pedido.
 
 Cada caso tem detalhes próprios. Em dúvida, fale com seu contador.

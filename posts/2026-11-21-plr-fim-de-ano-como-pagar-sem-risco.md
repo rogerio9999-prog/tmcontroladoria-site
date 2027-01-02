@@ -3,7 +3,7 @@ titulo: "PLR ou gratificação no fim do ano: como pagar o bônus sem virar pass
 resumo: Pagar um bônus de fim de ano sem regra pode transformar o valor em salário, com encargos e passivo trabalhista. Veja os pontos que a Lei da PLR exige e o que organizar antes de pagar.
 titulo_seo: "PLR ou gratificação: como pagar bônus sem risco"
 data: 2026-11-21
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 categoria: Trabalhista e Folha
 tags: [PLR, participação nos lucros, bônus, folha de pagamento, encargos, fim de ano]
 fontes:
@@ -79,7 +79,7 @@ Também vale lembrar que PLR é para empregados. Sócio recebe pró-labore e dis
 
 ## O que fazer agora
 
-- Se você quer pagar PLR neste fim de ano e **não tem plano assinado antes**, não improvise: converse com o contador sobre qual alternativa é segura (em geral, a **gratificação** lançada na folha, com os encargos corretos). Se a ideia é um presente, veja [o que acontece com o presente de Natal](/blog/presente-de-natal-funcionarios-clientes-vira-salario/).
+- Se você quer pagar PLR no fim do ano e **não tem plano assinado antes**, não improvise: converse com o contador sobre qual alternativa é segura (em geral, a **gratificação** lançada na folha, com os encargos corretos). Se a ideia é um presente, veja [o que acontece com o presente de Natal](/blog/presente-de-natal-funcionarios-clientes-vira-salario/).
 - Para o próximo ano, monte o plano nos primeiros meses, com metas simples e mensuráveis, como faturamento do semestre ou redução de retrabalho. Pague só se a meta for atingida.
 - Calcule o custo total antes de prometer: veja [custo de um funcionário CLT](/blog/custo-funcionario-clt-calculo/) e reserve o valor no [fluxo de caixa](/blog/fluxo-de-caixa-pequena-empresa/).
 - Guarde o plano, as atas e o cálculo de cada pagamento por todo o prazo de guarda dos documentos trabalhistas.

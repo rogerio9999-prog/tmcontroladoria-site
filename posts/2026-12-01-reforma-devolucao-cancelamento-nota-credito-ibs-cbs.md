@@ -3,6 +3,7 @@ titulo: "Reforma Tributária na prática: o que acontece com o crédito de IBS e
 resumo: Devolução e cancelamento de venda vão mexer no crédito de quem comprou e no débito de quem vendeu. Veja o raciocínio com um exemplo numérico e o que pedir ao seu sistema antes de 2027.
 titulo_seo: "Devolução de venda: como fica o crédito de IBS e CBS"
 data: 2026-12-01
+atualizado: 2027-01-01
 aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [reforma tributária, devolução, crédito, IBS, CBS, nota fiscal, regime regular]
@@ -77,6 +78,6 @@ Nota emitida errada também entra nessa conversa. A regra de cancelar ou corrigi
 2. Pergunte ao fornecedor do sistema como a devolução será tratada com IBS e CBS.
 3. Combine com os principais clientes empresas um prazo para comunicar devolução.
 4. Reforce com o time de vendas que devolução sem nota gera diferença de estoque e de imposto.
-5. Peça ao contador um teste de devolução parcial no sistema, com valores pequenos, em janeiro.
+5. Peça ao contador um teste de devolução parcial no sistema, com valores pequenos, antes de março.
 
 A rotina muda pouco para quem já faz a devolução corretamente hoje. A dor aparece para quem desfaz venda "por fora". A decisão do seu caso é com o contador.

@@ -1,9 +1,10 @@
 ---
-titulo: "Planejamento tributário para 2027: o que ainda dá para decidir até janeiro (e o que já mudou de data)"
-resumo: Para 2027, a opção pelo Simples passou para setembro de 2026, mas ainda há decisões no calendário: cancelamento em dezembro, Presumido em abril e IBS/CBS em março. Veja o que comparar.
+titulo: "Planejamento tributário para 2027: o que ainda dá para decidir (e o que já mudou de data)"
+resumo: A opção pelo Simples para 2027 foi em setembro de 2026 e não reabre em janeiro. Ainda há decisões no calendário: IBS e CBS em março e Presumido em abril. Veja o que comparar.
 titulo_seo: "Planejamento tributário 2027: o que decidir agora"
 descricao: "A opção pelo Simples para 2027 foi em setembro, mas ainda há decisões no calendário: Presumido em abril e IBS/CBS em março. Veja o que comparar."
 data: 2026-11-15
+atualizado: 2027-01-01
 aviso: cbs-marco
 categoria: Gestão e Controladoria
 tags: [planejamento tributário, Simples Nacional, Lucro Presumido, regime tributário, 2027]
@@ -27,12 +28,12 @@ Durante anos, a regra foi simples: quem queria entrar no Simples Nacional decidi
 
 | Decisão | Quando | Observação |
 |---|---|---|
-| Cancelar a opção pelo Simples ou pelo regime regular de IBS/CBS feita para 2027 | Até 20/12/2026 (domingo), na prática até sexta, 18/12 | Detalhes em [Simples 2027: cancelar a opção até 20 de dezembro](/blog/simples-2027-cancelar-opcao-ate-20-dezembro/) |
+| Cancelar a opção pelo Simples ou pelo regime regular de IBS/CBS feita para 2027 | Terminou em 20/12/2026 | Veja [como conferir o que ficou registrado](/blog/conferir-opcao-simples-ibs-cbs-2027-antes-do-prazo/) |
 | Opção pelo SIMEI (MEI) | Janeiro de 2027, até o último dia útil (sexta, 29/01) | A mudança para setembro não vale para o MEI |
 | Lucro Presumido ou Real para quem está fora do Simples | Com o pagamento do imposto do 1º trimestre, no último dia útil de abril (sexta, 30/04/2027) | A escolha vale para o ano inteiro |
 | Regime regular de IBS e CBS no 2º semestre de 2027, para quem está no Simples | Março de 2027, segundo o Portal do Simples | Vale de julho a dezembro de 2027 |
 
-Ou seja: para quem está fora do Simples, a principal decisão de 2027 (Presumido ou Real) ainda está à frente. Para quem está no Simples, a decisão mais próxima é manter ou cancelar o que foi escolhido em setembro.
+Ou seja: para quem está fora do Simples, a principal decisão de 2027 (Presumido ou Real) ainda está à frente. Para quem está no Simples, a próxima janela é a de março, para pagar o IBS e a CBS fora do DAS no 2º semestre.
 
 ## O que comparar
 
@@ -82,7 +83,7 @@ Neste caso, o Simples custa cerca de **R$ 127 mil a menos** por ano. A razão pr
 ## O que fazer agora
 
 1. Confirme com o seu contador qual regime a sua empresa terá em 2027 e se houve opção em setembro.
-2. Se há dúvida sobre manter o Simples ou o regime regular de IBS/CBS, simule antes de 18 de dezembro.
+2. Se você está no Simples e vende para empresas, simule o regime regular de IBS e CBS antes da janela de março.
 3. Se a empresa está fora do Simples, prepare a comparação entre Presumido e Real até março, já com a CBS.
 4. Anote a janela de março de 2027 para rever a forma de recolher IBS e CBS no 2º semestre.
 5. Agende uma revisão no meio do ano com o faturamento real.

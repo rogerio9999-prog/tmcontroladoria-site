@@ -4,7 +4,7 @@ resumo: Quantas horas extras a lei permite por dia, como calcular o adicional e 
 titulo_seo: "Horas extras e banco de horas: limites e cálculo"
 descricao: "Quantas horas extras a lei permite por dia, como calcular o adicional e o DSR e as três formas de banco de horas, com exemplo numérico."
 data: 2026-11-15
-atualizado: 2026-12-29
+atualizado: 2027-01-01
 categoria: Trabalhista e Folha
 tags: [horas extras, banco de horas, jornada de trabalho, DSR, CLT]
 fontes:
@@ -91,4 +91,4 @@ Sobre o valor das horas extras e do DSR incidem **FGTS de 8%** e, fora do Simple
 
 ## O que fazer agora
 
-Se a sua equipe vai fazer hora extra em dezembro, decida antes: pagar ou compensar. Se for compensar em até seis meses, assine o acordo individual escrito agora, antes das horas serem feitas. Confira também a convenção coletiva da sua categoria, porque ela pode prever adicional maior ou regras próprias de banco de horas. E envie o relatório de horas ao contador até o fechamento da folha.
+Se a sua equipe vai fazer hora extra, decida antes: pagar ou compensar. Se for compensar em até seis meses, assine o acordo individual escrito antes de as horas serem feitas. Confira também a convenção coletiva da sua categoria, porque ela pode prever adicional maior ou regras próprias de banco de horas. E envie o relatório de horas ao contador até o fechamento da folha.

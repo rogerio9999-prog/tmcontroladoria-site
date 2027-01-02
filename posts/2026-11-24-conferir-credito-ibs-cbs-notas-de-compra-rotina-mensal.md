@@ -65,6 +65,6 @@ Isso vale especialmente para fornecedores recorrentes. Nas compras de grande val
 ## O que fazer agora
 
 - Peça ao financeiro uma lista dos 20 maiores fornecedores com o regime de cada um.
-- Pergunte ao fornecedor do sistema como as notas de compra serão lidas a partir de janeiro.
+- Pergunte ao fornecedor do sistema como as notas de compra serão lidas a partir de março.
 - Reserve uma hora por mês para conferir as notas com divergência.
 - Combine com o contador o que será conciliado todo mês. As regras detalhadas ainda dependem da regulamentação, então a rotina deve ser revisada quando novas normas saírem.

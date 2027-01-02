@@ -3,6 +3,7 @@ titulo: "PGBL ou VGBL: qual escolher pensando no imposto de renda"
 resumo: O PGBL deduz até 12% da renda tributável, mas o IR no resgate incide sobre tudo. O VGBL não deduz nada, mas tributa só o rendimento. Veja quem ganha com cada um, as tabelas de IR e um exemplo comparado.
 titulo_seo: "PGBL ou VGBL: qual escolher pensando no IR"
 data: 2026-11-15
+atualizado: 2027-01-01
 categoria: Pessoa Física
 tags: [PGBL, VGBL, previdência privada, IRPF, tabela regressiva]
 fontes:
@@ -80,7 +81,7 @@ Muita gente usa o **PGBL até o limite de 12%** e coloca o que passar disso no *
 
 ## Dá tempo de aproveitar em 2026?
 
-Sim. A dedução do PGBL considera as contribuições pagas **até 31 de dezembro**. Quem quer reduzir o IR da declaração de 2027 precisa aportar até o fim do ano, observando o limite de 12% da renda tributável de 2026.
+Sim. A dedução do PGBL considera as contribuições pagas **até 31 de dezembro**. Para a declaração de 2027, contam os aportes feitos até 31/12/2026. Quem quer reduzir o IR da declaração de 2028 precisa aportar até o fim de 2027, observando o limite de 12% da renda tributável do ano.
 
 ## O que fazer agora
 

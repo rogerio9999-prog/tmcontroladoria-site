@@ -1,8 +1,9 @@
 ---
-titulo: "Cadastro de clientes e fornecedores antes de 2027: o que a nota fiscal da reforma vai exigir de você"
-resumo: Com CBS e IBS na nota, um cadastro errado de cliente ou produto gera nota errada e crédito errado. Veja o que revisar no seu sistema em dezembro, com exemplo de uma loja de Uberaba.
+titulo: "Cadastro de clientes e fornecedores: o que a nota fiscal da reforma vai exigir de você"
+resumo: Com CBS e IBS na nota, um cadastro errado de cliente ou produto gera nota errada e crédito errado. Veja o que revisar no seu sistema, com exemplo de uma loja de Uberaba.
 titulo_seo: "Cadastro de clientes e fornecedores para 2027"
 data: 2026-12-04
+atualizado: 2027-01-01
 aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [Reforma Tributária, NF-e, cadastro de clientes, cClassTrib, NCM, 2027, emissor de nota]
@@ -19,7 +20,7 @@ checagem:
 
 O sistema emite a nota, o cliente reclama que o crédito não apareceu, e a causa é um cadastro de três anos atrás: regime errado, município errado, produto com classificação genérica. Hoje isso passa batido. Com a CBS e o IBS destacados na nota, passa a custar dinheiro.
 
-A Reforma Tributária muda a nota fiscal de um documento que só registra a venda para um documento que **informa tributos, base e tratamento de cada item**. Tudo isso nasce do cadastro. Este post é o roteiro para revisar o seu em dezembro.
+A Reforma Tributária muda a nota fiscal de um documento que só registra a venda para um documento que **informa tributos, base e tratamento de cada item**. Tudo isso nasce do cadastro. Este post é o roteiro para revisar o seu.
 
 ## Por que o cadastro passa a pesar mais
 
@@ -49,7 +50,7 @@ Se algum desses dados está desatualizado, a nota sai com informação errada, e
 
 Uma loja de materiais de construção em Uberaba tem 400 clientes cadastrados e 1.200 itens. Ela faz uma conferência de amostra em 40 clientes (10%) e encontra 6 com regime desatualizado ou município com erro de digitação. Isso é 15% da amostra (6 ÷ 40 = 0,15). Projetado para a base inteira, daria algo em torno de 60 cadastros com problema, número que serve só de ordem de grandeza.
 
-Na prática, a loja não precisa conferir um por um em dezembro. Ela começa pelos clientes que compram todo mês e que são empresas, porque são os que dependem de crédito. Os consumidores finais, com compra eventual, ficam para uma segunda rodada.
+Na prática, a loja não precisa conferir um por um. Ela começa pelos clientes que compram todo mês e que são empresas, porque são os que dependem de crédito. Os consumidores finais, com compra eventual, ficam para uma segunda rodada.
 
 ## Fornecedores também
 

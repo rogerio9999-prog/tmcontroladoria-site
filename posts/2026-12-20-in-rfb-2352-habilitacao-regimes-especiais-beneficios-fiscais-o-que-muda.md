@@ -3,6 +3,7 @@ titulo: "Receita unifica as regras para pedir regime especial e benefício fisca
 resumo: A Instrução Normativa RFB 2.352/2026 cria um roteiro único para habilitação em regimes especiais, benefícios fiscais e créditos financeiros. Veja o que a Receita informou, o que ainda não está claro e como se preparar.
 titulo_seo: "IN RFB 2.352: como pedir regime especial e benefício"
 data: 2026-12-20
+atualizado: 2027-01-01
 categoria: Gestão e Controladoria
 tags: [Receita Federal, IN RFB 2.352, regime especial, benefício fiscal, habilitação, e-CAC]
 fontes:
@@ -15,7 +16,7 @@ checagem:
   - Detalhe menor: o link do e-CAC é genérico, da página inicial da Receita
 ---
 
-Sua empresa usa, ou pretende usar, algum benefício fiscal ou regime especial? Se a resposta for sim, o caminho para pedir esse benefício acabou de ganhar um roteiro único. A Receita Federal divulgou a **Instrução Normativa RFB nº 2.352, de 23 de novembro de 2026**, que reúne em uma só norma as regras gerais de pedido, divulgada pela Receita em 4 de dezembro (a notícia oficial é de 7 de dezembro).
+Sua empresa usa, ou pretende usar, algum benefício fiscal ou regime especial? Se a resposta for sim, o caminho para pedir esse benefício ganhou um roteiro único. A Receita Federal divulgou a **Instrução Normativa RFB nº 2.352, de 23 de novembro de 2026**, que reúne em uma só norma as regras gerais de pedido, divulgada pela Receita em 4 de dezembro de 2026 (a notícia oficial é do dia 7).
 
 Se você tem Simples Nacional sem nenhum benefício específico, nada muda no seu dia a dia. A norma interessa a quem já tem ou quer um regime especial, e a quem trabalha com esses pedidos (contador, advogado tributarista, setor fiscal).
 

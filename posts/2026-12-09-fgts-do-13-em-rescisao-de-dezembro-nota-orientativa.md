@@ -3,6 +3,7 @@ titulo: "Demissão em dezembro: o FGTS do 13º não espera mais janeiro. O que m
 resumo: Para quem desliga um funcionário em dezembro ou janeiro, o depósito do FGTS sobre o 13º tende a seguir o prazo da rescisão, e não o dia 20 de janeiro. Veja o que a orientação do FGTS Digital diz e o que conferir com o contador.
 titulo_seo: "Rescisão em dezembro: prazo do FGTS sobre o 13º"
 data: 2026-12-09
+atualizado: 2027-01-01
 categoria: Trabalhista e Folha
 tags: [FGTS Digital, 13º salário, rescisão, FGTS, eSocial, demissão]
 fontes:
@@ -17,7 +18,7 @@ checagem:
   - O exemplo usa salário e datas fictícios; 13º proporcional de 11/12 e FGTS de 8% (conta refeita em Python)
 ---
 
-Você desligou um funcionário na segunda-feira, 14 de dezembro. O contador fechou a rescisão, e o FGTS do mês já estava na guia. Mas sobre o 13º proporcional, a ideia de sempre era: "isso entra na folha anual, vence em 20 de janeiro". Para esse caso, a orientação mais recente do FGTS Digital diz que **não é bem assim**.
+Você desligou um funcionário em meados de dezembro. O contador fechou a rescisão, e o FGTS do mês já estava na guia. Mas sobre o 13º proporcional, a ideia de sempre era: "isso entra na folha anual, vence em 20 de janeiro". Para esse caso, a orientação mais recente do FGTS Digital diz que **não é bem assim**.
 
 ## O que a orientação diz
 
@@ -53,7 +54,7 @@ Quem trabalha com contador em Uberaba ou no Triângulo costuma resolver isso na 
 
 ## E a segunda parcela do 13º dos demais funcionários?
 
-Não muda. O limite da segunda parcela segue sendo 20 de dezembro, que em 2026 cai no domingo (veja [não consegui pagar o 13º até 20 de dezembro](/blog/nao-consegui-pagar-13o-ate-20-de-dezembro-e-agora/)). Para a visão geral das datas do mês, use [prazos de dezembro para quem tem funcionário](/blog/prazos-dezembro-2026-quem-tem-funcionario/).
+Não muda. O limite da segunda parcela segue sendo 20 de dezembro, e o pagamento é antecipado quando o dia cai em fim de semana (veja [não consegui pagar o 13º](/blog/nao-consegui-pagar-13o-ate-20-de-dezembro-e-agora/)). Para as datas do mês, use o [calendário de obrigações](/blog/calendario-de-obrigacoes/#dezembro-de-2027).
 
 ## O que fazer agora
 

@@ -4,6 +4,7 @@ resumo: A nota deve refletir o dia em que a operação aconteceu. Emitir antes o
 titulo_seo: Nota com data de dezembro para entrega em janeiro
 descricao: Cliente pede nota datada de dezembro para venda entregue em janeiro? Veja por que a data da nota importa e o que fazer sem correr risco.
 data: 2026-12-29
+atualizado: 2027-01-01
 categoria: Gestão e Controladoria
 tags: [nota fiscal, fim de ano, data da nota, Simples Nacional, receita bruta, competência, faturamento]
 fontes:
@@ -55,4 +56,4 @@ Para o caso de **erro** na nota emitida, veja [o que fazer se esqueceu de emitir
 1. Não emita nota com data diferente da operação. Se o sistema deixa mudar a data, não use isso para encaixar um mês.
 2. Em vendas com entrega futura, escreva no contrato a data da entrega e o valor do sinal.
 3. Peça ao contador a forma correta de faturar um pagamento antecipado no seu caso.
-4. Se você já emitiu uma nota fora de data, procure o contador antes de 31/12 para ver a correção.
+4. Se você já emitiu uma nota fora de data, procure o contador o quanto antes para ver a correção.

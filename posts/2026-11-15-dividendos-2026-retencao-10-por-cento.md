@@ -88,7 +88,7 @@ A Receita ainda vai detalhar a aplicação da lei em instrução normativa, que 
 ## O que fazer agora
 
 1. Some o que cada sócio recebeu de lucros em 2026, mês a mês. Se passou de R$ 50 mil em algum mês e não houve retenção, regularize com o contador.
-2. Estime a renda total de 2026 de cada sócio. Acima de R$ 600 mil, o imposto mínimo entra na declaração deste ano.
+2. Estime a renda total de 2026 de cada sócio. Acima de R$ 600 mil, o imposto mínimo entra na declaração de 2027.
 3. Programe as retiradas de 2027 com base no lucro apurado e no caixa.
 4. Registre cada distribuição em ata ou documento da empresa, com data e valor.
 5. No Simples, reveja também o pró-labore, que pode melhorar o enquadramento pelo [Fator R](/blog/fator-r-simples-nacional/).

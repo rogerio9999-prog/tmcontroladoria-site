@@ -1,9 +1,10 @@
 ---
 titulo: "Meu funcionário vai trabalhar no Natal e no Ano-Novo. Preciso pagar em dobro?"
-resumo: Em 2026, o Natal e o 1º de janeiro caem em sextas-feiras. Veja quando o trabalho no feriado vira pagamento em dobro, quando a folga compensa, e o que conferir na convenção coletiva antes de escalar a equipe.
+resumo: Veja quando o trabalho no feriado vira pagamento em dobro, quando a folga compensa e o que conferir na convenção coletiva antes de escalar a equipe para o Natal e o Ano-Novo.
 titulo_seo: "Trabalho no Natal e Ano-Novo: pago em dobro?"
 descricao: "Veja quando o trabalho no feriado vira pagamento em dobro, quando a folga compensa e o que conferir na convenção coletiva antes da escala."
 data: 2026-12-07
+atualizado: 2027-01-01
 categoria: Trabalhista e Folha
 tags: [feriado, Natal, Ano-Novo, trabalho em feriado, pagamento em dobro, folga compensatória, CLT]
 fontes:
@@ -19,7 +20,7 @@ checagem:
   - Confirmar a leitura de que, para o mensalista, o pagamento em dobro significa um dia adicional além do salário do mês (Súmula 146 do TST)
 ---
 
-O Natal e o Ano-Novo caem em sexta-feira em 2026, 25 de dezembro e 1º de janeiro. Para o comércio, a clínica, o restaurante ou a indústria que não para, a pergunta chega sempre igual: "Se eu escalar o funcionário nesses dias, pago em dobro?".
+O Natal e o 1º de janeiro são feriados nacionais. Para o comércio, a clínica, o restaurante ou a indústria que não para, a pergunta chega sempre igual: "Se eu escalar o funcionário nesses dias, pago em dobro?".
 
 A resposta curta: **se ele trabalhar no feriado e não tiver folga em outro dia, sim, o dia sai em dobro**. Mas há três condições antes disso.
 
@@ -50,7 +51,7 @@ Um exemplo com números inventados:
 
 - Salário mensal: R$ 2.400
 - Valor do dia (divisor 30): R$ 2.400 ÷ 30 = **R$ 80**
-- Trabalho na sexta, 25/12, sem folga: o empregado recebe o salário normal do mês **e mais R$ 80** pelo feriado trabalhado.
+- Trabalho em 25/12, sem folga: o empregado recebe o salário normal do mês **e mais R$ 80** pelo feriado trabalhado.
 
 Se ele trabalhar nos dois feriados, 25/12 e 1/1, sem folga, serão R$ 160 a mais ao longo dos dois meses, cada um na folha do mês em que o feriado cai. Esse valor pode ter reflexos em outras verbas, como descanso semanal remunerado e 13º, conforme a folha. Peça ao contador o cálculo exato.
 
