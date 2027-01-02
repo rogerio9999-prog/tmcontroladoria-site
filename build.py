@@ -136,6 +136,9 @@ CATEGORIES = {
 # os links internos para ele passam a apontar para o novo. Nunca apague um artigo sem pôr o endereço aqui.
 CALENDARIO = "calendario-de-obrigacoes"
 REDIRECIONAMENTOS = {
+    "salario-minimo-2026-impactos": "governo-anuncia-salario-minimo-1743-para-2027-o-que-ajustar-na-folha",
+    "microempresa-dois-funcionarios-prazo-maior-jornada-42-horas-duas-folgas": "fim-da-escala-6x1-vale-desde-16-dezembro-42-horas-o-que-ajustar-na-folha",
+    "guia-definitivo-alteracao-do-contrato-social-quando-fazer-quem-precisa-concordar-e-passo-a-passo": "guia-contrato-social-clausulas-alteracao",
     "guia-definitivo-fechamento-do-ano-da-empresa-o-que-conferir-em-janeiro-para-o-balanco-e-as-declaracoes": "fechamento-contabil-fim-de-ano-checklist",
     "reforma-tributaria-fluxo-de-caixa-split-payment-exemplo": "split-payment-como-vai-funcionar",
     "comite-gestor-ibs-ajustes-regulamento-dere": "regulamentos-ibs-cbs-ajustados-publicacao-dezembro-o-que-fazer",
