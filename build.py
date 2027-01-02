@@ -149,6 +149,8 @@ REDIRECIONAMENTOS = {
     "reforma-apis-apuracao-cbs-darf-o-que-perguntar-ao-fornecedor-do-sistema": "preparar-sistema-emissor-nota-2027-reforma",
     "mei-desenquadrado-por-excesso-em-2026-reenquadramento-automatico-ou-pedido-de-4-a-29-de-janeiro": "mei-excesso-faturamento-2026",
     "cgsn-regime-de-caixa-valores-a-receber-apuracao-dezembro": "regime-caixa-competencia-diferenca",
+    "microempresa-dois-funcionarios-prazo-maior-jornada-42-horas-duas-folgas": "fim-da-escala-6x1-vale-desde-16-dezembro-42-horas-o-que-ajustar-na-folha",
+    "guia-definitivo-alteracao-do-contrato-social-quando-fazer-quem-precisa-concordar-e-passo-a-passo": "guia-contrato-social-clausulas-alteracao",
     "guia-definitivo-fechamento-do-ano-da-empresa-o-que-conferir-em-janeiro-para-o-balanco-e-as-declaracoes": "fechamento-contabil-fim-de-ano-checklist",
     "reforma-tributaria-fluxo-de-caixa-split-payment-exemplo": "split-payment-como-vai-funcionar",
     "comite-gestor-ibs-ajustes-regulamento-dere": "regulamentos-ibs-cbs-ajustados-publicacao-dezembro-o-que-fazer",
