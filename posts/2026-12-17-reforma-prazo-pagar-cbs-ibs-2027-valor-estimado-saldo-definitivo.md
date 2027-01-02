@@ -18,7 +18,7 @@ checagem:
   - O regime vale só para os períodos de janeiro a outubro de 2027 e não alcança a importação de bens materiais: confirmar o que ocorre a partir de novembro de 2027
 ---
 
-Quem vai pagar CBS e IBS em 2027 precisa de uma planilha com duas datas por mês de apuração. Na quarta-feira, 16 de dezembro, a Receita Federal e o Comitê Gestor do IBS (CGIBS) divulgaram um regime transitório de pagamento em duas etapas, previsto no **Ato Conjunto RFB/CGIBS nº 15, de 14 de dezembro de 2026**. Ele vale só para os períodos de apuração de **janeiro a outubro de 2027**.
+Quem vai pagar CBS e IBS em 2027 precisa de uma planilha com duas datas por mês de apuração. Em 16 de dezembro de 2026, a Receita Federal e o Comitê Gestor do IBS (CGIBS) divulgaram um regime transitório de pagamento em duas etapas, previsto no **Ato Conjunto RFB/CGIBS nº 15, de 14 de dezembro de 2026**. Ele vale só para os períodos de apuração de **janeiro a outubro de 2027**.
 
 Esta regra não muda alíquota, incidência nem cálculo dos tributos. Muda **quando** o dinheiro sai do caixa.
 
@@ -58,7 +58,7 @@ Repare no efeito prático: o caixa do mês de março só termina de sair em maio
 
 ## O que não está nesta regra
 
-- A notícia da Receita não cita o Simples Nacional. Quem paga IBS e CBS pelo DAS, no chamado Simples Puro, segue as regras do DAS. Quem optou pelo regime regular do IBS e da CBS dentro do Simples (o Simples Híbrido) deve confirmar com o contador como o ato se aplica. A opção pode ser cancelada até domingo, 20/12, como mostra o post [conferir a opção Simples e IBS/CBS antes do prazo](/blog/conferir-opcao-simples-ibs-cbs-2027-antes-do-prazo/).
+- A notícia da Receita não cita o Simples Nacional. Quem paga IBS e CBS pelo DAS, no chamado Simples Puro, segue as regras do DAS. Quem optou pelo regime regular do IBS e da CBS dentro do Simples (o Simples Híbrido) deve confirmar com o contador como o ato se aplica. O prazo para cancelar essa opção terminou em 20/12/2026. Veja [como conferir o que ficou registrado](/blog/conferir-opcao-simples-ibs-cbs-2027-antes-do-prazo/).
 - A **importação de bens materiais** está fora do regime.
 - O regime vale só para janeiro a outubro de 2027. O que vem depois não foi tratado na notícia.
 

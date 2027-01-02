@@ -99,7 +99,7 @@ Se no fim do primeiro trimestre a empresa estiver mais perto do pessimista, é h
 ## O que fazer agora
 
 1. Peça ao seu contador a DRE mensal de 2026.
-2. Reserve uma tarde ainda em dezembro para montar os três cenários.
+2. Reserve uma tarde para montar os três cenários.
 3. Inclua os efeitos da Reforma Tributária e do fim do regime de caixa no Simples, se for o seu caso.
 4. Distribua o cenário base pelos meses e leve para o fluxo de caixa.
 5. Marque na agenda a primeira comparação orçado e realizado para fevereiro.

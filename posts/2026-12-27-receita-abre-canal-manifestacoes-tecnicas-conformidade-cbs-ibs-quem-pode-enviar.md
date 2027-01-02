@@ -53,5 +53,5 @@ A resposta pode demorar e nem sempre virá. Por isso, enquanto isso, a loja segu
 
 - Anote, com data, toda dúvida de classificação ou de destaque que apareça nas suas notas de janeiro e fevereiro. Esse histórico é útil para o contador e para a entidade do seu setor.
 - Pergunte à associação ou ao sindicato da sua atividade se eles pretendem enviar manifestações e se aceitam casos de associados.
-- Siga emitindo as notas conforme o cronograma: o período de transição existe para isso. Veja as [seis conferências antes de emitir a primeira nota de 2027](/blog/reforma-primeira-nota-de-2027-seis-conferencias-antes-de-emitir/).
+- Siga emitindo as notas conforme o cronograma: o período de transição existe para isso. Veja as [seis conferências para a primeira nota de 2027](/blog/reforma-janeiro-e-fevereiro-de-2027-como-usar-os-dois-meses-extras-de-teste/).
 - Dúvida sobre o seu caso específico: fale com o seu contador. Este texto explica o canal, não decide a sua situação.

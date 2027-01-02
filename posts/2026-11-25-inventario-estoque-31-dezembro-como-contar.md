@@ -3,6 +3,7 @@ titulo: "Inventário de estoque em 31 de dezembro: como contar, avaliar e o que 
 resumo: A contagem do estoque no fim do ano afeta o balanço, o lucro contábil e a distribuição de lucros. Veja como organizar a contagem, calcular o custo das mercadorias vendidas e tratar as sobras e faltas.
 titulo_seo: "Inventário de estoque em 31/12: contar e avaliar"
 data: 2026-11-25
+atualizado: 2027-01-01
 categoria: Gestão e Controladoria
 tags: [inventário, estoque, CMV, fim de ano, balanço, comércio]
 fontes:
@@ -39,7 +40,7 @@ No Simples Nacional o DAS é calculado sobre a receita bruta, não sobre o lucro
 
 ## Antes da contagem
 
-1. **Escolha a data.** Se o negócio funciona em 31/12 (quinta-feira em 2026), pare as entradas e saídas durante a contagem, ou registre à parte tudo o que se movimentar. Contar com a loja aberta e vendendo é a principal fonte de erro.
+1. **Escolha a data.** Se o negócio funciona em 31/12 (sexta-feira em 2027), pare as entradas e saídas durante a contagem, ou registre à parte tudo o que se movimentar. Contar com a loja aberta e vendendo é a principal fonte de erro.
 2. **Feche as notas pendentes.** Mercadoria que já chegou, mas cuja nota de compra não foi lançada, ou venda entregue sem a nota emitida, precisa ser resolvida antes. Em caso de dúvida sobre o corte do ano, veja [vender em 31 de dezembro ou em 2 de janeiro](/blog/virada-de-ano-nota-fiscal-31-dezembro-ou-janeiro/).
 3. **Separe o que não é seu.** Mercadoria de terceiros em consignação, itens para conserto de clientes e material de uso interno não entram no estoque da empresa.
 4. **Defina as equipes.** Uma pessoa conta, outra anota, uma terceira confere por amostragem. Quem controla o estoque no dia a dia não deve ser o único a contá-lo.

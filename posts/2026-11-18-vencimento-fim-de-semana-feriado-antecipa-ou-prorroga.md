@@ -1,30 +1,32 @@
 ---
-titulo: "Vencimento em fim de semana ou feriado: o que é antecipado e o que é prorrogado (com as datas de dezembro de 2026)"
-resumo: DAS, INSS, FGTS, DCTFWeb e EFD-Reinf reagem de forma diferente a sábados, domingos e feriados. Veja a regra de cada um e como ela vale para novembro e dezembro de 2026.
+titulo: "Vencimento em fim de semana ou feriado: o que é antecipado e o que é prorrogado"
+resumo: DAS, INSS, FGTS, DCTFWeb e EFD-Reinf reagem de forma diferente a sábados, domingos e feriados. Veja a regra de cada um e os meses de 2027 em que ela muda a data do pagamento.
 titulo_seo: "Vencimento no fim de semana: antecipa ou prorroga?"
 data: 2026-11-18
+atualizado: 2027-01-01
 categoria: Prazos e Agenda
-tags: [prazos, agenda fiscal, DAS, FGTS, DCTFWeb, EFD-Reinf, dezembro de 2026]
+tags: [prazos, agenda fiscal, DAS, FGTS, DCTFWeb, EFD-Reinf, dia útil]
 fontes:
   - Receita Federal, Agenda Tributária | https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria
-  - Portal do Simples Nacional | https://www8.receita.fazenda.gov.br/simplesnacional/
-  - FGTS Digital, Ministério do Trabalho e Emprego | https://www.gov.br/trabalho-e-emprego/pt-br/servicos/empregador/fgtsdigital
+  - Simples Nacional, Perguntas e Respostas (pergunta 6.8) | https://www8.receita.fazenda.gov.br/SimplesNacional/Arquivos/manual/PerguntaoSN.pdf
+  - Lei nº 8.212/1991, art. 30 (INSS da folha), Planalto | https://www.planalto.gov.br/ccivil_03/leis/l8212cons.htm
+  - FGTS Digital, perguntas frequentes | https://www.gov.br/trabalho-e-emprego/pt-br/servicos/empregador/fgtsdigital/perguntas-frequentes
+  - Lei nº 9.430/1996, art. 61 (multa de mora), Planalto | https://www.planalto.gov.br/ccivil_03/leis/l9430.htm
   - Lei nº 662/1949 (feriados nacionais), Planalto | https://www.planalto.gov.br/ccivil_03/leis/l0662.htm
 checagem:
-  - Confirmar na Agenda Tributária oficial de dezembro de 2026 (ainda não conferida) as datas de INSS, IRRF, PIS e Cofins e DCTFWeb
-  - Confirmar a regra de antecipação do FGTS Digital quando o dia 20 não é dia útil
-  - Confirmar a regra de prorrogação do DAS para o dia útil seguinte na Resolução CGSN em vigor
-  - Confirmar o prazo da DCTFWeb de novembro (último dia útil de dezembro, que seria quinta, 31/12/2026)
+  - Dias da semana de 2027 conferidos com Python; regras conferidas em 01/01/2027 na Lei nº 8.212, no Perguntas e Respostas do Simples, no FGTS Digital e na Agenda Tributária
+  - IRRF da folha no último dia útil até o dia 20 (Lei nº 11.196/2005, art. 70) e PIS e Cofins no dia 25 com antecipação, citados como regra geral; conferir na Agenda do mês
+  - Feriados municipais de Uberaba não foram considerados
 ---
 
-Todo ano alguém paga o FGTS na segunda-feira porque "o dia 20 caiu no domingo" e descobre que a guia estava atrasada. Ou antecipa o DAS sem necessidade. **Cada tributo tem a sua própria regra para o dia sem expediente bancário**, e misturar as regras é a causa mais comum de multa evitável. Veja como funciona e como isso se aplica a novembro e dezembro de 2026.
+Todo ano alguém paga o FGTS na segunda-feira porque "o dia 20 caiu no domingo" e descobre que a guia estava atrasada. Ou antecipa o DAS sem necessidade. **Cada tributo tem a sua própria regra para o dia sem expediente bancário**, e misturar as regras é a causa mais comum de multa evitável.
 
 ## As duas regras: antecipa ou prorroga
 
 Quando o vencimento cai em sábado, domingo ou feriado, existem dois caminhos:
 
-- **Antecipação**: você paga no dia útil anterior. É o que se aplica a boa parte dos tributos federais da folha (INSS e IRRF) e, por prudência, ao FGTS.
-- **Prorrogação**: você paga no dia útil seguinte. É o caso do DAS do Simples Nacional e do DAS-MEI.
+- **Antecipação:** você paga no dia útil anterior. É o que vale para o INSS da folha, o IRRF e o FGTS.
+- **Prorrogação:** você paga no dia útil seguinte. É o caso do DAS do Simples Nacional e do DAS-MEI.
 
 A regra de cada obrigação está na norma própria dela. Não existe um "padrão do mês".
 
@@ -32,50 +34,48 @@ A regra de cada obrigação está na norma própria dela. Não existe um "padrã
 
 | Obrigação | Vencimento-base | Se não for dia útil |
 |---|---|---|
-| DAS (Simples Nacional) e DAS-MEI | dia 20 | Prorrogado para o dia útil seguinte |
-| INSS (DARF da folha) e IRRF | dia 20 | Antecipado para o dia útil anterior |
-| FGTS Digital | dia 20 | Por prudência, pague no dia útil anterior |
-| DCTFWeb | último dia útil do mês seguinte | Já é dia útil por definição |
-| EFD-Reinf | dia 15 | Passa para o dia útil seguinte |
-| PIS e Cofins (Presumido e Real) | dia 25 | Antecipado para o dia útil anterior |
+| DAS (Simples Nacional) e DAS-MEI | dia 20 | Dia útil seguinte |
+| INSS da folha e IRRF (DARF da DCTFWeb) | dia 20 | Dia útil anterior |
+| FGTS Digital | dia 20 | Dia útil anterior |
+| Folha no eSocial e EFD-Reinf | dia 15 | Dia útil seguinte |
+| PIS e Cofins (Presumido e Real), até a apuração de fevereiro de 2027 | dia 25 | Dia útil anterior |
+| DCTFWeb e carnê-leão | último dia útil do mês seguinte | Já é dia útil por definição |
 
 Os detalhes de cada declaração estão em [DCTFWeb: o que é e qual o prazo](/blog/dctfweb-o-que-e-prazo/) e [EFD-Reinf: o que é e qual o prazo](/blog/efd-reinf-o-que-e-quem-entrega/).
 
-## Aplicando às datas de 2026
+## Os meses de 2027 em que a data muda
 
-Primeiro, os dias da semana (conferidos no calendário):
+O dia 20 cai em dia sem expediente bancário quatro vezes em 2027. Nesses meses, a folha e o DAS se separam:
 
-- 20/11/2026 é **sexta-feira** e feriado nacional (Dia da Consciência Negra).
-- 30/11/2026 é **segunda-feira**.
-- 15/12/2026 é **terça-feira**.
-- 20/12/2026 é **domingo**.
-- 25/12/2026 é **sexta-feira** (Natal).
-
-Com as regras do quadro:
-
-| Data | O que vence | Por quê |
+| Dia 20 | INSS, IRRF e FGTS | DAS e DAS-MEI |
 |---|---|---|
-| Terça, 15/12 | EFD-Reinf de novembro | Dia útil normal |
-| Sexta, 18/12 | INSS, IRRF e, por prudência, FGTS da folha de novembro | O dia 20 é domingo: antecipa |
-| Segunda, 21/12 | DAS e DAS-MEI de novembro | O dia 20 é domingo: prorroga |
-| Quinta, 24/12 | PIS e Cofins de novembro | O dia 25 é feriado: antecipa |
-| Quinta, 31/12 | DCTFWeb de novembro | Último dia útil do mês |
+| sábado, 20/02 | sexta, 19/02 | segunda, 22/02 |
+| sábado, 20/03 | sexta, 19/03 | segunda, 22/03 |
+| domingo, 20/06 | sexta, 18/06 | segunda, 21/06 |
+| sábado, 20/11 | sexta, 19/11 | segunda, 22/11 |
 
-A agenda completa do mês, com o 13º salário e o carnê-leão, está em [Agenda de dezembro de 2026](/blog/agenda-obrigacoes-dezembro-2026/).
+O dia 15, do eSocial e da EFD-Reinf, cai em sábado em maio, em domingo em agosto e em feriado em novembro. A entrega passa para segunda, 17/05, segunda, 16/08, e terça, 16/11.
+
+A lista completa, mês a mês, está no [calendário de obrigações](/blog/calendario-de-obrigacoes/).
 
 ## Exemplo: quanto custa errar a direção
 
-Imagine uma empresa do Simples em Uberaba com DAS de R$ 3.000 em novembro. A guia vence no dia 20, que em dezembro é domingo, e passa para segunda, 21/12. Se o responsável **antecipar sem necessidade**, não há multa, apenas dinheiro saindo mais cedo. Já na folha, o erro inverso (esperar a segunda-feira para pagar INSS e FGTS) coloca as guias em **atraso**, com multa e juros. A regra é assimétrica: antecipar de mais custa caixa, atrasar custa multa.
+Imagine uma empresa do Simples em Uberaba com DAS de R$ 3.000 e INSS da folha de R$ 900, em um mês em que o dia 20 é sábado.
+
+- Se o responsável paga **tudo na sexta, dia 19**, não há multa. O DAS só saiu do caixa antes do necessário.
+- Se paga **tudo na segunda, dia 22**, o DAS está em dia, mas o INSS está três dias atrasado. A multa é de 0,33% por dia: 3 x 0,33% = 0,99%, ou R$ 8,91, mais juros.
+
+O valor do exemplo é pequeno, mas o atraso aparece na situação fiscal da empresa e pode travar uma certidão. Antecipar demais custa caixa. Atrasar custa multa.
 
 ## Cuidados práticos
 
 - **Agendamento bancário não é pagamento.** Em dia sem expediente, o agendamento só é efetivado no dia útil seguinte. Para tributo antecipado, isso significa atraso.
 - **Feriado local conta.** Feriado municipal ou estadual pode alterar o "dia útil" bancário na sua praça. Confira o calendário de Uberaba.
-- **A agenda oficial manda.** A Receita publica a agenda tributária de cada mês. Quando ela divergir deste texto, vale a oficial.
+- **A agenda oficial manda.** A Receita publica a agenda tributária de cada mês. Quando ela divergir deste texto, vale a oficial. Veja [como confirmar um vencimento](/blog/guia-definitivo-como-confirmar-vencimento-certo-agenda-tributaria/).
 
 ## O que fazer agora
 
-1. **Marque no calendário** 18/12 (folha) e 21/12 (DAS), com um dia extra de folga.
-2. **Pague o que vence em 18/12 até quinta, 17/12**, se possível.
-3. **Para o fim de ano**, confira também o [checklist de fechamento contábil](/blog/fechamento-contabil-fim-de-ano-checklist/).
+1. **Marque na agenda** os meses em que o dia 20 não é dia útil: fevereiro, março, junho e novembro de 2027.
+2. **Crie dois lembretes nesses meses:** um para a folha, na sexta, e outro para o DAS, na segunda.
+3. **Pague um dia antes** sempre que o caixa permitir.
 4. Na dúvida sobre uma obrigação específica, pergunte ao seu contador antes do dia.

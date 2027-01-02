@@ -82,13 +82,14 @@
   /* --- Aviso de cookies --- */
   function mostrarAviso() {
     if (document.getElementById('avisoCookies')) return;
-    var d = document.createElement('div');
+    var d = document.createElement('div'), raiz = document.documentElement.classList, vigia;
     d.id = 'avisoCookies';
     d.className = 'cookies';
     d.setAttribute('role', 'region');
     d.setAttribute('aria-label', 'Aviso de cookies');
-    d.innerHTML = '<p>Usamos cookies do Google Analytics para saber quais páginas ajudam mais. Eles só são ativados se você aceitar. ' +
+    d.innerHTML = '<p class="cookies-longo">Usamos cookies do Google Analytics para saber quais páginas ajudam mais. Eles só são ativados se você aceitar. ' +
       '<a href="/politica-de-privacidade/">Política de privacidade</a></p>' +
+      '<p class="cookies-curto">Cookies de medição, só se você aceitar. <a href="/politica-de-privacidade/">Saiba mais</a></p>' +
       '<div class="cookies-acoes"><button type="button" class="btn btn--green" data-escolha="recusado">Recusar</button>' +
       '<button type="button" class="btn btn--green" data-escolha="aceito">Aceitar</button></div>';
     d.addEventListener('click', function (ev) {
@@ -96,8 +97,18 @@
       if (!v) return;
       gravarEscolha(v);
       if (v === 'aceito') ligarAnalytics(); else desligarAnalytics();
+      if (vigia) vigia.disconnect();
+      raiz.remove('com-aviso', 'aviso-recuado');
       d.remove();
     });
+    /* No celular, o aviso sai da frente enquanto o botão principal do topo está na tela (o recuo está no styles.css) */
+    var principal = document.querySelector('.hero-actions .btn--gold');
+    if (principal && 'IntersectionObserver' in window) {
+      raiz.add('aviso-recuado');
+      vigia = new IntersectionObserver(function (v) { raiz.toggle('aviso-recuado', v[v.length - 1].isIntersecting); });
+      vigia.observe(principal);
+    }
+    raiz.add('com-aviso');
     document.body.appendChild(d);
   }
   if (GA) {

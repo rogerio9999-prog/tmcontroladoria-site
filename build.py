@@ -64,6 +64,11 @@ POSTS_PER_PAGE = 12
 RAZAO_SOCIAL = "TM Controladoria e Soluções Contábeis LTDA"
 CNPJ = "68.777.202/0001-88"
 CRC_EMPRESA = ""        # registro da empresa no CRC/MG; vazio = não aparece no site
+# Responsável: aparece na página inicial, em todos os artigos e no rodapé, com a mesma redação do site da AC&FT.
+# A categoria profissional acompanha sempre o número do registro.
+RESPONSAVEL = "Rogério Lima Teixeira"
+RESPONSAVEL_CATEGORIA = "Técnico em Contabilidade"
+RESPONSAVEL_CRC = "CRC MG-092937/O"
 RUA = "Praça Rui Barbosa, 300, Loja 30"
 COMPLEMENTO = "Elvira Shopping, Centro"
 CEP = "38010-240"
@@ -137,6 +142,18 @@ CATEGORIES = {
 CALENDARIO = "calendario-de-obrigacoes"
 REDIRECIONAMENTOS = {
     "salario-minimo-2026-impactos": "governo-anuncia-salario-minimo-1743-para-2027-o-que-ajustar-na-folha",
+    "consulta-publica-dividendos-imposto-minimo-termina-hoje-13-dezembro": "dividendos-2026-retencao-10-por-cento",
+    "quero-retirar-60-mil-de-lucro-em-dezembro-pago-10-por-cento": "dividendos-2026-retencao-10-por-cento",
+    "pgdas-d-atualizado-folha-12-meses-fs12": "pgdas-d-passo-a-passo-apuracao-mensal",
+    "modulo-receitas-anteriores-pgdas-d-confira-ate-20-dezembro": "pgdas-d-passo-a-passo-apuracao-mensal",
+    "pgdas-d-2027-nova-api-1-fevereiro-o-que-o-simples-confere-em-janeiro": "pgdas-d-passo-a-passo-apuracao-mensal",
+    "reforma-primeira-semana-de-2027-rotina-de-cinco-dias-ibs-cbs": "reforma-janeiro-e-fevereiro-de-2027-como-usar-os-dois-meses-extras-de-teste",
+    "reforma-primeira-nota-de-2027-seis-conferencias-antes-de-emitir": "reforma-janeiro-e-fevereiro-de-2027-como-usar-os-dois-meses-extras-de-teste",
+    "reforma-tributaria-plano-30-dias-dezembro-2027": "reforma-janeiro-e-fevereiro-de-2027-como-usar-os-dois-meses-extras-de-teste",
+    "reforma-beta-cbs-fecha-14-dezembro-onde-testar-ate-janeiro": "preparar-sistema-emissor-nota-2027-reforma",
+    "reforma-apis-apuracao-cbs-darf-o-que-perguntar-ao-fornecedor-do-sistema": "preparar-sistema-emissor-nota-2027-reforma",
+    "mei-desenquadrado-por-excesso-em-2026-reenquadramento-automatico-ou-pedido-de-4-a-29-de-janeiro": "mei-excesso-faturamento-2026",
+    "cgsn-regime-de-caixa-valores-a-receber-apuracao-dezembro": "regime-caixa-competencia-diferenca",
     "microempresa-dois-funcionarios-prazo-maior-jornada-42-horas-duas-folgas": "fim-da-escala-6x1-vale-desde-16-dezembro-42-horas-o-que-ajustar-na-folha",
     "guia-definitivo-alteracao-do-contrato-social-quando-fazer-quem-precisa-concordar-e-passo-a-passo": "guia-contrato-social-clausulas-alteracao",
     "guia-definitivo-fechamento-do-ano-da-empresa-o-que-conferir-em-janeiro-para-o-balanco-e-as-declaracoes": "fechamento-contabil-fim-de-ano-checklist",
@@ -144,6 +161,7 @@ REDIRECIONAMENTOS = {
     "comite-gestor-ibs-ajustes-regulamento-dere": "regulamentos-ibs-cbs-ajustados-publicacao-dezembro-o-que-fazer",
     "lote-residual-restituicao-irpf-2026-consulta-terca-22-pagamento-30-dezembro": "restituicao-ir-lotes-como-consultar",
     "reforma-prazo-de-20-12-passou-como-conferir-sua-opcao-simples-puro-ou-hibrido": "conferir-opcao-simples-ibs-cbs-2027-antes-do-prazo",
+    "simples-2027-cancelar-opcao-ate-20-dezembro": "conferir-opcao-simples-ibs-cbs-2027-antes-do-prazo",
     "guia-definitivo-abrir-empresa-passo-a-passo-uberaba": "abrir-empresa-passo-a-passo-uberaba",
     "guia-definitivo-custo-real-de-um-funcionario": "custo-funcionario-clt-calculo",
     "guia-definitivo-receita-bruta-simples-nacional-o-que-conta": "receita-bruta-simples-o-que-entra",
@@ -155,19 +173,64 @@ REDIRECIONAMENTOS = {
     "troquei-de-contador-como-fazer-transicao": "guia-definitivo-trocar-de-contador-sem-perder-prazo-nem-documento",
     "senado-aliquota-cbs-2027-prazo-15-dezembro": "senado-fixa-cbs-10-5-por-cento-2027-o-que-muda-no-preco",
 }
-# Em 18/01/2027 os artigos de prazos de 2026 (período já passado) passam a levar ao calendário, menos estes.
-PRAZOS_VENCIDOS_EM = date(2027, 1, 18)
-PRAZOS_QUE_FICAM = {
-    "vencimento-fim-de-semana-feriado-antecipa-ou-prorroga",
-    "obrigacoes-anuais-inicio-2027-calendario",
-    "ferias-coletivas-fim-de-ano-aviso-ate-9-dezembro",
-    "guia-definitivo-como-confirmar-vencimento-certo-agenda-tributaria",
-    "prazos-encerrar-empresa-dezembro-defis-dasn-ecd-ecf-janeiro-marco",
+# Artigos de prazos que já venceram e foram reunidos no calendário.
+REDIRECIONAMENTOS.update(dict.fromkeys([
+    "agenda-obrigacoes-dezembro-2026",
+    "prazos-fiscais-segunda-quinzena-novembro-2026",
+    "prazos-23-a-30-novembro-2026-por-perfil",
+    "prazos-1-a-15-dezembro-2026",
+    "calendario-23-novembro-7-dezembro-caixa",
+    "fim-de-semana-antes-do-das-23-novembro",
+    "salario-novembro-quinto-dia-util-pagar-ate-4-dezembro",
+    "calendario-dezembro-2026-13o-das-feriados",
+    "prazos-26-novembro-10-dezembro-2026-checklist",
+    "segunda-30-novembro-carne-leao-ganho-capital-outubro",
+    "prazos-dezembro-mei-autonomo-aluguel-21-e-31",
+    "prazos-7-a-21-dezembro-2026-dia-da-semana",
+    "prazos-30-novembro-a-15-dezembro-ordem-de-urgencia",
+    "prazos-dezembro-2026-quem-tem-funcionario",
+    "prazos-dezembro-semana-a-semana-1-a-21",
+    "caixa-de-dezembro-3-pagamentos-grandes-exemplo-semana-a-semana",
+    "prazos-semana-do-natal-a-virada-21-dezembro-4-janeiro",
+    "terca-15-dezembro-esocial-efd-reinf-quem-entrega-o-que",
+    "prazos-a-partir-de-hoje-5-a-21-dezembro-o-que-falta",
+    "prazos-semana-7-a-13-de-dezembro-dia-a-dia",
+    "prazos-14-a-22-dezembro-quem-faz-o-que-na-empresa",
+    "prazos-contagem-regressiva-dias-uteis-ate-23-dezembro",
+    "prazos-9-a-23-dezembro-calendario-unico-por-responsavel",
+    "prazos-10-a-24-dezembro-2026-consulta-cooperativas-simples-13o",
+    "domingo-20-dezembro-o-que-antecipa-sexta-18-e-o-que-passa-segunda-21",
+    "prazos-14-a-21-dezembro-qual-guia-pagar-das-darf-dae",
+    "prazos-semana-14-a-18-dezembro-roteiro-dia-a-dia",
+    "efd-contribuicoes-vence-hoje-presumido-real-proximas-datas-ate-15-janeiro",
+    "prazos-18-dezembro-a-15-janeiro-pagamentos-simples-esocial-jornada",
+    "prazos-21-dezembro-a-15-janeiro-por-perfil-mei-simples-folha-presumido",
+    "prazos-21-a-31-dezembro-semana-do-natal-dia-a-dia",
+    "prazos-agenda-receita-carne-leao-dctfweb-vencem-30-12-nao-31",
+    "dia-30-12-quem-investe-ou-vendeu-bem-paga-imposto-de-novembro-darf-agenda",
+    "prazos-24-dezembro-a-8-janeiro-checklist-de-caixa-natal-e-virada",
     "prazos-recesso-fim-de-ano-o-que-deixar-pago-e-conferido-antes-de-fechar",
-    "prazos-4-a-29-janeiro-2027-folha-das-opcao-simples",
-    "prazos-primeiro-trimestre-2027-feriados-e-fins-de-semana-no-das-e-na-folha",
-    "prazos-calendario-da-reforma-de-1-de-janeiro-a-16-de-abril-de-2027-com-dia-da-semana",
+], CALENDARIO))
+# Artigos de prazos ainda válidos: no dia seguinte a cada data, o endereço passa sozinho a levar ao calendário.
+# Vencimento novo entra na página do calendário, nunca em artigo: o build recusa post novo de "Prazos e Agenda".
+PRAZOS_ATE = {
+    "prazos-4-a-29-janeiro-2027-folha-das-opcao-simples": date(2027, 1, 29),
+    "prazos-agenda-de-janeiro-de-2027-ja-saiu-15-20-e-29-o-que-a-receita-marcou-para-sua-empresa": date(2027, 1, 29),
+    "prazos-lucro-presumido-ultima-quota-do-3o-trimestre-em-30-12-e-primeira-do-4o-em-janeiro": date(2027, 3, 31),
+    "prazos-encerrar-empresa-dezembro-defis-dasn-ecd-ecf-janeiro-marco": date(2027, 3, 31),
+    "prazos-primeiro-trimestre-2027-feriados-e-fins-de-semana-no-das-e-na-folha": date(2027, 3, 31),
+    "prazos-calendario-da-reforma-de-1-de-janeiro-a-16-de-abril-de-2027-com-dia-da-semana": date(2027, 4, 16),
+    "obrigacoes-anuais-inicio-2027-calendario": date(2027, 7, 30),
 }
+SEM_PRAZOS_NOVOS_DESDE = date(2027, 1, 1)
+# Frases que só fazem sentido no dia em que o artigo sai: o build recusa em artigo novo. O leitor chega meses depois.
+SEM_FRASE_DE_UM_DIA_DESDE = date(2027, 1, 1)
+FRASE_DE_UM_DIA = re.compile(
+    r"\b(?:n?est[ae]|ness[ae]|no último|na última|no próximo|na próxima) "
+    r"(?:(?:domingo|sábado|semana|fim de semana|fim de ano)\b"
+    r"|(?:segunda|terça|quarta|quinta|sexta)(?=-feira|\s*[,.;:()]|\s+(?:\d|à|de manhã)|\s*$))"
+    r"|\bsemana (?:passada|que vem)\b|\b(?:ano|mês) que vem\b|\b(?:ante)?ontem\b"
+    r"|\bacab(?:a|ou) de (?:sair|ser publicad[ao]|ser anunciad[ao]|entrar em vigor)\b", re.I)
 REQUIRED = ["titulo", "resumo", "data", "categoria", "fontes"]
 # Avisos de mudança de regra, mostrados no início do artigo (campo `aviso` do post).
 AVISOS = {
@@ -180,7 +243,7 @@ AVISOS = {
                   'Entenda o adiamento</a>.'),
     "mei-2027": ('<strong>Atualização de 29/12/2026:</strong> o limite do MEI sobe para <strong>R$ 110 mil em 2027</strong> '
                  'e R$ 140 mil a partir de 2028 (Lei Complementar nº 238/2026). Para o faturamento de 2026, vale o limite '
-                 'de R$ 81 mil. <a href="/blog/mei-desenquadrado-por-excesso-em-2026-reenquadramento-automatico-ou-pedido-de-4-a-29-de-janeiro/">'
+                 'de R$ 81 mil. <a href="/blog/mei-excesso-faturamento-2026/">'
                  'Veja quem passou do limite e pode continuar MEI</a>.'),
 }
 MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho",
@@ -350,6 +413,16 @@ def load_posts(incluir_rascunhos: bool, pasta: Path = POSTS_DIR) -> list[Post]:
             if meta["categoria"] not in CATEGORIES:
                 raise ValueError(f"{path.name}: categoria '{meta['categoria']}' não existe. "
                                  f"Use uma de: {', '.join(CATEGORIES)}")
+            if (meta["categoria"] == "Prazos e Agenda" and pasta == POSTS_DIR
+                    and parse_date(meta["data"], path, "data") >= SEM_PRAZOS_NOVOS_DESDE):
+                raise ValueError(f"{path.name}: vencimento não vira mais artigo. Atualize a página "
+                                 f"paginas/*-{CALENDARIO}.md (campo 'atualizado') e escolha outro tema")
+            if pasta == POSTS_DIR and parse_date(meta["data"], path, "data") >= SEM_FRASE_DE_UM_DIA_DESDE:
+                texto = "\n".join([meta["titulo"], meta["resumo"], meta.get("titulo_seo", ""), meta.get("descricao", ""), body])
+                presas = sorted({m.group(0) for m in FRASE_DE_UM_DIA.finditer(texto)})
+                if presas:
+                    raise ValueError(f"{path.name}: frase presa a um dia ({'; '.join(presas)}). Use a data completa, "
+                                     "como 'em 20 de dezembro de 2026', ou uma frase que continue certa daqui a um ano")
             if not isinstance(meta["fontes"], list):
                 meta["fontes"] = [meta["fontes"]]
             slug = meta.get("slug") or re.sub(r"^\d{4}-\d{2}-\d{2}-", "", path.stem)
@@ -468,6 +541,22 @@ def header(wa: str, ativo: str = "") -> str:
 </header>"""
 
 
+def responsavel_ld() -> dict:
+    """O responsável nos dados estruturados."""
+    return {"@type": "Person", "name": RESPONSAVEL, "jobTitle": RESPONSAVEL_CATEGORIA,
+            "worksFor": {"@type": "AccountingService", "name": SITE_NAME, "url": SITE_URL + "/"},
+            "hasCredential": {"@type": "EducationalOccupationalCredential", "name": RESPONSAVEL_CRC,
+                              "credentialCategory": "Registro profissional",
+                              "recognizedBy": {"@type": "Organization",
+                                               "name": "Conselho Regional de Contabilidade de Minas Gerais"}}}
+
+
+def bloco_responsavel() -> str:
+    """Responsável na página inicial (marcador <!-- RESPONSAVEL -->)."""
+    return (f'<p class="responsavel"><span>Responsável</span><strong>{e(RESPONSAVEL)}</strong>'
+            f'<span>{e(RESPONSAVEL_CATEGORIA)}, <span class="crc">{e(RESPONSAVEL_CRC)}</span></span></p>')
+
+
 def footer(wa: str) -> str:
     """Rodapé, botão fixo do WhatsApp e script de todas as páginas."""
     cats = "\n".join(f'          <li><a href="/blog/categoria/{s}/">{e(c)}</a></li>' for c, s in CATEGORIES.items())
@@ -481,7 +570,7 @@ def footer(wa: str) -> str:
       <div>
         <a class="brand brand--footer" href="/" aria-label="{SITE_NAME}"><span class="brand-mark">TM<span>.</span></span><span class="brand-name">Controladoria e<br>Soluções Contábeis</span></a>
         <p style="margin-top:14px;max-width:38ch">Contabilidade, controladoria e assessoria tributária para empresas e pessoas físicas em Uberaba/MG.</p>
-        <p class="footer-dados">{RAZAO_SOCIAL}<br>CNPJ {CNPJ}{crc}</p>
+        <p class="footer-dados">{RAZAO_SOCIAL}<br>CNPJ {CNPJ}{crc}<br>Responsável: {RESPONSAVEL}, {RESPONSAVEL_CATEGORIA}, <span class="crc">{RESPONSAVEL_CRC}</span></p>
       </div>
       <div>
         <h4>Serviços</h4>
@@ -540,6 +629,7 @@ def dados_empresa() -> str:
         "geo": {"@type": "GeoCoordinates", "latitude": -19.7501, "longitude": -47.9365},
         "hasMap": MAPA,
         "sameAs": [INSTAGRAM, LINKEDIN],
+        "employee": responsavel_ld(),
         "openingHoursSpecification": [
             {"@type": "OpeningHoursSpecification", "opens": a, "closes": f,
              "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"]} for a, f in turnos],
@@ -648,7 +738,7 @@ def montar_estatica(conteudo: str, ativo: str = "") -> str:
     m = re.search(re.escape(WHATSAPP) + r'\?text=[^"]+', conteudo)
     wa = m.group(0) if m else link_wa()
     trocas = {"<!-- TOPO -->": header(wa, ativo), "<!-- RODAPE -->": footer(wa), "<!-- ENDERECO -->": endereco_html(),
-              "<!-- FORMULARIO -->": formulario(), "<!-- DADOS:EMPRESA -->": dados_empresa(),
+              "<!-- FORMULARIO -->": formulario(), "<!-- DADOS:EMPRESA -->": dados_empresa(), "<!-- RESPONSAVEL -->": bloco_responsavel(),
               "<!-- PEDIDO-WHATSAPP -->": pedido_whatsapp(), "<!-- VISITA -->": visita_home(), "<!-- DUVIDAS -->": duvidas_home()}
     for marca, novo in trocas.items():
         conteudo = conteudo.replace(marca, novo)
@@ -824,6 +914,7 @@ def post_page(p: Post, relacionados: list[Post]) -> str:
         "articleSection": p.categoria,
         "keywords": ", ".join(p.tags),
         "author": {"@type": "Organization", "name": SITE_NAME, "url": SITE_URL},
+        "accountablePerson": responsavel_ld(),
         "publisher": {"@type": "Organization", "name": SITE_NAME, "url": SITE_URL,
                       "logo": {"@type": "ImageObject", "url": SITE_URL + "/assets/icon-512.png"}},
         "image": imagem,
@@ -837,6 +928,7 @@ def post_page(p: Post, relacionados: list[Post]) -> str:
     <h1>{e(p.titulo)}</h1>
     <p class="lead lead--light">{e(p.resumo)}</p>
     <p class="post-byline">{e(p.autor)} · <time datetime="{p.data.isoformat()}">{data_br(p.data)}</time>{atualizado} · {p.leitura} min de leitura</p>
+    <p class="post-responsavel">Responsável: {e(RESPONSAVEL)}, {e(RESPONSAVEL_CATEGORIA)}, <span class="crc">{e(RESPONSAVEL_CRC)}</span></p>
   </div>
 </section>
 
@@ -1073,9 +1165,8 @@ def aplicar_redirecionamentos(posts: list[Post]) -> list[Post]:
     """Preenche `redirecionados` e devolve só os posts que continuam com página própria."""
     redirecionados.clear()
     redirecionados.update(REDIRECIONAMENTOS)
-    if datetime.now(BRT).date() >= PRAZOS_VENCIDOS_EM:
-        redirecionados.update({p.slug: CALENDARIO for p in posts if p.categoria == "Prazos e Agenda"
-                               and p.data < date(2027, 1, 1) and p.slug not in PRAZOS_QUE_FICAM})
+    hoje = datetime.now(BRT).date()
+    redirecionados.update({slug: CALENDARIO for slug, ate in PRAZOS_ATE.items() if hoje > ate})
     return [p for p in posts if p.slug not in redirecionados]
 
 

@@ -1,6 +1,6 @@
 ---
-titulo: "Reforma tributária: como preparar a equipe de balcão para as perguntas dos clientes em janeiro"
-resumo: Em janeiro, o cliente vai perguntar por que a nota mudou ou se o preço sobe. Um roteiro de 20 minutos, com respostas curtas por tipo de empresa, evita improviso e promessa errada no atendimento.
+titulo: "Reforma tributária: como preparar a equipe de balcão para as perguntas dos clientes"
+resumo: O cliente vai perguntar por que a nota mudou ou se o preço sobe. Um roteiro de 20 minutos, com respostas curtas por tipo de empresa, evita improviso e promessa errada no atendimento.
 titulo_seo: "Reforma tributária: como treinar a equipe de balcão"
 data: 2026-12-07
 atualizado: 2027-01-01
@@ -17,13 +17,13 @@ checagem:
   - Confirmar a afirmação de que, para quem está no Simples puro, os tributos continuam sendo pagos no DAS, e a de que o cliente empresa pode perguntar sobre crédito (o alcance do crédito para quem compra de empresa do Simples está no regulamento)
 ---
 
-Janeiro chega, o cliente pega a nota e pergunta ao atendente: "por que veio escrito CBS aqui?". O atendente, com boa vontade, responde o que acha que sabe. E a empresa fica com uma promessa errada, dita no balcão, sem que o dono tenha percebido.
+O cliente pega a nota e pergunta ao atendente: "por que veio escrito CBS aqui?". O atendente, com boa vontade, responde o que acha que sabe. E a empresa fica com uma promessa errada, dita no balcão, sem que o dono tenha percebido.
 
 Esse risco é pequeno, barato de evitar e quase ninguém o trata. O caminho é treinar a equipe por 20 minutos, com um roteiro simples.
 
 ## Por que treinar agora
 
-A reforma muda a nota fiscal e a conversa de preço, e quem fala com o cliente é a equipe de venda, o caixa ou a recepção, não o contador. O que se diz no balcão vira expectativa de preço e de nota. Por isso, em dezembro vale combinar **o que a empresa responde e o que ela encaminha**.
+A reforma muda a nota fiscal e a conversa de preço, e quem fala com o cliente é a equipe de venda, o caixa ou a recepção, não o contador. O que se diz no balcão vira expectativa de preço e de nota. Por isso, vale combinar antes **o que a empresa responde e o que ela encaminha**.
 
 Para entender a base da conversa, leia antes [o que são CBS e IBS para o dono de empresa](/blog/cbs-ibs-o-que-sao-para-dono-de-empresa/).
 
@@ -37,7 +37,7 @@ A resposta ao cliente muda conforme o regime da empresa:
 | **Simples, com IBS e CBS pelo regime regular** | "A nota passa a mostrar o IBS e a CBS separados." |
 | **Lucro Presumido ou Real** | "A nota passa a mostrar a CBS, no lugar de PIS e Cofins." |
 
-Não saiba a sua? Pergunte ao contador. É a informação mais importante deste roteiro. Para quem está decidindo, veja [a opção do Simples para 2027](/blog/simples-2027-cancelar-opcao-ate-20-dezembro/).
+Não saiba a sua? Pergunte ao contador. É a informação mais importante deste roteiro. Se ela é do Simples, veja [como conferir a opção de 2027](/blog/conferir-opcao-simples-ibs-cbs-2027-antes-do-prazo/).
 
 ## Passo 2: escreva as cinco perguntas que vão aparecer
 
@@ -69,8 +69,8 @@ No fim, ninguém virou especialista. Todos sabem o que dizer e quando chamar o r
 
 ## O que fazer agora
 
-1. Pergunte ao contador em qual das três situações da tabela a sua empresa estará em janeiro.
+1. Pergunte ao contador em qual das três situações da tabela a sua empresa está.
 2. Copie as cinco perguntas e ajuste as respostas à realidade da empresa.
-3. Marque 20 minutos com a equipe antes do dia 18 de dezembro, e cole o roteiro num lugar visível.
+3. Marque 20 minutos com a equipe antes de 1º de março, quando a cobrança começa, e cole o roteiro num lugar visível.
 4. Nomeie quem recebe os encaminhamentos e coloque o contato na folha.
-5. Revise o roteiro em fevereiro, quando as primeiras notas do novo modelo já tiverem circulado.
+5. Revise o roteiro em abril, depois do primeiro mês de cobrança.

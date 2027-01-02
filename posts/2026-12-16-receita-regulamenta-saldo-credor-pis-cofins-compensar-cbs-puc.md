@@ -18,7 +18,7 @@ checagem:
   - Os números do exemplo são fictícios e a ordem de aplicação (período atual primeiro, depois períodos futuros) vem da notícia oficial
 ---
 
-Sua empresa fechou 2026 com crédito de PIS e Cofins que não conseguiu usar? Até agora, esse saldo ficava esperando um pedido de ressarcimento ou uma compensação com outros tributos. Em 2027 entra a CBS, e a Receita acabou de dizer como esse saldo antigo poderá ser usado para pagá-la.
+Sua empresa fechou 2026 com crédito de PIS e Cofins que não conseguiu usar? Até agora, esse saldo ficava esperando um pedido de ressarcimento ou uma compensação com outros tributos. Em 2027 entra a CBS, e a Receita já definiu como esse saldo antigo poderá ser usado para pagá-la.
 
 A regra está na **Instrução Normativa RFB nº 2.355, de 4 de dezembro de 2026**, divulgada pela Receita em 14/12. Ela cria o **Pedido de Utilização de Créditos (PUC)** e faz parte das medidas de transição do art. 378 da Lei Complementar 214/2025, a lei da reforma.
 
@@ -70,8 +70,8 @@ Saldo credor parado é caixa que a empresa já pagou de forma antecipada ao forn
 
 ## O que fazer agora
 
-1. Peça ao contador o **saldo credor de PIS e Cofins** de cada trimestre, conforme a EFD-Contribuições, e a previsão do saldo em 31/12/2026.
-2. Confira se a EFD de dezembro será transmitida corretamente, porque o PUC busca os dados nela.
+1. Peça ao contador o **saldo credor de PIS e Cofins** de cada trimestre, conforme a EFD-Contribuições, e o saldo final em 31/12/2026.
+2. Confira se a EFD de dezembro foi transmitida corretamente, porque o PUC busca os dados nela. Ela vence no 10º dia útil de fevereiro.
 3. Pergunte se algum crédito está em pedido de ressarcimento e se faz sentido seguir por esse caminho ou pelo PUC.
 4. Monte uma planilha de 2027 com a CBS estimada por mês e o saldo que será usado, como no exemplo acima.
 5. Não conte com o valor no caixa antes do deferimento do pedido.

@@ -1,8 +1,9 @@
 ---
 titulo: "Posso deixar meu contador emitir as minhas notas de serviço? Como funciona a procuração eletrônica"
-resumo: Desde 1º de novembro, contadores podem emitir a NFS-e nacional em nome do cliente, com procuração eletrônica. Veja como autorizar, por quanto tempo e o que continua sendo responsabilidade da sua empresa.
+resumo: Desde novembro de 2026, contadores podem emitir a NFS-e nacional em nome do cliente, com procuração eletrônica. Veja como autorizar, por quanto tempo e o que continua sendo responsabilidade da sua empresa.
 titulo_seo: "Contador pode emitir minha NFS-e? Como dar procuração"
 data: 2026-12-10
+atualizado: 2027-01-01
 categoria: Gestão e Controladoria
 tags: [NFS-e, procuração eletrônica, contador, nota fiscal de serviço, MEI, Simples Nacional]
 fontes:
@@ -13,11 +14,11 @@ checagem:
   - A notícia não detalha se há limite de poderes por tipo de nota; orientar o cliente a definir por escrito o que o contador pode fazer
 ---
 
-"Meu contador já faz tudo da minha empresa. Ele pode emitir as notas de serviço por mim?" A pergunta é comum entre quem não quer parar o expediente para preencher nota. A resposta curta é: **pode**, desde 1º de novembro, **se você autorizar** por procuração eletrônica.
+"Meu contador já faz tudo da minha empresa. Ele pode emitir as notas de serviço por mim?" A pergunta é comum entre quem não quer parar o expediente para preencher nota. A resposta curta é: **pode**, desde 1º de novembro de 2026, **se você autorizar** por procuração eletrônica.
 
 ## O que a Receita informou
 
-Na notícia de 7 de dezembro sobre o novo modelo da NFS-e nacional, a Receita Federal diz que, desde 1º de novembro, **contadores e representantes podem emitir notas em nome dos clientes**, mediante **procuração eletrônica**.
+Na notícia de 7 de dezembro de 2026 sobre o novo modelo da NFS-e nacional, a Receita Federal diz que, desde 1º de novembro, **contadores e representantes podem emitir notas em nome dos clientes**, mediante **procuração eletrônica**.
 
 Como funciona, segundo a mesma notícia:
 

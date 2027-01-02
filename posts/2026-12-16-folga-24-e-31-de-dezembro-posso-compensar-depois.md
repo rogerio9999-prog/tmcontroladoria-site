@@ -1,8 +1,9 @@
 ---
 titulo: "Dei folga em 24 e 31 de dezembro: posso compensar as horas depois ou descontar do salário?"
-resumo: Liberar a equipe nas quintas 24 e 31/12 tem regra. Sem acordo antes, compensar ou descontar é arriscado. Veja o que a CLT permite no banco de horas e um exemplo de compensação em janeiro.
+resumo: Liberar a equipe em 24 e 31/12 tem regra. Sem acordo antes, compensar ou descontar é arriscado. Veja o que a CLT permite no banco de horas e um exemplo de compensação em janeiro.
 titulo_seo: "Folga em 24 e 31/12: compensar depois ou descontar?"
 data: 2026-12-16
+atualizado: 2027-01-01
 categoria: Trabalhista e Folha
 tags: [folga de fim de ano, banco de horas, compensação de jornada, CLT, 24 de dezembro, 31 de dezembro]
 fontes:
@@ -15,7 +16,7 @@ checagem:
   - Dias 24 e 31/12 de 2026 caem em quintas-feiras; 25/12 e 01/01 são feriados nacionais; feriados municipais de Uberaba não foram considerados
 ---
 
-A semana do Natal chega e o dono pensa: "Vou liberar o pessoal na véspera e na virada." Em 2026, **24/12** e **31/12** caem em **quintas-feiras**, e **25/12** e **1º/01** são sextas-feriado. Quem libera a equipe forma uma folga de quatro dias. A dúvida vem logo depois: dá para pedir as horas de volta em janeiro? Dá para descontar do salário?
+A semana do Natal chega e o dono pensa: "Vou liberar o pessoal na véspera e na virada." Os dias **24/12** e **31/12** não são feriados nacionais, só **25/12** e **1º/01**. Quem libera a equipe na véspera emenda a folga. A dúvida vem logo depois: dá para pedir as horas de volta em janeiro? Dá para descontar do salário?
 
 ## A resposta curta
 
@@ -34,19 +35,19 @@ Em outras palavras: o que protege a empresa é o **acordo antes da folga**. Quem
 
 ## Caso 1: a empresa combinou antes, por escrito
 
-Um escritório de contabilidade em Uberaba comunica por escrito, em novembro, que fechará nas quintas 24 e 31/12, e a equipe compensará em janeiro. A jornada normal é de 8 horas por dia.
+Um escritório de contabilidade em Uberaba comunica por escrito, em novembro, que fechará em 24 e 31/12, e a equipe compensará em janeiro. A jornada normal é de 8 horas por dia.
 
 | Folga | Horas | Compensação em janeiro |
 |---|---|---|
-| Quinta, 24/12 | 8 | |
-| Quinta, 31/12 | 8 | |
+| 24/12 | 8 | |
+| 31/12 | 8 | |
 | **Total** | **16** | 2 horas a mais por dia durante 8 dias úteis |
 
 A conta: 8 + 8 = 16 horas, e 2 horas por dia em 8 dias dá 16 horas. Em cada um desses dias a jornada fica em **10 horas** (8 + 2), no limite do art. 59, § 2º. Se quiser uma jornada mais leve, estique para 16 dias com 1 hora a mais. O prazo de seis meses do banco de horas permite essa escolha.
 
 ## Caso 2: a empresa liberou sem combinar nada
 
-A dona de uma loja avisa na terça, 22/12, que fecha na quinta, 24/12. Não houve acordo, nem escrito nem anterior.
+A dona de uma loja avisa em 22/12 que fecha no dia 24. Não houve acordo, nem escrito nem anterior.
 
 O texto da lei não autoriza, por si só, exigir depois a compensação sem acordo de banco de horas, nem simplesmente descontar do salário. O caminho mais seguro é tratar aquela folga como **concedida pela empresa**. Se a loja quiser compensar, deve propor um acordo escrito com o funcionário e aceitar um "não". Convenções coletivas do comércio costumam tratar dos feriados e dias de fim de ano, e elas prevalecem sobre a regra geral: confirme a da sua categoria.
 
@@ -56,7 +57,7 @@ Chamam de "ponto facultativo" o dia em que a empresa decide liberar. Se ela não
 
 ## Quem trabalhar nesses dias
 
-Quem for escalado para trabalhar em dia de folga coletiva ou em feriado tem regras próprias, tema de [funcionário trabalhando no Natal e Ano Novo: pago em dobro?](/blog/funcionario-trabalhando-no-natal-e-ano-novo-pago-em-dobro/). Para entender o banco de horas em geral, veja [horas extras e banco de horas](/blog/horas-extras-banco-de-horas/). Se a empresa pensa em férias coletivas, o prazo de aviso já passou para este ano, como explica [férias coletivas no fim do ano](/blog/ferias-coletivas-fim-de-ano-aviso-ate-9-dezembro/).
+Quem for escalado para trabalhar em dia de folga coletiva ou em feriado tem regras próprias, tema de [funcionário trabalhando no Natal e Ano Novo: pago em dobro?](/blog/funcionario-trabalhando-no-natal-e-ano-novo-pago-em-dobro/). Para entender o banco de horas em geral, veja [horas extras e banco de horas](/blog/horas-extras-banco-de-horas/). Se a empresa pensa em férias coletivas, o aviso sai 15 dias antes do início, como explica [férias coletivas no fim do ano](/blog/ferias-coletivas-fim-de-ano-aviso-ate-9-dezembro/).
 
 ## O que fazer agora
 

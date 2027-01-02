@@ -1,8 +1,9 @@
 ---
-titulo: "Vai encerrar, incorporar ou fundir a empresa em dezembro? Os prazos que disparam em janeiro e março"
+titulo: "Encerrou, incorporou ou fundiu a empresa em dezembro? Os prazos que vencem em janeiro e março"
 resumo: Evento de extinção, incorporação, fusão ou cisão em dezembro abre prazos próprios na Receita: Defis, DASN-SIMEI, ECD e ECF. Veja cada data com o dia da semana conferido e um exemplo de calendário.
 titulo_seo: "Encerrar empresa em dezembro: prazos até março"
 data: 2026-12-16
+atualizado: 2027-01-01
 categoria: Prazos e Agenda
 tags: [prazos, encerramento de empresa, Defis, DASN-SIMEI, ECD, ECF, DCTFWeb, MIT, janeiro 2027]
 fontes:
@@ -16,16 +17,11 @@ checagem:
   - O DAS de novembro vencendo em 21/12/2026 segue a regra do Portal do Simples para o dia 20 sem expediente bancário; confirmar na guia emitida
 ---
 
-Fechar a empresa no fim do ano parece simples: dá a baixa, some o problema. Não é bem assim. O evento de **extinção, incorporação, fusão ou cisão** em dezembro de 2026 abre obrigações com prazo curto, que quase sempre vencem em janeiro. A Agenda Tributária de dezembro (Ato Declaratório Executivo Corat nº 95/2026) traz as regras. Este texto reúne as que valem para quem faz o evento agora e confere as datas.
+Fechar a empresa no fim do ano parece simples: dá a baixa, some o problema. Não é bem assim. O evento de **extinção, incorporação, fusão ou cisão** em dezembro de 2026 abre obrigações com prazo curto, que quase sempre vencem em janeiro. A Agenda Tributária de dezembro (Ato Declaratório Executivo Corat nº 95/2026) traz as regras. Este texto reúne as que valem para quem encerrou, incorporou ou fundiu a empresa naquele mês.
 
-## O que vence antes, para todos
+## O que não para com o encerramento
 
-Duas datas de dezembro continuam valendo:
-
-- **Sexta, 18/12:** o dia 20 é domingo. A regra do ato (art. 13) é pagar por Darf a contribuição previdenciária da folha constante da DCTFWeb até o dia 20 **ou no dia útil imediatamente anterior** se não houver expediente bancário.
-- **Segunda, 21/12:** o DAS passa para o dia útil seguinte, segundo o Portal do Simples Nacional. A explicação está em [domingo, 20 de dezembro: o que antecipa e o que passa](/blog/domingo-20-dezembro-o-que-antecipa-sexta-18-e-o-que-passa-segunda-21/).
-
-Encerrar a empresa não elimina o DAS e a folha de novembro. O que se paga e se entrega na data normal continua.
+Encerrar a empresa não elimina o DAS e a folha dos últimos meses. Os tributos de dezembro seguem a data normal: o DAS e o INSS da folha vencem na **quarta, 20/01/2027**. O FGTS de quem foi desligado segue o prazo da rescisão. As demais datas estão no [calendário de obrigações](/blog/calendario-de-obrigacoes/#janeiro-de-2027).
 
 ## O que o evento de extinção abre
 
@@ -50,9 +46,8 @@ Uma loja de materiais de limpeza em Uberaba, no Simples, é encerrada com evento
 
 | Data | O que fazer |
 |---|---|
-| Sexta, 18/12 | Pagar a contribuição previdenciária da folha por Darf, se houver |
-| Segunda, 21/12 | Pagar o DAS da competência de novembro |
 | 28/12 | Evento: pedido de baixa e comunicação ao contador |
+| Quarta, 20/01/2027 | Pagar o DAS e o INSS da folha de dezembro, se houver |
 | Janeiro | Informar o evento na DCTFWeb mensal, no MIT |
 | Sexta, 29/01/2027 | Entregar a **Defis de situação especial** (prazo final 31/01, domingo) |
 
@@ -68,7 +63,7 @@ Para o passo a passo da baixa, veja [como encerrar a empresa no Simples Nacional
 
 ## O que fazer agora
 
-1. Defina a data do evento com o contador e escreva a data na agenda.
+1. Confirme com o contador a data em que o evento foi registrado.
 2. Liste as declarações que se aplicam ao seu tipo de empresa: Defis, DASN-SIMEI, ECD, ECF.
 3. Marque **29/01/2027** como data de entrega de Defis, DASN-SIMEI e ECD, se for o caso.
 4. Reúna notas, extratos, folha e livros do ano para o contador.

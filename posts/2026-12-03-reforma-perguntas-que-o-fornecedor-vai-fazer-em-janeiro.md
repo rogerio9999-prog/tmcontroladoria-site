@@ -1,5 +1,5 @@
 ---
-titulo: "Reforma Tributária: as perguntas que seus clientes e fornecedores vão fazer em janeiro, e as respostas que você precisa ter"
+titulo: "Reforma Tributária: as perguntas que seus clientes e fornecedores vão fazer, e as respostas que você precisa ter"
 resumo: Em 2027, quem compra de você vai querer saber qual é o seu regime e como o IBS e a CBS aparecem na nota. Veja a lista de perguntas mais prováveis e como montar uma folha de respostas em uma hora.
 titulo_seo: "Reforma: perguntas de clientes e fornecedores"
 data: 2026-12-03
@@ -17,13 +17,13 @@ checagem:
   - Confirmar que o cliente empresa só aproveita crédito integral quando o fornecedor do Simples optou pelo regime regular, e crédito limitado quando recolhe dentro do DAS (descrito de forma geral)
 ---
 
-Em janeiro, a primeira pergunta nova que chega ao seu WhatsApp pode ser esta: "Vocês estão no regime regular de IBS e CBS ou dentro do Simples?". Quem compra de você é empresa e precisa saber o que vai creditar. Se você não souber responder, o comprador pode pedir desconto, trocar de fornecedor ou, no mínimo, perder tempo cobrando um esclarecimento.
+A primeira pergunta nova que chega ao seu WhatsApp pode ser esta: "Vocês estão no regime regular de IBS e CBS ou dentro do Simples?". Quem compra de você é empresa e precisa saber o que vai creditar. Se você não souber responder, o comprador pode pedir desconto, trocar de fornecedor ou, no mínimo, perder tempo cobrando um esclarecimento.
 
 Esta é uma lista de perguntas prováveis e de respostas que você pode preparar **agora**, com calma, em uma hora.
 
 ## Pergunta 1: "Qual é o seu regime?"
 
-A resposta depende de duas escolhas feitas em 2026: se a sua empresa está no Simples Nacional em 2027 e, dentro do Simples, se recolhe IBS e CBS no DAS ou por fora, no regime regular. O blog explica a diferença em [Simples Nacional e IBS/CBS: quando o regime regular entra](/blog/simples-nacional-ibs-cbs-regime-regular/). Confirme o que está registrado no portal (veja [como conferir a sua opção](/blog/conferir-opcao-simples-ibs-cbs-2027-antes-do-prazo/)) e escreva a resposta em uma frase. Ainda há a janela de cancelamento, tratada em [cancelar a opção até 20 de dezembro](/blog/simples-2027-cancelar-opcao-ate-20-dezembro/).
+A resposta depende de duas escolhas feitas em 2026: se a sua empresa está no Simples Nacional em 2027 e, dentro do Simples, se recolhe IBS e CBS no DAS ou por fora, no regime regular. O blog explica a diferença em [Simples Nacional e IBS/CBS: quando o regime regular entra](/blog/simples-nacional-ibs-cbs-regime-regular/). Confirme o que está registrado no portal (veja [como conferir a sua opção](/blog/conferir-opcao-simples-ibs-cbs-2027-antes-do-prazo/)) e escreva a resposta em uma frase. O prazo para cancelar terminou em 20/12/2026. A próxima janela para mudar é em março, com efeito a partir de julho.
 
 ## Pergunta 2: "O crédito que eu vou ter na sua nota é integral?"
 
@@ -64,5 +64,5 @@ Uma distribuidora de materiais de limpeza em Uberaba vende para condomínios e p
 
 - Confirme com o contador o seu regime e o modelo de IBS e CBS registrado para 2027.
 - Preencha a folha de respostas e envie aos vendedores e ao financeiro.
-- Avise seus **principais clientes empresas** antes de janeiro, com a informação correta, em vez de esperar a pergunta.
+- Avise seus **principais clientes empresas** antes de março, com a informação correta, em vez de esperar a pergunta.
 - Procure, entre seus fornecedores, os que ainda não informaram o regime deles e peça a resposta por escrito.

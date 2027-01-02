@@ -11,7 +11,7 @@ tags: [Simples Nacional, DAS, anexos, limite de faturamento, ME, EPP, guia compl
 fontes:
   - Lei Complementar nº 123/2006 (Estatuto da Microempresa e da Empresa de Pequeno Porte), Planalto | https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm
   - Portal do Simples Nacional, Receita Federal | https://www8.receita.fazenda.gov.br/simplesnacional/
-  - Resolução CGSN nº 140/2018, Portal do Simples Nacional | https://www8.receita.fazenda.gov.br/simplesnacional/legislacao/
+  - Resolução CGSN nº 140/2018, Portal do Simples Nacional | https://www8.receita.fazenda.gov.br/SimplesNacional/ConteudoApoio/Legislacao/TelaLegislacao.aspx
 checagem:
   - Confirmar os limites de receita bruta anual da LC 123/2006 (ME até R$ 360 mil; EPP até R$ 4,8 milhões; sublimite de R$ 3,6 milhões para ICMS e ISS)
   - Confirmar a alíquota nominal (7,3%) e a parcela a deduzir (R$ 5.940) da 2ª faixa do Anexo I, usadas no exemplo (resultado: 5,32%)
@@ -110,7 +110,7 @@ O Simples não é sempre o regime mais barato. Algumas situações em que vale s
 
 ## O que a Reforma Tributária muda a partir de 2027
 
-A Reforma cria a CBS e o IBS, e o Simples Nacional foi adaptado para conviver com eles. Em linhas gerais, a empresa continua podendo recolher tudo pelo DAS, mas há uma possibilidade de **opção pelo regime regular de IBS e CBS** para quem quer repassar crédito aos clientes. Os prazos de opção para 2027 já passaram para quem não decidiu, e a janela de **cancelamento** segue aberta até 20 de dezembro de 2026. Veja [Simples Nacional e regime regular de IBS e CBS](/blog/simples-nacional-ibs-cbs-regime-regular/) e [cancelar a opção até 20 de dezembro](/blog/simples-2027-cancelar-opcao-ate-20-dezembro/).
+A Reforma cria a CBS e o IBS, e o Simples Nacional foi adaptado para conviver com eles. Em linhas gerais, a empresa continua podendo recolher tudo pelo DAS, mas há uma possibilidade de **opção pelo regime regular de IBS e CBS** para quem quer repassar crédito aos clientes. Os prazos de opção e de cancelamento para o 1º semestre de 2027 já terminaram. A próxima janela é em **março de 2027**, com efeito a partir de julho. Veja [Simples Nacional e regime regular de IBS e CBS](/blog/simples-nacional-ibs-cbs-regime-regular/) e [como conferir a sua opção](/blog/conferir-opcao-simples-ibs-cbs-2027-antes-do-prazo/).
 
 ## Erros que mais custam caro
 
@@ -124,6 +124,6 @@ A Reforma cria a CBS e o IBS, e o Simples Nacional foi adaptado para conviver co
 1. Confirme com o contador o seu **anexo**, a sua **alíquota efetiva** atual e o seu **RBT12**.
 2. Verifique se há **receitas a segregar** (monofásico, substituição tributária, exportação).
 3. Se a empresa está perto do sublimite ou do limite do regime, peça uma **projeção para 2027**.
-4. Decida até **18 de dezembro** se mantém ou cancela as opções feitas para 2027, depois de simular.
+4. Confira no portal qual opção ficou registrada para 2027. Se vende para empresas, simule o regime regular de IBS e CBS antes da janela de março.
 
 Este guia explica a regra geral. A decisão sobre o seu regime depende de números que só o seu contador, com acesso aos seus dados, pode analisar.

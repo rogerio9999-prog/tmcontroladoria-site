@@ -3,6 +3,7 @@ titulo: "Não vou conseguir pagar o 13º até 20 de dezembro. E agora?"
 resumo: Se o caixa não fecha para a segunda parcela do 13º, o pior caminho é esperar. Veja o que a lei diz sobre o prazo, o que fazer antes do vencimento e como conversar com a equipe e com o contador.
 titulo_seo: "Não consegui pagar o 13º no prazo: e agora?"
 data: 2026-12-05
+atualizado: 2027-01-01
 categoria: Trabalhista e Folha
 tags: [13º salário, atraso, folha, dezembro 2026, caixa, pergunta de cliente]
 fontes:
@@ -19,7 +20,7 @@ checagem:
 
 ## O que a lei diz
 
-A primeira parcela do 13º pode ser paga entre fevereiro e novembro. A segunda tem prazo até **20 de dezembro**. Em 2026, o dia 20 cai num **domingo**, então a orientação prática é pagar até **sexta, 18/12**. Esse é o mesmo critério usado na [agenda de dezembro do blog](/blog/prazos-a-partir-de-hoje-5-a-21-dezembro-o-que-falta/).
+A primeira parcela do 13º pode ser paga entre fevereiro e novembro. A segunda tem prazo até **20 de dezembro**. Quando esse dia cai em fim de semana, a orientação prática é pagar no dia útil anterior: em 2026, foi a sexta, 18/12. Em 2027, o dia 20 é uma **segunda-feira**, como mostra o [calendário de dezembro](/blog/calendario-de-obrigacoes/#dezembro-de-2027).
 
 Atrasar a segunda parcela é descumprir a lei trabalhista. Isso pode gerar multa administrativa em caso de fiscalização e reclamação do empregado. Em nenhuma hipótese o atraso muda o direito dele: o valor continua devido.
 
@@ -39,7 +40,7 @@ Se a primeira parcela, de metade do 13º, já foi paga em novembro (R$ 3.600 no 
 
 ## O que não fazer
 
-- **Não esperar o dia 20 para descobrir.** A conversa tem de acontecer na semana de 7/12.
+- **Não esperar o dia 20 para descobrir.** A conversa tem de acontecer na primeira semana de dezembro.
 - **Não pagar "por fora" para resolver.** Pagamento fora da folha vira outro problema, que aparece na rescisão.
 - **Não deixar de depositar o FGTS** para sobrar caixa. É a dívida mais difícil de renegociar.
 - **Não prometer a data em janeiro** sem confirmar com o contador. Se for preciso atrasar, o que fazer depende do seu caso.
@@ -50,7 +51,7 @@ Se mesmo com todo o esforço o caixa não fecha, a alternativa é pagar o que fo
 
 ## O que fazer agora
 
-- Peça ao contador, hoje, o valor exato da segunda parcela.
-- Compare com o caixa de 18/12 e veja a diferença.
-- Se faltar dinheiro, comece a procurar solução na segunda, não no dia 18.
+- Peça ao contador o valor exato da segunda parcela logo no começo de dezembro.
+- Compare com o caixa previsto para a data do pagamento e veja a diferença.
+- Se faltar dinheiro, comece a procurar solução no mesmo dia, não na véspera do vencimento.
 - Sobre o caso concreto da sua empresa, fale com o contador. Este texto explica a regra, mas não é orientação individual.

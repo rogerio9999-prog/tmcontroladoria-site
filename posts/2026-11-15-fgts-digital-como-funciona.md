@@ -3,6 +3,7 @@ titulo: "FGTS Digital: como funciona, prazo do dia 20 e os erros que geram guia 
 resumo: O FGTS agora é calculado a partir do eSocial e pago por Pix no FGTS Digital, com vencimento no dia 20. Veja como a guia é gerada, o que muda em feriados e como evitar pendências.
 titulo_seo: "FGTS Digital: como funciona, prazo e erros comuns"
 data: 2026-11-15
+atualizado: 2027-01-01
 categoria: Trabalhista e Folha
 tags: [FGTS Digital, FGTS, eSocial, Pix, folha de pagamento]
 fontes:
@@ -34,15 +35,16 @@ A Lei nº 8.036/1990, com a redação dada pela Lei nº 14.438/2022, fixou o dep
 
 Quando o dia 20 não é dia útil, o vencimento é **antecipado** para o dia útil anterior. Não se joga para a segunda-feira.
 
-Isso pega muita gente de surpresa nos próximos meses:
+Isso pega muita gente de surpresa. Em 2027, acontece em quatro meses:
 
 | Competência | Dia 20 cai em | Vencimento do FGTS |
 |---|---|---|
-| Outubro/2026 | sexta, 20/11 (feriado nacional da Consciência Negra) | **quinta, 19/11/2026** |
-| Novembro/2026 | domingo, 20/12 | **sexta, 18/12/2026** |
-| Dezembro/2026 | quarta, 20/01/2027 | **quarta, 20/01/2027** |
+| Janeiro/2027 | sábado, 20/02 | **sexta, 19/02/2027** |
+| Fevereiro/2027 | sábado, 20/03 | **sexta, 19/03/2027** |
+| Maio/2027 | domingo, 20/06 | **sexta, 18/06/2027** |
+| Outubro/2027 | sábado, 20/11 (feriado nacional da Consciência Negra) | **sexta, 19/11/2027** |
 
-O dia 20 de novembro virou feriado nacional com a Lei nº 14.759/2023. Em 2026, ele cai numa sexta-feira, e o FGTS de outubro precisa ser pago na quinta.
+O dia 20 de novembro é feriado nacional desde a Lei nº 14.759/2023. As datas dos outros meses estão no [calendário de obrigações](/blog/calendario-de-obrigacoes/).
 
 Um detalhe que o próprio Ministério reforçou: **emitir a guia cedo não antecipa nem adia nada**. O que vale é a data do pagamento. E o pagamento tem de ser feito até o horário-limite do dia do vencimento.
 
@@ -57,15 +59,15 @@ Se a empresa precisar corrigir uma remuneração, a correção é feita **no eSo
 
 ## FGTS de 13º, férias e rescisão
 
-- **13º salário:** o FGTS incide sobre cada parcela, no mês em que ela é paga. A 1ª parcela, paga até 30/11, entra na guia da competência novembro. Veja os prazos em [13º salário 2026](/blog/decimo-terceiro-2026-prazos/).
+- **13º salário:** o FGTS incide sobre cada parcela, no mês em que ela é paga. A 1ª parcela, paga até 30/11, entra na guia da competência novembro. Veja os prazos em [13º salário](/blog/decimo-terceiro-2026-prazos/).
 - **Férias:** incide sobre a remuneração de férias e o terço.
 - **Rescisão:** o FGTS do mês da saída, do aviso prévio indenizado e a **multa de 40%** (ou 20% no acordo) são recolhidos em guia rescisória, que deve ser paga dentro do prazo da rescisão. Detalhes em [Rescisão de contrato: verbas rescisórias](/blog/rescisao-contrato-verbas-rescisorias/).
 
 ## Exemplo de cálculo
 
-> Uma empresa tem três empregados, com salários de R$ 1.621,00, R$ 2.400,00 e R$ 3.200,00. A folha de outubro é de R$ 7.221,00.
+> Uma empresa tem três empregados, com salários de R$ 1.621,00, R$ 2.400,00 e R$ 3.200,00. A folha de janeiro é de R$ 7.221,00.
 > FGTS: 8% × R$ 7.221,00 = **R$ 577,68**.
-> Vencimento: **19/11/2026**, por causa do feriado do dia 20.
+> Vencimento: **19/02/2027**, porque o dia 20 é sábado.
 
 Para jovem aprendiz, a alíquota é de 2%. No contrato de trabalho doméstico há regras próprias.
 
@@ -87,4 +89,4 @@ Pagar depois do vencimento gera **encargos** (atualização, juros e multa) calc
 
 ## O que fazer agora
 
-Confira se o seu contador tem procuração eletrônica no FGTS Digital e anote na agenda do caixa os vencimentos de **19/11** e **18/12/2026**. Lembre que a guia de novembro terá o FGTS da 1ª parcela do 13º, então ela será maior que a de um mês comum. Quem faz a folha aqui em Uberaba com a gente recebe a guia junto com o fechamento, mas o pagamento por Pix é da empresa.
+Confira se o seu contador tem procuração eletrônica no FGTS Digital e anote na agenda do caixa os meses em que o pagamento é antecipado. Lembre que a guia de novembro traz o FGTS da 1ª parcela do 13º e fica maior que a de um mês comum. Quem faz a folha aqui em Uberaba com a gente recebe a guia junto com o fechamento, mas o pagamento por Pix é da empresa.

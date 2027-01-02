@@ -1,14 +1,15 @@
 ---
 titulo: "CNPJ da pessoa física em 2027: autônomo, produtor rural e dono de imóvel precisam?"
-resumo: A Receita criou uma página para orientar quem pode precisar do CNPJ técnico a partir de 1º/01/2027, para fins de IBS e CBS. Veja quem entra, quem não entra e como testar seu caso.
+resumo: A Receita criou uma página para orientar quem pode precisar do CNPJ técnico a partir de 1º/03/2027, para fins de IBS e CBS. Veja quem entra, quem não entra e como testar seu caso.
 titulo_seo: "CNPJ da pessoa física em 2027: quem precisa?"
 data: 2026-12-16
-aviso: cbs-marco
+atualizado: 2027-01-01
 categoria: Reforma Tributária
 tags: [CNPJ técnico, CNPJ da pessoa física, IBS, CBS, autônomo, produtor rural, nanoempreendedor]
 fontes:
   - Receita Federal, CNPJ da Pessoa Física (página orientativa, cronograma e guia "Preciso de CNPJ?") | https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/programas-e-atividades/cnpj-da-pessoa-fisica
   - Receita Federal, notícia de 15/12/2026 sobre a página do CNPJ técnico | https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-disponibiliza-pagina-para-orientar-pessoas-fisicas-sobre-o-cnpj-tecnico
+  - Comitê Gestor do IBS, Ato Conjunto RFB/CGIBS nº 30 (30/12/2026), art. 6º | https://cgibs.gov.br/upload/arquivos/202612/31111003-ato-conjunto-rfb-cgibs-30-30-12-261231-110537.pdf
   - Lei Complementar nº 214/2025, arts. 21, 26 e 164, Planalto | https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm
 checagem:
   - Existe ato conjunto da Receita e do Comitê Gestor do IBS (apontado como Ato Conjunto RFB/CGIBS nº 8/2026) que dispensa temporariamente da inscrição produtores rurais pessoas físicas e transportadores autônomos de carga que não sejam contribuintes; o post trata disso de forma geral, sem número nem datas, porque o texto oficial não foi acessado
@@ -36,7 +37,7 @@ A página da Receita cita como exemplos pessoas físicas que, pela atividade ou 
 - transportador autônomo de cargas (entra na segunda versão do coletor);
 - demais pessoas físicas e entidades sem personalidade jurídica.
 
-A obrigatoriedade começa em **1º de janeiro de 2027**, nas hipóteses previstas na legislação. Não vale para todo cidadão.
+A obrigatoriedade começa em **1º de março de 2027**, nas hipóteses previstas na legislação. A data era 1º de janeiro, antes do [adiamento da reforma](/blog/cbs-e-ibs-so-comecam-a-ser-cobrados-em-1-de-marco-de-2027-comunicado-receita-cgibs/), e a Receita pede que o cadastro seja feito até 28 de fevereiro. Não vale para todo cidadão.
 
 ## A regra de fundo: quem é contribuinte
 
@@ -66,7 +67,7 @@ Segundo a Receita:
 
 - **30/11/2026:** primeira versão do coletor para pessoas físicas (inscrição e alteração) e coleta nacional do produtor rural, com inscrição, alteração e baixa;
 - **1º trimestre de 2027:** segunda versão do coletor, com baixa, consultas, comprovantes e a categoria de transportador autônomo;
-- **1º/01/2027:** início da obrigatoriedade para os contribuintes, nas hipóteses da legislação.
+- **1º/03/2027:** início da obrigatoriedade para os contribuintes, nas hipóteses da legislação.
 
 A inscrição é feita pelo coletor disponibilizado pela Receita, com acesso pelo gov.br. A página também traz perguntas e respostas, vídeos, a legislação e o guia interativo "Preciso de CNPJ?".
 

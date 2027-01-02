@@ -1,8 +1,9 @@
 ---
 titulo: "Reforma Tributária e o frete: o crédito de IBS e CBS muda conforme o regime da transportadora"
-resumo: Se sua empresa contrata frete todo mês, o crédito de IBS e CBS depende de como a transportadora paga o imposto. Veja um exemplo numérico e o que perguntar a ela antes de janeiro.
+resumo: Se sua empresa contrata frete todo mês, o crédito de IBS e CBS depende de como a transportadora paga o imposto. Veja um exemplo numérico e o que perguntar a ela antes de março.
 titulo_seo: "Frete na reforma: quando gera crédito de IBS e CBS"
 data: 2026-12-08
+atualizado: 2027-01-01
 aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [reforma tributária, IBS, CBS, frete, transporte, crédito, Simples Nacional]
@@ -50,7 +51,7 @@ Não significa que a transportadora do Simples seja sempre pior. Muitas têm pre
 
 1. Você vai continuar no Simples ou vai optar pelo regime regular de IBS e CBS em 2027?
 2. Seus conhecimentos de transporte vão sair com o destaque do imposto?
-3. O preço de janeiro já considera o imposto "por fora"?
+3. O preço de 2027 já considera o imposto "por fora"?
 4. Você vai manter a tabela atual ou revisar? (Veja a cláusula de preço em [orçamento válido até janeiro](/blog/orcamento-valido-ate-janeiro-reforma-tributaria-clausula-de-preco/).)
 
 ## O que fazer agora

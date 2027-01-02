@@ -3,6 +3,7 @@ titulo: "Licença-maternidade e licença-paternidade: o que a empresa paga e o q
 resumo: Licença-maternidade de 120 dias, prorrogação por internação, estabilidade e Empresa Cidadã. E a novidade: com a Lei nº 15.371/2026, a licença-paternidade passa a 10 dias em 2027, com salário-paternidade.
 titulo_seo: "Licença-maternidade e paternidade: o que a empresa paga"
 data: 2026-11-15
+atualizado: 2027-01-01
 categoria: Trabalhista e Folha
 tags: [licença-maternidade, licença-paternidade, salário-maternidade, salário-paternidade, Empresa Cidadã]
 fontes:
@@ -40,15 +41,15 @@ Desde a **Lei nº 15.222/2025**, se a mãe ou o bebê ficar internado por mais d
 
 A empregada não pode ser dispensada sem justa causa **desde a confirmação da gravidez até 5 meses após o parto** (ADCT, art. 10, II, "b"). Vale também durante o aviso prévio e no contrato de experiência, segundo o entendimento predominante na Justiça do Trabalho. Dispensar uma gestante, mesmo sem saber da gravidez, pode levar à reintegração ou à indenização do período.
 
-## Licença-paternidade: hoje e a partir de 2027
+## Licença-paternidade: o que mudou em 2027
 
-**Até 31/12/2026**, a licença-paternidade é de **5 dias**, pagos pela empresa como salário normal (ADCT, art. 10, § 1º).
+**Até 31/12/2026**, a licença-paternidade era de **5 dias**, pagos pela empresa como salário normal (ADCT, art. 10, § 1º).
 
-A **Lei nº 15.371/2026**, sancionada em 31 de março de 2026, muda esse quadro **a partir de 1º de janeiro de 2027**:
+A **Lei nº 15.371/2026**, sancionada em 31 de março de 2026, mudou esse quadro **a partir de 1º de janeiro de 2027**:
 
 | Ano | Duração da licença-paternidade |
 |---|---|
-| 2026 | 5 dias (regra atual) |
+| 2026 | 5 dias (regra anterior) |
 | 2027 | **10 dias** |
 | 2028 | 15 dias |
 | 2029 em diante | 20 dias, desde que cumprida a meta fiscal prevista na lei |

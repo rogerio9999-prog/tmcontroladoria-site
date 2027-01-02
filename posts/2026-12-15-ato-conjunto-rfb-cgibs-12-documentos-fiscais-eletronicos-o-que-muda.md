@@ -49,7 +49,7 @@ O ato é longo, e a Receita informa que cada contribuinte deve observar **apenas
 
 ## O que fazer agora
 
-1. **Pergunte ao fornecedor do seu sistema emissor** se ele já analisou o Ato Conjunto nº 12 e se vai atualizar os eventos de cancelamento e ajuste antes de 2027. Veja um roteiro de perguntas em [APIs, apuração e o que perguntar ao fornecedor do sistema](/blog/reforma-apis-apuracao-cbs-darf-o-que-perguntar-ao-fornecedor-do-sistema/).
+1. **Pergunte ao fornecedor do seu sistema emissor** se ele já analisou o Ato Conjunto nº 12 e se vai atualizar os eventos de cancelamento e ajuste antes de 2027. Veja um roteiro de perguntas em [como preparar o sistema emissor de notas](/blog/preparar-sistema-emissor-nota-2027-reforma/).
 2. **Peça ao contador** que identifique quais documentos a sua empresa emite e quais partes do ato se aplicam a ela.
 3. **Não mude o seu procedimento de cancelamento hoje** só por causa da notícia. Os prazos nacionais novos, para nove tipos de documento, valem a partir de 2028. Até lá, siga a regra atual do seu estado ou município.
 4. Se você usa NFS-e no padrão nacional, revise também o [novo modelo da NFS-e Nacional](/blog/nfse-nacional-novo-modelo-7-dezembro-o-que-muda/).

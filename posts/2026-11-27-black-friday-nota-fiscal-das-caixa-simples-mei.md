@@ -1,8 +1,9 @@
 ---
 titulo: "Black Friday na sua loja: nota fiscal, DAS e caixa do mês em que você mais vende"
-resumo: Hoje é Black Friday. Quem vende bem em novembro paga mais imposto e recebe parte do dinheiro só depois. Veja o que fazer com nota fiscal, devoluções, limite do MEI e o caixa do DAS.
+resumo: Quem vende bem na Black Friday paga mais imposto e recebe parte do dinheiro só depois. Veja o que fazer com nota fiscal, devoluções, limite do MEI e o caixa do DAS.
 titulo_seo: "Black Friday: nota fiscal, DAS e caixa da loja"
 data: 2026-11-27
+atualizado: 2027-01-01
 categoria: Gestão e Controladoria
 tags: [Black Friday, Simples Nacional, MEI, nota fiscal, fluxo de caixa, DAS, e-commerce]
 fontes:
@@ -43,7 +44,7 @@ Um exemplo com números inventados, só para mostrar a lógica. Uma loja do Simp
 | Faturamento | R$ 60.000 | R$ 150.000 |
 | DAS a 8% | R$ 4.800 | R$ 12.000 |
 
-O DAS de novembro vence em dezembro (veja o calendário em [dezembro dia a dia](/blog/calendario-dezembro-2026-13o-das-feriados/)). Agora imagine que R$ 100.000 dessas vendas foram no cartão em 10 parcelas e você não antecipou nada: entram R$ 10.000 por mês. O imposto sobre essa venda (R$ 8.000 nesse exemplo) sai quase todo antes de o dinheiro terminar de entrar.
+O DAS de novembro vence em dezembro (a data está no [calendário de obrigações](/blog/calendario-de-obrigacoes/)). Agora imagine que R$ 100.000 dessas vendas foram no cartão em 10 parcelas e você não antecipou nada: entram R$ 10.000 por mês. O imposto sobre essa venda (R$ 8.000 nesse exemplo) sai quase todo antes de o dinheiro terminar de entrar.
 
 Isso não significa que antecipar recebíveis seja a resposta. Antecipar tem custo, e ele pode comer boa parte da margem da promoção. Veja [quanto custa antecipar recebíveis do cartão](/blog/antecipacao-recebiveis-cartao-custo/) antes de decidir.
 
@@ -53,8 +54,8 @@ Desconto grande com imposto, taxa de cartão, frete e devolução pode deixar a 
 
 ## O que fazer agora
 
-1. Confira hoje, no fim do dia, se todas as vendas têm nota emitida.
-2. Separe as devoluções e as trocas da semana que vem, com a nota de origem.
+1. No fim do dia da promoção, confira se todas as vendas têm nota emitida.
+2. Separe as devoluções e as trocas da semana seguinte, com a nota de origem.
 3. Peça ao contador a estimativa do DAS de novembro para reservar o dinheiro.
 4. Se for MEI, some o faturamento do ano até aqui e compare com o limite.
 5. Monte o fluxo de caixa de dezembro, com as parcelas de cartão que ainda vão entrar. Veja [fluxo de caixa para pequena empresa](/blog/fluxo-de-caixa-pequena-empresa/).

@@ -4,6 +4,7 @@ resumo: O que é pró-labore, quem é obrigado a ter, quanto se paga de INSS e I
 titulo_seo: "Pró-labore: quanto pagar, INSS e imposto de renda"
 descricao: "Quem é obrigado a ter pró-labore, quanto se paga de INSS e Imposto de Renda em 2026 e a diferença para a distribuição de lucros."
 data: 2026-11-15
+atualizado: 2027-01-01
 categoria: Gestão e Controladoria
 tags: [pró-labore, INSS, imposto de renda, distribuição de lucros, sócios]
 fontes:
@@ -143,4 +144,4 @@ Não existe um valor "certo" na lei, mas existe um raciocínio:
 
 ## O que fazer agora
 
-Liste os sócios que trabalham na empresa e confira se cada um tem pró-labore lançado na folha. Depois, simule três cenários de valor (mínimo, de mercado e o que equilibra o Fator R, se for o caso) com o custo total de INSS e IR de cada um. Leve essa simulação para o seu contador e defina o valor para 2027 antes de janeiro, quando o regime tributário e a folha costumam ser revistos.
+Liste os sócios que trabalham na empresa e confira se cada um tem pró-labore lançado na folha. Depois, simule três cenários de valor (mínimo, de mercado e o que equilibra o Fator R, se for o caso) com o custo total de INSS e IR de cada um. Leve essa simulação para o seu contador e defina o valor no começo do ano, quando o regime tributário e a folha costumam ser revistos.

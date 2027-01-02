@@ -4,18 +4,17 @@ resumo: O prazo para cancelar as opções terminou em 20/12/2026. Veja como conf
 titulo_seo: "Opção do Simples e do IBS/CBS 2027: como conferir"
 data: 2026-11-29
 atualizado: 2027-01-01
-aviso: cbs-marco
 categoria: Simples Nacional
 tags: [Simples Nacional, 2027, IBS, CBS, regime regular, Simples Híbrido, opção, conferência]
 fontes:
   - Receita Federal, prazo para cancelamento das opções termina em 20 de dezembro (15/12/2026) | https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/prazo-para-cancelamento-das-opcoes-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs-termina-em-20-de-dezembro
   - Receita Federal, Simples Nacional 2027: novos prazos (29/09/2026) | https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/setembro/simples-nacional-2027-entenda-os-novos-prazos-e-faca-sua-escolha-com-consciencia-e-tranquilidade
-  - Portal do Simples Nacional, Receita Federal | https://www8.receita.fazenda.gov.br/simplesnacional/
+  - Portal do Simples Nacional, regras para janeiro e fevereiro de 2027 (31/12/2026) | https://www8.receita.fazenda.gov.br/simplesnacional/Noticias/NoticiaCompleta.aspx?id=aca0a06c-add5-4d08-851d-a587e152529f
+  - Receita Federal, regras do Simples Nacional para a reforma (11/08/2026) | https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/agosto/cgsn-atualiza-regras-do-simples-nacional-para-adequacao-a-reforma-tributaria-do-consumo
   - Lei Complementar nº 123/2006, Estatuto da Microempresa e do Simples Nacional, Planalto | https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm
   - Lei Complementar nº 214/2025, texto compilado, Planalto | https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214compilado.htm
 checagem:
-  - A notícia da Receita não diz se haverá nova janela de opção para o segundo semestre de 2027; o texto não afirma nada sobre isso
-  - Confirmar se o adiamento da cobrança para 1º/03/2027 alterou o período da opção pelo regime regular (janeiro a junho de 2027)
+  - A janela de opção para o segundo semestre (1º a 31/03/2027) vem de notícia da Receita de 11/08/2026, anterior ao adiamento da reforma; conferir no Portal do Simples em fevereiro
   - Confirmar o nome do serviço de consulta no Portal do Simples Nacional
 ---
 
@@ -24,13 +23,13 @@ Você (ou o seu contador) fez a escolha para 2027 em setembro ou outubro, o praz
 ## São duas escolhas, e uma não depende da outra
 
 1. **Permanecer no Simples Nacional em 2027.** A opção foi de 1º/09 a 15/10/2026.
-2. **Apurar IBS e CBS fora do DAS, de janeiro a junho de 2027.** A opção foi de 1º/09 a 30/10/2026.
+2. **Apurar IBS e CBS fora do DAS no primeiro semestre de 2027.** A opção foi de 1º/09 a 30/10/2026. Com o [adiamento da reforma](/blog/cbs-e-ibs-so-comecam-a-ser-cobrados-em-1-de-marco-de-2027-comunicado-receita-cgibs/), ela passa a ter efeito em **1º de março**, sem precisar de nova opção. Em janeiro e fevereiro, CBS e IBS aparecem na nota só como teste, sem cobrança.
 
 Nas duas, o cancelamento podia ser feito de 3/11 a 20/12/2026: a primeira, no Portal do Simples Nacional; a segunda, no mesmo serviço em que a opção foi feita.
 
 Quem recolhe tudo no DAS está no que a Receita chama de **Simples Nacional Puro**. Quem optou por apurar IBS e CBS pelo regime regular está no **Simples Híbrido**. Cancelar a segunda escolha **não tira a empresa do Simples**: ela só volta a recolher os dois tributos dentro do DAS. Quem queria manter o que escolheu não precisava fazer nada.
 
-Segundo a Receita, o cancelamento é irretratável: quem cancelou não consegue refazer a opção para o mesmo período. A orientação não trata de nova janela, então não conte com uma.
+Segundo a Receita, o cancelamento é irretratável: quem cancelou não consegue refazer a opção para o mesmo período. Para o **segundo semestre de 2027**, a Receita prevê nova janela de opção pelo regime regular, de **1º a 31 de março**, com efeito a partir de 1º de julho.
 
 ## Passo a passo da conferência
 
@@ -68,7 +67,7 @@ Circulam e-mails e mensagens dizendo que a opção da sua empresa "venceu" ou "f
 ## O que fazer agora
 
 1. Peça ao contador o comprovante das **duas** escolhas: permanência no Simples e modelo de IBS e CBS.
-2. Confira se o sistema emissor está preparado para a modalidade registrada, como no post [primeira nota de 2027](/blog/reforma-primeira-nota-de-2027-seis-conferencias-antes-de-emitir/).
+2. Confira se o sistema emissor está preparado para a modalidade registrada, com o [checklist do emissor de notas](/blog/preparar-sistema-emissor-nota-2027-reforma/).
 3. Se você vende para empresas que tomam crédito, avise o que muda para elas.
 4. Guarde a conferência no arquivo da empresa.
 

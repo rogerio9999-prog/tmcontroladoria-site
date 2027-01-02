@@ -18,7 +18,7 @@ checagem:
 
 Uma empresa de eventos de Uberaba monta a festa de um cliente. No meio do caminho, paga o aluguel do salão e depois cobra esse valor de volta. Em 2027, com CBS e IBS, a pergunta é direta: esse reembolso entra no valor da nota e paga imposto, ou fica de fora?
 
-A resposta da lei é "depende de como a nota do salão foi emitida". Quem repassa despesas do cliente (frete, taxa, hospedagem, custas, ingresso) precisa acertar esse detalhe antes de janeiro.
+A resposta da lei é "depende de como a nota do salão foi emitida". Quem repassa despesas do cliente (frete, taxa, hospedagem, custas, ingresso) precisa acertar esse detalhe antes de março.
 
 ## O que diz a lei
 
@@ -62,6 +62,6 @@ Se a despesa é do cliente, em regra ela não é compra da sua empresa e, por is
 1. Liste os repasses que você cobra hoje do cliente.
 2. Para cada um, verifique **em nome de quem sai a nota do fornecedor**.
 3. Ajuste o contrato com a cláusula de despesa por conta e ordem.
-4. Peça ao contador para conferir como o seu regime (Simples, Presumido ou Real) trata o caso antes de fechar o preço de janeiro.
+4. Peça ao contador para conferir como o seu regime (Simples, Presumido ou Real) trata o caso antes de fechar o preço de 2027.
 
 A regra vale para cada operação, e detalhes do seu setor podem mudar a conclusão. O contador analisa o seu contrato e as notas antes de você decidir.

@@ -1,8 +1,9 @@
 ---
-titulo: "Receita muda a estrutura interna a partir de 30/12: o que isso muda para quem atende pelo e-CAC"
-resumo: Um novo Regimento Interno da Receita Federal passa a valer em 30 de dezembro de 2026. A notícia fala em delegacias especializadas e mais atendimento digital. Veja o que o dono de empresa deve conferir antes da virada.
-titulo_seo: "Receita muda estrutura em 30/12: efeito no e-CAC"
+titulo: "Receita mudou a estrutura interna: o que isso muda para quem atende pelo e-CAC"
+resumo: O novo Regimento Interno da Receita Federal vale desde 30 de dezembro de 2026. A notícia fala em delegacias especializadas e mais atendimento digital. Veja o que o dono de empresa deve conferir.
+titulo_seo: "Nova estrutura da Receita: o que muda no e-CAC"
 data: 2026-12-21
+atualizado: 2027-01-01
 categoria: Gestão e Controladoria
 tags: [Receita Federal, e-CAC, atendimento digital, Simples Nacional, procuração eletrônica, Portaria MF 3.709]
 fontes:
@@ -15,14 +16,14 @@ checagem:
   - Link do e-CAC é a página de serviços do gov.br, não foi aberto de novo nesta revisão
 ---
 
-Você tem um processo, uma pendência no CNPJ ou uma dúvida do Simples e sempre resolveu indo à unidade da Receita? Vale ler esta notícia antes de 30 de dezembro. A Receita Federal informou, em 18/12/2026, que vai ajustar sua estrutura interna, e boa parte do que muda toca em assuntos que o pequeno empresário usa: Simples Nacional, cadastro (CNPJ) e atendimento.
+Você tem um processo, uma pendência no CNPJ ou uma dúvida do Simples e sempre resolveu indo à unidade da Receita? A estrutura interna da Receita Federal mudou em 30 de dezembro de 2026, e boa parte da mudança toca em assuntos que o pequeno empresário usa: Simples Nacional, cadastro (CNPJ) e atendimento.
 
 ## O que a Receita anunciou
 
 Segundo a notícia oficial:
 
 - O Ministério da Fazenda aprovou um novo Regimento Interno da Receita, pela **Portaria MF nº 3.709**, publicada em edição extra do Diário Oficial da União em **17/12/2026**.
-- As mudanças passam a produzir efeitos a partir de **30 de dezembro de 2026**.
+- As mudanças produzem efeitos desde **30 de dezembro de 2026**.
 - Parte das delegacias atuais será transformada em unidades especializadas em **fiscalização** e em **gestão do crédito tributário** (a cobrança e o controle do que é devido).
 - Serão criadas delegacias especializadas no combate ao contrabando e ao descaminho.
 - As atividades de **tecnologia da informação, Cadastro Nacional e Simples Nacional** serão nacionalizadas, ou seja, passam a ser tocadas de forma centralizada, e a regionalização de outros processos será ampliada.
@@ -37,7 +38,7 @@ A nota não informa **quais** delegacias serão transformadas, nem se alguma dei
 
 Para o dono de uma empresa pequena, a mudança de organograma não altera imposto, alíquota nem prazo. O que ela reforça é um hábito: resolver o que for possível pelo **e-CAC** (Centro Virtual de Atendimento da Receita) e pelos canais digitais, e deixar o acesso organizado antes de precisar dele com pressa.
 
-Três conferências simples antes da virada do ano:
+Três conferências simples:
 
 1. **Acesso ao e-CAC.** Teste o login com a conta gov.br da empresa (ou do sócio responsável). Se o acesso depende de um certificado digital, confira a validade. Veja o [roteiro do que conferir no e-CAC](/blog/guia-definitivo-e-cac-o-que-o-dono-da-empresa-deve-conferir/).
 2. **Caixa postal e DTE-SN.** Avisos e intimações chegam por canais digitais. Quem não abre a caixa postal perde prazo sem perceber. Veja [como funciona a caixa postal do Simples](/blog/dte-sn-caixa-postal-simples-nacional/).
@@ -49,10 +50,10 @@ Uma oficina em Uberaba, no Simples, costumava levar documentos à unidade da Rec
 
 ## O que fazer agora
 
-- Entre no e-CAC esta semana e confirme que o acesso funciona.
+- Entre no e-CAC e confirme que o acesso funciona.
 - Olhe a caixa postal do Simples e do e-CAC, e responda ao que estiver pendente.
 - Pergunte ao seu contador se a procuração eletrônica está ativa.
-- Se a sua empresa tem uma pendência que sempre foi resolvida no balcão, peça ao contador para tentar o canal digital antes de 30/12.
+- Se a sua empresa tem uma pendência que sempre foi resolvida no balcão, peça ao contador para tentar primeiro o canal digital.
 - Guarde o número do protocolo de cada pedido feito, para comprovar a data.
 
 A decisão sobre como tratar uma pendência específica depende do caso. Fale com o seu contador.

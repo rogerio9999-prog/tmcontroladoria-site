@@ -3,6 +3,7 @@ titulo: "Imposto mínimo para quem ganha mais de R$ 600 mil: como funciona o IRP
 resumo: A partir da declaração de 2027, quem teve renda total acima de R$ 600 mil em 2026 pode pagar um imposto mínimo de até 10%. Veja o que entra na conta, o que fica de fora e dois exemplos com números.
 titulo_seo: "IRPFM: imposto mínimo para renda acima de R$ 600 mil"
 data: 2026-11-15
+atualizado: 2027-01-01
 categoria: Pessoa Física
 tags: [IRPFM, imposto mínimo, altas rendas, dividendos, Lei 15.270]
 fontes:
@@ -16,7 +17,7 @@ checagem:
 
 A Lei nº 15.270/2025 ficou conhecida pela isenção do IR para quem ganha até R$ 5 mil por mês. Mas a mesma lei criou, para equilibrar as contas, um **imposto mínimo para altas rendas**, chamado de IRPFM (Imposto de Renda da Pessoa Física Mínimo). Ele vale para os rendimentos de 2026 e será cobrado pela primeira vez na **declaração de 2027**.
 
-Para a maioria dos nossos leitores, nada muda. Mas para sócios de empresas lucrativas, médicos com clínica própria e investidores com patrimônio alto, a conta precisa ser feita ainda este ano.
+Para a maioria dos nossos leitores, nada muda. Mas para sócios de empresas lucrativas, médicos com clínica própria e investidores com patrimônio alto, a conta precisa ser feita antes de entregar a declaração.
 
 ## Quem está no alcance
 
@@ -94,7 +95,7 @@ Com a nova faixa de isenção, o pró-labore de R$ 60 mil não paga IR. O mínim
 
 ## O que fazer agora
 
-1. Some a sua renda de 2026 até outubro e projete novembro e dezembro. Inclua dividendos, aplicações e rendimentos isentos.
+1. Some a sua renda de 2026, mês a mês. Inclua dividendos, aplicações e rendimentos isentos.
 2. Se o total passar de R$ 600 mil, calcule o imposto mínimo com o seu contador.
 3. Peça à empresa da qual você é sócio a apuração da carga efetiva de IRPJ e CSLL, para avaliar o redutor.
 4. Reserve caixa para o eventual ajuste na declaração de 2027.

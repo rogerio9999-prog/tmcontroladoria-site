@@ -75,7 +75,7 @@ No comércio, o Simples costuma levar vantagem clara, porque o ICMS no regime no
 
 ## E o prazo para decidir?
 
-A opção pelo Simples para 2027 já teve sua janela neste ano, mas ainda há prazo para **cancelá-la**, como explicamos em [cancelamento da opção do Simples para 2027](/blog/simples-2027-cancelar-opcao-ate-20-dezembro/). O Lucro Presumido é escolhido com o pagamento do primeiro tributo do ano. Ou seja: a decisão para 2027 precisa ser tomada **agora**, em novembro e dezembro.
+A opção pelo Simples para 2027 foi feita em 2026, e o prazo para cancelá-la terminou em 20/12/2026. Veja [como conferir o que ficou registrado](/blog/conferir-opcao-simples-ibs-cbs-2027-antes-do-prazo/). Quem está fora do Simples escolhe o Lucro Presumido com o pagamento do imposto do 1º trimestre, que vence em 30/04/2027. Até lá, dá tempo de comparar os regimes com o contador. Para entrar no Simples em 2028, a janela é setembro de 2027.
 
 ## O que fazer agora
 

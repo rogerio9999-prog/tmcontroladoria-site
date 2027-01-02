@@ -4,6 +4,7 @@ resumo: O livro-caixa registra o que a pessoa física recebe e gasta com o traba
 titulo_seo: "Livro-caixa do autônomo: o que registrar e como fazer"
 descricao: "O livro-caixa é a base do carnê-leão e pode reduzir o imposto quando as despesas são permitidas. Veja o que entra, o que não entra e como montar."
 data: 2026-12-23
+atualizado: 2027-01-01
 categoria: Pessoa Física
 tags: [livro-caixa, carnê-leão, autônomo, profissional liberal, imposto de renda, despesas dedutíveis]
 fontes:
@@ -92,8 +93,8 @@ Se o seu volume de atendimentos cresce, pode ser o momento de pensar em abrir em
 
 ## O que fazer agora
 
-1. Abra hoje a planilha de 2027 e copie o modelo acima.
+1. Abra a planilha de 2027 e copie o modelo acima.
 2. Separe uma conta bancária para o trabalho a partir de janeiro.
 3. Reúna os comprovantes de 2026 e confira se faltou lançar alguma receita.
-4. Quem recebeu de pessoa física em novembro deve conferir o carnê-leão até quinta, 31/12.
+4. Quem recebe de pessoa física deve conferir o carnê-leão todo mês: ele vence no último dia útil do mês seguinte, como mostra o [calendário de obrigações](/blog/calendario-de-obrigacoes/).
 5. Em janeiro, leve a planilha ao contador e peça uma revisão do que pode ou não pode entrar.

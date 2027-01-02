@@ -3,6 +3,7 @@ titulo: "Prazos: o calendário da reforma de 1º de janeiro a 16 de abril de 202
 resumo: Com o adiamento da cobrança de CBS e IBS para 1º/03/2027, as datas mudaram. Veja em ordem 01/01, 04/01, 15/01, 15/02, 28/02, 01/03 e 16/04, o que cada uma exige e qual cai em dia útil.
 titulo_seo: "Calendário da reforma: janeiro a abril de 2027"
 data: 2026-12-25
+atualizado: 2027-01-01
 categoria: Prazos e Agenda
 tags: [prazos, calendário, reforma tributária, CBS, IBS, janeiro 2027, março 2027]
 fontes:
@@ -35,7 +36,7 @@ Observe que **28/02 é domingo**: quem precisa estar habilitado até esse dia (c
 O adiamento não mexe nas obrigações de PIS e Cofins de janeiro e fevereiro. Por regra geral, as datas de janeiro de 2027 são:
 
 - **Quinta, 07/01:** limite para pagar o salário de dezembro, contando o sábado como dia útil. A explicação está em [salário e DAS em janeiro](/blog/prazos-4-a-29-janeiro-2027-folha-das-opcao-simples/).
-- **Sexta, 15/01:** entregas do dia 15 (DCTFWeb, EFD-Reinf, eSocial) e, para Presumido e Real, a EFD-Contribuições de novembro, pelo 10º dia útil de janeiro. Esta última é cálculo pela regra geral, a confirmar na Agenda de janeiro. Veja [as datas de 14/12 até 15/01](/blog/efd-contribuicoes-vence-hoje-presumido-real-proximas-datas-ate-15-janeiro/).
+- **Sexta, 15/01:** folha no eSocial e EFD-Reinf de dezembro e, para Presumido e Real, a EFD-Contribuições de novembro. A DCTFWeb de dezembro vence em 29/01. Veja [o calendário completo de janeiro](/blog/calendario-de-obrigacoes/#janeiro-de-2027).
 - **Quarta, 20/01:** Darf do INSS da folha (dia 20 tem expediente) e DAS. A regra do Darf está no art. 13 do Ato Declaratório Executivo Corat nº 95/2026.
 
 ## Exemplo: o que muda na sua agenda

@@ -1,8 +1,9 @@
 ---
 titulo: "NF-e ganha regras mais flexíveis na transição da reforma: o que a nova nota técnica muda para quem emite"
-resumo: A Receita publicou em 4 de dezembro a Nota Técnica 2025.002 da NF-e, que relaxa validações para evitar rejeições indevidas no começo do IBS e da CBS. Veja o que isso significa na prática para a sua empresa.
+resumo: A Receita publicou em dezembro de 2026 a Nota Técnica 2025.002 da NF-e, que relaxa validações para evitar rejeições indevidas no começo do IBS e da CBS. Veja o que isso significa na prática para a sua empresa.
 titulo_seo: "NF-e na reforma: nota técnica flexibiliza as regras"
 data: 2026-12-11
+atualizado: 2027-01-01
 aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [NF-e, nota técnica, IBS, CBS, rejeição de nota, Reforma Tributária, emissor de nota]
@@ -16,7 +17,7 @@ checagem:
   - O exemplo numérico é inventado, apenas para ilustrar o raciocínio
 ---
 
-Uma das maiores dores de cabeça de quem emite nota fiscal em janeiro será a rejeição: o sistema da Secretaria da Fazenda recusa a nota e a venda fica parada no balcão. A Receita Federal publicou em 4 de dezembro uma **nota técnica da NF-e** que tenta reduzir justamente esse risco no começo da reforma.
+Uma das maiores dores de cabeça de quem emite nota fiscal na virada da reforma é a rejeição: o sistema da Secretaria da Fazenda recusa a nota e a venda fica parada no balcão. A Receita Federal publicou em 4 de dezembro de 2026 uma **nota técnica da NF-e** que tenta reduzir justamente esse risco no começo da reforma.
 
 ## O que a Receita informou
 
@@ -54,4 +55,4 @@ Uma loja de material de construção em Uberaba emite 600 NF-e por mês. Suponha
 1. Peça ao fornecedor do sistema a confirmação por escrito de que a nota técnica está incorporada.
 2. Separe 10 notas típicas da sua empresa e peça ao contador para conferir o preenchimento dos campos novos.
 3. Não deixe para o último dia: veja também [como conferir a data da nota fiscal na virada para o IBS e a CBS](/blog/como-conferir-data-nota-fiscal-ibs-cbs-sua-empresa/).
-4. Combine com o contador quem avisa quem, se uma nota for rejeitada na primeira semana de janeiro.
+4. Combine com o contador quem avisa quem, se uma nota for rejeitada.

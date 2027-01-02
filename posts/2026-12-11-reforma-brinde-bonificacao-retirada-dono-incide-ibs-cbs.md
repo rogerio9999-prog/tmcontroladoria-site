@@ -4,6 +4,7 @@ resumo: A LC 214/2025 diz que o IBS e a CBS também incidem sobre brindes, bonif
 titulo_seo: "Brinde e bonificação pagam IBS e CBS?"
 descricao: "A LC 214/2025 prevê IBS e CBS também sobre brindes, bonificações e o fornecimento a sócios e empregados. Veja o que muda no dia a dia."
 data: 2026-12-11
+atualizado: 2027-01-01
 aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [reforma tributária, IBS, CBS, brinde, bonificação, retirada de mercadoria, sócios, empregados]
@@ -50,5 +51,5 @@ A regra está na lei geral. Como ela se aplica a quem recolhe pelo Simples Nacio
 
 1. Liste durante uma semana tudo que sai da empresa sem cobrança: retirada do dono, brinde, amostra, desconto de funcionário.
 2. Marque o que são bens que a empresa comprou e o que ela mesma produz.
-3. Leve a lista ao contador e pergunte como cada item será tratado a partir de janeiro.
+3. Leve a lista ao contador e pergunte como cada item será tratado a partir de março.
 4. Enquanto isso, registre as retiradas por escrito. Veja também [como separar as finanças da pessoa física e da empresa](/blog/separar-financas-pessoa-fisica-empresa/) e [o que gera crédito de IBS e CBS](/blog/credito-amplo-ibs-cbs-o-que-gera-credito/).

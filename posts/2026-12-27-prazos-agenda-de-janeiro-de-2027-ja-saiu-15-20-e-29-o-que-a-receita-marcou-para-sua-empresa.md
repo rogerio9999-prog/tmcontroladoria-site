@@ -4,7 +4,7 @@ resumo: A Receita publicou a agenda de janeiro. Veja o que cai na sexta 15, na q
 titulo_seo: "Agenda de janeiro de 2027: o que vence em 15, 20 e 29"
 descricao: "A Agenda de janeiro de 2027 já saiu. Veja o que vence nos dias 15, 20 e 29 para Simples, MEI, folha e Lucro Presumido."
 data: 2026-12-27
-atualizado: 2026-12-29
+atualizado: 2027-01-01
 categoria: Prazos e Agenda
 tags: [prazos, agenda tributária, janeiro 2027, DAS, EFD-Reinf, DCTFWeb, DASN, calendário]
 fontes:
@@ -21,11 +21,11 @@ checagem:
   - Feriados municipais de Uberaba não foram considerados
 ---
 
-Começou a semana do réveillon e você ainda não sabe quando cai o primeiro boleto de 2027? A Receita já publicou a Agenda Tributária de janeiro, com páginas para os dias 5, 6, 8, 13, 15, 20, 25 e 29. Para a maioria das pequenas empresas, três dias concentram o trabalho: **15, 20 e 29**. Este texto separa o que é da sua empresa do que é de banco, fundo e prefeitura.
+Ainda não sabe quando cai o primeiro boleto de 2027? A Receita já publicou a Agenda Tributária de janeiro, com páginas para os dias 5, 6, 8, 13, 15, 20, 25 e 29. Para a maioria das pequenas empresas, três dias concentram o trabalho: **15, 20 e 29**. Este texto separa o que é da sua empresa do que é de banco, fundo e prefeitura.
 
 ## Antes do dia 15: salário de dezembro
 
-A Agenda federal não traz salário. A regra da CLT (art. 459, § 1º) é pagar o salário mensal até o **5º dia útil** do mês seguinte. Em janeiro de 2027, o dia 1º é sexta-feira (feriado) e o dia 2 é sábado. Contando só segunda a sexta, o 5º dia útil é a **sexta, 08/01**. Se o sábado, 02/01, entrar na conta, o prazo cai na **quinta, 07/01**. Pague até quinta, 07/01, e a dúvida desaparece. Veja o roteiro em [prazos de 4 a 29 de janeiro de 2027](/blog/prazos-4-a-29-janeiro-2027-folha-das-opcao-simples/).
+A Agenda federal não traz salário. A regra da CLT (art. 459, § 1º) é pagar o salário mensal até o **5º dia útil** do mês seguinte. Em janeiro de 2027, o dia 1º é sexta-feira (feriado) e o dia 2 é sábado. A fiscalização do trabalho conta o sábado como dia útil (Instrução Normativa MTP nº 2/2021, art. 14), e o prazo cai na **quinta, 07/01**. Quem conta só de segunda a sexta chega ao dia 8, um dia depois. Veja o roteiro em [prazos de 4 a 29 de janeiro de 2027](/blog/prazos-4-a-29-janeiro-2027-folha-das-opcao-simples/).
 
 ## Sexta, 15/01
 

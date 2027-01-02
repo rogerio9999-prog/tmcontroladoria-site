@@ -3,6 +3,7 @@ titulo: "Vai comprar máquina, forno ou veículo para a empresa? Como fica o cr�
 resumo: No regime regular, a compra de bens do ativo imobilizado pode gerar crédito integral e imediato de IBS e CBS. Veja a regra, o exemplo de um forno, o limite do uso pessoal e como fica quem está no Simples.
 titulo_seo: "Crédito de IBS e CBS na compra de máquina e veículo"
 data: 2026-12-13
+atualizado: 2027-01-01
 aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [reforma tributária, crédito, ativo imobilizado, bens de capital, uso pessoal, IBS, CBS]
@@ -17,7 +18,7 @@ checagem:
   - A condição de que o crédito depende da extinção do débito pelo fornecedor (art. 47) e das regras de transição do split payment deve ser confirmada com o contador
 ---
 
-Você está de olho em um forno novo, uma retroescavadeira usada ou um caminhão, e a nota sai em janeiro. Antes de fechar o negócio, vale saber como o IBS e a CBS tratam essa compra, porque muda o custo real do bem e a decisão de comprar agora ou depois da virada.
+Você está de olho em um forno novo, uma retroescavadeira usada ou um caminhão. Antes de fechar o negócio, vale saber como o IBS e a CBS tratam essa compra, porque muda o custo real do bem e a decisão de comprar antes ou depois de 1º de março de 2027, quando a cobrança começa.
 
 ## O que diz a lei
 
@@ -60,7 +61,7 @@ O optante do Simples Nacional que continua pagando pelo DAS não apura crédito 
 
 O crédito de uma única compra raramente justifica sozinho a troca de regime, porque a escolha vale para todas as vendas e compras do período. Confirme com o contador os prazos de opção que ainda estão abertos para a sua empresa.
 
-## Comprar em dezembro ou em janeiro?
+## Comprar antes ou depois de março?
 
 Não existe resposta única. O que mudar a conta é o regime em que a empresa estará quando a nota for emitida, o imposto destacado nela e o momento em que o crédito pode ser usado. Antes de assinar, pergunte ao fornecedor:
 

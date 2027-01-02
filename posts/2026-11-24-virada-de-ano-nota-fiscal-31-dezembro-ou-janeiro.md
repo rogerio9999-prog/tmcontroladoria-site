@@ -4,17 +4,17 @@ resumo: A data da nota e a data do recebimento decidem em qual ano a venda conta
 titulo_seo: "Vender em 31/12 ou 2/1: em que ano cai o imposto?"
 data: 2026-11-24
 atualizado: 2027-01-01
-aviso: cbs-marco
 categoria: Simples Nacional
 tags: [virada de ano, nota fiscal, regime de caixa, regime de competência, Simples Nacional, MEI, limite de faturamento]
 fontes:
   - Lei Complementar nº 123/2006 (Simples Nacional e MEI), Planalto | https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm
+  - Resolução CGSN nº 200, de 28/12/2026, Diário Oficial da União | https://www.in.gov.br/web/dou/-/resolucao-cgsn-n-200-de-28-de-dezembro-de-2026-753087811
+  - Receita Federal e Comitê Gestor do IBS, Comunicado Conjunto (24/12/2026) | https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs
   - Portal do Simples Nacional, Receita Federal | https://www8.receita.fazenda.gov.br/simplesnacional/
   - Portal do Empreendedor (MEI), gov.br | https://www.gov.br/empresas-e-negocios/pt-br/empreendedor
 checagem:
-  - Confirmar na LC 123/2006 e na regulamentação do CGSN que a empresa do Simples escolhe entre regime de caixa e de competência para apurar a receita bruta mensal, e como a escolha é feita e mantida (o texto trata apenas de forma geral e manda conferir qual é o regime da empresa)
+  - Fim do regime de caixa conferido na Resolução CGSN nº 200/2026 (art. 1º, § 2º, I) em 01/01/2027; a Receita publicou orientação diferente sobre o mês de transição, explicada no artigo do regime de caixa
   - Confirmar no Portal do Empreendedor como o MEI registra a receita (por recebimento ou por emissão) para fins do limite anual e da DASN-SIMEI; o texto não afirma qual critério vale
-  - Os links de fontes não puderam ser abertos durante a redação (rede do ambiente restrita); conferir antes de aprovar
 ---
 
 O cliente liga em 30 de dezembro: "Fecha o serviço hoje e manda a nota, mas eu só pago em janeiro". Ou o contrário: "Emite só dia 4, depois do feriado". Parece detalhe de calendário, mas a data muda em qual ano a venda entra no seu faturamento, no seu limite e na declaração anual.
@@ -26,7 +26,7 @@ Toda venda tem pelo menos duas datas:
 - **Data do fato e da nota:** quando a mercadoria saiu ou o serviço foi prestado, e a nota foi emitida.
 - **Data do recebimento:** quando o dinheiro entrou.
 
-Qual delas conta para o imposto depende do critério que a empresa usa. No **regime de competência**, vale o momento da venda (em regra, o da nota). No **regime de caixa**, vale o momento em que o dinheiro entra. Se você não sabe qual é o seu, pergunte ao contador. Para entender a diferença, leia [regime de caixa ou de competência](/blog/regime-caixa-competencia-diferenca/).
+Até 2026, a empresa do Simples escolhia qual delas contava para o imposto. No **regime de competência**, vale o momento da venda (em regra, o da nota). No **regime de caixa**, valia o momento em que o dinheiro entrava. O regime de caixa acabou no Simples em 1º de janeiro de 2027, e o que foi vendido até 31/12/2026 e ainda não foi recebido entra na apuração de dezembro. Para entender a transição, leia [regime de caixa ou de competência](/blog/regime-caixa-competencia-diferenca/).
 
 Isso vale para o Simples Nacional. Para a empresa de outros regimes, as regras de apuração são outras, e o contador deve orientar.
 
@@ -55,13 +55,13 @@ A conta é 12.000 x 8% = R$ 960. O valor do DAS é o mesmo; muda o mês de pagam
 - **Antecipar nota sem serviço feito.** Emitir em dezembro um serviço que será prestado em janeiro cria imposto antes da hora e problema de documentação.
 - **Datar a nota para trás.** O sistema grava a data real de emissão. Nota de dezembro emitida em janeiro gera divergência.
 
-## O que muda a partir de janeiro
+## O que muda nas notas em 2027
 
-Em 2027 as notas passam a trazer informações dos novos tributos (CBS e IBS), conforme o [cronograma da Reforma Tributária](/blog/cronograma-reforma-tributaria-2026-2033/). Ajustes no sistema emissor costumam entrar na virada do ano, e o recesso das empresas de software complica. Veja o [checklist do sistema emissor para 2027](/blog/preparar-sistema-emissor-nota-2027-reforma/) e confirme com o fornecedor se haverá atualização antes das primeiras notas de janeiro.
+A cobrança da CBS e do IBS, os novos tributos sobre o consumo, começa em **1º de março de 2027**. Até 28 de fevereiro, quem está no Simples e paga tudo no DAS não precisa destacar os dois na nota. A partir de março, precisa. As demais datas estão no [cronograma da Reforma Tributária](/blog/cronograma-reforma-tributaria-2026-2033/). Veja o [checklist do sistema emissor para 2027](/blog/preparar-sistema-emissor-nota-2027-reforma/) e confirme com o fornecedor quando a atualização será instalada.
 
 ## O que fazer agora
 
-1. Descubra se a sua empresa está no regime de caixa ou de competência.
+1. Descubra se a sua empresa estava no regime de caixa em 2026. Se estava, liste o que ficou a receber em 31 de dezembro.
 2. Some o faturamento acumulado de 2026 e compare com o limite aplicável (veja [quem pode ser MEI](/blog/quem-pode-ser-mei-limite-ocupacoes/) e o [guia do Simples Nacional](/blog/guia-definitivo-simples-nacional-como-funciona/)).
 3. Liste as vendas combinadas para o fim de dezembro e para o começo de janeiro, com a data real de cada serviço.
 4. Combine com o cliente a data do fato e do pagamento por escrito.

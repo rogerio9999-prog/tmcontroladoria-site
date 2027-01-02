@@ -4,6 +4,7 @@ resumo: O caminho para gerar o DAS em atraso muda conforme a idade do débito. V
 titulo_seo: "DAS atrasado de ME ou EPP: como emitir a guia"
 descricao: "O caminho para gerar o DAS em atraso muda conforme a idade do débito. Veja qual menu usar e como a multa e os juros são calculados."
 data: 2026-11-15
+atualizado: 2027-01-01
 categoria: Simples Nacional
 tags: [Simples Nacional, DAS atrasado, PGDAS-D, multa de mora, juros Selic]
 fontes:
@@ -27,7 +28,7 @@ Este texto vale para microempresa (ME) e empresa de pequeno porte (EPP). O MEI u
 
 O DAS vence no **dia 20 do mês seguinte** ao da receita. Se não houver expediente bancário no dia 20, o prazo passa automaticamente para o primeiro dia útil seguinte.
 
-Um caso prático deste mês: o DAS de outubro de 2026 venceria em 20/11/2026, uma sexta-feira. Como 20 de novembro é feriado nacional (Lei nº 14.759/2023), o vencimento passa para **segunda-feira, 23/11/2026**. Quem paga nessa segunda não está atrasado.
+Um caso real: o DAS de outubro de 2026 venceria em 20/11/2026, uma sexta-feira. Como 20 de novembro é feriado nacional (Lei nº 14.759/2023), o vencimento passou para **segunda-feira, 23/11/2026**. Quem pagou naquela segunda não atrasou.
 
 ## Os três caminhos para emitir a guia
 

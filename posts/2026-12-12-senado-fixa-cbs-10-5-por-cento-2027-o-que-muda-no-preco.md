@@ -18,7 +18,7 @@ checagem:
   - Os exemplos usam tributação cheia, sem reduções nem regimes específicos, e não substituem a apuração de cada empresa
 ---
 
-Em 9 de dezembro de 2026, o Senado votou o número que muita empresa esperava para fechar a tabela de preços: a **alíquota de referência da CBS em 2027**. O plenário aprovou **10,5%**, abaixo dos 11,3% calculados pelo TCU (Tribunal de Contas da União). A resolução saiu no Diário Oficial em 11 de dezembro.
+Em 9 de dezembro de 2026, o Senado votou o número que muita empresa esperava para fechar a tabela de preços: a **alíquota de referência da CBS em 2027**. O plenário aprovou **10,5%**, abaixo dos 11,3% calculados pelo TCU (Tribunal de Contas da União). A resolução saiu no Diário Oficial em 11 de dezembro de 2026.
 
 A pergunta do dono de empresa é direta: o que eu faço com isso?
 

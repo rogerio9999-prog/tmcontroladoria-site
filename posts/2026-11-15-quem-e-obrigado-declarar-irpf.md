@@ -3,6 +3,7 @@ titulo: Quem é obrigado a declarar o imposto de renda e o que esperar para 2027
 resumo: Renda tributável acima de R$ 35.584, bens acima de R$ 800 mil, venda de ações acima de R$ 40 mil e outros gatilhos. Veja a lista completa usada em 2026 e o que pode mudar na declaração de 2027.
 titulo_seo: "Quem é obrigado a declarar imposto de renda"
 data: 2026-11-15
+atualizado: 2027-01-01
 categoria: Pessoa Física
 tags: [IRPF, declaração, obrigatoriedade, multa por atraso, Receita Federal]
 fontes:
@@ -16,7 +17,7 @@ checagem:
 
 Todo ano a mesma dúvida chega em fevereiro: "Eu preciso declarar?". E todo ano alguém descobre tarde demais que precisava, quando a multa já está lançada ou o CPF aparece como pendente na hora de financiar um imóvel.
 
-As regras da declaração entregue em 2026 (sobre os rendimentos de 2025) estão na Instrução Normativa RFB nº 2.312/2026. As da declaração de 2027 só serão publicadas no início do ano que vem. Abaixo, a lista completa de 2026 e o que já se sabe sobre 2027.
+As regras da declaração entregue em 2026 (sobre os rendimentos de 2025) estão na Instrução Normativa RFB nº 2.312/2026. As da declaração de 2027 ainda serão publicadas pela Receita. Abaixo, a lista completa de 2026 e o que já se sabe sobre 2027.
 
 ## Os critérios usados em 2026
 

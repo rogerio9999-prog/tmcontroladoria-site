@@ -85,7 +85,7 @@ O MEI consegue se virar sozinho. A ME, na prática, não. São apurações mensa
 
 Um prestador de serviços de manutenção em Uberaba, enquadrado como MEI, faturou **R$ 90.000** em 2026.
 
-- Limite: R$ 81.000. Excesso: R$ 9.000, ou seja, **11,1%**. Como ficou abaixo de 20%, ele não vira microempresa em 2026. E, como o limite de 2027 é de R$ 110 mil, volta ao MEI automaticamente em 1º/01/2027 (veja [quem volta sozinho e quem precisa pedir](/blog/mei-desenquadrado-por-excesso-em-2026-reenquadramento-automatico-ou-pedido-de-4-a-29-de-janeiro/)).
+- Limite: R$ 81.000. Excesso: R$ 9.000, ou seja, **11,1%**. Como ficou abaixo de 20%, ele não vira microempresa em 2026. E, como o limite de 2027 é de R$ 110 mil, volta ao MEI automaticamente em 1º/01/2027 (veja [quem volta sozinho e quem precisa pedir](/blog/mei-excesso-faturamento-2026/)).
 - Sobre o excesso de 2026 há um DAS complementar, gerado na DASN-SIMEI.
 
 Mas suponha que ele decida virar microempresa em 2027, para ter sócio ou crescer. Com **R$ 9.000 por mês** (R$ 108 mil no ano), numa atividade do Anexo III, na primeira faixa:

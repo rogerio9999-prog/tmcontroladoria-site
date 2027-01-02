@@ -3,6 +3,7 @@ titulo: "Guia definitivo: como confirmar o dia certo de um vencimento (Agenda Tr
 resumo: Um tributo vence no dia 20, outro no último dia útil, e quando o dia cai em feriado ou domingo uns adiam e outros adiantam. Veja como ler a Agenda Tributária da Receita e montar um calendário que não falha.
 titulo_seo: "Agenda Tributária: como confirmar um vencimento"
 data: 2026-12-21
+atualizado: 2027-01-01
 categoria: Prazos e Agenda
 tags: [agenda tributária, vencimento, dia útil, antecipa, prorroga, DAS, DARF, calendário]
 fontes:
@@ -25,7 +26,7 @@ Você marca o vencimento no celular, o dia chega e descobre que o imposto venceu
 
 ## Primeiro: o calendário oficial existe e é gratuito
 
-Todo mês a Receita Federal publica a **Agenda Tributária**, por meio de um Ato Declaratório Executivo. O de dezembro de 2026 é o **ADE Corat nº 95/2026**, de 26 de novembro. O texto diz que o pagamento e a entrega de declarações devem ser feitos "nas datas previstas na Agenda Tributária", sem prejuízo da legislação de cada tributo. A Agenda também tem uma página por dia. Pesquise "Agenda Tributária" no site da Receita e abra o mês.
+Todo mês a Receita Federal publica a **Agenda Tributária**, por meio de um Ato Declaratório Executivo. O de dezembro de 2026, por exemplo, foi o **ADE Corat nº 95/2026**, de 26 de novembro. O texto diz que o pagamento e a entrega de declarações devem ser feitos "nas datas previstas na Agenda Tributária", sem prejuízo da legislação de cada tributo. A Agenda também tem uma página por dia. Pesquise "Agenda Tributária" no site da Receita e abra o mês.
 
 O mesmo ato lembra uma coisa que pesa em Uberaba e no resto do país: em caso de **feriado estadual ou municipal**, a data da Agenda deve ser antecipada ou prorrogada de acordo com a legislação específica de cada tributo. Ou seja, a Agenda mostra a regra nacional. O feriado da sua cidade você confere à parte.
 
@@ -42,16 +43,16 @@ O mesmo ato lembra uma coisa que pesa em Uberaba e no resto do país: em caso de
 
 Dezembro de 2026 serve de exemplo, porque a Agenda mostra quatro movimentos diferentes:
 
-- **DAS e DAS-MEI:** o dia 20 foi domingo, e a Agenda põe o pagamento na **segunda, 21/12**. Aqui o prazo foi **adiado**.
-- **PIS/Pasep, Cofins e IPI:** a Agenda lista em **quinta, 24/12**. O dia 25 é Natal, sexta. Aqui o prazo veio para **antes**.
-- **Carnê-leão de novembro:** a Agenda lista em **quarta, 30/12**, e não em quinta, 31/12.
+- **DAS e DAS-MEI:** o dia 20 foi domingo, e a Agenda pôs o pagamento na **segunda, 21/12**. Aqui o prazo foi **adiado**.
+- **PIS/Pasep, Cofins e IPI:** a Agenda listou em **quinta, 24/12**. O dia 25 foi Natal, sexta. Aqui o prazo veio para **antes**.
+- **Carnê-leão de novembro:** a Agenda listou em **quarta, 30/12**, e não em quinta, 31/12.
 - **Contribuições previdenciárias da DCTFWeb (folha):** o ato diz que o Darf é pago até o dia 20, "ou no dia útil imediatamente anterior se não houver expediente bancário no dia 20". Aqui a regra é **antecipar**, e não adiar.
 
 Resumo da armadilha: o DAS adia, a folha antecipa. Quem usa a mesma "regra de bolso" para os dois paga um deles com atraso.
 
 ## Exemplo: o calendário de uma loja do Simples
 
-Uma loja do Triângulo com três empregados e uma sócia que recebe aluguel de pessoa física. Em dezembro, o calendário correto fica assim (conferido com o dia da semana):
+Uma loja do Triângulo com três empregados e uma sócia que recebe aluguel de pessoa física. Em dezembro de 2026, o calendário correto ficou assim (conferido com o dia da semana):
 
 | O que | Data | Dia |
 |---|---|---|
@@ -78,8 +79,8 @@ Para a parte da folha, as datas do FGTS e do eSocial seguem a regra própria de 
 
 ## O que fazer agora
 
-- Salve o link da Agenda Tributária nos favoritos e abra o mês de janeiro de 2027 quando for publicado.
-- Confira as datas de dezembro: DAS (21/12), PIS e Cofins (24/12), carnê-leão (30/12).
+- Salve o link da Agenda Tributária nos favoritos e abra o mês novo assim que ele for publicado.
+- Use o nosso [calendário de obrigações](/blog/calendario-de-obrigacoes/), com as datas do ano e o dia da semana, como ponto de partida.
 - Peça ao contador a lista de tudo o que vence na sua empresa e compare com o calendário que você usa.
 - Se há dúvida sobre feriado do município, confirme antes de agendar o pagamento.
 

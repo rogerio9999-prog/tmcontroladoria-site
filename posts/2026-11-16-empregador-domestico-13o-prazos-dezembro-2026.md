@@ -3,6 +3,7 @@ titulo: "Empregador doméstico: prazos do 13º e das guias de novembro e dezembr
 resumo: Primeira parcela do 13º até 30/11 (segunda-feira) e segunda até 20/12, que cai num domingo. Veja como organizar os pagamentos da empregada doméstica ou cuidador e a guia do eSocial.
 titulo_seo: "Empregador doméstico: prazos do 13º e das guias"
 data: 2026-11-16
+atualizado: 2027-01-01
 categoria: Prazos e Agenda
 tags: [empregador doméstico, 13º salário, eSocial doméstico, DAE, prazos]
 rascunho: true
@@ -56,4 +57,4 @@ O empregador doméstico gera uma guia única (DAE) no eSocial, com INSS, FGTS e 
 3. Lance o 13º no eSocial no mês correto.
 4. Gere as guias de dezembro e confira a data de vencimento em cada uma.
 
-Se você tem empresa em Uberaba e também empregado doméstico, a rotina é separada: o CNPJ segue o [calendário da empresa](/blog/agenda-obrigacoes-dezembro-2026/), e o doméstico segue o eSocial do empregador.
+Se você tem empresa em Uberaba e também empregado doméstico, a rotina é separada: o CNPJ segue o [calendário da empresa](/blog/calendario-de-obrigacoes/), e o doméstico segue o eSocial do empregador.

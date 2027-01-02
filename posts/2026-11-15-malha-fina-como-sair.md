@@ -13,6 +13,7 @@ fontes:
 checagem:
   - Confirmar o nome atual do serviço do e-CAC para antecipar a entrega de documentos de malha
   - Confirmar as reduções da multa de ofício para pagamento no prazo da intimação (o texto não cita percentuais de redução)
+atualizado: 2027-01-01
 ---
 
 Chegou setembro, a restituição não veio, e no extrato da declaração aparece a frase "pendências de malha". É assim que muita gente descobre que caiu na malha fina. A primeira reação costuma ser medo. Mas a malha é só uma **retenção para conferência**: a Receita encontrou uma diferença entre o que você declarou e o que outras fontes informaram, e quer entender.
@@ -75,7 +76,7 @@ Pagamento em dinheiro vivo de valores altos costuma gerar mais perguntas. Sempre
 
 Enquanto a declaração está em malha, a restituição fica retida. Quando a pendência é resolvida, ela entra num **lote residual**, com correção pela Selic desde o fim do prazo de entrega. Explicamos o calendário em [restituição do IR: como consultar os lotes](/blog/restituicao-ir-lotes-como-consultar/).
 
-## Como evitar a malha no ano que vem
+## Como evitar a malha na próxima declaração
 
 1. Use a **declaração pré-preenchida** e confira cada número com seus informes.
 2. Lance despesas médicas exatamente como estão nos recibos, com CPF ou CNPJ correto. Veja [despesas médicas no IR](/blog/deducao-despesas-medicas-ir/).

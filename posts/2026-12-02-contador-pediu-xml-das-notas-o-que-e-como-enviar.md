@@ -3,6 +3,7 @@ titulo: "Meu contador pediu os XMLs das notas fiscais. O que é isso e como eu e
 resumo: O XML é o arquivo oficial da nota fiscal eletrônica, e o PDF é só uma cópia para leitura. Veja onde pegar o XML das notas de venda e de compra, como enviar e por quanto tempo guardar.
 titulo_seo: "XML da nota fiscal: o que é e como enviar ao contador"
 data: 2026-12-02
+atualizado: 2027-01-01
 categoria: Gestão e Controladoria
 tags: [XML, nota fiscal, NF-e, contador, documentos, rotina]
 fontes:
@@ -70,10 +71,10 @@ Guarde os XMLs enquanto o Fisco puder cobrar imposto sobre aquela operação. Em
 
 ## O que fazer agora
 
-1. Abra o sistema emissor e baixe os XMLs de novembro das suas vendas.
+1. Abra o sistema emissor e baixe os XMLs das suas vendas do último mês fechado.
 2. Peça ao contador se ele já baixa as compras pela chave ou se precisa que você envie.
-3. Crie as pastas de dezembro e combine o dia de envio do mês.
-4. Até 31 de dezembro, faça cópia de todos os XMLs de 2026 em um local separado.
+3. Crie as pastas do mês e combine com o contador o dia de envio.
+4. No fim de cada ano, faça cópia de todos os XMLs em um local separado. Se ainda não guardou os de 2026, comece por eles.
 5. Para as dúvidas sobre tipos de nota, veja [NF-e, NFC-e e NFS-e: quando usar cada uma](/blog/guia-nota-fiscal-nfe-nfce-nfse-quando-usar/).
 
 O formato de envio e o prazo variam por escritório, e os detalhes de cada tributo dependem do seu regime. Confirme com seu contador.

@@ -57,6 +57,6 @@ A proporção é 300 ÷ 400 = 75% e 405 ÷ 450 = 90%. Se o critério do programa
 ## O que fazer agora
 
 1. Peça ao contador para ler o Ato Conjunto RFB/CGIBS nº 5/2026 e a prorrogação, e listar os requisitos que se aplicam à sua empresa.
-2. Defina quem confere as notas de janeiro e com que frequência. Leia também [seis conferências antes de emitir a primeira nota de 2027](/blog/reforma-primeira-nota-de-2027-seis-conferencias-antes-de-emitir/).
+2. Defina quem confere as notas de janeiro e com que frequência. Leia também [seis conferências para a primeira nota de 2027](/blog/reforma-janeiro-e-fevereiro-de-2027-como-usar-os-dois-meses-extras-de-teste/).
 3. Não trate a regra como licença para errar: ela vale até 28/02/2027 e depende de cumprir as condições.
 4. Fale com um contador antes de decidir qualquer coisa sobre multa, retificação ou aderir ao programa.

@@ -1,5 +1,5 @@
 ---
-titulo: "Vou abrir minha empresa: melhor em dezembro ou esperar janeiro de 2027?"
+titulo: "Vou abrir minha empresa: melhor em dezembro ou esperar janeiro?"
 resumo: Abrir em dezembro não custa imposto a mais, mas muda o limite de faturamento do primeiro ano, as declarações e o prazo da opção pelo Simples. Veja a regra da Lei Complementar 123 e o que conferir antes de decidir a data.
 titulo_seo: "Abrir empresa em dezembro ou esperar janeiro?"
 servico: abertura-de-empresa
@@ -34,18 +34,18 @@ Como isso funciona na prática, com números fictícios:
 | 10/12/2026 | 1 (dezembro de 2026) | R$ 400.000 |
 | 4/01/2027 | 12 (2027 inteiro) | R$ 4.800.000 |
 
-Se você abrir em 10 de dezembro, o ano de 2026 conta como **um mês** de atividade, mesmo com poucos dias. Para quem vai faturar pouco no mês, isso não pesa. Para quem já começa com um contrato grande e fatura bem acima de R$ 400.000 em dezembro, pesa, e o limite do ano de 2026 pode ser ultrapassado. Veja a regra do excesso em [passou do limite do Simples](/blog/excesso-sublimite-20-por-cento-desenquadramento/).
+Quem abriu em 10 de dezembro teve, em 2026, **um mês** de atividade, mesmo com poucos dias. Para quem vai faturar pouco no mês, isso não pesa. Para quem já começa com um contrato grande e fatura bem acima de R$ 400.000 em dezembro, pesa, e o limite daquele ano pode ser ultrapassado. Veja a regra do excesso em [passou do limite do Simples](/blog/excesso-sublimite-20-por-cento-desenquadramento/).
 
 ## O que muda se abrir em dezembro
 
-- **Declarações:** a empresa aberta em dezembro já tem obrigação em 2026 (a declaração mensal do Simples, mesmo sem faturar) e a declaração anual desse primeiro período em 2027. O MEI também tem a declaração anual do ano de abertura. Veja as obrigações em [o primeiro ano da empresa, mês a mês](/blog/guia-definitivo-primeiro-ano-da-empresa-mes-a-mes/).
+- **Declarações:** a empresa aberta em dezembro já tem obrigação nesse mês (a declaração mensal do Simples, mesmo sem faturar) e entrega a declaração anual desse primeiro período no ano seguinte. O MEI também tem a declaração anual do ano de abertura. Veja as obrigações em [o primeiro ano da empresa, mês a mês](/blog/guia-definitivo-primeiro-ano-da-empresa-mes-a-mes/).
 - **Custo fixo antes de faturar:** contador, certificado digital e taxas contam desde o primeiro mês. Se a empresa ainda não vai vender, o gasto é de caixa, não de imposto.
 - **Tempo de tramitação:** o fim de dezembro pode ter menos expediente em órgãos como a Junta Comercial e a Prefeitura. Isso não é regra, é um risco de atraso que você confirma antes de decidir.
 
 ## O que muda se esperar janeiro
 
-- O ano de 2027 vira o primeiro período, com limite proporcional contado de janeiro a dezembro.
-- A empresa **já nasce** sob as regras de 2027, incluindo as da Reforma Tributária. O cronograma está em [o que muda em cada ano](/blog/cronograma-reforma-tributaria-2026-2033/).
+- O ano novo vira o primeiro período, com limite contado de janeiro a dezembro.
+- A empresa **já nasce** sob as regras do ano novo. Em 2027, isso inclui as da Reforma Tributária. O cronograma está em [o que muda em cada ano](/blog/cronograma-reforma-tributaria-2026-2033/).
 - Quem já tem CNPJ e só **adia** o início do faturamento paga os custos fixos sem receita.
 
 ## O prazo da opção pelo Simples
@@ -64,7 +64,7 @@ Por isso, abrir a empresa e esquecer a opção pode significar passar o ano inte
 
 - Você só começa a operar em janeiro.
 - Quer fazer o planejamento do ano inteiro (preço, regime, estrutura) com calma.
-- O contrato grande só entra em 2027.
+- O contrato grande só entra no ano seguinte.
 
 ## O que fazer agora
 

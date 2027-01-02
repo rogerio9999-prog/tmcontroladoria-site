@@ -1,8 +1,9 @@
 ---
-titulo: "Nota fiscal com IBS e CBS: como descobrir qual prazo vale para a sua empresa em dezembro"
-resumo: O calendário das notas com IBS e CBS é escalonado por tipo de documento e por tipo de empresa. Veja um roteiro de três perguntas para saber se dezembro muda algo na sua rotina de emissão.
+titulo: "Nota fiscal com IBS e CBS: como descobrir qual prazo vale para a sua empresa"
+resumo: O calendário das notas com IBS e CBS é escalonado por tipo de documento e por tipo de empresa. Veja um roteiro de três perguntas para descobrir o que vale para a sua emissão.
 titulo_seo: "Nota com IBS e CBS: qual prazo vale para sua empresa"
 data: 2026-12-01
+atualizado: 2027-01-01
 aviso: cbs-marco
 categoria: Reforma Tributária
 tags: [nota fiscal, IBS, CBS, NF-e, NFS-e, cronograma, Simples Nacional]
@@ -48,7 +49,7 @@ Mesmo quando a obrigação ainda não é sua, o sistema precisa estar atualizado
 
 - A versão atual do sistema já traz os campos de IBS e CBS?
 - Os produtos e serviços do cadastro têm o código de classificação tributária certo? Veja [cClassTrib e CST no cadastro de produtos](/blog/cclasstrib-cst-nfe-cadastro-produtos/).
-- Quem vai testar a emissão antes de janeiro?
+- Quem vai testar a emissão antes de a data chegar?
 
 ## Exemplo de como isso aparece no dia a dia
 
@@ -77,6 +78,6 @@ Desconfie de postagens em rede social com prazo "garantido". Calendário de nota
 2. Anote o regime atual e a situação da opção para 2027.
 3. Pergunte ao fornecedor do emissor se a versão do sistema está em dia.
 4. Peça ao contador que confirme, por escrito, qual calendário se aplica a cada documento.
-5. Marque uma emissão de teste para a primeira quinzena de dezembro, com tempo de corrigir cadastro.
+5. Marque uma emissão de teste algumas semanas antes da data, com tempo de corrigir o cadastro.
 
 Cada empresa tem uma combinação própria de documento, atividade e regime. A resposta final sobre o seu caso é com o contador.

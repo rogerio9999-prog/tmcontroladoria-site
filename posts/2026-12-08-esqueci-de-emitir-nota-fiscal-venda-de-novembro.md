@@ -1,9 +1,10 @@
 ---
-titulo: "Esqueci de emitir a nota fiscal de uma venda de novembro. E agora?"
-resumo: Venda feita, dinheiro recebido e nota que ninguém emitiu. Veja o que fazer, por que não se deve voltar a data e como incluir a receita no DAS ainda a tempo, sem multa.
+titulo: "Esqueci de emitir a nota fiscal de uma venda do mês passado. E agora?"
+resumo: Venda feita, dinheiro recebido e nota que ninguém emitiu. Veja o que fazer, por que não se deve voltar a data e como incluir a receita no DAS antes do vencimento, sem multa de mora.
 titulo_seo: "Esqueci de emitir a nota fiscal: o que fazer?"
 descricao: "Venda feita, dinheiro recebido e nota que ninguém emitiu. Veja o que fazer, por que não se deve voltar a data e como incluir a receita no DAS."
 data: 2026-12-08
+atualizado: 2027-01-01
 categoria: Gestão e Controladoria
 tags: [nota fiscal, NFS-e, NF-e, DAS, PGDAS-D, Simples Nacional, obrigações]
 fontes:
@@ -21,31 +22,33 @@ checagem:
   - O exemplo usa alíquota efetiva fictícia de 6%
 ---
 
-"Fechei um serviço de R$ 8.000 no dia 27 de novembro, o cliente pagou por Pix, e ninguém emitiu a nota." Se isso aconteceu na sua empresa, respire: tem conserto, e hoje, **8 de dezembro, o conserto ainda é barato**.
+"Fechei um serviço de R$ 8.000 no fim do mês, o cliente pagou por Pix, e ninguém emitiu a nota." Se isso aconteceu na sua empresa, respire: tem conserto, e ele sai **mais barato antes do vencimento do DAS**.
 
 ## Primeiro: não volte a data da nota
 
-O impulso é emitir com data de novembro para "fechar o mês". Em geral isso não funciona. O sistema de nota registra a data real da emissão, e não se deve tentar contornar isso. A nota sai com a data de hoje, e a **receita continua sendo de novembro**, porque foi nesse mês que a venda aconteceu (regra geral, para quem apura pelo regime de competência).
+O impulso é emitir com a data do mês passado para "fechar o mês". Em geral isso não funciona. O sistema de nota registra a data real da emissão, e não se deve tentar contornar isso. A nota sai com a data em que é emitida, e a **receita continua sendo do mês da venda**.
 
-Nota e receita são duas coisas. A nota fiscal é o documento. A receita é o que entra no cálculo do DAS.
+Nota e receita são duas coisas. A nota fiscal é o documento. A receita é o que entra no cálculo do DAS. No Simples Nacional, quando a nota não saiu ou saiu atrasada, a receita conta no momento em que a operação aconteceu (Resolução CGSN nº 140/2018, art. 2º, § 8º, na redação da Resolução CGSN nº 196/2026).
 
-## O ponto que ainda dá tempo: o DAS de novembro
+## O ponto que decide o custo: o vencimento do DAS
 
-O DAS de novembro vence em **segunda, 21 de dezembro**, porque o dia 20 cai no domingo. Se o PGDAS-D de novembro ainda **não foi transmitido**, o caminho é simples:
+O DAS de um mês vence no dia 20 do mês seguinte, ou no dia útil seguinte quando o dia 20 cai em fim de semana ou feriado. As datas estão no [calendário de obrigações](/blog/calendario-de-obrigacoes/).
 
-1. emita a nota agora;
-2. inclua a receita no PGDAS-D de novembro;
+Se o PGDAS-D do mês da venda ainda **não foi transmitido**, o caminho é simples:
+
+1. emita a nota;
+2. inclua a receita no PGDAS-D do mês da venda;
 3. pague o DAS no vencimento.
 
 Sem retificação e, a princípio, sem multa de mora.
 
 Com números fictícios: se a alíquota efetiva da empresa for 6%, a venda de R$ 8.000 gera R$ 8.000 x 6% = **R$ 480** de DAS.
 
-## Se o PGDAS-D de novembro já foi transmitido
+## Se o PGDAS-D já foi transmitido
 
-Aqui é preciso **retificar** a declaração, incluindo a receita, e pagar a diferença. Como o vencimento ainda não passou, a diferença entra na guia do mês. Veja o passo a passo em [retificar o PGDAS-D](/blog/retificar-pgdas-d-corrigir-das/).
+Aqui é preciso **retificar** a declaração, incluindo a receita, e pagar a diferença. Se o vencimento ainda não passou, a diferença entra na guia do mês. Veja o passo a passo em [retificar o PGDAS-D](/blog/retificar-pgdas-d-corrigir-das/).
 
-E se o vencimento já passou, há juros e multa de mora sobre o valor. Quanto mais tempo passa, mais caro fica. Por isso a hora é agora.
+Se o vencimento já passou, há juros e multa de mora sobre o valor. Quanto mais tempo passa, mais caro fica.
 
 ## E a penalidade por não emitir?
 
@@ -68,8 +71,8 @@ Para dúvidas sobre o tipo certo de nota, veja o [guia de NF-e, NFC-e e NFS-e](/
 
 ## O que fazer agora
 
-1. Liste os recebimentos de novembro sem nota, comparando o extrato com as notas.
-2. Emita as notas que faltam, com a data de hoje.
-3. Veja se o PGDAS-D de novembro já foi transmitido. Se não, inclua a receita. Se sim, retifique.
-4. Pague o DAS até segunda, 21/12.
+1. Liste os recebimentos do último mês sem nota, comparando o extrato com as notas.
+2. Emita as notas que faltam, com a data real da emissão.
+3. Veja se o PGDAS-D do mês da venda já foi transmitido. Se não, inclua a receita. Se sim, retifique.
+4. Pague o DAS até o vencimento, ou o quanto antes se ele já passou.
 5. Combine com o contador o que fazer com notas de mercadoria que saíram sem documento.
