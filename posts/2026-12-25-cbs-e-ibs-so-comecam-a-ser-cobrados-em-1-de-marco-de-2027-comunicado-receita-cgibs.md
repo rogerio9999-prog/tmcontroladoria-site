@@ -45,7 +45,7 @@ ICMS e ISS não mudam: seguem a legislação estadual e municipal, inclusive as 
 
 ## Um exemplo para visualizar
 
-Uma indústria de Uberaba, no Lucro Presumido, emite em janeiro uma nota de R$ 10.000,00. Se o destaque for feito sem redutores, a nota mostra CBS de R$ 1.040,00 (10,4%) e IBS de R$ 10,00 (0,1%). Esses valores são **de teste**: a empresa não paga nada disso em janeiro. O PIS e a Cofins continuam sendo calculados e pagos como em 2026. Só a partir de março o cálculo muda de verdade. A conta completa de como o destaque aparece na nota está em [seis conferências antes de emitir a primeira nota de 2027](/blog/reforma-primeira-nota-de-2027-seis-conferencias-antes-de-emitir/).
+Uma indústria de Uberaba, no Lucro Presumido, emite em janeiro uma nota de R$ 10.000,00. Se o destaque for feito sem redutores, a nota mostra CBS de R$ 1.040,00 (10,4%) e IBS de R$ 10,00 (0,1%). Esses valores são **de teste**: a empresa não paga nada disso em janeiro. O PIS e a Cofins continuam sendo calculados e pagos como em 2026. Só a partir de março o cálculo muda de verdade. A conta completa de como o destaque aparece na nota está em [seis conferências para a primeira nota de 2027](/blog/reforma-janeiro-e-fevereiro-de-2027-como-usar-os-dois-meses-extras-de-teste/).
 
 ## O que continua valendo e o que deve ser ajustado
 

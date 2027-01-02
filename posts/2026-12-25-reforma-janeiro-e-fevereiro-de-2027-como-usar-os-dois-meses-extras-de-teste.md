@@ -1,61 +1,115 @@
 ---
-titulo: "Reforma na prática: como usar os dois meses extras de teste (janeiro e fevereiro de 2027) antes de a CBS e o IBS valerem"
-resumo: Com a cobrança adiada para 1º/03/2027, janeiro e fevereiro viram ensaio geral. Veja o que testar em notas, cadastro e apuração, com exemplo numérico e o que ainda depende de ajuste das normas.
+titulo: "Reforma Tributária: o roteiro de janeiro e fevereiro de 2027, antes de a CBS e o IBS serem cobrados"
+resumo: A CBS e o IBS só serão cobrados a partir de 1º de março de 2027. Veja seis conferências para a primeira nota do ano, o que fazer semana a semana até 28 de fevereiro e as datas para a agenda.
 titulo_seo: "CBS e IBS: como usar os dois meses extras de teste"
+descricao: "Roteiro para janeiro e fevereiro de 2027: a primeira nota com CBS e IBS, compras, preços, contratos e testes antes da cobrança em 1º de março."
 data: 2026-12-25
+atualizado: 2027-01-01
 categoria: Reforma Tributária
-tags: [reforma tributária, CBS, IBS, teste, ambiente piloto, apuração assistida, nota fiscal, 2027]
+tags: [reforma tributária, CBS, IBS, nota fiscal, teste, planejamento, 2027]
 fontes:
-  - Receita Federal, Comunicado Conjunto RFB e CGIBS (24/12/2026) | https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs
-  - Receita Federal, Cronograma da Reforma Tributária do Consumo | https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/orientacoes-da-reforma-tributaria/cronograma
-  - Ambiente PILOTO da CBS | https://piloto-cbs.tributos.gov.br/
+  - Receita Federal e Comitê Gestor do IBS, Comunicado Conjunto (24/12/2026) | https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs
+  - Comitê Gestor do IBS, Ato Conjunto RFB/CGIBS nº 30 (30/12/2026) | https://cgibs.gov.br/upload/arquivos/202612/31111003-ato-conjunto-rfb-cgibs-30-30-12-261231-110537.pdf
+  - Receita Federal, Perguntas e Respostas da Reforma Tributária (30/12/2026) | https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-novo-perguntas-e-respostas-sobre-a-reforma-tributaria/PerguntaseRespostasRTCSutri20261230.pdf
+  - Receita Federal, cronograma dos documentos fiscais eletrônicos | https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/orientacoes-da-reforma-tributaria/cronograma
+  - Receita Federal, prazos para pagar CBS e IBS em 2027 (16/12/2026) | https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027
 checagem:
-  - Os ajustes às normas já publicadas (inclusive a IN sobre crédito de PIS/Cofins) ainda seriam feitos "nos próximos dias" segundo o comunicado de 24/12; conferir o texto final antes de planejar o uso do crédito
-  - Confirmar a data de reabertura do BETA (04/01/2027) e da pausa do PILOTO na virada do ano, pois podem mudar
-  - O exemplo numérico usa as alíquotas citadas no comunicado (CBS 10,4% e IBS 0,1%) sem redutores; cada produto ou serviço pode ter redutor diferente (cClassTrib)
+  - O acordo que adiou a cobrança tem efeito imediato, mas ainda será analisado pelo Plenário do STF
+  - A instrução normativa sobre o crédito de PIS/Cofins de janeiro e fevereiro ainda seria ajustada, segundo o comunicado de 24/12/2026; conferir o texto final antes de planejar o uso do crédito
+  - As datas do ambiente BETA (04/01/2027 e meados de fevereiro) podem mudar; conferir na página da Receita
+  - O tempo de 10 minutos por item de cadastro é estimativa do escritório
 ---
 
-Quando a cobrança estava marcada para janeiro, o susto era o relógio. Agora a pergunta é outra: o que fazer com **dois meses de ensaio** sem que o ensaio vire desculpa para deixar tudo para fevereiro? O comunicado da Receita e do Comitê Gestor do IBS de 24/12 fixou o início "definitivo e improrrogável" de CBS, IBS e Imposto Seletivo em **1º de março de 2027**. Este post é um roteiro de trabalho para esse intervalo. A notícia em si está em [CBS e IBS só começam a ser cobrados em 1º de março](/blog/cbs-e-ibs-so-comecam-a-ser-cobrados-em-1-de-marco-de-2027-comunicado-receita-cgibs/).
+A cobrança da CBS e do IBS estava marcada para janeiro. Um acordo homologado no Supremo Tribunal Federal adiou o início para **1º de março de 2027**, data que a Receita chama de definitiva. O acordo já vale e ainda passa pelo Plenário. Sua empresa ganhou dois meses de ensaio, e este é um roteiro para aproveitá-los sem deixar tudo para a última semana de fevereiro.
 
-## O que muda no calendário e o que não muda
+## O que vale até 28 de fevereiro
 
-- Até 28/02/2027: PIS/Cofins, IPI e IOF-Seguros seguem exatamente como hoje, com as mesmas escriturações.
-- O destaque de CBS e IBS nas notas continua no cronograma, como **teste**, sem recolhimento.
-- Quem erra o destaque não é responsabilizado no período de transição, desde que cumpra os requisitos do Programa de Conformidade, prorrogado até 28/02/2027.
-- ICMS e ISS não mudam.
+- **PIS, Cofins e IPI** seguem como em 2026, com as mesmas declarações. ICMS e ISS não mudam.
+- **A nota continua saindo com CBS e IBS**, agora com as alíquotas reais: 10,4% e 0,1%, antes de reduções. É teste, e ninguém paga esses valores.
+- **Erro no destaque não gera punição**, desde que a empresa siga o Programa de Conformidade, prorrogado até 28/02. Ele pede aumento contínuo das notas com destaque correto. Deixar para acertar só em março tira a proteção. Veja [como provar essa evolução](/blog/reforma-erro-no-destaque-de-cbs-e-ibs-ate-28-02-2027-programa-de-conformidade-como-provar-evolucao/).
+- **O crédito do teste não passa para março.** O saldo de CBS e IBS que aparecer na apuração em 28 de fevereiro é desconsiderado e não é devolvido, segundo o Ato Conjunto nº 30/2026.
 
-## Semana 1 (de 4 a 8 de janeiro): olhar as notas que saem
+## Primeira semana: uma conferência por dia
 
-Em 04/01/2027 o ambiente BETA reabre para consulta e testes. O ambiente PILOTO já está aberto e processa documentos simulados. O primeiro passo é conferir se as notas emitidas pelo seu sistema chegam com CBS e IBS preenchidos.
+### Segunda, 4 de janeiro: a primeira nota
 
-Exemplo, com a mesma lógica do comunicado e sem redutores: uma venda de R$ 8.000,00 de produto com alíquota cheia teria CBS de R$ 832,00 (10,4%) e IBS de R$ 8,00 (0,1%), somando R$ 840,00 de tributo destacado, que no teste não é pago. Se a sua nota mostra outro número, o primeiro suspeito é o cadastro do produto (classificação), e não a alíquota. A conferência do cadastro está em [cClassTrib e CST no cadastro de produtos](/blog/cclasstrib-cst-nfe-cadastro-produtos/).
+Emita a nota e **leia o XML**, o arquivo eletrônico, e não só o PDF. São seis conferências:
 
-## Semana 2 e 3: cadastro, clientes e fornecedores
+1. **Sistema:** a versão instalada preenche os campos de CBS e IBS?
+2. **Cadastro:** o item tem NCM ou código de serviço, CST e cClassTrib, o código que diz como a reforma trata cada produto?
+3. **Regime:** a nota reflete o regime da empresa? No Simples, confira [a opção registrada](/blog/conferir-opcao-simples-ibs-cbs-2027-antes-do-prazo/).
+4. **Destaque:** o valor bate com a conta feita à mão?
+5. **Pagamento:** o que o cliente paga e o que você recebe são os valores combinados?
+6. **Arquivo:** o XML ficou guardado onde o contador encontra?
 
-- Confira se o CNPJ Técnico (para quem precisa) está regularizado. A Receita disse que manterá os sistemas abertos até 28/02/2027, mas pediu para não deixar para a última hora.
-- Revise os cadastros de clientes e fornecedores com CNPJ, regime e endereço corretos. Erro de cadastro vira rejeição de nota.
-- Peça ao fornecedor do sistema um teste de pagamento nas modalidades PCONT (pagamento pelo contribuinte) e RAD (recolhimento pelo adquirente), que os ambientes BETA e PILOTO permitem simular.
+A conta de uma venda de R$ 1.000,00, sem redução:
 
-## Semana 4 a 6: apuração e caixa
+| Item | Valor |
+|---|---|
+| CBS a 10,4% | R$ 104,00 |
+| IBS a 0,1% | R$ 1,00 |
+| Total destacado | R$ 105,00 |
 
-O módulo de apuração assistida pode ser testado nos dois ambientes. O protótipo do módulo de ajuste simplificado sai no início de janeiro, e o módulo definitivo, para a competência de março, a partir de 16/04/2027.
+Se o sistema mostrar outro valor e ninguém souber explicar o motivo, o primeiro suspeito é o [cadastro do produto](/blog/cclasstrib-cst-nfe-cadastro-produtos/). Se a nota for recusada, anote a mensagem de rejeição e mande ao fornecedor do sistema no mesmo dia.
 
-Aqui entra a dúvida mais delicada: o crédito de PIS/Cofins apurado em janeiro e fevereiro de 2027 poderá ser usado no cálculo da CBS devida a partir de março, segundo o comunicado. Porém, a Receita disse que a instrução normativa correspondente será ajustada, e a regra operacional (como e em que ritmo o crédito entra) ainda não foi publicada. **Não faça previsão de caixa que dependa do detalhe antes de ver o texto final.**
+### Terça, 5: as notas de compra
 
-Empresas que já tinham calculado o impacto em preço e margem podem aproveitar o intervalo para refazer a simulação. Para isso, veja [simulação de margem em três cenários](/blog/reforma-simulacao-margem-2027-tres-cenarios/).
+Pegue as cinco maiores compras recebidas e veja se o fornecedor destacou CBS e IBS. A partir de março, esse destaque vira crédito para quem está no regime regular. Comprar de empresa do Simples ou do regime regular pode dar resultado diferente: veja [como comparar fornecedores](/blog/comparar-fornecedor-simples-regime-regular-2027/).
 
-## O que o Simples puro pode fazer
+### Quarta, 6: o preço
 
-Quem está no Simples sem ter optado pelo regime regular de CBS e IBS não tem obrigação de destacar esses tributos nas notas até 28/02/2027. O que vale para essa empresa é conferir **se a opção feita em dezembro ficou como pretendida**, o que está em [conferir sua opção: Simples puro ou híbrido](/blog/conferir-opcao-simples-ibs-cbs-2027-antes-do-prazo/), e se os clientes empresariais já perguntaram sobre crédito.
+| Como fica | Para a empresa | CBS e IBS (10,5%) | Cliente paga |
+|---|---|---|---|
+| Imposto somado ao preço | R$ 1.000,00 | R$ 105,00 | R$ 1.105,00 |
+| Preço final mantido | R$ 904,98 | R$ 95,02 | R$ 1.000,00 |
 
-## Armadilha comum: tratar o teste como "ainda não vale"
+Na segunda linha, 1.000 ÷ 1,105 = 904,98. A conta não considera o PIS e a Cofins, que saem do preço em março. Decida antes qual caminho a empresa vai seguir. A [simulação de margem em três cenários](/blog/reforma-simulacao-margem-2027-tres-cenarios/) ajuda.
 
-O Programa de Conformidade protege de responsabilização, mas **pede aumento contínuo e progressivo da emissão com o destaque correto**. Deixar para emitir tudo certo só em março vai contra a regra de proteção.
+### Quinta, 7: os contratos
+
+Liste os contratos que passam de março: aluguel, assinatura, prestação continuada. Marque os de **preço fixo** e os que citam janeiro como início da reforma. Veja [contratos de longo prazo na reforma](/blog/contratos-longo-prazo-reforma-tributaria/).
+
+### Sexta, 8: a conversa com o contador
+
+Leve o que apareceu de estranho nas notas e nas compras e as dúvidas sobre preço e contrato. Peça a resposta de cada item por escrito.
+
+## De 11 a 29 de janeiro: cadastro e testes
+
+- **Termine o cadastro.** Uma loja com 150 itens, a 10 minutos por item, leva 25 horas, ou 5 por dia em uma semana. Comece pelos que mais vendem.
+- **Corrija clientes e fornecedores:** CNPJ, regime e endereço. Erro de cadastro vira rejeição de nota.
+- **Teste o pagamento.** Os ambientes da Receita simulam o pagamento pela própria empresa e o recolhimento feito por quem compra. Onde testar e o que pedir ao fornecedor está em [como preparar o sistema emissor](/blog/preparar-sistema-emissor-nota-2027-reforma/).
+- **Trabalha como pessoa física?** Quem passa a ser contribuinte da CBS e do IBS precisa de CNPJ a partir de 1º de março, e a Receita pede que o cadastro seja feito até 28 de fevereiro. Veja [quem precisa](/blog/reforma-cnpj-pessoa-fisica-2027-autonomo-produtor-rural-quem-precisa/).
+
+## Fevereiro: apuração, estoque e caixa
+
+- **Acompanhe a apuração assistida**, em que a Receita mostra débitos e créditos a partir das notas, e compare com os números do contador.
+- **Conte o estoque de 28 de fevereiro.** Algumas empresas, como as do Lucro Presumido, podem ter crédito de CBS sobre mercadorias que estiverem em estoque nessa data. O crédito é apurado até 31 de agosto e usado em 12 parcelas.
+- **Não conte com o crédito de PIS e Cofins antes da hora.** O de janeiro e fevereiro poderá abater a CBS a partir de março, mas a Receita ainda vai ajustar a norma que explica como.
+- **Planeje o primeiro pagamento.** Para quem apura fora do DAS, a CBS de março tem valor estimado até **sexta, 30 de abril**, e saldo até **segunda, 31 de maio de 2027**. Veja [os prazos para pagar CBS e IBS](/blog/reforma-prazo-pagar-cbs-ibs-2027-valor-estimado-saldo-definitivo/).
+
+O [split payment](/blog/split-payment-como-vai-funcionar/), que separa o imposto na hora do pagamento, não começa em março para todos. A primeira etapa é opcional e só entre empresas, e a Receita espera os principais bancos prontos no segundo semestre.
+
+## Se a sua empresa é do Simples
+
+Quem paga tudo no DAS não precisa destacar CBS e IBS nas notas até 28 de fevereiro. O cálculo do DAS de janeiro e fevereiro segue as regras de 2026, com uma exceção: o [regime de caixa acabou](/blog/regime-caixa-competencia-diferenca/).
+
+Quem optou por apurar CBS e IBS pelo regime regular no primeiro semestre não precisa refazer a opção. Ela passa a ter efeito em 1º de março.
+
+## Datas para a agenda
+
+| Data | O que acontece |
+|---|---|
+| Segunda, 4/01 | O ambiente BETA da Receita reabre para testes |
+| Meados de fevereiro | O BETA fecha de novo, para virar o sistema definitivo |
+| Domingo, 28/02 | Fim do teste e último dia de PIS e Cofins |
+| Segunda, 1º/03 | Começa a cobrança de CBS, IBS e Imposto Seletivo |
+| Sexta, 16/04 | Abre o módulo de ajuste da apuração de março |
+| Sexta, 30/04 | Valor estimado da CBS de março |
 
 ## O que fazer agora
 
-1. Peça ao fornecedor do sistema a confirmação de que as notas de janeiro saem com CBS e IBS no leiaute do cronograma.
-2. Marque 04/01 (reabertura do BETA) e 28/02 (fim do período de teste) na agenda.
-3. Escolha duas rotas de nota para testar todo dia útil: uma venda B2B e uma para consumidor final.
-4. Revise contratos e orçamentos que citavam janeiro como data de início.
-5. Converse com o contador antes de qualquer mudança de preço baseada nos números de teste.
+1. Reserve na agenda a semana de 4 a 8 de janeiro, com uma conferência por dia.
+2. Escolha uma pessoa responsável, com nome e prazo.
+3. Peça ao fornecedor do sistema, por escrito, a versão instalada e a data da próxima.
+4. Faça à mão a conta da primeira nota.
+5. Combine com o contador a revisão de preços e contratos antes de março.

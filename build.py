@@ -136,6 +136,17 @@ CATEGORIES = {
 # os links internos para ele passam a apontar para o novo. Nunca apague um artigo sem pôr o endereço aqui.
 CALENDARIO = "calendario-de-obrigacoes"
 REDIRECIONAMENTOS = {
+    "salario-minimo-2026-impactos": "governo-anuncia-salario-minimo-1743-para-2027-o-que-ajustar-na-folha",
+    "consulta-publica-dividendos-imposto-minimo-termina-hoje-13-dezembro": "dividendos-2026-retencao-10-por-cento",
+    "quero-retirar-60-mil-de-lucro-em-dezembro-pago-10-por-cento": "dividendos-2026-retencao-10-por-cento",
+    "pgdas-d-atualizado-folha-12-meses-fs12": "pgdas-d-passo-a-passo-apuracao-mensal",
+    "modulo-receitas-anteriores-pgdas-d-confira-ate-20-dezembro": "pgdas-d-passo-a-passo-apuracao-mensal",
+    "pgdas-d-2027-nova-api-1-fevereiro-o-que-o-simples-confere-em-janeiro": "pgdas-d-passo-a-passo-apuracao-mensal",
+    "reforma-primeira-semana-de-2027-rotina-de-cinco-dias-ibs-cbs": "reforma-janeiro-e-fevereiro-de-2027-como-usar-os-dois-meses-extras-de-teste",
+    "reforma-primeira-nota-de-2027-seis-conferencias-antes-de-emitir": "reforma-janeiro-e-fevereiro-de-2027-como-usar-os-dois-meses-extras-de-teste",
+    "reforma-tributaria-plano-30-dias-dezembro-2027": "reforma-janeiro-e-fevereiro-de-2027-como-usar-os-dois-meses-extras-de-teste",
+    "reforma-beta-cbs-fecha-14-dezembro-onde-testar-ate-janeiro": "preparar-sistema-emissor-nota-2027-reforma",
+    "reforma-apis-apuracao-cbs-darf-o-que-perguntar-ao-fornecedor-do-sistema": "preparar-sistema-emissor-nota-2027-reforma",
     "mei-desenquadrado-por-excesso-em-2026-reenquadramento-automatico-ou-pedido-de-4-a-29-de-janeiro": "mei-excesso-faturamento-2026",
     "cgsn-regime-de-caixa-valores-a-receber-apuracao-dezembro": "regime-caixa-competencia-diferenca",
     "guia-definitivo-fechamento-do-ano-da-empresa-o-que-conferir-em-janeiro-para-o-balanco-e-as-declaracoes": "fechamento-contabil-fim-de-ano-checklist",

@@ -11,7 +11,7 @@ tags: [Simples Nacional, DAS, anexos, limite de faturamento, ME, EPP, guia compl
 fontes:
   - Lei Complementar nº 123/2006 (Estatuto da Microempresa e da Empresa de Pequeno Porte), Planalto | https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm
   - Portal do Simples Nacional, Receita Federal | https://www8.receita.fazenda.gov.br/simplesnacional/
-  - Resolução CGSN nº 140/2018, Portal do Simples Nacional | https://www8.receita.fazenda.gov.br/simplesnacional/legislacao/
+  - Resolução CGSN nº 140/2018, Portal do Simples Nacional | https://www8.receita.fazenda.gov.br/SimplesNacional/ConteudoApoio/Legislacao/TelaLegislacao.aspx
 checagem:
   - Confirmar os limites de receita bruta anual da LC 123/2006 (ME até R$ 360 mil; EPP até R$ 4,8 milhões; sublimite de R$ 3,6 milhões para ICMS e ISS)
   - Confirmar a alíquota nominal (7,3%) e a parcela a deduzir (R$ 5.940) da 2ª faixa do Anexo I, usadas no exemplo (resultado: 5,32%)

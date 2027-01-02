@@ -59,7 +59,7 @@ A lógica completa da opção está em [Simples Nacional na Reforma: continuar n
 
 ## Sobre os prazos de 2027
 
-Para o primeiro semestre de 2027, o prazo para optar pelo regime regular de CBS e IBS já terminou. Quem fez a opção e quer desistir tem uma janela de cancelamento até dezembro de 2026. Os detalhes estão em [Simples Nacional 2027: dá para cancelar a opção até 20 de dezembro](/blog/simples-2027-cancelar-opcao-ate-20-dezembro/). Quem ficou no DAS pode usar o primeiro semestre para medir a reação dos clientes e reavaliar na próxima janela.
+Para o primeiro semestre de 2027, o prazo para optar pelo regime regular de CBS e IBS já terminou, e o de cancelar a opção também, em 20 de dezembro. Veja [como conferir o que ficou registrado](/blog/conferir-opcao-simples-ibs-cbs-2027-antes-do-prazo/). Quem ficou no DAS pode usar os primeiros meses para medir a reação dos clientes e reavaliar na próxima janela, de 1º a 31 de março, que vale para o segundo semestre.
 
 ## O que fazer agora
 

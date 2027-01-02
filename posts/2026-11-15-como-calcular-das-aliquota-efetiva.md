@@ -4,6 +4,7 @@ resumo: A alíquota da tabela não é a que você paga. Veja a fórmula da alíq
 titulo_seo: "Como calcular o DAS: a alíquota efetiva do Simples"
 descricao: "A alíquota da tabela não é a que você paga. Veja a fórmula da alíquota efetiva e um cálculo completo de DAS mês a mês."
 data: 2026-11-15
+atualizado: 2027-01-01
 categoria: Simples Nacional
 tags: [Simples Nacional, DAS, alíquota efetiva, RBT12, PGDAS-D]
 fontes:
@@ -80,7 +81,8 @@ Um primeiro mês muito forte "infla" o RBT12 dos meses seguintes. Vale ter isso 
 
 - **Cada atividade tem seu anexo.** Se a empresa vende produtos e presta serviços, cada receita é calculada na sua tabela, sempre usando o RBT12 total da empresa. Veja [como saber o seu anexo](/blog/anexos-simples-nacional-como-saber-o-seu/).
 - **Receitas monofásicas, com substituição tributária ou com ISS retido** têm parte dos tributos excluída do cálculo. Informar tudo como receita comum faz pagar a mais.
-- **Regime de caixa ou de competência.** A empresa pode optar por apurar pela data do recebimento ou pela data da venda. A opção vale para o ano inteiro.
+- **O regime de caixa acabou.** Até 2026, a empresa podia apurar pela data do recebimento. Desde 1º de janeiro de 2027, vale a data da venda para todas. Veja [o que mudou](/blog/regime-caixa-competencia-diferenca/).
+- **A janela de 12 meses muda em março de 2027.** A partir dessa apuração, o RBT12 passa a terminar dois meses antes do período. Veja [o que muda no PGDAS-D](/blog/pgdas-d-passo-a-passo-apuracao-mensal/).
 - **Faturamento perto de R$ 3,6 milhões** exige atenção ao sublimite de ICMS e ISS.
 
 ## O que fazer agora

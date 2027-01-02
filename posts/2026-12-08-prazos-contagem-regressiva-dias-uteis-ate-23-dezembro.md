@@ -40,7 +40,7 @@ O dia 20 é domingo, então o que vence nele é tratado na segunda, 21/12, ou, p
 
 - pagar a segunda parcela do 13º, cujo limite pela lei é o dia 20, domingo (se não deu, leia [não consegui pagar o 13º até 20 de dezembro](/blog/nao-consegui-pagar-13o-ate-20-de-dezembro-e-agora/));
 - decidir a opção do Simples e do regime de IBS e CBS para 2027, conforme [cancelar a opção até 20 de dezembro](/blog/simples-2027-cancelar-opcao-ate-20-dezembro/);
-- conferir os dados dos meses anteriores no PGDAS-D, tema do post de hoje sobre o [módulo de receitas anteriores](/blog/modulo-receitas-anteriores-pgdas-d-confira-ate-20-dezembro/).
+- se a empresa entra no Simples em janeiro, conferir os dados dos meses anteriores no PGDAS-D (veja o [módulo Receitas Anteriores](/blog/pgdas-d-passo-a-passo-apuracao-mensal/)).
 
 **Segunda, 21/12 (9 dias úteis).** DAS e DAS-MEI de novembro, já com o ajuste do domingo.
 

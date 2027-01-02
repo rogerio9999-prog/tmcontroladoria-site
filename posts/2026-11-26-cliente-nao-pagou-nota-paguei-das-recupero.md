@@ -3,16 +3,17 @@ titulo: "O cliente não pagou a nota e eu já paguei o DAS em cima dela: dá par
 resumo: No Simples Nacional, o DAS segue o faturamento, e a falta de pagamento do cliente não devolve o imposto automaticamente. Veja quando o valor pode ser corrigido (cancelamento ou devolução) e quando não.
 titulo_seo: "Cliente não pagou a nota: dá para recuperar o DAS?"
 data: 2026-11-26
+atualizado: 2027-01-01
 categoria: Simples Nacional
 tags: [DAS, inadimplência, Simples Nacional, PGDAS-D, nota fiscal, regime de competência]
 fontes:
   - Lei Complementar nº 123/2006, Planalto | https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm
-  - Resolução CGSN nº 140/2018, Portal do Simples Nacional | https://www8.receita.fazenda.gov.br/simplesnacional/legislacao/
+  - Resolução CGSN nº 140/2018, Portal do Simples Nacional | https://www8.receita.fazenda.gov.br/SimplesNacional/ConteudoApoio/Legislacao/TelaLegislacao.aspx
   - Portal do Simples Nacional, PGDAS-D | https://www8.receita.fazenda.gov.br/simplesnacional/
 checagem:
   - Os sites oficiais não abriram durante a redação. Confirmar na Resolução CGSN 140/2018 as hipóteses de retificação da apuração e de restituição de valores pagos a maior
   - Confirmar o tratamento da venda cancelada ou desfeita (nota cancelada, devolução) na apuração do DAS
-  - O texto parte do regime de competência, que o blog informa valer para todas as apurações a partir de 2027 (notícia do Portal do Simples de 13/11/2026): confirmar a regra de 2026 para quem ainda está no regime de caixa
+  - Fim do regime de caixa e regra de transição conferidos na Resolução CGSN nº 200/2026 e no art. 144-C da Resolução CGSN nº 140/2018 em 01/01/2027
   - A alíquota efetiva de 6% do exemplo é ilustrativa
 ---
 
@@ -20,9 +21,9 @@ checagem:
 
 ## A regra geral
 
-No regime de **competência**, o DAS é calculado sobre a receita da venda feita no mês, e não sobre o que o cliente pagou. Para 2027, o blog já informou que o PGDAS-D usará competência para todos (veja [regime de caixa ou competência](/blog/regime-caixa-competencia-diferenca/)). Por isso, **a falta de pagamento do cliente, por si só, não dá direito a devolução do DAS**. A venda aconteceu, a nota foi emitida, a receita existe para fins do Simples.
+No regime de **competência**, o DAS é calculado sobre a receita da venda feita no mês, e não sobre o que o cliente pagou. Desde 1º de janeiro de 2027, esse é o único critério do Simples (veja [o fim do regime de caixa](/blog/regime-caixa-competencia-diferenca/)). Por isso, **a falta de pagamento do cliente, por si só, não dá direito a devolução do DAS**. A venda aconteceu, a nota foi emitida, a receita existe para fins do Simples.
 
-Quem estava no **regime de caixa** em 2026 paga sobre o que recebeu, então o problema aparece de outro jeito: o imposto só é recolhido quando o dinheiro entra. Confirme com o contador qual regime a empresa usou.
+Quem estava no **regime de caixa** em 2026 pagava só sobre o que recebia. Com o fim desse regime, o que ficou sem receber em 31/12/2026 entra na apuração de dezembro, mesmo que o cliente continue devendo. Confirme com o contador qual regime a empresa usou.
 
 ## Quando dá para corrigir
 
