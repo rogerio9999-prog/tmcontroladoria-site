@@ -12,6 +12,7 @@
 .breadcrumb a{color:rgba(255,255,255,.78);text-decoration:none}
 .breadcrumb a:hover{color:var(--gold-400)}
 .post-byline{font-size:.9rem;color:rgba(255,255,255,.62);margin:22px 0 0}
+.post-responsavel{font-size:.86rem;color:rgba(255,255,255,.8);margin:8px 0 0}
 
 /* --- Listagem ----------------------------------------------------------- */
 .section--blog{padding:56px 0 96px;background:var(--mint-25)}

@@ -64,6 +64,11 @@ POSTS_PER_PAGE = 12
 RAZAO_SOCIAL = "TM Controladoria e Soluções Contábeis LTDA"
 CNPJ = "68.777.202/0001-88"
 CRC_EMPRESA = ""        # registro da empresa no CRC/MG; vazio = não aparece no site
+# Responsável: aparece na página inicial, em todos os artigos e no rodapé, com a mesma redação do site da AC&FT.
+# A categoria profissional acompanha sempre o número do registro.
+RESPONSAVEL = "Rogério Lima Teixeira"
+RESPONSAVEL_CATEGORIA = "Técnico em Contabilidade"
+RESPONSAVEL_CRC = "CRC MG-092937/O"
 RUA = "Praça Rui Barbosa, 300, Loja 30"
 COMPLEMENTO = "Elvira Shopping, Centro"
 CEP = "38010-240"
@@ -218,6 +223,14 @@ PRAZOS_ATE = {
     "obrigacoes-anuais-inicio-2027-calendario": date(2027, 7, 30),
 }
 SEM_PRAZOS_NOVOS_DESDE = date(2027, 1, 1)
+# Frases que só fazem sentido no dia em que o artigo sai: o build recusa em artigo novo. O leitor chega meses depois.
+SEM_FRASE_DE_UM_DIA_DESDE = date(2027, 1, 1)
+FRASE_DE_UM_DIA = re.compile(
+    r"\b(?:n?est[ae]|ness[ae]|no último|na última|no próximo|na próxima) "
+    r"(?:(?:domingo|sábado|semana|fim de semana|fim de ano)\b"
+    r"|(?:segunda|terça|quarta|quinta|sexta)(?=-feira|\s*[,.;:()]|\s+(?:\d|à|de manhã)|\s*$))"
+    r"|\bsemana (?:passada|que vem)\b|\b(?:ano|mês) que vem\b|\b(?:ante)?ontem\b"
+    r"|\bacab(?:a|ou) de (?:sair|ser publicad[ao]|ser anunciad[ao]|entrar em vigor)\b", re.I)
 REQUIRED = ["titulo", "resumo", "data", "categoria", "fontes"]
 # Avisos de mudança de regra, mostrados no início do artigo (campo `aviso` do post).
 AVISOS = {
@@ -404,6 +417,12 @@ def load_posts(incluir_rascunhos: bool, pasta: Path = POSTS_DIR) -> list[Post]:
                     and parse_date(meta["data"], path, "data") >= SEM_PRAZOS_NOVOS_DESDE):
                 raise ValueError(f"{path.name}: vencimento não vira mais artigo. Atualize a página "
                                  f"paginas/*-{CALENDARIO}.md (campo 'atualizado') e escolha outro tema")
+            if pasta == POSTS_DIR and parse_date(meta["data"], path, "data") >= SEM_FRASE_DE_UM_DIA_DESDE:
+                texto = "\n".join([meta["titulo"], meta["resumo"], meta.get("titulo_seo", ""), meta.get("descricao", ""), body])
+                presas = sorted({m.group(0) for m in FRASE_DE_UM_DIA.finditer(texto)})
+                if presas:
+                    raise ValueError(f"{path.name}: frase presa a um dia ({'; '.join(presas)}). Use a data completa, "
+                                     "como 'em 20 de dezembro de 2026', ou uma frase que continue certa daqui a um ano")
             if not isinstance(meta["fontes"], list):
                 meta["fontes"] = [meta["fontes"]]
             slug = meta.get("slug") or re.sub(r"^\d{4}-\d{2}-\d{2}-", "", path.stem)
@@ -522,6 +541,22 @@ def header(wa: str, ativo: str = "") -> str:
 </header>"""
 
 
+def responsavel_ld() -> dict:
+    """O responsável nos dados estruturados."""
+    return {"@type": "Person", "name": RESPONSAVEL, "jobTitle": RESPONSAVEL_CATEGORIA,
+            "worksFor": {"@type": "AccountingService", "name": SITE_NAME, "url": SITE_URL + "/"},
+            "hasCredential": {"@type": "EducationalOccupationalCredential", "name": RESPONSAVEL_CRC,
+                              "credentialCategory": "Registro profissional",
+                              "recognizedBy": {"@type": "Organization",
+                                               "name": "Conselho Regional de Contabilidade de Minas Gerais"}}}
+
+
+def bloco_responsavel() -> str:
+    """Responsável na página inicial (marcador <!-- RESPONSAVEL -->)."""
+    return (f'<p class="responsavel"><span>Responsável</span><strong>{e(RESPONSAVEL)}</strong>'
+            f'<span>{e(RESPONSAVEL_CATEGORIA)}, <span class="crc">{e(RESPONSAVEL_CRC)}</span></span></p>')
+
+
 def footer(wa: str) -> str:
     """Rodapé, botão fixo do WhatsApp e script de todas as páginas."""
     cats = "\n".join(f'          <li><a href="/blog/categoria/{s}/">{e(c)}</a></li>' for c, s in CATEGORIES.items())
@@ -535,7 +570,7 @@ def footer(wa: str) -> str:
       <div>
         <a class="brand brand--footer" href="/" aria-label="{SITE_NAME}"><span class="brand-mark">TM<span>.</span></span><span class="brand-name">Controladoria e<br>Soluções Contábeis</span></a>
         <p style="margin-top:14px;max-width:38ch">Contabilidade, controladoria e assessoria tributária para empresas e pessoas físicas em Uberaba/MG.</p>
-        <p class="footer-dados">{RAZAO_SOCIAL}<br>CNPJ {CNPJ}{crc}</p>
+        <p class="footer-dados">{RAZAO_SOCIAL}<br>CNPJ {CNPJ}{crc}<br>Responsável: {RESPONSAVEL}, {RESPONSAVEL_CATEGORIA}, <span class="crc">{RESPONSAVEL_CRC}</span></p>
       </div>
       <div>
         <h4>Serviços</h4>
@@ -594,6 +629,7 @@ def dados_empresa() -> str:
         "geo": {"@type": "GeoCoordinates", "latitude": -19.7501, "longitude": -47.9365},
         "hasMap": MAPA,
         "sameAs": [INSTAGRAM, LINKEDIN],
+        "employee": responsavel_ld(),
         "openingHoursSpecification": [
             {"@type": "OpeningHoursSpecification", "opens": a, "closes": f,
              "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"]} for a, f in turnos],
@@ -702,7 +738,7 @@ def montar_estatica(conteudo: str, ativo: str = "") -> str:
     m = re.search(re.escape(WHATSAPP) + r'\?text=[^"]+', conteudo)
     wa = m.group(0) if m else link_wa()
     trocas = {"<!-- TOPO -->": header(wa, ativo), "<!-- RODAPE -->": footer(wa), "<!-- ENDERECO -->": endereco_html(),
-              "<!-- FORMULARIO -->": formulario(), "<!-- DADOS:EMPRESA -->": dados_empresa(),
+              "<!-- FORMULARIO -->": formulario(), "<!-- DADOS:EMPRESA -->": dados_empresa(), "<!-- RESPONSAVEL -->": bloco_responsavel(),
               "<!-- PEDIDO-WHATSAPP -->": pedido_whatsapp(), "<!-- VISITA -->": visita_home(), "<!-- DUVIDAS -->": duvidas_home()}
     for marca, novo in trocas.items():
         conteudo = conteudo.replace(marca, novo)
@@ -878,6 +914,7 @@ def post_page(p: Post, relacionados: list[Post]) -> str:
         "articleSection": p.categoria,
         "keywords": ", ".join(p.tags),
         "author": {"@type": "Organization", "name": SITE_NAME, "url": SITE_URL},
+        "accountablePerson": responsavel_ld(),
         "publisher": {"@type": "Organization", "name": SITE_NAME, "url": SITE_URL,
                       "logo": {"@type": "ImageObject", "url": SITE_URL + "/assets/icon-512.png"}},
         "image": imagem,
@@ -891,6 +928,7 @@ def post_page(p: Post, relacionados: list[Post]) -> str:
     <h1>{e(p.titulo)}</h1>
     <p class="lead lead--light">{e(p.resumo)}</p>
     <p class="post-byline">{e(p.autor)} · <time datetime="{p.data.isoformat()}">{data_br(p.data)}</time>{atualizado} · {p.leitura} min de leitura</p>
+    <p class="post-responsavel">Responsável: {e(RESPONSAVEL)}, {e(RESPONSAVEL_CATEGORIA)}, <span class="crc">{e(RESPONSAVEL_CRC)}</span></p>
   </div>
 </section>
 
